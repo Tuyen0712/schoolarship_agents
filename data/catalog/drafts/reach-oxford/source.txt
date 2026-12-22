@@ -1,0 +1,11 @@
+1: Tên: Reach Oxford Scholarships
+2: Đơn vị: University of Oxford
+3: Quốc gia: Vương quốc Anh
+4: Bậc học: Cử nhân, trừ Y khoa
+5: Quyền lợi: Học phí, phí college, trợ cấp sinh hoạt và một vé máy bay khứ hồi mỗi năm; thời hạn 3 hoặc 4 năm tùy khóa học.
+6: Đối tượng: Ứng viên từ các nước thuộc danh sách nhận hỗ trợ phát triển chính thức DAC/OECD.
+7: Điều kiện: Đã nhận thư mời học Oxford, có năng lực học thuật rất cao, cần hỗ trợ tài chính, có đóng góp xã hội và dự định trở về quốc gia cư trú sau tốt nghiệp. Ưu tiên người chưa học bậc đại học.
+8: Hạn: Đăng ký vào Oxford qua UCAS trước 15/10/2026; nộp đơn học bổng trước 12:00 giờ Anh ngày 26/01/2027.
+9: GPA tối thiểu: Không nêu con số cụ thể.
+10: IELTS tối thiểu: Không nêu con số cụ thể.
+11: Nguồn: https://www.scholars4dev.com/reach-oxford-undergraduate-scholarships-for-developing-country-students/

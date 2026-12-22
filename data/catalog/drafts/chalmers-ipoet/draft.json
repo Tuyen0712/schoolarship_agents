@@ -1,0 +1,157 @@
+{
+  "id": "chalmers-ipoet",
+  "status": "withdrawn",
+  "created_at": "2026-12-20T12:31:37+00:00",
+  "source": {
+    "location": "https://www.scholars4dev.com/chalmers-ipoet-scholarships-for-international-students/",
+    "retrieved_at": "2026-12-20",
+    "focus": "",
+    "pages": null,
+    "summary": true
+  },
+  "document_sha256": "4f6525d2190ac1f74c16c4244ce42ea5bdeea2db72453a3e125873563396a336",
+  "document": "Tên: Chalmers IPOET Scholarships\nĐơn vị: Chalmers University of Technology\nQuốc gia: Thụy Điển\nBậc học: Thạc sĩ\nQuyền lợi: Giảm 75% học phí trong 4 học kỳ; người có kết quả xuất sắc năm đầu có thể được tăng mức giảm lên 85% trong năm thứ hai. Không trả tiền trực tiếp cho người nhận.\nĐối tượng: Công dân ngoài EU/EEA phải đóng học phí.\nĐiều kiện: Đăng ký năm đầu chương trình thạc sĩ tại Chalmers. Xét thành tích học tập, uy tín trường đã học và thứ tự ưu tiên khi nộp đơn.\nHạn: 15/01/2027 theo trang tổng hợp; trang cũng có nhãn 'applications currently closed', cần xác minh lại ở trang chính thức.\nGPA tối thiểu: Không công bố ngưỡng cụ thể.\nIELTS tối thiểu: Không công bố ngưỡng cụ thể.\nNguồn: https://www.scholars4dev.com/chalmers-ipoet-scholarships-for-international-students/\n",
+  "used_lines": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "scholarship": null,
+  "scholarship_checks": {
+    "requires_review": false,
+    "fields": []
+  },
+  "critic_used": true,
+  "extraction": {
+    "rules": [
+      {
+        "id": "r1",
+        "description": "Bậc học thạc sĩ",
+        "condition_type": "mandatory",
+        "field": "target_degree",
+        "operator": "equals",
+        "values": [
+          "master"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Bậc học: Thạc sĩ"
+      },
+      {
+        "id": "r2",
+        "description": "Công dân ngoài EU/EEA",
+        "condition_type": "mandatory",
+        "field": "citizenship_outside_eu_eea",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Công dân ngoài EU/EEA"
+      },
+      {
+        "id": "r3",
+        "description": "Phải đóng học phí",
+        "condition_type": "mandatory",
+        "field": "tuition_fee_liable",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "phải đóng học phí."
+      },
+      {
+        "id": "r4",
+        "description": "Đăng ký năm đầu chương trình thạc sĩ tại Chalmers",
+        "condition_type": "mandatory",
+        "field": "program_application_submitted",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Đăng ký năm đầu chương trình thạc sĩ tại Chalmers."
+      },
+      {
+        "id": "r5",
+        "description": "Xét thành tích học tập",
+        "condition_type": "selection",
+        "field": "academic_merit",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Xét thành tích học tập"
+      },
+      {
+        "id": "r6",
+        "description": "Xét uy tín trường đã học",
+        "condition_type": "selection",
+        "field": "other",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "uy tín trường đã học"
+      },
+      {
+        "id": "r7",
+        "description": "Xét thứ tự ưu tiên khi nộp đơn",
+        "condition_type": "selection",
+        "field": "other",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "thứ tự ưu tiên khi nộp đơn."
+      }
+    ],
+    "groups": [
+      {
+        "id": "g1",
+        "operator": "AND",
+        "members": [
+          "r1",
+          "r2",
+          "r3",
+          "r4"
+        ]
+      }
+    ],
+    "root_group": "g1"
+  },
+  "outcome": "reused",
+  "conditions": [],
+  "discussion": [],
+  "short_texts": {
+    "r1": "Dự tuyển bậc thạc sĩ",
+    "r2": "Không phải công dân EU/EEA",
+    "r3": "Thuộc diện phải đóng học phí"
+  },
+  "quote_translations": {},
+  "admin_fields": {
+    "name": "Chalmers IPOET Scholarships",
+    "provider": "Chalmers University of Technology",
+    "country": "Thụy Điển",
+    "deadlines": "15/01/2027",
+    "level": "master",
+    "funding": "partial",
+    "funding_value": "75% học phí",
+    "region": "Châu Âu",
+    "code": "CHAL",
+    "benefits": "Giảm 75% học phí trong 4 học kỳ; có thể tăng lên 85% trong năm thứ hai nếu kết quả xuất sắc. Trang nguồn có lúc ghi đã đóng đơn, cần xem lại hạn ở trang chính thức."
+  },
+  "reused_from": "experiments/results/critic_20261220_153121/run_01.json",
+  "corrections": [],
+  "usage": {
+    "llm_calls": 0,
+    "total_tokens": 0
+  }
+}

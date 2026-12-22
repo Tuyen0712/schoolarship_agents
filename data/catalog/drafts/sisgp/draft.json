@@ -1,0 +1,234 @@
+{
+  "id": "sisgp",
+  "status": "approved",
+  "created_at": "2026-12-20T12:31:36+00:00",
+  "source": {
+    "location": "https://www.scholars4dev.com/sweden-scholarships-for-international-students-from-developing-countries/",
+    "retrieved_at": "2026-12-20",
+    "focus": "",
+    "pages": null,
+    "summary": true
+  },
+  "document_sha256": "e004da5b83cd0c154725e5824d6082ae8205bac3007e722ec88ca90cb1b5a10b",
+  "document": "Tên: Swedish Institute Scholarships for Global Professionals (SISGP)\nĐơn vị: Swedish Institute; các đại học Thụy Điển tham gia\nQuốc gia: Thụy Điển\nBậc học: Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện\nQuyền lợi: Toàn bộ học phí; trợ cấp 12.000 SEK/tháng; hỗ trợ đi lại một lần 15.000 SEK cho người ở ngoài Thụy Điển; mạng lưới chuyên gia SI. Không gồm bảo hiểm, không hỗ trợ người thân hay phí đăng ký tuyển sinh.\nĐối tượng: Công dân 34 nước được liệt kê, có Việt Nam.\nĐiều kiện: Đăng ký ngành thạc sĩ đủ điều kiện, thuộc diện đóng học phí; có kinh nghiệm làm việc (đa số quốc gia cần ít nhất 3.000 giờ trước tháng 02/2027) và kinh nghiệm lãnh đạo. Có một số trường hợp loại trừ liên quan đến thời gian sống, học ở Thụy Điển và từng nhận học bổng SI.\nHạn: Hồ sơ thạc sĩ đến 15/01/2027; hồ sơ học bổng SI từ 08/02 đến 24/02/2027 (14:59 CET).\nGPA tối thiểu: Không công bố ngưỡng chung.\nIELTS tối thiểu: Không công bố ngưỡng chung.\nNguồn: https://www.scholars4dev.com/sweden-scholarships-for-international-students-from-developing-countries/\n",
+  "used_lines": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "scholarship": null,
+  "scholarship_checks": {
+    "requires_review": false,
+    "fields": []
+  },
+  "critic_used": true,
+  "extraction": {
+    "rules": [
+      {
+        "id": "r1",
+        "description": "Bậc học thạc sĩ",
+        "condition_type": "mandatory",
+        "field": "target_degree",
+        "operator": "equals",
+        "values": [
+          "master"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện"
+      },
+      {
+        "id": "r2",
+        "description": "Học toàn thời gian",
+        "condition_type": "mandatory",
+        "field": "full_time",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện"
+      },
+      {
+        "id": "r3",
+        "description": "Thời lượng chương trình từ 1 đến 2 năm",
+        "condition_type": "mandatory",
+        "field": "duration_years",
+        "operator": "between",
+        "values": [
+          "1",
+          "2"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện"
+      },
+      {
+        "id": "r4",
+        "description": "Chương trình dự tuyển thuộc danh mục học bổng chấp nhận",
+        "condition_type": "mandatory",
+        "field": "program_in_eligible_list",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện"
+      },
+      {
+        "id": "r5",
+        "description": "Quốc tịch thuộc danh sách 34 nước được liệt kê",
+        "condition_type": "mandatory",
+        "field": "citizenship",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "Đối tượng: Công dân 34 nước được liệt kê, có Việt Nam."
+      },
+      {
+        "id": "r7",
+        "description": "Thuộc diện đóng học phí",
+        "condition_type": "mandatory",
+        "field": "tuition_fee_liable",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "thuộc diện đóng học phí"
+      },
+      {
+        "id": "r8",
+        "description": "Có kinh nghiệm làm việc",
+        "condition_type": "mandatory",
+        "field": "work_experience",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "có kinh nghiệm làm việc"
+      },
+      {
+        "id": "r9",
+        "description": "Tổng số giờ làm việc theo yêu cầu đa số quốc gia",
+        "condition_type": "mandatory",
+        "field": "work_hours",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "(đa số quốc gia cần ít nhất 3.000 giờ trước tháng 02/2027)"
+      },
+      {
+        "id": "r10",
+        "description": "Có kinh nghiệm lãnh đạo",
+        "condition_type": "mandatory",
+        "field": "leadership",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "và kinh nghiệm lãnh đạo."
+      },
+      {
+        "id": "r11",
+        "description": "Các trường hợp loại trừ liên quan đến thời gian sống, học ở Thụy Điển",
+        "condition_type": "mandatory",
+        "field": "lived_in_host_country",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "Có một số trường hợp loại trừ liên quan đến thời gian sống, học ở Thụy Điển"
+      },
+      {
+        "id": "r12",
+        "description": "Không vi phạm trường hợp loại trừ liên quan đến từng nhận học bổng SI",
+        "condition_type": "mandatory",
+        "field": "previous_award_of_provider",
+        "operator": "equals",
+        "values": [
+          "false"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "và từng nhận học bổng SI."
+      }
+    ],
+    "groups": [
+      {
+        "id": "g_root",
+        "operator": "AND",
+        "members": [
+          "r1",
+          "r2",
+          "r3",
+          "r4",
+          "r5",
+          "r7",
+          "r8",
+          "r9",
+          "r10",
+          "r11",
+          "r12"
+        ]
+      }
+    ],
+    "root_group": "g_root"
+  },
+  "outcome": "reused",
+  "conditions": [],
+  "discussion": [],
+  "short_texts": {
+    "r1": "Dự tuyển bậc thạc sĩ",
+    "r3": "Chương trình học kéo dài 1 đến 2 năm",
+    "r4": "Chương trình thạc sĩ thuộc danh mục được SI chấp nhận",
+    "r5": "Là công dân một trong 34 nước được liệt kê, có Việt Nam",
+    "r7": "Thuộc diện phải đóng học phí",
+    "r9": "Đủ số giờ làm việc theo quy định của nước mình (đa số nước cần ít nhất 3.000 giờ trước 02/2027)",
+    "r11": "Không thuộc trường hợp loại trừ do đã sống hoặc học ở Thụy Điển",
+    "r12": "Chưa từng nhận học bổng SI"
+  },
+  "quote_translations": {},
+  "admin_fields": {
+    "name": "Swedish Institute Scholarships for Global Professionals (SISGP)",
+    "provider": "Swedish Institute",
+    "country": "Thụy Điển",
+    "deadlines": "24/02/2027",
+    "level": "master",
+    "funding": "full",
+    "funding_value": "Học phí + 12.000 SEK/tháng",
+    "region": "Châu Âu",
+    "code": "SI",
+    "benefits": "Học phí: được trả toàn bộ, chuyển thẳng cho trường mỗi học kỳ; Tiền sinh hoạt: 12.000 SEK/tháng trong suốt thời gian học; Tiền đi lại: 15.000 SEK, nhận một lần, không áp dụng cho người đang sống ở Thụy Điển; Mạng lưới SI: được tham gia cộng đồng người nhận học bổng và cựu sinh viên Thụy Điển",
+    "remarks": "Phải nộp cả hai nơi, chỉ nộp hồ sơ vào trường thì chưa được xét học bổng; Không được đổi chương trình hay kéo dài thời gian nhận học bổng",
+    "intro": "Học bổng của Viện Thụy Điển (một cơ quan nhà nước) cho người đã đi làm và có kinh nghiệm lãnh đạo, học thạc sĩ 1 hoặc 2 năm tại Thụy Điển. Việt Nam nằm trong danh sách nước đủ điều kiện.",
+    "not_covered": "Bảo hiểm: học bổng không bao gồm, hãy hỏi trường có bảo hiểm cho sinh viên quốc tế không; Người đi cùng: không có trợ cấp thêm; Phí xét tuyển: phải đóng khi nộp hồ sơ trên universityadmissions.se",
+    "steps": "Nộp hồ sơ thạc sĩ trên universityadmissions.se trước 15/01/2027, chọn chương trình nằm trong danh sách SI chấp nhận; Nộp đơn học bổng trên cổng của SI từ 08/02 đến 14:59 (giờ Thụy Điển) ngày 24/02/2027; Xem kết quả vào trường ngày 01/04/2027; Xem kết quả học bổng ngày 22/04/2027",
+    "terms": "SI: Viện Thụy Điển, đơn vị cấp học bổng; universityadmissions.se: cổng nộp hồ sơ chung của các đại học Thụy Điển; SEK: đồng krona Thụy Điển",
+    "info_sources": "https://www.opportunitiesforafricans.com/swedish-institute-scholarships-2027-for-global-professionals-for-masters-level-studies-in-sweden/; https://www.kau.se/en/si-scholarship-global-professionals"
+  },
+  "reused_from": "experiments/results/critic_20261220_153121/run_01.json",
+  "corrections": [
+    "Bỏ r6 vì trùng r4"
+  ],
+  "usage": {
+    "llm_calls": 0,
+    "total_tokens": 0
+  },
+  "milestones": [
+    {
+      "date": "15/01/2027",
+      "title": "Nộp hồ sơ thạc sĩ vào trường"
+    },
+    {
+      "date": "08/02/2027",
+      "title": "Bắt đầu nhận đơn học bổng SI"
+    }
+  ]
+}

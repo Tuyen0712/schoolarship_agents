@@ -1,0 +1,192 @@
+{
+  "document_title": "Tên: Australia Awards Scholarships – Việt Nam, kỳ nhập học 2027",
+  "run": 1,
+  "model": "gemini-3.5-flash-lite",
+  "conditions": [
+    {
+      "id": "C1",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Là công dân Việt Nam",
+      "applies_when": ""
+    },
+    {
+      "id": "C2",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Đang cư trú tại Việt Nam",
+      "applies_when": ""
+    },
+    {
+      "id": "C3",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Nộp đơn từ Việt Nam",
+      "applies_when": ""
+    },
+    {
+      "id": "C4",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Không phải công dân Australia",
+      "applies_when": ""
+    },
+    {
+      "id": "C5",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Không phải thường trú nhân Australia",
+      "applies_when": ""
+    },
+    {
+      "id": "C6",
+      "clause_number": 4,
+      "kind": "requirement",
+      "condition": "Không kết hôn với người có hoặc đủ điều kiện có quốc tịch hay thường trú của Australia hoặc New Zealand",
+      "applies_when": ""
+    },
+    {
+      "id": "C7",
+      "clause_number": 4,
+      "kind": "requirement",
+      "condition": "Không đính hôn với người có hoặc đủ điều kiện có quốc tịch hay thường trú của Australia hoặc New Zealand",
+      "applies_when": ""
+    },
+    {
+      "id": "C8",
+      "clause_number": 4,
+      "kind": "requirement",
+      "condition": "Không chung sống với người có hoặc đủ điều kiện có quốc tịch hay thường trú của Australia hoặc New Zealand",
+      "applies_when": ""
+    },
+    {
+      "id": "C9",
+      "clause_number": 5,
+      "kind": "requirement",
+      "condition": "Không phải quân nhân tại ngũ",
+      "applies_when": ""
+    },
+    {
+      "id": "C10",
+      "clause_number": 6,
+      "kind": "requirement",
+      "condition": "Đã tốt nghiệp đại học hệ chính quy",
+      "applies_when": ""
+    },
+    {
+      "id": "C11",
+      "clause_number": 7,
+      "kind": "requirement",
+      "condition": "Có ít nhất 24 tháng kinh nghiệm làm việc toàn thời gian liên quan tại Việt Nam tính đến 30/04/2026",
+      "applies_when": ""
+    },
+    {
+      "id": "C12",
+      "clause_number": 8,
+      "kind": "after_award",
+      "condition": "Cam kết làm việc tại Việt Nam ít nhất hai năm sau khi học xong",
+      "applies_when": ""
+    },
+    {
+      "id": "C13",
+      "clause_number": 9,
+      "kind": "requirement",
+      "condition": "Chưa từng nhận học bổng Australia Awards dài hạn",
+      "applies_when": ""
+    },
+    {
+      "id": "C14",
+      "clause_number": 9,
+      "kind": "requirement",
+      "condition": "Ngoại trừ trường hợp đã sống ngoài Australia gấp đôi tổng thời gian từng ở đó",
+      "applies_when": "Ứng viên đã từng nhận học bổng Australia Awards dài hạn"
+    },
+    {
+      "id": "C15",
+      "clause_number": 10,
+      "kind": "requirement",
+      "condition": "GPA từ 6.5",
+      "applies_when": "Người làm trong khu vực nhà nước"
+    },
+    {
+      "id": "C16",
+      "clause_number": 10,
+      "kind": "requirement",
+      "condition": "Không bắt buộc nộp chứng chỉ tiếng Anh",
+      "applies_when": "Người làm trong khu vực nhà nước"
+    },
+    {
+      "id": "C17",
+      "clause_number": 11,
+      "kind": "requirement",
+      "condition": "GPA từ 7.0",
+      "applies_when": "Người làm trong khu vực tư nhân hoặc tổ chức phi chính phủ Việt Nam"
+    },
+    {
+      "id": "C18",
+      "clause_number": 11,
+      "kind": "requirement",
+      "condition": "Có IELTS Academic 6.0 với không kỹ năng nào dưới 5.5",
+      "applies_when": "Người làm trong khu vực tư nhân hoặc tổ chức phi chính phủ Việt Nam"
+    },
+    {
+      "id": "C19",
+      "clause_number": 11,
+      "kind": "requirement",
+      "condition": "Hoặc có TOEFL iBT 73 với không kỹ năng nào dưới 17",
+      "applies_when": "Người làm trong khu vực tư nhân hoặc tổ chức phi chính phủ Việt Nam"
+    }
+  ],
+  "notes": {
+    "skipped_clauses": [],
+    "unsplit_clauses": [
+      3,
+      4
+    ],
+    "never_read": []
+  },
+  "api_calls": [
+    {
+      "attempt": 1,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-20T09:04:42.848972+00:00",
+      "finished_at": "2026-12-20T09:04:45.782555+00:00",
+      "duration_seconds": 2.933547,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "IZona_XFErHe1e8P36fPyQs",
+      "tokens": {
+        "input_tokens": 1249,
+        "output_tokens": 1012,
+        "total_tokens": 2261,
+        "cached_input_tokens": null,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    },
+    {
+      "attempt": 2,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-20T09:04:46.783255+00:00",
+      "finished_at": "2026-12-20T09:04:48.269544+00:00",
+      "duration_seconds": 1.485648,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "JZona6qlD5bO1e8Pxb6mqQE",
+      "tokens": {
+        "input_tokens": 1002,
+        "output_tokens": 264,
+        "total_tokens": 1266,
+        "cached_input_tokens": null,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    }
+  ]
+}

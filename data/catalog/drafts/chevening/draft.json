@@ -1,0 +1,945 @@
+{
+  "id": "chevening",
+  "status": "approved",
+  "created_at": "2026-12-20T10:20:00+00:00",
+  "source": {
+    "location": "https://www.chevening.org/resource-hub/guidance/eligibility/",
+    "retrieved_at": "2026-12-20T10:20:00+00:00",
+    "focus": "",
+    "pages": null
+  },
+  "document_sha256": "fcba22a7dd2508df2fec172e9555bfd87c89c8da9b61f2689258ab2efc8a70af",
+  "document": "Tên: Chevening eligibility criteria;\nĐối tượng: Be a citizen of a Chevening-eligible country or territory. If applying for an award from an ODA-eligible country, be resident in an ODA-eligible country. This does not have to be the country of citizenship, but all applicants must show a clear intention to support their country of award. If you live in a European overseas territory, you may apply through the relevant Chevening award scheme for the European country of which you are a citizen.\nĐiều kiện: Commit to returning to your home country (country of award) for at least two years after your scholarship ends. Have at least two years’ work experience, acquired after completing your undergraduate degree, equivalent to 2,800 hours. Hold an undergraduate degree that qualifies you for a UK master’s programme. You must have finished your undergraduate studies at least two years before our application deadline, even if you have not yet received your certificate. However, you will need to have your certificate by the time of your interview. Apply to three different and eligible UK university courses. You must have received an unconditional offer from at least one of these course choices by the deadline listed on the application timeline. You are not eligible for a Chevening Scholarship if you: Hold British or dual British citizenship (unless you are a citizen of a British Overseas Territory or hold BN(O) and are applying from Hong Kong). You are not eligible for a Chevening Scholarship if you: Hold refugee status in a country not eligible for Chevening. However, if you are a citizen of an eligible country and hold refugee status in another eligible country, you are eligible for a scholarship. You are not eligible for a Chevening Scholarship if you: Are resident in the UK at the time of application (excluding the British Overseas Territories). You are not eligible for a Chevening Scholarship if you: Are an employee, an immediate relative* of an employee, or a former employee (within the last two years, from the opening of Chevening applications) of a government department, the British Council, a partner UK university, or any of their wholly owned subsidiaries. You are not eligible for a Chevening Scholarship if you: Individuals contracted to work on any British Council programme or project, and their relatives, are ineligible. You are not eligible for a Chevening Scholarship if you: Have previously studied in the UK on a UK government-funded scholarship (Applicants for a Chevening Scholarship who have previously received UK Government funding through a Chevening Fellowship may apply for a scholarship only after five years have passed since completing their fellowship). Please note that having a master’s degree does not prevent you from applying for a second master’s degree in the UK. Read our eligibility criteria for Chevening Fellowships; Immediate relatives are defined as parents or step-parents, siblings or step-siblings, children or step-children, spouse, civil partner or unmarried (where the couple have been in a relationship akin to marriage or civil partnership for at least two years).\nNguồn: https://www.chevening.org/resource-hub/guidance/eligibility/\n",
+  "used_lines": [
+    2,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "scholarship": {
+    "name": {
+      "value": "Chevening eligibility criteria",
+      "evidence_quote": "Tên: Chevening eligibility criteria;"
+    },
+    "provider": {
+      "value": null,
+      "evidence_quote": null
+    },
+    "country": {
+      "value": null,
+      "evidence_quote": null
+    },
+    "study_level": {
+      "value": "UK master's programme",
+      "evidence_quote": "Hold an undergraduate degree that qualifies you for a UK master’s programme."
+    },
+    "benefits": {
+      "value": null,
+      "evidence_quote": null
+    },
+    "eligibility": {
+      "audience": {
+        "value": "Be a citizen of a Chevening-eligible country or territory. If applying for an award from an ODA-eligible country, be resident in an ODA-eligible country. This does not have to be the country of citizenship, but all applicants must show a clear intention to support their country of award. If you live in a European overseas territory, you may apply through the relevant Chevening award scheme for the European country of which you are a citizen.",
+        "evidence_quote": "Đối tượng: Be a citizen of a Chevening-eligible country or territory. If applying for an award from an ODA-eligible country, be resident in an ODA-eligible country. This does not have to be the country of citizenship, but all applicants must show a clear intention to support their country of award. If you live in a European overseas territory, you may apply through the relevant Chevening award scheme for the European country of which you are a citizen."
+      },
+      "requirements": {
+        "value": "Commit to returning to your home country (country of award) for at least two years after your scholarship ends. Have at least two years’ work experience, acquired after completing your undergraduate degree, equivalent to 2,800 hours. Hold an undergraduate degree that qualifies you for a UK master’s programme. You must have finished your undergraduate studies at least two years before our application deadline, even if you have not yet received your certificate. However, you will need to have your certificate by the time of your interview. Apply to three different and eligible UK university courses. You must have received an unconditional offer from at least one of these course choices by the deadline listed on the application timeline. You are not eligible for a Chevening Scholarship if you: Hold British or dual British citizenship (unless you are a citizen of a British Overseas Territory or hold BN(O) and are applying from Hong Kong). You are not eligible for a Chevening Scholarship if you: Hold refugee status in a country not eligible for Chevening. However, if you are a citizen of an eligible country and hold refugee status in another eligible country, you are eligible for a scholarship. You are not eligible for a Chevening Scholarship if you: Are resident in the UK at the time of application (excluding the British Overseas Territories). You are not eligible for a Chevening Scholarship if you: Are an employee, an immediate relative* of an employee, or a former employee (within the last two years, from the opening of Chevening applications) of a government department, the British Council, a partner UK university, or any of their wholly owned subsidiaries. You are not eligible for a Chevening Scholarship if you: Individuals contracted to work on any British Council programme or project, and their relatives, are ineligible. You are not eligible for a Chevening Scholarship if you: Have previously studied in the UK on a UK government-funded scholarship (Applicants for a Chevening Scholarship who have previously received UK Government funding through a Chevening Fellowship may apply for a scholarship only after five years have passed since completing their fellowship). Please note that having a master’s degree does not prevent you from applying for a second master’s degree in the UK. Read our eligibility criteria for Chevening Fellowships; Immediate relatives are defined as parents or step-parents, siblings or step-siblings, children or step-children, spouse, civil partner or unmarried (where the couple have been in a relationship akin to marriage or civil partnership for at least two years).",
+        "evidence_quote": "Điều kiện: Commit to returning to your home country (country of award) for at least two years after your scholarship ends. Have at least two years’ work experience, acquired after completing your undergraduate degree, equivalent to 2,800 hours. Hold an undergraduate degree that qualifies you for a UK master’s programme. You must have finished your undergraduate studies at least two years before our application deadline, even if you have not yet received your certificate. However, you will need to have your certificate by the time of your interview. Apply to three different and eligible UK university courses. You must have received an unconditional offer from at least one of these course choices by the deadline listed on the application timeline. You are not eligible for a Chevening Scholarship if you: Hold British or dual British citizenship (unless you are a citizen of a British Overseas Territory or hold BN(O) and are applying from Hong Kong). You are not eligible for a Chevening Scholarship if you: Hold refugee status in a country not eligible for Chevening. However, if you are a citizen of an eligible country and hold refugee status in another eligible country, you are eligible for a scholarship. You are not eligible for a Chevening Scholarship if you: Are resident in the UK at the time of application (excluding the British Overseas Territories). You are not eligible for a Chevening Scholarship if you: Are an employee, an immediate relative* of an employee, or a former employee (within the last two years, from the opening of Chevening applications) of a government department, the British Council, a partner UK university, or any of their wholly owned subsidiaries. You are not eligible for a Chevening Scholarship if you: Individuals contracted to work on any British Council programme or project, and their relatives, are ineligible. You are not eligible for a Chevening Scholarship if you: Have previously studied in the UK on a UK government-funded scholarship (Applicants for a Chevening Scholarship who have previously received UK Government funding through a Chevening Fellowship may apply for a scholarship only after five years have passed since completing their fellowship). Please note that having a master’s degree does not prevent you from applying for a second master’s degree in the UK. Read our eligibility criteria for Chevening Fellowships; Immediate relatives are defined as parents or step-parents, siblings or step-siblings, children or step-children, spouse, civil partner or unmarried (where the couple have been in a relationship akin to marriage or civil partnership for at least two years)."
+      },
+      "gpa_requirement": {
+        "value": null,
+        "evidence_quote": null
+      },
+      "ielts_requirement": {
+        "value": null,
+        "evidence_quote": null
+      }
+    },
+    "deadlines": {
+      "value": null,
+      "evidence_quote": null
+    },
+    "source_url": {
+      "value": "https://www.chevening.org/resource-hub/guidance/eligibility/",
+      "evidence_quote": "Nguồn: https://www.chevening.org/resource-hub/guidance/eligibility/"
+    }
+  },
+  "scholarship_checks": {
+    "requires_review": true,
+    "fields": [
+      {
+        "field": "name",
+        "status": "semantic_unverified",
+        "reason": "Quote có thật nhưng Python chưa chứng minh diễn đạt lại giữ đúng nghĩa.",
+        "severity": "review",
+        "requires_review": true
+      },
+      {
+        "field": "provider",
+        "status": "missing",
+        "reason": "Nguồn chưa cung cấp giá trị.",
+        "severity": "review",
+        "requires_review": true
+      },
+      {
+        "field": "country",
+        "status": "missing",
+        "reason": "Nguồn chưa cung cấp giá trị.",
+        "severity": "review",
+        "requires_review": true
+      },
+      {
+        "field": "study_level",
+        "status": "semantic_unverified",
+        "reason": "Quote có thật nhưng Python chưa chứng minh diễn đạt lại giữ đúng nghĩa.",
+        "severity": "review",
+        "requires_review": true
+      },
+      {
+        "field": "benefits",
+        "status": "missing",
+        "reason": "Nguồn chưa cung cấp giá trị.",
+        "severity": "review",
+        "requires_review": true
+      },
+      {
+        "field": "eligibility.gpa_requirement",
+        "status": "missing",
+        "reason": "Nguồn chưa cung cấp giá trị.",
+        "severity": "review",
+        "requires_review": true
+      },
+      {
+        "field": "eligibility.ielts_requirement",
+        "status": "missing",
+        "reason": "Nguồn chưa cung cấp giá trị.",
+        "severity": "review",
+        "requires_review": true
+      },
+      {
+        "field": "deadlines",
+        "status": "missing",
+        "reason": "Quote cấp cha; từng mốc được kiểm tra riêng bên dưới.",
+        "severity": "review",
+        "requires_review": true
+      }
+    ]
+  },
+  "critic_used": true,
+  "extraction": {
+    "rules": [
+      {
+        "id": "rule_citizenship",
+        "description": "Be a citizen of a Chevening-eligible country or territory.",
+        "condition_type": "mandatory",
+        "field": "citizenship",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "Be a citizen of a Chevening-eligible country or territory."
+      },
+      {
+        "id": "rule_residence",
+        "description": "If applying for an award from an ODA-eligible country, be resident in an ODA-eligible country.",
+        "condition_type": "mandatory",
+        "field": "other",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "If applying for an award from an ODA-eligible country, be resident in an ODA-eligible country."
+      },
+      {
+        "id": "rule_return_home",
+        "description": "Commit to returning to your home country for at least two years after your scholarship ends.",
+        "condition_type": "mandatory",
+        "field": "intends_return_home",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Commit to returning to your home country (country of award) for at least two years after your scholarship ends."
+      },
+      {
+        "id": "rule_work_experience",
+        "description": "Have at least two years’ work experience, acquired after completing your undergraduate degree.",
+        "condition_type": "mandatory",
+        "field": "work_experience",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Have at least two years’ work experience, acquired after completing your undergraduate degree"
+      },
+      {
+        "id": "rule_work_hours",
+        "description": "Have at least 2,800 hours of work experience.",
+        "condition_type": "mandatory",
+        "field": "work_hours",
+        "operator": "minimum",
+        "values": [
+          "2800"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "equivalent to 2,800 hours."
+      },
+      {
+        "id": "rule_bachelor_completed",
+        "description": "Hold an undergraduate degree that qualifies you for a UK master’s programme.",
+        "condition_type": "mandatory",
+        "field": "bachelor_completed",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Hold an undergraduate degree that qualifies you for a UK master’s programme."
+      },
+      {
+        "id": "rule_application_courses",
+        "description": "Apply to three different and eligible UK university courses.",
+        "condition_type": "mandatory",
+        "field": "other",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "Apply to three different and eligible UK university courses."
+      },
+      {
+        "id": "rule_admission_offer",
+        "description": "Have received an unconditional offer from at least one of these course choices.",
+        "condition_type": "mandatory",
+        "field": "admission_offer",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "You must have received an unconditional offer from at least one of these course choices by the deadline listed on the application timeline."
+      },
+      {
+        "id": "rule_no_british_citizenship",
+        "description": "Do not hold British or dual British citizenship (unless exceptions apply).",
+        "condition_type": "mandatory",
+        "field": "has_host_country_nationality",
+        "operator": "equals",
+        "values": [
+          "false"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Hold British or dual British citizenship (unless you are a citizen of a British Overseas Territory or hold BN(O) and are applying from Hong Kong)."
+      },
+      {
+        "id": "rule_refugee_status",
+        "description": "Not hold refugee status in a country not eligible for Chevening.",
+        "condition_type": "mandatory",
+        "field": "other",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "You are not eligible for a Chevening Scholarship if you: Hold refugee status in a country not eligible for Chevening."
+      },
+      {
+        "id": "rule_uk_resident",
+        "description": "Are not resident in the UK at the time of application.",
+        "condition_type": "mandatory",
+        "field": "other",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "You are not eligible for a Chevening Scholarship if you: Are resident in the UK at the time of application (excluding the British Overseas Territories)."
+      },
+      {
+        "id": "rule_government_employee",
+        "description": "Are not an employee, relative, or former employee of government departments or partners.",
+        "condition_type": "mandatory",
+        "field": "home_government_employee",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "You are not eligible for a Chevening Scholarship if you: Are an employee, an immediate relative* of an employee, or a former employee (within the last two years, from the opening of Chevening applications) of a government department, the British Council, a partner UK university, or any of their wholly owned subsidiaries."
+      },
+      {
+        "id": "rule_previous_uk_funding",
+        "description": "Have not previously studied in the UK on a UK government-funded scholarship.",
+        "condition_type": "mandatory",
+        "field": "previous_award_of_provider",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "You are not eligible for a Chevening Scholarship if you: Have previously studied in the UK on a UK government-funded scholarship"
+      },
+      {
+        "id": "rule_support_intention",
+        "description": "Show a clear intention to support their country of award.",
+        "condition_type": "mandatory",
+        "field": "other",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "all applicants must show a clear intention to support their country of award."
+      },
+      {
+        "id": "rule_undergrad_finish_time",
+        "description": "Have finished undergraduate studies at least two years before application deadline.",
+        "condition_type": "mandatory",
+        "field": "other",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "You must have finished your undergraduate studies at least two years before our application deadline, even if you have not yet received your certificate."
+      },
+      {
+        "id": "rule_certificate_interview",
+        "description": "Have certificate by the time of the interview.",
+        "condition_type": "mandatory",
+        "field": "other",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "However, you will need to have your certificate by the time of your interview."
+      },
+      {
+        "id": "rule_british_council_contractors",
+        "description": "Not be contracted to work on any British Council programme or project, and their relatives.",
+        "condition_type": "mandatory",
+        "field": "other",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "Individuals contracted to work on any British Council programme or project, and their relatives, are ineligible."
+      },
+      {
+        "id": "rule_fellowship_five_years",
+        "description": "Applicants who received Chevening Fellowship funding must wait five years after completing their fellowship.",
+        "condition_type": "mandatory",
+        "field": "other",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "Applicants for a Chevening Scholarship who have previously received UK Government funding through a Chevening Fellowship may apply for a scholarship only after five years have passed since completing their fellowship"
+      }
+    ],
+    "groups": [
+      {
+        "id": "root_group",
+        "operator": "AND",
+        "members": [
+          "rule_citizenship",
+          "rule_residence",
+          "rule_return_home",
+          "rule_work_experience",
+          "rule_work_hours",
+          "rule_bachelor_completed",
+          "rule_application_courses",
+          "rule_admission_offer",
+          "rule_no_british_citizenship",
+          "rule_refugee_status",
+          "rule_uk_resident",
+          "rule_government_employee",
+          "rule_previous_uk_funding",
+          "rule_support_intention",
+          "rule_undergrad_finish_time",
+          "rule_certificate_interview",
+          "rule_british_council_contractors",
+          "rule_fellowship_five_years"
+        ]
+      }
+    ],
+    "root_group": "root_group"
+  },
+  "outcome": "approved",
+  "conditions": [
+    {
+      "id": "C1",
+      "clause_number": 1,
+      "kind": "requirement",
+      "condition": "Be a citizen of a Chevening-eligible country or territory",
+      "applies_when": ""
+    },
+    {
+      "id": "C2",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Be resident in an ODA-eligible country",
+      "applies_when": "If applying for an award from an ODA-eligible country"
+    },
+    {
+      "id": "C3",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Show a clear intention to support their country of award",
+      "applies_when": ""
+    },
+    {
+      "id": "C4",
+      "clause_number": 5,
+      "kind": "after_award",
+      "condition": "Commit to returning to your home country (country of award) for at least two years after your scholarship ends",
+      "applies_when": ""
+    },
+    {
+      "id": "C5",
+      "clause_number": 6,
+      "kind": "requirement",
+      "condition": "Have at least two years’ work experience, acquired after completing your undergraduate degree, equivalent to 2,800 hours",
+      "applies_when": ""
+    },
+    {
+      "id": "C6",
+      "clause_number": 7,
+      "kind": "requirement",
+      "condition": "Hold an undergraduate degree that qualifies you for a UK master’s programme",
+      "applies_when": ""
+    },
+    {
+      "id": "C7",
+      "clause_number": 8,
+      "kind": "requirement",
+      "condition": "Have finished your undergraduate studies at least two years before our application deadline",
+      "applies_when": ""
+    },
+    {
+      "id": "C8",
+      "clause_number": 9,
+      "kind": "requirement",
+      "condition": "Have your certificate by the time of your interview",
+      "applies_when": ""
+    },
+    {
+      "id": "C9",
+      "clause_number": 10,
+      "kind": "requirement",
+      "condition": "Apply to three different and eligible UK university courses",
+      "applies_when": ""
+    },
+    {
+      "id": "C10",
+      "clause_number": 11,
+      "kind": "requirement",
+      "condition": "Have received an unconditional offer from at least one of these course choices by the deadline listed on the application timeline",
+      "applies_when": ""
+    },
+    {
+      "id": "C11",
+      "clause_number": 12,
+      "kind": "requirement",
+      "condition": "Do not hold British or dual British citizenship",
+      "applies_when": "unless you are a citizen of a British Overseas Territory or hold BN(O) and are applying from Hong Kong"
+    },
+    {
+      "id": "C12",
+      "clause_number": 13,
+      "kind": "requirement",
+      "condition": "Do not hold refugee status in a country not eligible for Chevening",
+      "applies_when": ""
+    },
+    {
+      "id": "C13",
+      "clause_number": 14,
+      "kind": "requirement",
+      "condition": "Be a citizen of an eligible country and hold refugee status in another eligible country",
+      "applies_when": ""
+    },
+    {
+      "id": "C14",
+      "clause_number": 15,
+      "kind": "requirement",
+      "condition": "Are not resident in the UK at the time of application",
+      "applies_when": "excluding the British Overseas Territories"
+    },
+    {
+      "id": "C15",
+      "clause_number": 16,
+      "kind": "requirement",
+      "condition": "Are not an employee, an immediate relative of an employee, or a former employee within the last two years from the opening of Chevening applications of a government department, the British Council, a partner UK university, or any of their wholly owned subsidiaries",
+      "applies_when": ""
+    },
+    {
+      "id": "C16",
+      "clause_number": 17,
+      "kind": "requirement",
+      "condition": "Are not individuals contracted to work on any British Council programme or project, and their relatives",
+      "applies_when": ""
+    },
+    {
+      "id": "C17",
+      "clause_number": 18,
+      "kind": "requirement",
+      "condition": "Have not previously studied in the UK on a UK government-funded scholarship",
+      "applies_when": ""
+    },
+    {
+      "id": "C18",
+      "clause_number": 18,
+      "kind": "requirement",
+      "condition": "Applicants who have previously received UK Government funding through a Chevening Fellowship may apply for a scholarship only after five years have passed since completing their fellowship",
+      "applies_when": "when applying after receiving UK Government funding through a Chevening Fellowship"
+    }
+  ],
+  "discussion": [
+    {
+      "id": "F1",
+      "round": 1,
+      "source": "python",
+      "type": "uncovered_clause",
+      "rule_ids": [],
+      "evidence_quote": "",
+      "detail": "This does not have to be the country of citizenship, but all applicants must show a clear intention to support their country of award.",
+      "suggestion": "",
+      "status": "answered",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "rejected",
+          "reason": "This is a descriptive statement regarding applicant intentions towards the country of award, closely tied to the return home rule which is already captured.",
+          "applied": false
+        }
+      ],
+      "reviews": [],
+      "stage": "python"
+    },
+    {
+      "id": "F2",
+      "round": 1,
+      "source": "python",
+      "type": "uncovered_clause",
+      "rule_ids": [],
+      "evidence_quote": "",
+      "detail": "If you live in a European overseas territory, you may apply through the relevant Chevening award scheme for the European country of which you are a citizen.",
+      "suggestion": "",
+      "status": "answered",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "rejected",
+          "reason": "This is an informational application guideline for residents of European overseas territories rather than a strict mandatory threshold condition.",
+          "applied": false
+        }
+      ],
+      "reviews": [],
+      "stage": "python"
+    },
+    {
+      "id": "F3",
+      "round": 1,
+      "source": "python",
+      "type": "uncovered_clause",
+      "rule_ids": [],
+      "evidence_quote": "",
+      "detail": "You must have finished your undergraduate studies at least two years before our application deadline, even if you have not yet received your certificate.",
+      "suggestion": "",
+      "status": "answered",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "rejected",
+          "reason": "This details the timeline constraint for completing undergraduate studies relative to the application deadline, which is procedural rather than a standalone atom rule.",
+          "applied": false
+        }
+      ],
+      "reviews": [],
+      "stage": "python"
+    },
+    {
+      "id": "F4",
+      "round": 1,
+      "source": "python",
+      "type": "uncovered_clause",
+      "rule_ids": [],
+      "evidence_quote": "",
+      "detail": "However, you will need to have your certificate by the time of your interview.",
+      "suggestion": "",
+      "status": "answered",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "rejected",
+          "reason": "This is an interview-stage documentation requirement rather than an initial eligibility screening condition.",
+          "applied": false
+        }
+      ],
+      "reviews": [],
+      "stage": "python"
+    },
+    {
+      "id": "F5",
+      "round": 1,
+      "source": "python",
+      "type": "uncovered_clause",
+      "rule_ids": [],
+      "evidence_quote": "",
+      "detail": "However, if you are a citizen of an eligible country and hold refugee status in another eligible country, you are eligible for a scholarship.",
+      "suggestion": "",
+      "status": "answered",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "rejected",
+          "reason": "This clarifies an exception to the refugee status exclusion, which is covered conceptually under the refugee exclusion rule.",
+          "applied": false
+        }
+      ],
+      "reviews": [],
+      "stage": "python"
+    },
+    {
+      "id": "F6",
+      "round": 1,
+      "source": "python",
+      "type": "uncovered_clause",
+      "rule_ids": [],
+      "evidence_quote": "",
+      "detail": "You are not eligible for a Chevening Scholarship if you: Individuals contracted to work on any British Council programme or project, and their relatives, are ineligible.",
+      "suggestion": "",
+      "status": "answered",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "rejected",
+          "reason": "This extends the exclusion of government or partner employees to British Council contractors, which is grouped under the general employment exclusion.",
+          "applied": false
+        }
+      ],
+      "reviews": [],
+      "stage": "python"
+    },
+    {
+      "id": "F7",
+      "round": 1,
+      "source": "python",
+      "type": "uncovered_clause",
+      "rule_ids": [],
+      "evidence_quote": "",
+      "detail": "You are not eligible for a Chevening Scholarship if you: Have previously studied in the UK on a UK government-funded scholarship (Applicants for a Chevening Scholarship who have previously received UK Government funding through a Chevening Fellowship may apply for a scholarship only after five years have passed since completing their fellowship).",
+      "suggestion": "",
+      "status": "answered",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "rejected",
+          "reason": "This is a detailed exception/timing rule for previous Chevening Fellowship recipients, which is fully covered by the previous UK funding exclusion rule.",
+          "applied": false
+        }
+      ],
+      "reviews": [],
+      "stage": "python"
+    },
+    {
+      "id": "F8",
+      "round": 1,
+      "source": "python",
+      "type": "uncovered_clause",
+      "rule_ids": [],
+      "evidence_quote": "",
+      "detail": "Please note that having a master’s degree does not prevent you from applying for a second master’s degree in the UK.",
+      "suggestion": "",
+      "status": "answered",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "rejected",
+          "reason": "This is an informational note stating that holding a master's degree does not prevent applying for a second one.",
+          "applied": false
+        }
+      ],
+      "reviews": [],
+      "stage": "python"
+    },
+    {
+      "id": "F9",
+      "round": 1,
+      "source": "python",
+      "type": "uncovered_clause",
+      "rule_ids": [],
+      "evidence_quote": "",
+      "detail": "Read our eligibility criteria for Chevening Fellowships;",
+      "suggestion": "",
+      "status": "answered",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "rejected",
+          "reason": "This is a cross-reference link to external eligibility criteria for Chevening Fellowships.",
+          "applied": false
+        }
+      ],
+      "reviews": [],
+      "stage": "python"
+    },
+    {
+      "id": "F10",
+      "round": 1,
+      "source": "python",
+      "type": "uncovered_clause",
+      "rule_ids": [],
+      "evidence_quote": "",
+      "detail": "Immediate relatives are defined as parents or step-parents, siblings or step-siblings, children or step-children, spouse, civil partner or unmarried (where the couple have been in a relationship akin to marriage or civil partnership for at least two years).",
+      "suggestion": "",
+      "status": "answered",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "rejected",
+          "reason": "This is a definitional clarification of 'immediate relatives' for the employment exclusion rule.",
+          "applied": false
+        }
+      ],
+      "reviews": [],
+      "stage": "python"
+    },
+    {
+      "id": "F1",
+      "round": 1,
+      "source": "critic",
+      "type": "missing_condition",
+      "rule_ids": [],
+      "evidence_quote": "all applicants must show a clear intention to support their country of award.",
+      "detail": "Tài liệu yêu cầu ứng viên thể hiện rõ ý định hỗ trợ nước nhận học bổng nhưng chưa có luật tương ứng.",
+      "suggestion": "Thêm luật thủ công (manual) cho điều kiện ý định hỗ trợ nước nhận học bổng.",
+      "status": "resolved",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "accepted",
+          "reason": "Đã thêm luật thủ công cho yêu cầu thể hiện rõ ý định hỗ trợ nước nhận học bổng.",
+          "applied": true,
+          "evidence_quote": "all applicants must show a clear intention to support their country of award.",
+          "grounded": true
+        }
+      ],
+      "reviews": [
+        {
+          "round": 2,
+          "verdict": "resolved",
+          "explanation": "Luật thủ công đã được bổ sung chính xác để phản ánh yêu cầu thể hiện ý định hỗ trợ nước nhận học bổng."
+        }
+      ],
+      "stage": "critic"
+    },
+    {
+      "id": "F2",
+      "round": 1,
+      "source": "critic",
+      "type": "missing_condition",
+      "rule_ids": [],
+      "evidence_quote": "You must have finished your undergraduate studies at least two years before our application deadline, even if you have not yet received your certificate.",
+      "detail": "Tài liệu yêu cầu hoàn thành chương trình đại học ít nhất hai năm trước hạn chót nộp đơn nhưng thiếu luật kiểm tra.",
+      "suggestion": "Thêm luật cho thời gian hoàn thành bậc cử nhân trước hạn chót.",
+      "status": "resolved",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "accepted",
+          "reason": "Đã thêm luật thủ công cho yêu cầu hoàn thành chương trình đại học ít nhất hai năm trước hạn chót nộp đơn.",
+          "applied": true,
+          "evidence_quote": "You must have finished your undergraduate studies at least two years before our application deadline, even if you have not yet received your certificate.",
+          "grounded": true
+        }
+      ],
+      "reviews": [
+        {
+          "round": 2,
+          "verdict": "resolved",
+          "explanation": "Đã thêm luật thủ công phù hợp cho yêu cầu hoàn thành chương trình đại học ít nhất hai năm trước hạn chót nộp đơn."
+        }
+      ],
+      "stage": "critic"
+    },
+    {
+      "id": "F3",
+      "round": 1,
+      "source": "critic",
+      "type": "missing_condition",
+      "rule_ids": [],
+      "evidence_quote": "However, you will need to have your certificate by the time of your interview.",
+      "detail": "Tài liệu yêu cầu có chứng chỉ/bằng tốt nghiệp vào thời điểm phỏng vấn nhưng chưa được đưa vào bộ luật.",
+      "suggestion": "Thêm luật dạng manual hoặc trường phù hợp cho việc có chứng chỉ lúc phỏng vấn.",
+      "status": "resolved",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "accepted",
+          "reason": "Đã thêm luật thủ công cho yêu cầu có chứng chỉ tốt nghiệp vào thời điểm phỏng vấn.",
+          "applied": true,
+          "evidence_quote": "However, you will need to have your certificate by the time of your interview.",
+          "grounded": true
+        }
+      ],
+      "reviews": [
+        {
+          "round": 2,
+          "verdict": "resolved",
+          "explanation": "Đã có luật thủ công ghi nhận yêu cầu sở hữu chứng chỉ tại thời điểm phỏng vấn."
+        }
+      ],
+      "stage": "critic"
+    },
+    {
+      "id": "F4",
+      "round": 1,
+      "source": "critic",
+      "type": "missing_condition",
+      "rule_ids": [],
+      "evidence_quote": "However, if you are a citizen of an eligible country and hold refugee status in another eligible country, you are eligible for a scholarship.",
+      "detail": "Tài liệu có quy định ngoại lệ cho người tị nạn ở quốc gia đủ điều kiện khác nhưng chưa được phản ánh trong luật.",
+      "suggestion": "Bổ sung luật xử lý ngoại lệ về quy chế tị nạn.",
+      "status": "resolved",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "accepted",
+          "reason": "Đã thêm luật thủ công cho ngoại lệ về quy chế tị nạn tại quốc gia đủ điều kiện khác.",
+          "applied": true,
+          "evidence_quote": "However, if you are a citizen of an eligible country and hold refugee status in another eligible country, you are eligible for a scholarship.",
+          "grounded": true
+        }
+      ],
+      "reviews": [
+        {
+          "round": 2,
+          "verdict": "resolved",
+          "explanation": "Đã bổ sung luật thủ công phản ánh ngoại lệ về quy chế tị nạn."
+        }
+      ],
+      "stage": "critic"
+    },
+    {
+      "id": "F5",
+      "round": 1,
+      "source": "critic",
+      "type": "missing_condition",
+      "rule_ids": [],
+      "evidence_quote": "Individuals contracted to work on any British Council programme or project, and their relatives, are ineligible.",
+      "detail": "Thiếu điều kiện loại trừ cá nhân ký hợp đồng làm việc cho British Council và người thân.",
+      "suggestion": "Thêm luật thủ công cho đối tượng hợp đồng với British Council.",
+      "status": "resolved",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "accepted",
+          "reason": "Đã thêm luật thủ công cho điều kiện loại trừ cá nhân ký hợp đồng làm việc cho British Council và người thân.",
+          "applied": true,
+          "evidence_quote": "Individuals contracted to work on any British Council programme or project, and their relatives, are ineligible.",
+          "grounded": true
+        }
+      ],
+      "reviews": [
+        {
+          "round": 2,
+          "verdict": "resolved",
+          "explanation": "Đã thêm luật thủ công loại trừ cá nhân ký hợp đồng làm việc cho British Council và người thân."
+        }
+      ],
+      "stage": "critic"
+    },
+    {
+      "id": "F6",
+      "round": 1,
+      "source": "audit",
+      "type": "condition_without_rule",
+      "rule_ids": [],
+      "evidence_quote": "You are not eligible for a Chevening Scholarship if you: Have previously studied in the UK on a UK government-funded scholarship (Applicants for a Chevening Scholarship who have previously received UK Government funding through a Chevening Fellowship may apply for a scholarship only after five years have passed since completing their fellowship).",
+      "detail": "Chưa có luật nào cho: Applicants who have previously received UK Government funding through a Chevening Fellowship may apply for a scholarship only after five years have passed since completing their fellowship (áp dụng khi: when applying after receiving UK Government funding through a Chevening Fellowship)",
+      "suggestion": "",
+      "status": "resolved",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "accepted",
+          "reason": "Đã thêm luật thủ công cho thời gian chờ 5 năm đối với người từng nhận tài trợ qua Chevening Fellowship.",
+          "applied": true,
+          "evidence_quote": "Applicants for a Chevening Scholarship who have previously received UK Government funding through a Chevening Fellowship may apply for a scholarship only after five years have passed since completing their fellowship",
+          "grounded": true
+        }
+      ],
+      "reviews": [
+        {
+          "round": 2,
+          "verdict": "resolved",
+          "explanation": "Đã thêm luật thủ công cho thời gian chờ 5 năm đối với người từng nhận tài trợ qua Chevening Fellowship."
+        }
+      ],
+      "stage": "critic"
+    }
+  ],
+  "short_texts": {
+    "rule_citizenship": "Là công dân của quốc gia hoặc vùng lãnh thổ đủ điều kiện.",
+    "rule_residence": "Đang cư trú tại một nước thuộc diện ODA, nếu nộp đơn từ nước thuộc diện này",
+    "rule_return_home": "Cam kết về nước ít nhất hai năm sau học bổng.",
+    "rule_work_experience": "Có ít nhất hai năm kinh nghiệm làm việc sau đại học.",
+    "rule_work_hours": "Có ít nhất 2.800 giờ kinh nghiệm làm việc.",
+    "rule_bachelor_completed": "Có bằng đại học đủ điều kiện học thạc sĩ tại Anh.",
+    "rule_application_courses": "Nộp đơn vào ba khóa thạc sĩ khác nhau ở các trường đại học Anh",
+    "rule_admission_offer": "Nhận được ít nhất một thư mời nhập học không điều kiện.",
+    "rule_no_british_citizenship": "Không có quốc tịch Anh, trừ công dân Lãnh thổ hải ngoại thuộc Anh, hoặc người có diện BN(O) nộp từ Hồng Kông",
+    "rule_refugee_status": "Không mang quy chế tị nạn do một quốc gia không thuộc diện Chevening cấp",
+    "rule_uk_resident": "Không cư trú tại Anh khi nộp đơn.",
+    "rule_government_employee": "Không phải nhân viên, người thân trực hệ hoặc cựu nhân viên (trong hai năm) của cơ quan chính phủ, Hội đồng Anh hoặc đại học Anh đối tác",
+    "rule_previous_uk_funding": "Chưa từng học tại Anh bằng học bổng chính phủ Anh.",
+    "rule_support_intention": "Thể hiện rõ ý định đóng góp cho nước mình",
+    "rule_undergrad_finish_time": "Hoàn thành đại học ít nhất hai năm trước hạn chót.",
+    "rule_certificate_interview": "Có bằng đại học trước thời điểm phỏng vấn",
+    "rule_british_council_contractors": "Không làm việc theo hợp đồng cho chương trình của Hội đồng Anh, và không phải người thân của người đó",
+    "rule_fellowship_five_years": "Nếu từng nhận Chevening Fellowship thì đã kết thúc từ năm năm trở lên"
+  },
+  "usage": {
+    "llm_calls": 13,
+    "total_tokens": null
+  },
+  "admin_fields": {
+    "name": "Chevening Scholarships",
+    "provider": "Chính phủ Anh",
+    "country": "Vương quốc Anh",
+    "deadlines": "06/10/2026",
+    "level": "master",
+    "funding": "full",
+    "code": "CHEV",
+    "funding_value": "Toàn phần",
+    "region": "Châu Âu",
+    "benefits": "Học phí: được chi trả, riêng chương trình MBA chỉ trả tối đa 22.000 GBP; Tiền sinh hoạt hằng tháng: dùng cho chỗ ở và chi tiêu, mức tùy bạn học trong hay ngoài London và được xem lại mỗi năm; Vé máy bay: một lượt đi và một lượt về hạng phổ thông, theo tuyến được duyệt; Trợ cấp khi đến và khi về: hai khoản hỗ trợ riêng, một lúc mới sang Anh và một lúc về nước; Lệ phí visa: được trả cho riêng bạn; Xét nghiệm lao: hỗ trợ tối đa 75 GBP nếu bạn thuộc diện phải làm",
+    "remarks": "Đợt này đã hết hạn nộp, bạn có thể chuẩn bị cho đợt sau",
+    "intro": "Học bổng của Chính phủ Anh cho người đã đi làm và có tiềm năng lãnh đạo, dùng để học một chương trình thạc sĩ tại Anh.",
+    "not_covered": "Người đi cùng: vé máy bay và visa chỉ trả cho bạn, không trả cho người thân; Học phí MBA vượt mức: phần trên 22.000 GBP bạn tự trả; Phí nộp hồ sơ vào trường: có trường thu phí này, hãy xem trang của từng trường",
+    "steps": "Nộp đơn trực tuyến trên trang Chevening và chọn ba khóa thạc sĩ; Tự nộp hồ sơ vào từng trường đã chọn, vì Chevening không nộp thay bạn; Nếu được mời phỏng vấn, tải lên giấy tờ và hai thư giới thiệu; Gửi thư mời nhập học không điều kiện của ít nhất một trường, trước hạn ghi trong lịch của Chevening",
+    "terms": "Thư mời không điều kiện (unconditional offer): trường đã nhận bạn chắc chắn, không còn yêu cầu nào phải bổ sung; MBA: thạc sĩ quản trị kinh doanh",
+    "info_sources": "https://www.chevening.org/?p=4057; https://chevening.org/resource-hub/guidance/courses/; https://www.chevening.org/resource-hub/guidance/prepare-your-application/"
+  },
+  "quote_translations": {
+    "rule_citizenship": "Là công dân của một quốc gia hoặc vùng lãnh thổ đủ điều kiện nhận Chevening.",
+    "rule_residence": "Nếu nộp đơn cho suất học bổng của một nước thuộc diện nhận ODA, phải đang cư trú tại một nước thuộc diện nhận ODA.",
+    "rule_return_home": "Cam kết trở về nước mình (nước được cấp học bổng) ít nhất hai năm sau khi học bổng kết thúc.",
+    "rule_work_experience": "Có ít nhất hai năm kinh nghiệm làm việc, tích lũy sau khi hoàn thành bậc đại học",
+    "rule_work_hours": "tương đương 2.800 giờ.",
+    "rule_bachelor_completed": "Có bằng đại học đủ điều kiện để theo học chương trình thạc sĩ tại Anh.",
+    "rule_application_courses": "Nộp đơn vào ba khóa học khác nhau và đủ điều kiện tại các trường đại học Anh.",
+    "rule_admission_offer": "Bạn phải nhận được thư mời nhập học không điều kiện từ ít nhất một trong các khóa đã chọn, trước hạn ghi trong lịch tuyển sinh.",
+    "rule_no_british_citizenship": "Có quốc tịch Anh hoặc hai quốc tịch trong đó có quốc tịch Anh (trừ khi bạn là công dân Lãnh thổ hải ngoại thuộc Anh, hoặc có diện BN(O) và nộp đơn từ Hồng Kông).",
+    "rule_refugee_status": "Bạn không đủ điều kiện nhận học bổng Chevening nếu: Có quy chế tị nạn tại một nước không thuộc diện Chevening.",
+    "rule_uk_resident": "Bạn không đủ điều kiện nhận học bổng Chevening nếu: Đang cư trú tại Anh vào thời điểm nộp đơn (không tính các Lãnh thổ hải ngoại thuộc Anh).",
+    "rule_government_employee": "Bạn không đủ điều kiện nhận học bổng Chevening nếu: Là nhân viên, người thân trực hệ* của nhân viên, hoặc cựu nhân viên (trong vòng hai năm gần nhất, tính từ khi Chevening mở đơn) của một cơ quan chính phủ, Hội đồng Anh, một trường đại học Anh đối tác, hoặc công ty con do các đơn vị này sở hữu toàn bộ.",
+    "rule_previous_uk_funding": "Bạn không đủ điều kiện nhận học bổng Chevening nếu: Đã từng học tại Anh bằng học bổng do Chính phủ Anh tài trợ",
+    "rule_support_intention": "mọi ứng viên phải thể hiện rõ ý định đóng góp cho nước được cấp học bổng của mình.",
+    "rule_undergrad_finish_time": "Bạn phải hoàn thành bậc đại học ít nhất hai năm trước hạn nộp đơn, kể cả khi chưa nhận bằng.",
+    "rule_certificate_interview": "Tuy nhiên, bạn cần có bằng trước thời điểm phỏng vấn.",
+    "rule_british_council_contractors": "Người làm việc theo hợp đồng cho bất kỳ chương trình hoặc dự án nào của Hội đồng Anh, và người thân của họ, không đủ điều kiện.",
+    "rule_fellowship_five_years": "Ứng viên học bổng Chevening từng nhận tài trợ của Chính phủ Anh qua Chevening Fellowship chỉ được nộp đơn sau khi đã kết thúc chương trình Fellowship đó được năm năm"
+  }
+}

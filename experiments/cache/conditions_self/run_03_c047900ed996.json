@@ -1,0 +1,178 @@
+{
+  "document_title": "Tên: University of Twente Scholarship (UTS)",
+  "run": 3,
+  "model": "gemini-3.5-flash-lite",
+  "conditions": [
+    {
+      "id": "C1",
+      "clause_number": 1,
+      "kind": "requirement",
+      "condition": "Bậc học thạc sĩ",
+      "applies_when": ""
+    },
+    {
+      "id": "C2",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Công dân ngoài EU/EEA, thuộc các nước được liệt kê trên trang học bổng",
+      "applies_when": ""
+    },
+    {
+      "id": "C3",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Đã được nhận (kể cả tạm thời) vào chương trình thạc sĩ UT đủ điều kiện",
+      "applies_when": ""
+    },
+    {
+      "id": "C4",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Nhập học tháng 09/2027",
+      "applies_when": ""
+    },
+    {
+      "id": "C5",
+      "clause_number": 4,
+      "kind": "requirement",
+      "condition": "Không thuộc chương trình của khoa ITC",
+      "applies_when": ""
+    },
+    {
+      "id": "C6",
+      "clause_number": 4,
+      "kind": "requirement",
+      "condition": "Không phải chương trình dự bị thạc sĩ",
+      "applies_when": ""
+    },
+    {
+      "id": "C7",
+      "clause_number": 5,
+      "kind": "requirement",
+      "condition": "Chưa từng tốt nghiệp chương trình nào của UT",
+      "applies_when": ""
+    },
+    {
+      "id": "C8",
+      "clause_number": 5,
+      "kind": "requirement",
+      "condition": "Không phải sinh viên UT hiện tại",
+      "applies_when": ""
+    },
+    {
+      "id": "C9",
+      "clause_number": 6,
+      "kind": "requirement",
+      "condition": "Không thuộc diện học phí luật định",
+      "applies_when": ""
+    },
+    {
+      "id": "C10",
+      "clause_number": 6,
+      "kind": "requirement",
+      "condition": "Không đủ điều kiện vay sinh viên Hà Lan",
+      "applies_when": ""
+    },
+    {
+      "id": "C11",
+      "clause_number": 7,
+      "kind": "requirement",
+      "condition": "Thuộc nhóm 5-10% đứng đầu khóa tốt nghiệp tại trường đã học",
+      "applies_when": ""
+    },
+    {
+      "id": "C12",
+      "clause_number": 9,
+      "kind": "requirement",
+      "condition": "IELTS Academic tổng điểm từ 6.5 trở lên",
+      "applies_when": ""
+    },
+    {
+      "id": "C13",
+      "clause_number": 9,
+      "kind": "requirement",
+      "condition": "IELTS Academic từng phần thi từ 6.0 trở lên",
+      "applies_when": ""
+    },
+    {
+      "id": "C14",
+      "clause_number": 10,
+      "kind": "requirement",
+      "condition": "TOEFL iBT thi trước tháng 01/2026 đạt tổng điểm từ 100 trở lên",
+      "applies_when": ""
+    },
+    {
+      "id": "C15",
+      "clause_number": 10,
+      "kind": "requirement",
+      "condition": "TOEFL iBT thi trước tháng 01/2026 đạt từng phần thi từ 25 trở lên",
+      "applies_when": ""
+    },
+    {
+      "id": "C16",
+      "clause_number": 11,
+      "kind": "requirement",
+      "condition": "Đạt chứng chỉ tiếng Anh khác được UT chấp nhận và đạt ngưỡng riêng",
+      "applies_when": ""
+    },
+    {
+      "id": "C17",
+      "clause_number": 12,
+      "kind": "requirement",
+      "condition": "Thuộc diện miễn chính thức chứng chỉ tiếng Anh của UT",
+      "applies_when": ""
+    }
+  ],
+  "notes": {
+    "skipped_clauses": [],
+    "unsplit_clauses": [
+      11,
+      12
+    ],
+    "never_read": []
+  },
+  "api_calls": [
+    {
+      "attempt": 3,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-21T18:22:42.831052+00:00",
+      "finished_at": "2026-12-21T18:22:45.173306+00:00",
+      "duration_seconds": 2.343098,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "Z24pa7y-NrmA1e8Po-jC-Ag",
+      "tokens": {
+        "input_tokens": 6288,
+        "output_tokens": 1005,
+        "total_tokens": 7293,
+        "cached_input_tokens": 4359,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    },
+    {
+      "attempt": 4,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-21T18:22:50.177695+00:00",
+      "finished_at": "2026-12-21T18:22:51.272106+00:00",
+      "duration_seconds": 1.094468,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "b24pa9ibDtK10-kPyPHCoQ8",
+      "tokens": {
+        "input_tokens": 6037,
+        "output_tokens": 152,
+        "total_tokens": 6189,
+        "cached_input_tokens": 3155,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    }
+  ]
+}

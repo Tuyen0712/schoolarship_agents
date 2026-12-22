@@ -1,0 +1,353 @@
+{
+  "id": "twente-uts",
+  "status": "approved",
+  "created_at": "2026-12-20T12:31:37+00:00",
+  "source": {
+    "location": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship",
+    "retrieved_at": "2026-12-20",
+    "focus": "",
+    "pages": null,
+    "summary": true
+  },
+  "document_sha256": "04e519b6e46e9b0983b3395d4ebc9f2e54f1b469b9a6fd661699e20ba3246e51",
+  "document": "Tên: University of Twente Scholarship (UTS)\nĐơn vị: University of Twente\nQuốc gia: Hà Lan\nBậc học: Thạc sĩ\nQuyền lợi: Từ 3.000 đến 22.000 EUR cho một năm, hỗ trợ một phần chi phí học tập và sinh hoạt, không trả học phí trực tiếp. Chương trình hai năm có thể được cấp thêm năm thứ hai bằng mức năm đầu nếu cuối quý ba năm đầu đạt điểm trung bình từ 7/10 và ít nhất 50% tín chỉ.\nĐối tượng: Công dân ngoài EU/EEA, thuộc các nước được liệt kê trên trang học bổng.\nĐiều kiện: Đã được nhận (kể cả tạm thời) vào chương trình thạc sĩ UT đủ điều kiện, nhập học tháng 09/2027; loại trừ chương trình của khoa ITC và chương trình dự bị thạc sĩ. Chưa từng tốt nghiệp chương trình nào của UT và không phải sinh viên UT hiện tại. Không thuộc diện học phí luật định và không đủ điều kiện vay sinh viên Hà Lan. Thuộc nhóm 5–10% đứng đầu khóa tốt nghiệp tại trường đã học.\nHạn: nộp đơn học bổng từ 15/10/2026 đến 01/04/2027 (16:00 CET).\nGPA tối thiểu: Không nêu ngưỡng GPA; nguồn dùng thứ hạng trong khóa.\nIELTS tối thiểu: IELTS Academic 6.5 tổng điểm và 6.0 ở từng phần thi; hoặc TOEFL iBT thi trước tháng 01/2026 đạt 100 tổng điểm và 25 ở từng phần thi; hoặc chứng chỉ khác UT chấp nhận và đạt ngưỡng riêng (TOEFL iBT thang mới, Cambridge C1/C2, PTE Academic, LanguageCert Academic); hoặc thuộc diện miễn chính thức của UT.\nNguồn: https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship\nNguồn bổ sung: https://www.utwente.nl/en/education/master/admission-requirements/language (ngưỡng tiếng Anh cho kỳ nhập học từ 09/2027)\nThời điểm thu thập: 20/12/2026\n",
+  "used_lines": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "scholarship": null,
+  "scholarship_checks": {
+    "requires_review": false,
+    "fields": []
+  },
+  "critic_used": true,
+  "extraction": {
+    "rules": [
+      {
+        "id": "r1",
+        "description": "Bậc học thạc sĩ",
+        "condition_type": "mandatory",
+        "field": "target_degree",
+        "operator": "equals",
+        "values": [
+          "master"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Bậc học: Thạc sĩ"
+      },
+      {
+        "id": "r2",
+        "description": "Công dân ngoài EU/EEA",
+        "condition_type": "mandatory",
+        "field": "citizenship_outside_eu_eea",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Công dân ngoài EU/EEA, thuộc các nước được liệt kê trên trang học bổng."
+      },
+      {
+        "id": "r19",
+        "description": "Thuộc các nước được liệt kê trên trang học bổng",
+        "condition_type": "mandatory",
+        "field": "citizenship",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "thuộc các nước được liệt kê trên trang học bổng."
+      },
+      {
+        "id": "r3",
+        "description": "Đã được nhận vào chương trình thạc sĩ UT đủ điều kiện",
+        "condition_type": "mandatory",
+        "field": "admission_offer",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Đã được nhận (kể cả tạm thời) vào chương trình thạc sĩ UT đủ điều kiện"
+      },
+      {
+        "id": "r4",
+        "description": "Loại trừ chương trình của khoa ITC",
+        "condition_type": "mandatory",
+        "field": "excluded_faculty_program",
+        "operator": "equals",
+        "values": [
+          "false"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "loại trừ chương trình của khoa ITC"
+      },
+      {
+        "id": "r5",
+        "description": "Không phải chương trình dự bị thạc sĩ",
+        "condition_type": "mandatory",
+        "field": "preparatory_program",
+        "operator": "equals",
+        "values": [
+          "false"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "chương trình dự bị thạc sĩ."
+      },
+      {
+        "id": "r6",
+        "description": "Chưa từng tốt nghiệp chương trình nào của UT",
+        "condition_type": "mandatory",
+        "field": "graduate_of_host_institution",
+        "operator": "equals",
+        "values": [
+          "false"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Chưa từng tốt nghiệp chương trình nào của UT"
+      },
+      {
+        "id": "r7",
+        "description": "Không phải sinh viên UT hiện tại",
+        "condition_type": "mandatory",
+        "field": "current_student_of_host_institution",
+        "operator": "equals",
+        "values": [
+          "false"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "không phải sinh viên UT hiện tại."
+      },
+      {
+        "id": "r8",
+        "description": "Không thuộc diện học phí luật định",
+        "condition_type": "mandatory",
+        "field": "statutory_fee_eligible",
+        "operator": "equals",
+        "values": [
+          "false"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Không thuộc diện học phí luật định"
+      },
+      {
+        "id": "r9",
+        "description": "Không đủ điều kiện vay sinh viên Hà Lan",
+        "condition_type": "mandatory",
+        "field": "host_student_loan_eligible",
+        "operator": "equals",
+        "values": [
+          "false"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "không đủ điều kiện vay sinh viên Hà Lan."
+      },
+      {
+        "id": "r10",
+        "description": "Thuộc nhóm 5-10% đứng đầu khóa tốt nghiệp tại trường đã học",
+        "condition_type": "mandatory",
+        "field": "class_rank_top_percent",
+        "operator": "maximum",
+        "values": [
+          "10"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Thuộc nhóm 5–10% đứng đầu khóa tốt nghiệp tại trường đã học."
+      },
+      {
+        "id": "r11",
+        "description": "IELTS Academic tổng điểm tối thiểu",
+        "condition_type": "mandatory",
+        "field": "ielts",
+        "operator": "minimum",
+        "values": [
+          "6.5"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "IELTS Academic 6.5 tổng điểm và 6.0 ở từng phần thi"
+      },
+      {
+        "id": "r12",
+        "description": "IELTS Academic điểm từng phần tối thiểu",
+        "condition_type": "mandatory",
+        "field": "ielts_min_section",
+        "operator": "minimum",
+        "values": [
+          "6.0"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "IELTS Academic 6.5 tổng điểm và 6.0 ở từng phần thi"
+      },
+      {
+        "id": "r13",
+        "description": "TOEFL iBT tổng điểm tối thiểu",
+        "condition_type": "mandatory",
+        "field": "toefl_ibt",
+        "operator": "minimum",
+        "values": [
+          "100"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "TOEFL iBT thi trước tháng 01/2026 đạt 100 tổng điểm và 25 ở từng phần thi"
+      },
+      {
+        "id": "r14",
+        "description": "TOEFL iBT điểm từng phần tối thiểu",
+        "condition_type": "mandatory",
+        "field": "toefl_ibt_min_section",
+        "operator": "minimum",
+        "values": [
+          "25"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "TOEFL iBT thi trước tháng 01/2026 đạt 100 tổng điểm và 25 ở từng phần thi"
+      },
+      {
+        "id": "r15",
+        "description": "Có chứng chỉ khác UT chấp nhận và đạt ngưỡng riêng",
+        "condition_type": "mandatory",
+        "field": "other_english_certificate_met",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "chứng chỉ khác UT chấp nhận và đạt ngưỡng riêng"
+      },
+      {
+        "id": "r16",
+        "description": "Được miễn chứng chỉ tiếng Anh chính thức của UT",
+        "condition_type": "mandatory",
+        "field": "english_exemption",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "thuộc diện miễn chính thức của UT."
+      },
+      {
+        "id": "r17",
+        "description": "Điều kiện duy trì năm thứ hai - Điểm trung bình cuối quý ba năm đầu",
+        "condition_type": "renewal",
+        "field": "gpa",
+        "operator": "minimum",
+        "values": [
+          "7"
+        ],
+        "gpa_scale": 10.0,
+        "evidence_quote": "Chương trình hai năm có thể được cấp thêm năm thứ hai bằng mức năm đầu nếu cuối quý ba năm đầu đạt điểm trung bình từ 7/10"
+      },
+      {
+        "id": "r18",
+        "description": "Điều kiện duy trì năm thứ hai - Tỷ lệ tín chỉ đạt được",
+        "condition_type": "renewal",
+        "field": "other",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "ít nhất 50% tín chỉ."
+      }
+    ],
+    "groups": [
+      {
+        "id": "g_english",
+        "operator": "OR",
+        "members": [
+          "g_ielts",
+          "g_toefl",
+          "r15",
+          "r16"
+        ]
+      },
+      {
+        "id": "g_ielts",
+        "operator": "AND",
+        "members": [
+          "r11",
+          "r12"
+        ]
+      },
+      {
+        "id": "g_toefl",
+        "operator": "AND",
+        "members": [
+          "r13",
+          "r14"
+        ]
+      },
+      {
+        "id": "root_group",
+        "operator": "AND",
+        "members": [
+          "r1",
+          "r2",
+          "r19",
+          "r3",
+          "r4",
+          "r5",
+          "r6",
+          "r7",
+          "r8",
+          "r9",
+          "r10",
+          "g_english"
+        ]
+      }
+    ],
+    "root_group": "root_group"
+  },
+  "outcome": "reused",
+  "conditions": [],
+  "discussion": [],
+  "short_texts": {
+    "r1": "Dự tuyển bậc thạc sĩ",
+    "r2": "Không phải công dân EU/EEA",
+    "r19": "Là công dân một nước được liệt kê trên trang học bổng",
+    "r3": "Đã được nhận (kể cả tạm thời) vào chương trình thạc sĩ đủ điều kiện của UT",
+    "r4": "Chương trình không thuộc khoa ITC",
+    "r9": "Không thuộc diện được vay sinh viên Hà Lan",
+    "r10": "Thuộc nhóm 10% đứng đầu khóa tốt nghiệp",
+    "r11": "IELTS Academic tổng từ 6.5",
+    "r12": "IELTS Academic mỗi kỹ năng từ 6.0",
+    "r13": "TOEFL iBT tổng từ 100 (thi trước 01/2026)",
+    "r14": "TOEFL iBT mỗi kỹ năng từ 25 (thi trước 01/2026)",
+    "r15": "Có chứng chỉ tiếng Anh khác được UT chấp nhận và đạt ngưỡng",
+    "r16": "Thuộc diện được UT miễn chứng chỉ tiếng Anh"
+  },
+  "quote_translations": {},
+  "admin_fields": {
+    "name": "University of Twente Scholarship (UTS)",
+    "provider": "University of Twente",
+    "country": "Hà Lan",
+    "deadlines": "01/04/2027",
+    "level": "master",
+    "funding": "partial",
+    "funding_value": "3.000–22.000 EUR/năm",
+    "region": "Châu Âu",
+    "code": "UTS",
+    "benefits": "Tiền hỗ trợ năm đầu: từ 3.000 đến 22.000 EUR, bạn tự quyết định dùng cho học phí hay sinh hoạt; Năm thứ hai: có thể nhận thêm bằng mức năm đầu nếu học chương trình hai năm và đạt yêu cầu",
+    "remarks": "Nguồn không nói ai được mức nào trong khoảng 3.000 đến 22.000 EUR; Muốn nhận năm thứ hai cần điểm trung bình từ 7/10 và ít nhất 50% tín chỉ vào cuối quý ba năm đầu; Nên nộp vào trường sớm vì phải có thư mời rồi mới xin được học bổng",
+    "intro": "Học bổng của Đại học Twente (Hà Lan) cho sinh viên xuất sắc ngoài châu Âu bắt đầu học thạc sĩ từ tháng 9/2027. Đây là hỗ trợ một phần, không phải học bổng toàn phần.",
+    "not_covered": "Phần học phí còn lại: trường không trả học phí thay bạn, bạn tự đóng; Sinh hoạt phí còn thiếu: bạn phải chắc chắn tự lo được phần học bổng không đủ",
+    "steps": "Nộp hồ sơ vào một chương trình thạc sĩ đủ điều kiện, có thể chờ kết quả đến 8 tuần; Nhận thư mời học, kể cả thư có điều kiện; Dùng mã sinh viên để điền đơn học bổng trước 16:00 (giờ Hà Lan) ngày 01/04/2027; Xem kết quả vào tuần đầu tháng 5/2027",
+    "terms": "UTS: tên viết tắt của học bổng này; Thư mời có điều kiện: trường nhận bạn nhưng còn yêu cầu phải bổ sung, ví dụ bằng tốt nghiệp",
+    "info_sources": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship"
+  },
+  "reused_from": "experiments/results/critic_20261220_153121/run_01.json",
+  "corrections": [],
+  "usage": {
+    "llm_calls": 0,
+    "total_tokens": 0
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "document_title": "Tên: New Zealand Universities Awards – Việt Nam, đợt 2025",
+  "run": 3,
+  "model": "gemini-3.5-flash-lite",
+  "conditions": [
+    {
+      "id": "C1",
+      "clause_number": 1,
+      "kind": "requirement",
+      "condition": "Bậc học là Cử nhân",
+      "applies_when": ""
+    },
+    {
+      "id": "C2",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Là công dân Việt Nam",
+      "applies_when": ""
+    },
+    {
+      "id": "C3",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Đang sống tại Việt Nam",
+      "applies_when": ""
+    },
+    {
+      "id": "C4",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Từ 16 đến 19 tuổi khi nộp đơn",
+      "applies_when": ""
+    },
+    {
+      "id": "C5",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Đã hoàn thành bậc trung học phổ thông tại Việt Nam",
+      "applies_when": ""
+    },
+    {
+      "id": "C6",
+      "clause_number": 4,
+      "kind": "requirement",
+      "condition": "Có thư mời học, có điều kiện hoặc không điều kiện, của một trong tám đại học New Zealand",
+      "applies_when": ""
+    },
+    {
+      "id": "C7",
+      "clause_number": 5,
+      "kind": "requirement",
+      "condition": "Không mang quốc tịch hoặc thường trú New Zealand",
+      "applies_when": ""
+    },
+    {
+      "id": "C8",
+      "clause_number": 6,
+      "kind": "requirement",
+      "condition": "Không đang học chương trình liên kết hoặc chuyển tiếp giữa một cơ sở Việt Nam và đại học New Zealand",
+      "applies_when": ""
+    },
+    {
+      "id": "C9",
+      "clause_number": 7,
+      "kind": "requirement",
+      "condition": "Điểm trung bình lớp 12 từ 8,5 theo chương trình của Bộ Giáo dục và Đào tạo",
+      "applies_when": ""
+    },
+    {
+      "id": "C10",
+      "clause_number": 8,
+      "kind": "requirement",
+      "condition": "Đạt A-level có ít nhất hai điểm A và một điểm B",
+      "applies_when": "Ứng viên chọn xét học tập bằng chứng chỉ A-level"
+    },
+    {
+      "id": "C11",
+      "clause_number": 9,
+      "kind": "requirement",
+      "condition": "Đạt IB từ 32 điểm",
+      "applies_when": "Ứng viên chọn xét học tập bằng chứng chỉ IB"
+    },
+    {
+      "id": "C12",
+      "clause_number": 10,
+      "kind": "requirement",
+      "condition": "Trình độ tiếng Anh tương đương IELTS 7.0, không kỹ năng nào dưới 6.5",
+      "applies_when": ""
+    }
+  ],
+  "notes": {
+    "skipped_clauses": [],
+    "unsplit_clauses": [
+      4,
+      5,
+      6,
+      8,
+      9
+    ],
+    "never_read": []
+  },
+  "api_calls": [
+    {
+      "attempt": 1,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-20T09:09:19.854913+00:00",
+      "finished_at": "2026-12-20T09:09:21.892943+00:00",
+      "duration_seconds": 2.052746,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "Npsna9-FCJyC1e8PhvDA6AE",
+      "tokens": {
+        "input_tokens": 1012,
+        "output_tokens": 767,
+        "total_tokens": 1779,
+        "cached_input_tokens": null,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    },
+    {
+      "attempt": 2,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-20T09:09:22.908346+00:00",
+      "finished_at": "2026-12-20T09:09:24.367191+00:00",
+      "duration_seconds": 1.458481,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "OZsna_X1DL-02roP28LaoAQ",
+      "tokens": {
+        "input_tokens": 912,
+        "output_tokens": 388,
+        "total_tokens": 1300,
+        "cached_input_tokens": null,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    }
+  ]
+}

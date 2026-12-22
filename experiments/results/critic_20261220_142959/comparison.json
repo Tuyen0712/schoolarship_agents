@@ -1,0 +1,664 @@
+{
+  "folders": [
+    "single_agent_20261220_142111",
+    "python_feedback_20261220_142708",
+    "critic_20261220_142959"
+  ],
+  "overall": {
+    "single_agent": {
+      "evidence_grounding": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "rule_completeness": {
+        "mean": 0.8456,
+        "stdev": 0.0121,
+        "min": 0.8316,
+        "max": 0.8526,
+        "n": 3
+      },
+      "rule_detection": {
+        "mean": 0.8877,
+        "stdev": 0.0121,
+        "min": 0.8737,
+        "max": 0.8947,
+        "n": 3
+      },
+      "rule_precision": {
+        "mean": 0.9202,
+        "stdev": 0.0176,
+        "min": 0.9101,
+        "max": 0.9405,
+        "n": 3
+      },
+      "rule_f1": {
+        "mean": 0.8812,
+        "stdev": 0.0013,
+        "min": 0.8804,
+        "max": 0.8827,
+        "n": 3
+      },
+      "operator_accuracy": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "value_accuracy": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "logic_accuracy": {
+        "mean": 0.5714,
+        "stdev": 0.0,
+        "min": 0.5714,
+        "max": 0.5714,
+        "n": 3
+      },
+      "eligibility_accuracy": {
+        "mean": 0.8824,
+        "stdev": 0.0085,
+        "min": 0.8739,
+        "max": 0.8908,
+        "n": 3
+      },
+      "eligibility_macro_f1": {
+        "mean": 0.8399,
+        "stdev": 0.0168,
+        "min": 0.8234,
+        "max": 0.8569,
+        "n": 3
+      },
+      "unknown_recall": {
+        "mean": 0.8554,
+        "stdev": 0.0121,
+        "min": 0.8434,
+        "max": 0.8675,
+        "n": 3
+      },
+      "unnecessary_unknown_rate": {
+        "mean": 0.0,
+        "stdev": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 3
+      },
+      "false_eligible": {
+        "mean": 3,
+        "stdev": 1.0,
+        "min": 2,
+        "max": 4,
+        "n": 3
+      },
+      "false_ineligible": {
+        "mean": 11,
+        "stdev": 0.0,
+        "min": 11,
+        "max": 11,
+        "n": 3
+      },
+      "pairs": {
+        "mean": 119,
+        "stdev": 0.0,
+        "min": 119,
+        "max": 119,
+        "n": 3
+      },
+      "eligibility_accuracy_all_pairs": {
+        "mean": 0.95,
+        "stdev": 0.0036,
+        "min": 0.9464,
+        "max": 0.9536,
+        "n": 3
+      },
+      "failed_documents": {
+        "mean": 0,
+        "stdev": 0.0,
+        "min": 0,
+        "max": 0,
+        "n": 3
+      },
+      "seconds_per_document": {
+        "mean": 4.1153,
+        "stdev": 0.6659,
+        "min": 3.401,
+        "max": 4.719,
+        "n": 3
+      },
+      "llm_calls": {
+        "mean": 10,
+        "stdev": 0.0,
+        "min": 10,
+        "max": 10,
+        "n": 3
+      },
+      "total_tokens": {
+        "mean": 44494.3333,
+        "stdev": 750.1529,
+        "min": 43811,
+        "max": 45297,
+        "n": 3
+      },
+      "server_retries": {
+        "mean": 0,
+        "stdev": 0.0,
+        "min": 0,
+        "max": 0,
+        "n": 3
+      }
+    },
+    "python_feedback": {
+      "evidence_grounding": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "rule_completeness": {
+        "mean": 0.8491,
+        "stdev": 0.0061,
+        "min": 0.8421,
+        "max": 0.8526,
+        "n": 3
+      },
+      "rule_detection": {
+        "mean": 0.8912,
+        "stdev": 0.0061,
+        "min": 0.8842,
+        "max": 0.8947,
+        "n": 3
+      },
+      "rule_precision": {
+        "mean": 0.9205,
+        "stdev": 0.018,
+        "min": 0.9101,
+        "max": 0.9412,
+        "n": 3
+      },
+      "rule_f1": {
+        "mean": 0.8832,
+        "stdev": 0.0049,
+        "min": 0.8804,
+        "max": 0.8889,
+        "n": 3
+      },
+      "operator_accuracy": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "value_accuracy": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "logic_accuracy": {
+        "mean": 0.5714,
+        "stdev": 0.0,
+        "min": 0.5714,
+        "max": 0.5714,
+        "n": 3
+      },
+      "eligibility_accuracy": {
+        "mean": 0.888,
+        "stdev": 0.0048,
+        "min": 0.8824,
+        "max": 0.8908,
+        "n": 3
+      },
+      "eligibility_macro_f1": {
+        "mean": 0.8525,
+        "stdev": 0.0116,
+        "min": 0.8393,
+        "max": 0.8612,
+        "n": 3
+      },
+      "unknown_recall": {
+        "mean": 0.8635,
+        "stdev": 0.007,
+        "min": 0.8554,
+        "max": 0.8675,
+        "n": 3
+      },
+      "unnecessary_unknown_rate": {
+        "mean": 0.0,
+        "stdev": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 3
+      },
+      "false_eligible": {
+        "mean": 2.6667,
+        "stdev": 0.5774,
+        "min": 2,
+        "max": 3,
+        "n": 3
+      },
+      "false_ineligible": {
+        "mean": 10.6667,
+        "stdev": 0.5774,
+        "min": 10,
+        "max": 11,
+        "n": 3
+      },
+      "pairs": {
+        "mean": 119,
+        "stdev": 0.0,
+        "min": 119,
+        "max": 119,
+        "n": 3
+      },
+      "eligibility_accuracy_all_pairs": {
+        "mean": 0.9524,
+        "stdev": 0.0021,
+        "min": 0.95,
+        "max": 0.9536,
+        "n": 3
+      },
+      "failed_documents": {
+        "mean": 0,
+        "stdev": 0.0,
+        "min": 0,
+        "max": 0,
+        "n": 3
+      },
+      "seconds_per_document": {
+        "mean": 6.1007,
+        "stdev": 0.8782,
+        "min": 5.435,
+        "max": 7.096,
+        "n": 3
+      },
+      "llm_calls": {
+        "mean": 15,
+        "stdev": 1.0,
+        "min": 14,
+        "max": 16,
+        "n": 3
+      },
+      "total_tokens": {
+        "mean": 75252,
+        "stdev": 3656.3986,
+        "min": 71461,
+        "max": 78757,
+        "n": 3
+      },
+      "server_retries": {
+        "mean": 0,
+        "stdev": 0.0,
+        "min": 0,
+        "max": 0,
+        "n": 3
+      }
+    },
+    "critic": {
+      "evidence_grounding": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "rule_completeness": {
+        "mean": 0.8982,
+        "stdev": 0.0243,
+        "min": 0.8842,
+        "max": 0.9263,
+        "n": 3
+      },
+      "rule_detection": {
+        "mean": 0.9333,
+        "stdev": 0.0219,
+        "min": 0.9158,
+        "max": 0.9579,
+        "n": 3
+      },
+      "rule_precision": {
+        "mean": 0.9242,
+        "stdev": 0.0215,
+        "min": 0.9032,
+        "max": 0.9462,
+        "n": 3
+      },
+      "rule_f1": {
+        "mean": 0.911,
+        "stdev": 0.0223,
+        "min": 0.8936,
+        "max": 0.9361,
+        "n": 3
+      },
+      "operator_accuracy": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "value_accuracy": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "logic_accuracy": {
+        "mean": 0.7143,
+        "stdev": 0.0,
+        "min": 0.7143,
+        "max": 0.7143,
+        "n": 3
+      },
+      "eligibility_accuracy": {
+        "mean": 0.9244,
+        "stdev": 0.0168,
+        "min": 0.9076,
+        "max": 0.9412,
+        "n": 3
+      },
+      "eligibility_macro_f1": {
+        "mean": 0.8919,
+        "stdev": 0.0319,
+        "min": 0.856,
+        "max": 0.9171,
+        "n": 3
+      },
+      "unknown_recall": {
+        "mean": 0.9116,
+        "stdev": 0.0278,
+        "min": 0.8795,
+        "max": 0.9277,
+        "n": 3
+      },
+      "unnecessary_unknown_rate": {
+        "mean": 0.0185,
+        "stdev": 0.0321,
+        "min": 0.0,
+        "max": 0.0556,
+        "n": 3
+      },
+      "false_eligible": {
+        "mean": 1.3333,
+        "stdev": 0.5774,
+        "min": 1,
+        "max": 2,
+        "n": 3
+      },
+      "false_ineligible": {
+        "mean": 7,
+        "stdev": 2.6458,
+        "min": 5,
+        "max": 10,
+        "n": 3
+      },
+      "pairs": {
+        "mean": 119,
+        "stdev": 0.0,
+        "min": 119,
+        "max": 119,
+        "n": 3
+      },
+      "eligibility_accuracy_all_pairs": {
+        "mean": 0.9679,
+        "stdev": 0.0072,
+        "min": 0.9607,
+        "max": 0.975,
+        "n": 3
+      },
+      "failed_documents": {
+        "mean": 0,
+        "stdev": 0.0,
+        "min": 0,
+        "max": 0,
+        "n": 3
+      },
+      "seconds_per_document": {
+        "mean": 12.6927,
+        "stdev": 1.5327,
+        "min": 11.713,
+        "max": 14.459,
+        "n": 3
+      },
+      "llm_calls": {
+        "mean": 32.6667,
+        "stdev": 1.5275,
+        "min": 31,
+        "max": 34,
+        "n": 3
+      },
+      "total_tokens": {
+        "mean": 168958,
+        "stdev": 6115.5772,
+        "min": 164770,
+        "max": 175976,
+        "n": 3
+      },
+      "server_retries": {
+        "mean": 0,
+        "stdev": 0.0,
+        "min": 0,
+        "max": 0,
+        "n": 3
+      }
+    }
+  },
+  "steps": [
+    {
+      "errors_fixed": 7,
+      "errors_introduced": 1,
+      "pairs_fixed": 3,
+      "pairs_broken": 1,
+      "fixed": [
+        [
+          1,
+          "scholarship_1_nus.txt",
+          "invented_scale",
+          "Tài liệu không nêu thang điểm 4"
+        ],
+        [
+          1,
+          "scholarship_6_turkiye.txt",
+          "orphan_rule",
+          "Luật bắt buộc không nằm trong cây; được coi là điều kiện AND."
+        ],
+        [
+          1,
+          "scholarship_6_turkiye.txt",
+          "orphan_rule",
+          "Luật bắt buộc không nằm trong cây; được coi là điều kiện AND."
+        ],
+        [
+          2,
+          "scholarship_6_turkiye.txt",
+          "orphan_rule",
+          "Luật bắt buộc không nằm trong cây; được coi là điều kiện AND."
+        ],
+        [
+          3,
+          "scholarship_6_turkiye.txt",
+          "orphan_rule",
+          "Luật bắt buộc không nằm trong cây; được coi là điều kiện AND."
+        ],
+        [
+          3,
+          "scholarship_6_turkiye.txt",
+          "orphan_rule",
+          "Luật bắt buộc không nằm trong cây; được coi là điều kiện AND."
+        ],
+        [
+          3,
+          "scholarship_7_twente.txt",
+          "gold",
+          "country_list"
+        ]
+      ],
+      "introduced": [
+        [
+          3,
+          "scholarship_6_turkiye.txt",
+          "wrong_logic",
+          "Nhóm OR không có trong đáp án: general_gpa, health_gpa"
+        ]
+      ]
+    },
+    {
+      "errors_fixed": 20,
+      "errors_introduced": 3,
+      "pairs_fixed": 16,
+      "pairs_broken": 3,
+      "fixed": [
+        [
+          1,
+          "scholarship_6_turkiye.txt",
+          "gold",
+          "general_field"
+        ],
+        [
+          1,
+          "scholarship_6_turkiye.txt",
+          "gold",
+          "health_field"
+        ],
+        [
+          1,
+          "scholarship_6_turkiye.txt",
+          "wrong_logic",
+          "Nhóm OR thiếu hoặc khác cấu trúc: general_field, general_gpa, health_field, health_gpa"
+        ],
+        [
+          1,
+          "scholarship_7_twente.txt",
+          "gold",
+          "country_list"
+        ],
+        [
+          2,
+          "scholarship_3_sisgp.txt",
+          "gold",
+          "citizenship"
+        ],
+        [
+          2,
+          "scholarship_6_turkiye.txt",
+          "gold",
+          "general_field"
+        ],
+        [
+          2,
+          "scholarship_6_turkiye.txt",
+          "gold",
+          "health_field"
+        ],
+        [
+          2,
+          "scholarship_6_turkiye.txt",
+          "wrong_logic",
+          "Nhóm OR thiếu hoặc khác cấu trúc: general_field, general_gpa, health_field, health_gpa"
+        ],
+        [
+          2,
+          "scholarship_7_twente.txt",
+          "extra_rule",
+          "class_rank_top_percent"
+        ],
+        [
+          2,
+          "scholarship_7_twente.txt",
+          "wrong_logic",
+          "Nhóm OR không có trong đáp án: class_rank, extra"
+        ],
+        [
+          3,
+          "scholarship_3_sisgp.txt",
+          "gold",
+          "citizenship"
+        ],
+        [
+          3,
+          "scholarship_3_sisgp.txt",
+          "gold",
+          "duration"
+        ],
+        [
+          3,
+          "scholarship_3_sisgp.txt",
+          "gold",
+          "prior_si_exclusion"
+        ],
+        [
+          3,
+          "scholarship_3_sisgp.txt",
+          "gold",
+          "residence_exclusion"
+        ],
+        [
+          3,
+          "scholarship_3_sisgp.txt",
+          "gold",
+          "study_exclusion"
+        ],
+        [
+          3,
+          "scholarship_6_turkiye.txt",
+          "gold",
+          "general_field"
+        ],
+        [
+          3,
+          "scholarship_6_turkiye.txt",
+          "gold",
+          "health_field"
+        ],
+        [
+          3,
+          "scholarship_6_turkiye.txt",
+          "wrong_logic",
+          "Nhóm OR không có trong đáp án: general_gpa, health_gpa"
+        ],
+        [
+          3,
+          "scholarship_6_turkiye.txt",
+          "wrong_logic",
+          "Nhóm OR thiếu hoặc khác cấu trúc: general_field, general_gpa, health_field, health_gpa"
+        ],
+        [
+          3,
+          "scholarship_x10_eiffel.txt",
+          "gold",
+          "not_enrolled_in_france"
+        ]
+      ],
+      "introduced": [
+        [
+          1,
+          "scholarship_7_twente.txt",
+          "extra_rule",
+          "other"
+        ],
+        [
+          2,
+          "scholarship_7_twente.txt",
+          "extra_rule",
+          "other"
+        ],
+        [
+          3,
+          "scholarship_x10_eiffel.txt",
+          "extra_rule",
+          "studied_in_host_country"
+        ]
+      ]
+    }
+  ]
+}

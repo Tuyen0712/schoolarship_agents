@@ -1,0 +1,185 @@
+{
+  "document_title": "Tên: Australia Awards Scholarships – Việt Nam, kỳ nhập học 2027",
+  "run": 1,
+  "model": "gemini-3.5-flash-lite",
+  "conditions": [
+    {
+      "id": "C1",
+      "clause_number": 1,
+      "kind": "requirement",
+      "condition": "Bậc học Thạc sĩ",
+      "applies_when": ""
+    },
+    {
+      "id": "C2",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Là công dân Việt Nam",
+      "applies_when": ""
+    },
+    {
+      "id": "C3",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Đang cư trú tại Việt Nam",
+      "applies_when": ""
+    },
+    {
+      "id": "C4",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Nộp đơn từ Việt Nam",
+      "applies_when": ""
+    },
+    {
+      "id": "C5",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Không phải công dân Australia",
+      "applies_when": ""
+    },
+    {
+      "id": "C6",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Không phải thường trú nhân Australia",
+      "applies_when": ""
+    },
+    {
+      "id": "C7",
+      "clause_number": 4,
+      "kind": "requirement",
+      "condition": "Không kết hôn với người có hoặc đủ điều kiện có quốc tịch hay thường trú của Australia hoặc New Zealand",
+      "applies_when": ""
+    },
+    {
+      "id": "C8",
+      "clause_number": 4,
+      "kind": "requirement",
+      "condition": "Không đính hôn với người có hoặc đủ điều kiện có quốc tịch hay thường trú của Australia hoặc New Zealand",
+      "applies_when": ""
+    },
+    {
+      "id": "C9",
+      "clause_number": 4,
+      "kind": "requirement",
+      "condition": "Không chung sống với người có hoặc đủ điều kiện có quốc tịch hay thường trú của Australia hoặc New Zealand",
+      "applies_when": ""
+    },
+    {
+      "id": "C10",
+      "clause_number": 5,
+      "kind": "requirement",
+      "condition": "Không phải quân nhân tại ngũ",
+      "applies_when": ""
+    },
+    {
+      "id": "C11",
+      "clause_number": 6,
+      "kind": "requirement",
+      "condition": "Đã tốt nghiệp đại học hệ chính quy",
+      "applies_when": ""
+    },
+    {
+      "id": "C12",
+      "clause_number": 7,
+      "kind": "requirement",
+      "condition": "Có ít nhất 24 tháng kinh nghiệm làm việc toàn thời gian liên quan tại Việt Nam tính đến 30/04/2026",
+      "applies_when": ""
+    },
+    {
+      "id": "C13",
+      "clause_number": 8,
+      "kind": "after_award",
+      "condition": "Cam kết làm việc tại Việt Nam ít nhất hai năm sau khi học xong",
+      "applies_when": ""
+    },
+    {
+      "id": "C14",
+      "clause_number": 9,
+      "kind": "requirement",
+      "condition": "Chưa từng nhận học bổng Australia Awards dài hạn, trừ người đã sống ngoài Australia gấp đôi tổng thời gian từng ở đó",
+      "applies_when": ""
+    },
+    {
+      "id": "C15",
+      "clause_number": 10,
+      "kind": "requirement",
+      "condition": "GPA từ 6.5",
+      "applies_when": "Người làm trong khu vực nhà nước"
+    },
+    {
+      "id": "C16",
+      "clause_number": 11,
+      "kind": "requirement",
+      "condition": "GPA từ 7.0",
+      "applies_when": "Người làm trong khu vực tư nhân hoặc tổ chức phi chính phủ Việt Nam"
+    },
+    {
+      "id": "C17",
+      "clause_number": 11,
+      "kind": "requirement",
+      "condition": "Có IELTS Academic từ 6.0 với không kỹ năng nào dưới 5.5",
+      "applies_when": "Người làm trong khu vực tư nhân hoặc tổ chức phi chính phủ Việt Nam"
+    },
+    {
+      "id": "C18",
+      "clause_number": 11,
+      "kind": "requirement",
+      "condition": "Hoặc có TOEFL iBT từ 73 với không kỹ năng nào dưới 17",
+      "applies_when": "Người làm trong khu vực tư nhân hoặc tổ chức phi chính phủ Việt Nam"
+    }
+  ],
+  "notes": {
+    "skipped_clauses": [],
+    "unsplit_clauses": [
+      3,
+      4
+    ],
+    "never_read": []
+  },
+  "api_calls": [
+    {
+      "attempt": 3,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-21T18:35:50.827463+00:00",
+      "finished_at": "2026-12-21T18:35:53.830957+00:00",
+      "duration_seconds": 3.008664,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "e3Epa5uXN4DzrfcPusbZgQI",
+      "tokens": {
+        "input_tokens": 6299,
+        "output_tokens": 966,
+        "total_tokens": 7265,
+        "cached_input_tokens": null,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    },
+    {
+      "attempt": 4,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-21T18:35:54.839148+00:00",
+      "finished_at": "2026-12-21T18:35:56.447882+00:00",
+      "duration_seconds": 1.608522,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "f3Epa_muLPm20-kPxNiW-A0",
+      "tokens": {
+        "input_tokens": 6052,
+        "output_tokens": 264,
+        "total_tokens": 6316,
+        "cached_input_tokens": 2665,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    }
+  ]
+}

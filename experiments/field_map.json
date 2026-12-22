@@ -1,0 +1,46 @@
+{
+  "note": "Chỉ evaluate.py được đọc file này. Nối tên trung lập trong field_catalog.json với trường hồ sơ và đáp án chuẩn. Không đưa vào prompt.",
+  "general": {
+    "target_degree": "target_degree", "gpa": "gpa", "ielts": "ielts",
+    "full_time": "facts.full_time", "duration_years": "facts.duration_years", "citizenship": "facts.citizenship",
+    "permanent_residence_country": "facts.permanent_residence_country",
+    "citizenship_outside_eu_eea": "facts.outside_eu_eea", "citizenship_outside_eu_eea_efta": "facts.outside_eu_eea_efta",
+    "dual_citizenship": "facts.dual_citizenship", "age": "facts.age", "class_rank_top_percent": "facts.class_rank_top_percent",
+    "uk_degree_class": "facts.uk_degree_class", "bachelor_completed": "facts.bachelor_completed",
+    "previous_level_graduated": "facts.previous_level_graduated", "relevant_postgraduate_degree": "facts.relevant_postgraduate_degree",
+    "previous_university_study": "facts.previous_university", "transfer_student": "facts.transfer_student",
+    "ielts_min_section": "facts.ielts_min_section", "toefl_ibt": "facts.toefl_ibt", "toefl_ibt_min_section": "facts.toefl_ibt_min_section",
+    "toefl_essentials": "facts.toefl_essentials", "duolingo": "facts.duolingo", "program_field": "facts.program_field",
+    "application_fee_paid": "facts.application_fee_paid", "tuition_fee_liable": "facts.tuition_fee_liable",
+    "financial_need": "facts.financial_need", "high_income_country_year": "facts.high_income_country_year",
+    "work_experience": "facts.work_experience", "work_hours": "facts.work_hours",
+    "post_graduation_work_years": "facts.post_graduation_work_years", "leadership": "facts.leadership",
+    "social_contribution": "facts.social_contribution", "intends_return_home": "facts.intends_return_home",
+    "academic_merit": "facts.academic_merit", "extracurricular": "facts.extracurricular"
+  },
+  "scoped": {
+    "scholarship_1_nus.txt": {"program_application_submitted": "facts.nus_bachelor_applied"},
+    "scholarship_2_kth.txt": {"program_in_eligible_list": "facts.kth_program_eligible", "host_program_first_choice": "facts.kth_first_choice"},
+    "scholarship_3_sisgp.txt": {"program_in_eligible_list": "facts.si_program_eligible", "lived_in_host_country": "facts.residence_exclusion", "studied_in_host_country": "facts.study_exclusion", "previous_award_of_provider": "facts.prior_si_exclusion"},
+    "scholarship_4_chalmers.txt": {"program_application_submitted": "facts.chalmers_first_year_applied"},
+    "scholarship_5_oxford.txt": {"admission_offer": "facts.oxford_offer"},
+    "scholarship_6_turkiye.txt": {"lost_host_country_citizenship": "facts.lost_turkish_citizenship", "graduates_within_allowed_time": "facts.graduates_before_august", "enrolled_same_level_in_host_country": "facts.enrolled_turkish_university_same_level"},
+    "scholarship_7_twente.txt": {"admission_offer": "facts.twente_program_admitted", "excluded_faculty_program": "facts.twente_itc_program", "preparatory_program": "facts.twente_premaster", "graduate_of_host_institution": "facts.ut_graduate", "current_student_of_host_institution": "facts.current_ut_student", "statutory_fee_eligible": "facts.statutory_fee_eligible", "host_student_loan_eligible": "facts.dutch_student_loan_eligible", "other_english_certificate_met": "facts.ut_other_certificate_met", "english_exemption": "facts.ut_english_exempt"},
+    "scholarship_8_commonwealth.txt": {"refugee_status_granted": "facts.commonwealth_refugee_status", "available_at_start": "facts.available_september_2027", "program_application_submitted": "facts.csc_course_applied", "host_government_relation": "facts.uk_government_relation"},
+    "scholarship_9_fulbright_vn.txt": {"resident_in_home_country": "facts.resident_in_vietnam"},
+    "scholarship_x10_eiffel.txt": {"has_host_country_nationality": "facts.has_french_nationality", "scholarship_field_area": "facts.eiffel_field", "host_institution_nomination": "facts.eiffel_institution_support", "first_application_to_scheme": "facts.eiffel_first_phd_application", "award_duration_months": "facts.eiffel_duration_months", "enrolled_in_host_country": "facts.enrolled_in_france"}
+  },
+  "rule_overrides": {
+    "scholarship_5_oxford.txt/medicine_exclusion": {"field": "program_field", "operator": "not_in", "values": ["medicine"]}
+  },
+  "alternatives": {
+    "scholarship_6_turkiye.txt/citizenship_exclusion": [{"field": "has_host_country_nationality", "operator": "equals", "values": ["false"]}],
+    "scholarship_8_commonwealth.txt/course_application": [{"field": "program_in_eligible_list", "operator": "equals", "values": ["true"]}]
+  },
+  "complexity": {
+    "simple": ["scholarship_1_nus.txt", "scholarship_2_kth.txt", "scholarship_4_chalmers.txt", "scholarship_5_oxford.txt"],
+    "medium": ["scholarship_3_sisgp.txt", "scholarship_9_fulbright_vn.txt"],
+    "complex": ["scholarship_6_turkiye.txt", "scholarship_7_twente.txt", "scholarship_8_commonwealth.txt", "scholarship_x10_eiffel.txt"]
+  },
+  "excluded_sources": ["scholarship_x11_demo.txt"]
+}

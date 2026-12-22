@@ -1,0 +1,23 @@
+{
+  "mode": "critic",
+  "upstream": "D:\\thanhtuyen\\agents\\experiments\\results\\python_feedback_20261220_142708",
+  "max_rounds": 2,
+  "configuration": "critic",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "sources": [
+    "scholarship_1_nus.txt",
+    "scholarship_2_kth.txt",
+    "scholarship_3_sisgp.txt",
+    "scholarship_4_chalmers.txt",
+    "scholarship_5_oxford.txt",
+    "scholarship_6_turkiye.txt",
+    "scholarship_7_twente.txt",
+    "scholarship_8_commonwealth.txt",
+    "scholarship_9_fulbright_vn.txt",
+    "scholarship_x10_eiffel.txt"
+  ],
+  "runs": 3,
+  "prompt_sha256": "d2125ef84758bdc5c7f536db5df237e3459c7b832f1bbf034a8a2c30020e2571",
+  "extractor_sha256": "7d93c011984e74c01c99d964b007fd86a18326f8daed23d05131f99fd8a86ffa"
+}

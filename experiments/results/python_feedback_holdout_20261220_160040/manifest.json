@@ -1,0 +1,19 @@
+{
+  "mode": "python",
+  "upstream": "D:\\thanhtuyen\\agents\\experiments\\results\\single_agent_holdout_20261220_155805",
+  "max_rounds": 2,
+  "dataset": "holdout",
+  "configuration": "python_feedback",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "sources": [
+    "h1_chevening.txt",
+    "h2_australia_awards_vn.txt",
+    "h3_gks_graduate.txt",
+    "h4_mext_research.txt",
+    "h5_nzua_vietnam.txt"
+  ],
+  "runs": 3,
+  "prompt_sha256": "e7788e7555f5251246c250490ef83a68684a723e646e3c8aabd979271df9d3cf",
+  "extractor_sha256": "cd5676f5f9c890cd905c6f9ef30f3dff8516e9e2fd3ac3cffcb49ef88454fcbe"
+}

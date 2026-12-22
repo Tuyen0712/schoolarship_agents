@@ -1,0 +1,424 @@
+{
+  "format_version": "1.1",
+  "configuration": "single_agent",
+  "run": 2,
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "started_at": "2026-12-22T06:09:22.737177+00:00",
+  "prompt_sha256": "cd5676f5f9c890cd905c6f9ef30f3dff8516e9e2fd3ac3cffcb49ef88454fcbe",
+  "documents": [
+    {
+      "source_file": "h6_stipendium_hungaricum.txt",
+      "document_sha256": "c81e5720eefac0b3d1ef5952a0dc34ebec8b10d57066a522994e740c2f0937a2",
+      "status": "succeeded",
+      "error": null,
+      "extraction": {
+        "rules": [
+          {
+            "id": "rule_citizenship",
+            "description": "Công dân Việt Nam",
+            "condition_type": "mandatory",
+            "field": "citizenship",
+            "operator": "in",
+            "values": [
+              "Việt Nam"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Đối tượng: Công dân Việt Nam nộp hồ sơ qua Bộ Giáo dục và Đào tạo."
+          },
+          {
+            "id": "rule_no_hungarian_nationality",
+            "description": "Không mang quốc tịch Hungary, kể cả người có hai quốc tịch",
+            "condition_type": "mandatory",
+            "field": "has_host_country_nationality",
+            "operator": "equals",
+            "values": [
+              "false"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Không mang quốc tịch Hungary, kể cả người có hai quốc tịch."
+          },
+          {
+            "id": "rule_age",
+            "description": "Ứng viên phải đủ 18 tuổi tính đến ngày 31/08/2027",
+            "condition_type": "mandatory",
+            "field": "age",
+            "operator": "minimum",
+            "values": [
+              "18"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Ứng viên phải đủ 18 tuổi tính đến ngày 31/08/2027"
+          }
+        ],
+        "groups": [
+          {
+            "id": "root_group",
+            "operator": "AND",
+            "members": [
+              "rule_citizenship",
+              "rule_no_hungarian_nationality",
+              "rule_age"
+            ]
+          }
+        ],
+        "root_group": "root_group"
+      },
+      "metrics": {
+        "run_id": "ffbcfec3-8beb-4574-823c-18308ccc8f40",
+        "status": "succeeded",
+        "error_type": null,
+        "started_at": "2026-12-22T06:09:23.738963+00:00",
+        "finished_at": "2026-12-22T06:09:52.214929+00:00",
+        "duration_seconds": 28.478817,
+        "timing_scope": "pipeline processing; excludes writing output files",
+        "stage_seconds": {},
+        "llm_calls": 2,
+        "call_count_scope": "SDK requests attempted with retries disabled; not a billing count",
+        "token_totals": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null
+        },
+        "api_calls": [
+          {
+            "attempt": 1,
+            "provider": "gemini",
+            "model": "gemini-3.5-flash-lite",
+            "endpoint": "chat/completions",
+            "started_at": "2026-12-22T06:09:23.738963+00:00",
+            "finished_at": "2026-12-22T06:09:30.081305+00:00",
+            "duration_seconds": 6.347334,
+            "status": "failed",
+            "http_status": 503,
+            "request_id": null,
+            "response_id": null,
+            "tokens": {
+              "input_tokens": null,
+              "output_tokens": null,
+              "total_tokens": null,
+              "cached_input_tokens": null,
+              "reasoning_tokens": null
+            },
+            "error_type": "InternalServerError"
+          },
+          {
+            "attempt": 2,
+            "provider": "gemini",
+            "model": "gemini-3.5-flash-lite",
+            "endpoint": "chat/completions",
+            "started_at": "2026-12-22T06:09:50.087359+00:00",
+            "finished_at": "2026-12-22T06:09:52.214929+00:00",
+            "duration_seconds": 2.129609,
+            "status": "succeeded",
+            "http_status": 200,
+            "request_id": null,
+            "response_id": "IxQqa_TlGor_2roPwr6_gAo",
+            "tokens": {
+              "input_tokens": 3221,
+              "output_tokens": 450,
+              "total_tokens": 3671,
+              "cached_input_tokens": null,
+              "reasoning_tokens": null
+            },
+            "error_type": null
+          }
+        ]
+      }
+    },
+    {
+      "source_file": "h7_adb_japan_scholarship.txt",
+      "document_sha256": "2b35a48f6fc65583df00b6ccf1fa456e52ba8eae4c568ee451f5cae198e3fc86",
+      "status": "succeeded",
+      "error": null,
+      "extraction": {
+        "rules": [
+          {
+            "id": "rule_target_degree",
+            "description": "Bậc học thạc sĩ",
+            "condition_type": "mandatory",
+            "field": "target_degree",
+            "operator": "equals",
+            "values": [
+              "master"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Bậc học: Thạc sĩ"
+          },
+          {
+            "id": "rule_dual_citizenship",
+            "description": "Không mang thêm quốc tịch của bất kỳ nước phát triển nào",
+            "condition_type": "mandatory",
+            "field": "dual_citizenship",
+            "operator": "equals",
+            "values": [
+              "false"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Không mang thêm quốc tịch của bất kỳ nước phát triển nào."
+          },
+          {
+            "id": "rule_admission_offer",
+            "description": "Đã được nhận vào một chương trình thạc sĩ được phê duyệt tại một cơ sở đào tạo được chỉ định",
+            "condition_type": "mandatory",
+            "field": "admission_offer",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Đã được nhận vào một chương trình thạc sĩ được phê duyệt tại một cơ sở đào tạo được chỉ định."
+          },
+          {
+            "id": "rule_bachelor_completed",
+            "description": "Có bằng cử nhân hoặc tương đương",
+            "condition_type": "mandatory",
+            "field": "bachelor_completed",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Có bằng cử nhân hoặc tương đương"
+          },
+          {
+            "id": "rule_post_graduation_work_years",
+            "description": "Có ít nhất hai năm kinh nghiệm làm việc chuyên môn toàn thời gian sau khi tốt nghiệp đại học",
+            "condition_type": "mandatory",
+            "field": "post_graduation_work_years",
+            "operator": "minimum",
+            "values": [
+              "2"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Có ít nhất hai năm kinh nghiệm làm việc chuyên môn toàn thời gian sau khi tốt nghiệp đại học, tính đến thời điểm nộp đơn."
+          },
+          {
+            "id": "rule_age",
+            "description": "Không quá 35 tuổi khi nộp đơn",
+            "condition_type": "mandatory",
+            "field": "age",
+            "operator": "maximum",
+            "values": [
+              "35"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Không quá 35 tuổi khi nộp đơn"
+          },
+          {
+            "id": "rule_health_certificate",
+            "description": "Có sức khỏe tốt",
+            "condition_type": "mandatory",
+            "field": "health_certificate",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Có sức khỏe tốt."
+          },
+          {
+            "id": "rule_intends_return_home",
+            "description": "Cam kết trở về và làm việc tại nước mình ít nhất hai năm sau khi học xong",
+            "condition_type": "mandatory",
+            "field": "intends_return_home",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Cam kết trở về và làm việc tại nước mình ít nhất hai năm sau khi học xong."
+          },
+          {
+            "id": "rule_resident_in_home_country",
+            "description": "Không đang sống hoặc làm việc ở một nước khác ngoài nước mình",
+            "condition_type": "mandatory",
+            "field": "resident_in_home_country",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Không đang sống hoặc làm việc ở một nước khác ngoài nước mình."
+          },
+          {
+            "id": "rule_other_enrolled",
+            "description": "Không đang theo học một chương trình sau đại học",
+            "condition_type": "mandatory",
+            "field": "other",
+            "operator": "manual",
+            "values": [],
+            "gpa_scale": null,
+            "evidence_quote": "Không đang theo học một chương trình sau đại học."
+          }
+        ],
+        "groups": [
+          {
+            "id": "root_group",
+            "operator": "AND",
+            "members": [
+              "rule_target_degree",
+              "rule_dual_citizenship",
+              "rule_admission_offer",
+              "rule_bachelor_completed",
+              "rule_post_graduation_work_years",
+              "rule_age",
+              "rule_health_certificate",
+              "rule_intends_return_home",
+              "rule_resident_in_home_country",
+              "rule_other_enrolled"
+            ]
+          }
+        ],
+        "root_group": "root_group"
+      },
+      "metrics": {
+        "run_id": "25b042a2-eba9-4212-bf62-3cfd4de01a67",
+        "status": "succeeded",
+        "error_type": null,
+        "started_at": "2026-12-22T06:09:53.222045+00:00",
+        "finished_at": "2026-12-22T06:10:09.433009+00:00",
+        "duration_seconds": 16.217839,
+        "timing_scope": "pipeline processing; excludes writing output files",
+        "stage_seconds": {},
+        "llm_calls": 1,
+        "call_count_scope": "SDK requests attempted with retries disabled; not a billing count",
+        "token_totals": {
+          "input_tokens": 3135,
+          "output_tokens": 1298,
+          "total_tokens": 4433
+        },
+        "api_calls": [
+          {
+            "attempt": 1,
+            "provider": "gemini",
+            "model": "gemini-3.5-flash-lite",
+            "endpoint": "chat/completions",
+            "started_at": "2026-12-22T06:09:53.222045+00:00",
+            "finished_at": "2026-12-22T06:10:09.433009+00:00",
+            "duration_seconds": 16.217321,
+            "status": "succeeded",
+            "http_status": 200,
+            "request_id": null,
+            "response_id": "KxQqa4mcNd232roP4cfHyAM",
+            "tokens": {
+              "input_tokens": 3135,
+              "output_tokens": 1298,
+              "total_tokens": 4433,
+              "cached_input_tokens": null,
+              "reasoning_tokens": null
+            },
+            "error_type": null
+          }
+        ]
+      }
+    },
+    {
+      "source_file": "h8_erasmus_mundus_eimas.txt",
+      "document_sha256": "d16f46ec9e742b0b76564a68d9a3c547e777a97618897ddcc18907e73249c939",
+      "status": "succeeded",
+      "error": null,
+      "extraction": {
+        "rules": [
+          {
+            "id": "r1",
+            "description": "Bậc học là thạc sĩ",
+            "condition_type": "mandatory",
+            "field": "target_degree",
+            "operator": "equals",
+            "values": [
+              "master"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Bậc học: Thạc sĩ"
+          },
+          {
+            "id": "r2",
+            "description": "Đã có bằng cử nhân hoặc đang học năm cuối và tốt nghiệp trước khi chương trình bắt đầu",
+            "condition_type": "mandatory",
+            "field": "bachelor_completed",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Có bằng cử nhân, hoặc đang học năm cuối và tốt nghiệp trước khi chương trình thạc sĩ bắt đầu."
+          }
+        ],
+        "groups": [
+          {
+            "id": "root_group",
+            "operator": "AND",
+            "members": [
+              "r1",
+              "r2"
+            ]
+          }
+        ],
+        "root_group": "root_group"
+      },
+      "metrics": {
+        "run_id": "a4120dbb-80d4-4f60-aa11-a3d4570a1a3a",
+        "status": "succeeded",
+        "error_type": null,
+        "started_at": "2026-12-22T06:10:10.446260+00:00",
+        "finished_at": "2026-12-22T06:10:37.951644+00:00",
+        "duration_seconds": 27.510659,
+        "timing_scope": "pipeline processing; excludes writing output files",
+        "stage_seconds": {},
+        "llm_calls": 2,
+        "call_count_scope": "SDK requests attempted with retries disabled; not a billing count",
+        "token_totals": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null
+        },
+        "api_calls": [
+          {
+            "attempt": 1,
+            "provider": "gemini",
+            "model": "gemini-3.5-flash-lite",
+            "endpoint": "chat/completions",
+            "started_at": "2026-12-22T06:10:10.446260+00:00",
+            "finished_at": "2026-12-22T06:10:16.498084+00:00",
+            "duration_seconds": 6.056729,
+            "status": "failed",
+            "http_status": 503,
+            "request_id": null,
+            "response_id": null,
+            "tokens": {
+              "input_tokens": null,
+              "output_tokens": null,
+              "total_tokens": null,
+              "cached_input_tokens": null,
+              "reasoning_tokens": null
+            },
+            "error_type": "InternalServerError"
+          },
+          {
+            "attempt": 2,
+            "provider": "gemini",
+            "model": "gemini-3.5-flash-lite",
+            "endpoint": "chat/completions",
+            "started_at": "2026-12-22T06:10:36.505192+00:00",
+            "finished_at": "2026-12-22T06:10:37.951644+00:00",
+            "duration_seconds": 1.452061,
+            "status": "succeeded",
+            "http_status": 200,
+            "request_id": null,
+            "response_id": "URQqa8beJP7Y9tMPvu6GsA4",
+            "tokens": {
+              "input_tokens": 3069,
+              "output_tokens": 301,
+              "total_tokens": 3370,
+              "cached_input_tokens": null,
+              "reasoning_tokens": null
+            },
+            "error_type": null
+          }
+        ]
+      }
+    }
+  ],
+  "finished_at": "2026-12-22T06:10:37.951644+00:00"
+}

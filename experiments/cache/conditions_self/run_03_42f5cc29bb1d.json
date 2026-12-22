@@ -1,0 +1,156 @@
+{
+  "document_title": "Tên: Erasmus Mundus Joint Master – European Interdisciplinary Master African Studies (EIMAS)",
+  "run": 3,
+  "model": "gemini-3.5-flash-lite",
+  "conditions": [
+    {
+      "id": "C1",
+      "clause_number": 1,
+      "kind": "requirement",
+      "condition": "Bậc học Thạc sĩ",
+      "applies_when": ""
+    },
+    {
+      "id": "C2",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Sinh viên thuộc mọi quốc tịch",
+      "applies_when": ""
+    },
+    {
+      "id": "C3",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Có bằng cử nhân",
+      "applies_when": ""
+    },
+    {
+      "id": "C4",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Đang học năm cuối và tốt nghiệp trước khi chương trình thạc sĩ bắt đầu",
+      "applies_when": ""
+    },
+    {
+      "id": "C5",
+      "clause_number": 4,
+      "kind": "selection",
+      "condition": "Bằng cử nhân thuộc khối khoa học xã hội hoặc nhân văn, ví dụ ngôn ngữ và văn hóa châu Phi, lịch sử, khoa học chính trị, xã hội học, địa lý",
+      "applies_when": ""
+    },
+    {
+      "id": "C6",
+      "clause_number": 5,
+      "kind": "selection",
+      "condition": "Người học ngành khác vẫn được xét nếu hồ sơ đủ thuyết phục",
+      "applies_when": "Học ngành khác khối khoa học xã hội hoặc nhân văn"
+    },
+    {
+      "id": "C7",
+      "clause_number": 6,
+      "kind": "requirement",
+      "condition": "Kết quả bậc cử nhân đạt loại rất tốt (B) theo bảng quy đổi điểm của chương trình",
+      "applies_when": ""
+    },
+    {
+      "id": "C8",
+      "clause_number": 7,
+      "kind": "requirement",
+      "condition": "Trình độ tiếng Anh C1 chứng minh bằng IELTS 7.0",
+      "applies_when": ""
+    },
+    {
+      "id": "C9",
+      "clause_number": 7,
+      "kind": "requirement",
+      "condition": "Trình độ tiếng Anh C1 chứng minh bằng TOEFL 95",
+      "applies_when": ""
+    },
+    {
+      "id": "C10",
+      "clause_number": 7,
+      "kind": "requirement",
+      "condition": "Trình độ tiếng Anh C1 chứng minh bằng chứng chỉ Cambridge C2 Proficiency",
+      "applies_when": ""
+    },
+    {
+      "id": "C11",
+      "clause_number": 8,
+      "kind": "requirement",
+      "condition": "Là người bản ngữ",
+      "applies_when": ""
+    },
+    {
+      "id": "C12",
+      "clause_number": 8,
+      "kind": "requirement",
+      "condition": "Đến từ các nước trong danh sách của chương trình",
+      "applies_when": ""
+    },
+    {
+      "id": "C13",
+      "clause_number": 8,
+      "kind": "requirement",
+      "condition": "Có bằng đại học từ các nước trong danh sách của chương trình",
+      "applies_when": ""
+    },
+    {
+      "id": "C14",
+      "clause_number": 9,
+      "kind": "requirement",
+      "condition": "Không có ngoại lệ nào khác về tiếng Anh",
+      "applies_when": ""
+    }
+  ],
+  "notes": {
+    "skipped_clauses": [],
+    "unsplit_clauses": [
+      8
+    ],
+    "never_read": []
+  },
+  "api_calls": [
+    {
+      "attempt": 1,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-22T06:37:11.341021+00:00",
+      "finished_at": "2026-12-22T06:37:18.489246+00:00",
+      "duration_seconds": 7.14844,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "jBoqa_iyEr-xvr0P1M37-AE",
+      "tokens": {
+        "input_tokens": 4893,
+        "output_tokens": 535,
+        "total_tokens": 5428,
+        "cached_input_tokens": 2627,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    },
+    {
+      "attempt": 2,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-22T06:37:19.493427+00:00",
+      "finished_at": "2026-12-22T06:37:25.990914+00:00",
+      "duration_seconds": 6.5022,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "lBoqa8-xHNPV1e8P_93h8Qw",
+      "tokens": {
+        "input_tokens": 4704,
+        "output_tokens": 140,
+        "total_tokens": 4844,
+        "cached_input_tokens": 2619,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    }
+  ]
+}

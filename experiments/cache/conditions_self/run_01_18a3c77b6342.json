@@ -1,0 +1,164 @@
+{
+  "document_title": "Tên: Học bổng Chính phủ Nhật Bản (MEXT) 2027 – nghiên cứu sinh, diện đại sứ quán, vào khóa thạc sĩ",
+  "run": 1,
+  "model": "gemini-3.5-flash-lite",
+  "conditions": [
+    {
+      "id": "C1",
+      "clause_number": 1,
+      "kind": "requirement",
+      "condition": "Bậc học là thạc sĩ",
+      "applies_when": ""
+    },
+    {
+      "id": "C2",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Là công dân nước có quan hệ ngoại giao với Nhật Bản",
+      "applies_when": ""
+    },
+    {
+      "id": "C3",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Không mang quốc tịch Nhật Bản",
+      "applies_when": ""
+    },
+    {
+      "id": "C4",
+      "clause_number": 4,
+      "kind": "requirement",
+      "condition": "Đang sống ngoài Nhật Bản",
+      "applies_when": "Người có hai quốc tịch trong đó có Nhật Bản"
+    },
+    {
+      "id": "C5",
+      "clause_number": 4,
+      "kind": "requirement",
+      "condition": "Từ bỏ quốc tịch Nhật Bản trước ngày đến",
+      "applies_when": "Người có hai quốc tịch trong đó có Nhật Bản"
+    },
+    {
+      "id": "C6",
+      "clause_number": 5,
+      "kind": "requirement",
+      "condition": "Dưới 35 tuổi tính đến ngày 01/04/2027",
+      "applies_when": ""
+    },
+    {
+      "id": "C7",
+      "clause_number": 6,
+      "kind": "requirement",
+      "condition": "ngoại lệ về độ tuổi khi MEXT xác định hoàn cảnh của nước người nộp như nghĩa vụ quân sự hoặc chiến tranh đã khiến họ không thể nộp đúng tuổi",
+      "applies_when": "trường hợp trên 35 tuổi nhưng thuộc hoàn cảnh ngoại lệ"
+    },
+    {
+      "id": "C8",
+      "clause_number": 7,
+      "kind": "requirement",
+      "condition": "Đã học đủ 16 năm ở ngoài Nhật Bản",
+      "applies_when": ""
+    },
+    {
+      "id": "C9",
+      "clause_number": 7,
+      "kind": "requirement",
+      "condition": "Có bằng tương đương cử nhân từ một chương trình từ ba năm trở lên",
+      "applies_when": ""
+    },
+    {
+      "id": "C10",
+      "clause_number": 8,
+      "kind": "requirement",
+      "condition": "Có giấy khám sức khỏe do bác sĩ ký xác nhận không có tình trạng cản trở việc học",
+      "applies_when": ""
+    },
+    {
+      "id": "C11",
+      "clause_number": 9,
+      "kind": "requirement",
+      "condition": "không phải quân nhân hoặc nhân viên dân sự của quân đội khi đến Nhật Bản",
+      "applies_when": ""
+    },
+    {
+      "id": "C12",
+      "clause_number": 10,
+      "kind": "requirement",
+      "condition": "Chưa từng nhận học bổng MEXT",
+      "applies_when": ""
+    },
+    {
+      "id": "C13",
+      "clause_number": 10,
+      "kind": "requirement",
+      "condition": "Đã có hơn ba năm học tập hoặc làm việc kể từ khi học bổng trước kết thúc",
+      "applies_when": "Đã từng nhận học bổng MEXT trước đó"
+    },
+    {
+      "id": "C14",
+      "clause_number": 11,
+      "kind": "requirement",
+      "condition": "Không đang theo học tại Nhật Bản bằng tư cách lưu trú du học",
+      "applies_when": ""
+    },
+    {
+      "id": "C15",
+      "clause_number": 11,
+      "kind": "requirement",
+      "condition": "Chắc chắn học xong trước khi học bổng bắt đầu chi trả",
+      "applies_when": "Đang theo học tại Nhật Bản bằng tư cách lưu trú du học"
+    }
+  ],
+  "notes": {
+    "skipped_clauses": [],
+    "unsplit_clauses": [
+      6,
+      9
+    ],
+    "never_read": []
+  },
+  "api_calls": [
+    {
+      "attempt": 1,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-21T18:47:21.254388+00:00",
+      "finished_at": "2026-12-21T18:47:24.041110+00:00",
+      "duration_seconds": 2.795771,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "LnQpa4aKCPqe2roPoaTL2AI",
+      "tokens": {
+        "input_tokens": 6071,
+        "output_tokens": 972,
+        "total_tokens": 7043,
+        "cached_input_tokens": null,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    },
+    {
+      "attempt": 2,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-21T18:47:25.054542+00:00",
+      "finished_at": "2026-12-21T18:47:26.567447+00:00",
+      "duration_seconds": 1.513189,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "MXQpa7qiOfGU9tMPo4uEoAQ",
+      "tokens": {
+        "input_tokens": 5826,
+        "output_tokens": 189,
+        "total_tokens": 6015,
+        "cached_input_tokens": 2659,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    }
+  ]
+}

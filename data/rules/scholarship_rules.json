@@ -1,0 +1,2609 @@
+[
+  {
+    "schema_version": "3.0",
+    "scholarship_name": "ASEAN Undergraduate Scholarship",
+    "source_file": "scholarship_1_nus.txt",
+    "coverage_complete": false,
+    "rules": [
+      {
+        "id": "target_degree",
+        "label": "Bậc học muốn ứng tuyển",
+        "condition_type": "mandatory",
+        "student_field": "target_degree",
+        "operator": "equals",
+        "expected": "bachelor",
+        "scholarship_field": "study_level",
+        "evidence_quote": "Bậc học: Cử nhân toàn thời gian",
+        "evidence_span": "Bậc học: Cử nhân toàn thời gian",
+        "note": "Chỉ so sánh target_degree; current_degree là trình độ hiện tại, không dùng thay thế."
+      },
+      {
+        "id": "citizenship",
+        "label": "Quốc tịch thuộc phạm vi học bổng",
+        "condition_type": "mandatory",
+        "student_field": "facts.citizenship",
+        "operator": "manual",
+        "expected": null,
+        "scholarship_field": "eligibility.audience",
+        "evidence_quote": "Đối tượng: Công dân các nước ASEAN đủ điều kiện, bao gồm Việt Nam (không gồm Singapore).",
+        "evidence_span": "Đối tượng: Công dân các nước ASEAN đủ điều kiện, bao gồm Việt Nam (không gồm Singapore).",
+        "note": "Cần khai quốc tịch và đối chiếu danh sách đầy đủ của chương trình; không suy từ họ tên.",
+        "review_reason": "source_scope_unverified"
+      },
+      {
+        "id": "admission_gpa",
+        "label": "Ngưỡng GPA đầu vào chưa được nêu",
+        "condition_type": "informational",
+        "student_field": "gpa",
+        "operator": "manual",
+        "expected": null,
+        "scholarship_field": "eligibility.gpa_requirement",
+        "evidence_quote": "GPA đầu vào tối thiểu: Không công bố con số cụ thể.",
+        "evidence_span": "GPA đầu vào tối thiểu: Không công bố con số cụ thể.",
+        "note": "Nguồn chưa có ngưỡng đầu vào; không suy từ điều kiện gia hạn.",
+        "review_reason": "requirement_unspecified"
+      },
+      {
+        "id": "admission_ielts",
+        "label": "Ngưỡng IELTS chưa được nêu",
+        "condition_type": "informational",
+        "student_field": "ielts",
+        "operator": "manual",
+        "expected": null,
+        "scholarship_field": "eligibility.ielts_requirement",
+        "evidence_quote": "IELTS tối thiểu: Không công bố trong trang tóm tắt.",
+        "evidence_span": "IELTS tối thiểu: Không công bố trong trang tóm tắt.",
+        "note": "Không tự đặt ngưỡng IELTS; cần kiểm tra yêu cầu của chương trình.",
+        "review_reason": "requirement_unspecified"
+      },
+      {
+        "id": "full_time",
+        "label": "Học toàn thời gian",
+        "condition_type": "mandatory",
+        "student_field": "facts.full_time",
+        "operator": "equals",
+        "expected": true,
+        "scholarship_field": "study_level",
+        "evidence_quote": "Bậc học: Cử nhân toàn thời gian",
+        "evidence_span": "toàn thời gian",
+        "note": "Xác nhận hình thức chương trình dự tuyển."
+      },
+      {
+        "id": "nus_application",
+        "label": "Đăng ký cử nhân NUS",
+        "condition_type": "mandatory",
+        "student_field": "facts.nus_bachelor_applied",
+        "operator": "equals",
+        "expected": true,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Kết quả trung học xuất sắc, có năng lực lãnh đạo và hoạt động ngoại khóa. Phải đăng ký chương trình cử nhân NUS; không áp dụng cho sinh viên chuyển trường. Để gia hạn cần GPA tối thiểu 3,50 hoặc tương đương và hạnh kiểm tốt. Nhận MOE Tuition Grant có nghĩa vụ làm việc 3 năm cho công ty đăng ký tại Singapore.",
+        "evidence_span": "Phải đăng ký chương trình cử nhân NUS",
+        "note": "Cần dữ liệu đã đăng ký chương trình cử nhân NUS."
+      },
+      {
+        "id": "not_transfer",
+        "label": "Không thuộc diện chuyển trường",
+        "condition_type": "mandatory",
+        "student_field": "facts.transfer_student",
+        "operator": "equals",
+        "expected": false,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Kết quả trung học xuất sắc, có năng lực lãnh đạo và hoạt động ngoại khóa. Phải đăng ký chương trình cử nhân NUS; không áp dụng cho sinh viên chuyển trường. Để gia hạn cần GPA tối thiểu 3,50 hoặc tương đương và hạnh kiểm tốt. Nhận MOE Tuition Grant có nghĩa vụ làm việc 3 năm cho công ty đăng ký tại Singapore.",
+        "evidence_span": "không áp dụng cho sinh viên chuyển trường",
+        "note": "Xác nhận diện tuyển sinh."
+      },
+      {
+        "id": "academic_merit",
+        "label": "Kết quả trung học xuất sắc",
+        "condition_type": "selection",
+        "student_field": "facts.secondary_academic_merit",
+        "operator": "manual",
+        "expected": null,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Kết quả trung học xuất sắc, có năng lực lãnh đạo và hoạt động ngoại khóa. Phải đăng ký chương trình cử nhân NUS; không áp dụng cho sinh viên chuyển trường. Để gia hạn cần GPA tối thiểu 3,50 hoặc tương đương và hạnh kiểm tốt. Nhận MOE Tuition Grant có nghĩa vụ làm việc 3 năm cho công ty đăng ký tại Singapore.",
+        "evidence_span": "Kết quả trung học xuất sắc",
+        "note": "Cần đánh giá bảng điểm, không đặt ngưỡng GPA.",
+        "review_reason": "manual_assessment"
+      },
+      {
+        "id": "leadership",
+        "label": "Năng lực lãnh đạo",
+        "condition_type": "selection",
+        "student_field": "facts.leadership",
+        "operator": "manual",
+        "expected": true,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Kết quả trung học xuất sắc, có năng lực lãnh đạo và hoạt động ngoại khóa. Phải đăng ký chương trình cử nhân NUS; không áp dụng cho sinh viên chuyển trường. Để gia hạn cần GPA tối thiểu 3,50 hoặc tương đương và hạnh kiểm tốt. Nhận MOE Tuition Grant có nghĩa vụ làm việc 3 năm cho công ty đăng ký tại Singapore.",
+        "evidence_span": "có năng lực lãnh đạo",
+        "note": "Cần minh chứng lãnh đạo.",
+        "review_reason": "manual_assessment"
+      },
+      {
+        "id": "extracurricular",
+        "label": "Hoạt động ngoại khóa",
+        "condition_type": "selection",
+        "student_field": "facts.extracurricular",
+        "operator": "manual",
+        "expected": true,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Kết quả trung học xuất sắc, có năng lực lãnh đạo và hoạt động ngoại khóa. Phải đăng ký chương trình cử nhân NUS; không áp dụng cho sinh viên chuyển trường. Để gia hạn cần GPA tối thiểu 3,50 hoặc tương đương và hạnh kiểm tốt. Nhận MOE Tuition Grant có nghĩa vụ làm việc 3 năm cho công ty đăng ký tại Singapore.",
+        "evidence_span": "hoạt động ngoại khóa",
+        "note": "Cần minh chứng hoạt động.",
+        "review_reason": "manual_assessment"
+      },
+      {
+        "id": "renewal_gpa",
+        "label": "GPA để gia hạn",
+        "condition_type": "renewal",
+        "student_field": "gpa",
+        "operator": "manual",
+        "expected": 3.5,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Kết quả trung học xuất sắc, có năng lực lãnh đạo và hoạt động ngoại khóa. Phải đăng ký chương trình cử nhân NUS; không áp dụng cho sinh viên chuyển trường. Để gia hạn cần GPA tối thiểu 3,50 hoặc tương đương và hạnh kiểm tốt. Nhận MOE Tuition Grant có nghĩa vụ làm việc 3 năm cho công ty đăng ký tại Singapore.",
+        "evidence_span": "Để gia hạn cần GPA tối thiểu 3,50 hoặc tương đương",
+        "note": "Chỉ áp dụng gia hạn; chưa có thang và quy đổi tương đương.",
+        "unit": "GPA",
+        "applicability": "Gia hạn sau khi nhận học bổng",
+        "review_reason": "manual_assessment"
+      },
+      {
+        "id": "renewal_conduct",
+        "label": "Hạnh kiểm khi gia hạn",
+        "condition_type": "renewal",
+        "student_field": "facts.good_conduct",
+        "operator": "manual",
+        "expected": true,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Kết quả trung học xuất sắc, có năng lực lãnh đạo và hoạt động ngoại khóa. Phải đăng ký chương trình cử nhân NUS; không áp dụng cho sinh viên chuyển trường. Để gia hạn cần GPA tối thiểu 3,50 hoặc tương đương và hạnh kiểm tốt. Nhận MOE Tuition Grant có nghĩa vụ làm việc 3 năm cho công ty đăng ký tại Singapore.",
+        "evidence_span": "hạnh kiểm tốt",
+        "note": "Chỉ đánh giá khi gia hạn.",
+        "review_reason": "manual_assessment"
+      },
+      {
+        "id": "employment_obligation",
+        "label": "Nghĩa vụ làm việc tại công ty đăng ký ở Singapore",
+        "condition_type": "obligation",
+        "student_field": "facts.employment_commitment_years",
+        "operator": "manual",
+        "expected": 3,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Kết quả trung học xuất sắc, có năng lực lãnh đạo và hoạt động ngoại khóa. Phải đăng ký chương trình cử nhân NUS; không áp dụng cho sinh viên chuyển trường. Để gia hạn cần GPA tối thiểu 3,50 hoặc tương đương và hạnh kiểm tốt. Nhận MOE Tuition Grant có nghĩa vụ làm việc 3 năm cho công ty đăng ký tại Singapore.",
+        "evidence_span": "Nhận MOE Tuition Grant có nghĩa vụ làm việc 3 năm cho công ty đăng ký tại Singapore.",
+        "note": "Nghĩa vụ khi nhận MOE Tuition Grant, không tự coi là điều kiện điểm đầu vào.",
+        "unit": "years",
+        "applicability": "Khi nhận MOE Tuition Grant",
+        "review_reason": "manual_assessment"
+      },
+      {
+        "id": "application_deadline",
+        "label": "Hạn cho nhóm hồ sơ quốc tế/IB",
+        "condition_type": "mandatory",
+        "student_field": "applications.scholarship_1_nus.application_deadline.submitted_at",
+        "operator": "manual",
+        "expected": "2027-02-17",
+        "scholarship_field": "deadlines",
+        "evidence_quote": "Hạn: 17/02/2027 đối với nhóm hồ sơ quốc tế/IB nêu trong thông báo.",
+        "evidence_span": "Hạn: 17/02/2027 đối với nhóm hồ sơ quốc tế/IB nêu trong thông báo.",
+        "note": "Xác minh nhóm hồ sơ áp dụng và ngày nộp thực tế; không suy chưa nộp từ ngày hiện tại.",
+        "unit": "date",
+        "review_reason": "submission_history_missing"
+      }
+    ],
+    "groups": [
+      {
+        "id": "application_conditions",
+        "operator": "AND",
+        "members": [
+          "target_degree",
+          "citizenship",
+          "full_time",
+          "nus_application",
+          "not_transfer"
+        ]
+      },
+      {
+        "id": "submission_conditions",
+        "operator": "AND",
+        "members": [
+          "application_deadline"
+        ]
+      },
+      {
+        "id": "eligibility",
+        "operator": "AND",
+        "members": [
+          "application_conditions",
+          "submission_conditions"
+        ]
+      }
+    ],
+    "root_group": "eligibility"
+  },
+  {
+    "schema_version": "3.0",
+    "scholarship_name": "KTH Scholarship",
+    "source_file": "scholarship_2_kth.txt",
+    "coverage_complete": false,
+    "rules": [
+      {
+        "id": "target_degree",
+        "label": "Bậc học muốn ứng tuyển",
+        "condition_type": "mandatory",
+        "student_field": "target_degree",
+        "operator": "equals",
+        "expected": "master",
+        "scholarship_field": "study_level",
+        "evidence_quote": "Bậc học: Thạc sĩ",
+        "evidence_span": "Bậc học: Thạc sĩ",
+        "note": "Chỉ so sánh target_degree; current_degree là trình độ hiện tại, không dùng thay thế."
+      },
+      {
+        "id": "citizenship",
+        "label": "Quốc tịch ngoài EU/EEA/EFTA",
+        "condition_type": "mandatory",
+        "student_field": "facts.outside_eu_eea_efta",
+        "operator": "equals",
+        "expected": true,
+        "scholarship_field": "eligibility.audience",
+        "evidence_quote": "Đối tượng: Người thuộc quốc gia ngoài EU/EEA/EFTA và phải đóng học phí.",
+        "evidence_span": "Người thuộc quốc gia ngoài EU/EEA/EFTA",
+        "note": "Dữ kiện phạm vi quốc tịch phải được khai/xác minh tường minh; engine không suy từ họ tên."
+      },
+      {
+        "id": "admission_gpa",
+        "label": "Ngưỡng GPA đầu vào chưa được nêu",
+        "condition_type": "informational",
+        "student_field": "gpa",
+        "operator": "manual",
+        "expected": null,
+        "scholarship_field": "eligibility.gpa_requirement",
+        "evidence_quote": "GPA tối thiểu: Không có ngưỡng cụ thể trong thông báo.",
+        "evidence_span": "GPA tối thiểu: Không có ngưỡng cụ thể trong thông báo.",
+        "note": "Nguồn chưa có ngưỡng đầu vào; không suy từ điều kiện gia hạn.",
+        "review_reason": "requirement_unspecified"
+      },
+      {
+        "id": "admission_ielts",
+        "label": "Ngưỡng IELTS chưa được nêu",
+        "condition_type": "informational",
+        "student_field": "ielts",
+        "operator": "manual",
+        "expected": null,
+        "scholarship_field": "eligibility.ielts_requirement",
+        "evidence_quote": "IELTS tối thiểu: Không có ngưỡng cụ thể trong thông báo.",
+        "evidence_span": "IELTS tối thiểu: Không có ngưỡng cụ thể trong thông báo.",
+        "note": "Không tự đặt ngưỡng IELTS; cần kiểm tra yêu cầu của chương trình.",
+        "review_reason": "requirement_unspecified"
+      },
+      {
+        "id": "tuition_fee",
+        "label": "Thuộc diện đóng học phí",
+        "condition_type": "mandatory",
+        "student_field": "facts.tuition_fee_liable",
+        "operator": "equals",
+        "expected": true,
+        "scholarship_field": "eligibility.audience",
+        "evidence_quote": "Đối tượng: Người thuộc quốc gia ngoài EU/EEA/EFTA và phải đóng học phí.",
+        "evidence_span": "phải đóng học phí",
+        "note": "Xác nhận diện học phí."
+      },
+      {
+        "id": "eligible_program",
+        "label": "Chương trình KTH đủ điều kiện",
+        "condition_type": "mandatory",
+        "student_field": "facts.kth_program_eligible",
+        "operator": "equals",
+        "expected": true,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Chọn chương trình thạc sĩ KTH đủ điều kiện làm nguyện vọng thứ nhất và nộp phí xét tuyển. Xét thành tích học tập, trường cử nhân, nghiên cứu, kinh nghiệm, giải thưởng, hoạt động và đóng góp cho phát triển bền vững.",
+        "evidence_span": "chương trình thạc sĩ KTH đủ điều kiện",
+        "note": "Đối chiếu mã chương trình với danh mục chính thức."
+      },
+      {
+        "id": "first_choice",
+        "label": "KTH là nguyện vọng thứ nhất",
+        "condition_type": "mandatory",
+        "student_field": "facts.kth_first_choice",
+        "operator": "equals",
+        "expected": true,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Chọn chương trình thạc sĩ KTH đủ điều kiện làm nguyện vọng thứ nhất và nộp phí xét tuyển. Xét thành tích học tập, trường cử nhân, nghiên cứu, kinh nghiệm, giải thưởng, hoạt động và đóng góp cho phát triển bền vững.",
+        "evidence_span": "Chọn chương trình thạc sĩ KTH đủ điều kiện làm nguyện vọng thứ nhất",
+        "note": "Xác nhận thứ tự nguyện vọng."
+      },
+      {
+        "id": "application_fee",
+        "label": "Đã nộp phí xét tuyển",
+        "condition_type": "mandatory",
+        "student_field": "facts.application_fee_paid",
+        "operator": "equals",
+        "expected": true,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Chọn chương trình thạc sĩ KTH đủ điều kiện làm nguyện vọng thứ nhất và nộp phí xét tuyển. Xét thành tích học tập, trường cử nhân, nghiên cứu, kinh nghiệm, giải thưởng, hoạt động và đóng góp cho phát triển bền vững.",
+        "evidence_span": "nộp phí xét tuyển",
+        "note": "Xác nhận chứng từ nộp phí."
+      },
+      {
+        "id": "academic_merit",
+        "label": "Thành tích học tập",
+        "condition_type": "selection",
+        "student_field": "facts.academic_merit",
+        "operator": "manual",
+        "expected": null,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Chọn chương trình thạc sĩ KTH đủ điều kiện làm nguyện vọng thứ nhất và nộp phí xét tuyển. Xét thành tích học tập, trường cử nhân, nghiên cứu, kinh nghiệm, giải thưởng, hoạt động và đóng góp cho phát triển bền vững.",
+        "evidence_span": "thành tích học tập",
+        "note": "Tiêu chí tuyển chọn cần đánh giá thủ công, không phải ngưỡng tự đặt.",
+        "review_reason": "manual_assessment"
+      },
+      {
+        "id": "institution",
+        "label": "Trường cử nhân",
+        "condition_type": "selection",
+        "student_field": "facts.institution",
+        "operator": "manual",
+        "expected": null,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Chọn chương trình thạc sĩ KTH đủ điều kiện làm nguyện vọng thứ nhất và nộp phí xét tuyển. Xét thành tích học tập, trường cử nhân, nghiên cứu, kinh nghiệm, giải thưởng, hoạt động và đóng góp cho phát triển bền vững.",
+        "evidence_span": "trường cử nhân",
+        "note": "Tiêu chí tuyển chọn cần đánh giá thủ công, không phải ngưỡng tự đặt.",
+        "review_reason": "manual_assessment"
+      },
+      {
+        "id": "research",
+        "label": "Nghiên cứu",
+        "condition_type": "selection",
+        "student_field": "facts.research",
+        "operator": "manual",
+        "expected": null,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Chọn chương trình thạc sĩ KTH đủ điều kiện làm nguyện vọng thứ nhất và nộp phí xét tuyển. Xét thành tích học tập, trường cử nhân, nghiên cứu, kinh nghiệm, giải thưởng, hoạt động và đóng góp cho phát triển bền vững.",
+        "evidence_span": "nghiên cứu",
+        "note": "Tiêu chí tuyển chọn cần đánh giá thủ công, không phải ngưỡng tự đặt.",
+        "review_reason": "manual_assessment"
+      },
+      {
+        "id": "experience",
+        "label": "Kinh nghiệm",
+        "condition_type": "selection",
+        "student_field": "facts.experience",
+        "operator": "manual",
+        "expected": null,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Chọn chương trình thạc sĩ KTH đủ điều kiện làm nguyện vọng thứ nhất và nộp phí xét tuyển. Xét thành tích học tập, trường cử nhân, nghiên cứu, kinh nghiệm, giải thưởng, hoạt động và đóng góp cho phát triển bền vững.",
+        "evidence_span": "kinh nghiệm",
+        "note": "Tiêu chí tuyển chọn cần đánh giá thủ công, không phải ngưỡng tự đặt.",
+        "review_reason": "manual_assessment"
+      },
+      {
+        "id": "awards",
+        "label": "Giải thưởng",
+        "condition_type": "selection",
+        "student_field": "facts.awards",
+        "operator": "manual",
+        "expected": null,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Chọn chương trình thạc sĩ KTH đủ điều kiện làm nguyện vọng thứ nhất và nộp phí xét tuyển. Xét thành tích học tập, trường cử nhân, nghiên cứu, kinh nghiệm, giải thưởng, hoạt động và đóng góp cho phát triển bền vững.",
+        "evidence_span": "giải thưởng",
+        "note": "Tiêu chí tuyển chọn cần đánh giá thủ công, không phải ngưỡng tự đặt.",
+        "review_reason": "manual_assessment"
+      },
+      {
+        "id": "activities",
+        "label": "Hoạt động",
+        "condition_type": "selection",
+        "student_field": "facts.activities",
+        "operator": "manual",
+        "expected": null,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Chọn chương trình thạc sĩ KTH đủ điều kiện làm nguyện vọng thứ nhất và nộp phí xét tuyển. Xét thành tích học tập, trường cử nhân, nghiên cứu, kinh nghiệm, giải thưởng, hoạt động và đóng góp cho phát triển bền vững.",
+        "evidence_span": "hoạt động",
+        "note": "Tiêu chí tuyển chọn cần đánh giá thủ công, không phải ngưỡng tự đặt.",
+        "review_reason": "manual_assessment"
+      },
+      {
+        "id": "sustainability",
+        "label": "Đóng góp phát triển bền vững",
+        "condition_type": "selection",
+        "student_field": "facts.sustainability",
+        "operator": "manual",
+        "expected": null,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Chọn chương trình thạc sĩ KTH đủ điều kiện làm nguyện vọng thứ nhất và nộp phí xét tuyển. Xét thành tích học tập, trường cử nhân, nghiên cứu, kinh nghiệm, giải thưởng, hoạt động và đóng góp cho phát triển bền vững.",
+        "evidence_span": "đóng góp cho phát triển bền vững",
+        "note": "Tiêu chí tuyển chọn cần đánh giá thủ công, không phải ngưỡng tự đặt.",
+        "review_reason": "manual_assessment"
+      },
+      {
+        "id": "year_two_renewal",
+        "label": "Kết quả năm đầu để tiếp tục hỗ trợ năm hai",
+        "condition_type": "renewal",
+        "student_field": "facts.first_year_results",
+        "operator": "manual",
+        "expected": null,
+        "scholarship_field": "benefits",
+        "evidence_quote": "Quyền lợi: Chi trả học phí KTH trong năm thứ nhất và thứ hai nếu kết quả học năm đầu đạt yêu cầu; không bao gồm sinh hoạt phí.",
+        "evidence_span": "nếu kết quả học năm đầu đạt yêu cầu",
+        "note": "Không dùng làm điều kiện đầu vào.",
+        "review_reason": "manual_assessment"
+      },
+      {
+        "id": "unclassified_deadline",
+        "label": "Mốc 15/01 chưa rõ loại hồ sơ",
+        "condition_type": "mandatory",
+        "student_field": "applications.scholarship_2_kth.unclassified_deadline.submitted_at",
+        "operator": "manual",
+        "expected": "2027-01-15",
+        "scholarship_field": "deadlines",
+        "evidence_quote": "Hạn: 15/01/2027; hồ sơ chứng minh gửi đến hệ thống tuyển sinh trước 01/02/2027.",
+        "evidence_span": "15/01/2027",
+        "note": "Cần xác minh là hạn tuyển sinh hay hạn học bổng trước khi đối chiếu lịch nộp.",
+        "unit": "date",
+        "review_reason": "submission_history_missing"
+      },
+      {
+        "id": "supporting_documents",
+        "label": "Hạn gửi hồ sơ chứng minh",
+        "condition_type": "mandatory",
+        "student_field": "applications.scholarship_2_kth.supporting_documents.submitted_at",
+        "operator": "manual",
+        "expected": "2027-02-01",
+        "scholarship_field": "deadlines",
+        "evidence_quote": "Hạn: 15/01/2027; hồ sơ chứng minh gửi đến hệ thống tuyển sinh trước 01/02/2027.",
+        "evidence_span": "hồ sơ chứng minh gửi đến hệ thống tuyển sinh trước 01/02/2027.",
+        "note": "Xác nhận thời điểm gửi/nhận tại hệ thống tuyển sinh; nguồn dùng trước, không tự đổi thành đến hết ngày.",
+        "unit": "date",
+        "review_reason": "submission_history_missing"
+      }
+    ],
+    "groups": [
+      {
+        "id": "application_conditions",
+        "operator": "AND",
+        "members": [
+          "target_degree",
+          "citizenship",
+          "tuition_fee",
+          "eligible_program",
+          "first_choice",
+          "application_fee"
+        ]
+      },
+      {
+        "id": "submission_conditions",
+        "operator": "AND",
+        "members": [
+          "unclassified_deadline",
+          "supporting_documents"
+        ]
+      },
+      {
+        "id": "eligibility",
+        "operator": "AND",
+        "members": [
+          "application_conditions",
+          "submission_conditions"
+        ]
+      }
+    ],
+    "root_group": "eligibility"
+  },
+  {
+    "schema_version": "3.0",
+    "scholarship_name": "Swedish Institute Scholarships for Global Professionals (SISGP)",
+    "source_file": "scholarship_3_sisgp.txt",
+    "coverage_complete": false,
+    "rules": [
+      {
+        "id": "target_degree",
+        "label": "Bậc học muốn ứng tuyển",
+        "condition_type": "mandatory",
+        "student_field": "target_degree",
+        "operator": "equals",
+        "expected": "master",
+        "scholarship_field": "study_level",
+        "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện",
+        "evidence_span": "Bậc học: Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện",
+        "note": "Chỉ so sánh target_degree; current_degree là trình độ hiện tại, không dùng thay thế."
+      },
+      {
+        "id": "citizenship",
+        "label": "Quốc tịch thuộc phạm vi học bổng",
+        "condition_type": "mandatory",
+        "student_field": "facts.citizenship",
+        "operator": "manual",
+        "expected": null,
+        "scholarship_field": "eligibility.audience",
+        "evidence_quote": "Đối tượng: Công dân 34 nước được liệt kê, có Việt Nam.",
+        "evidence_span": "Đối tượng: Công dân 34 nước được liệt kê, có Việt Nam.",
+        "note": "Cần khai quốc tịch và đối chiếu danh sách đầy đủ của chương trình; không suy từ họ tên.",
+        "review_reason": "source_scope_unverified"
+      },
+      {
+        "id": "admission_gpa",
+        "label": "Ngưỡng GPA đầu vào chưa được nêu",
+        "condition_type": "informational",
+        "student_field": "gpa",
+        "operator": "manual",
+        "expected": null,
+        "scholarship_field": "eligibility.gpa_requirement",
+        "evidence_quote": "GPA tối thiểu: Không công bố ngưỡng chung.",
+        "evidence_span": "GPA tối thiểu: Không công bố ngưỡng chung.",
+        "note": "Nguồn chưa có ngưỡng đầu vào; không suy từ điều kiện gia hạn.",
+        "review_reason": "requirement_unspecified"
+      },
+      {
+        "id": "admission_ielts",
+        "label": "Ngưỡng IELTS chưa được nêu",
+        "condition_type": "informational",
+        "student_field": "ielts",
+        "operator": "manual",
+        "expected": null,
+        "scholarship_field": "eligibility.ielts_requirement",
+        "evidence_quote": "IELTS tối thiểu: Không công bố ngưỡng chung.",
+        "evidence_span": "IELTS tối thiểu: Không công bố ngưỡng chung.",
+        "note": "Không tự đặt ngưỡng IELTS; cần kiểm tra yêu cầu của chương trình.",
+        "review_reason": "requirement_unspecified"
+      },
+      {
+        "id": "full_time",
+        "label": "Chương trình toàn thời gian",
+        "condition_type": "mandatory",
+        "student_field": "facts.full_time",
+        "operator": "equals",
+        "expected": true,
+        "scholarship_field": "study_level",
+        "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện",
+        "evidence_span": "toàn thời gian",
+        "note": "Xác nhận hình thức học."
+      },
+      {
+        "id": "duration",
+        "label": "Thời lượng chương trình",
+        "condition_type": "mandatory",
+        "student_field": "facts.duration_years",
+        "operator": "between",
+        "expected": [
+          1,
+          2
+        ],
+        "scholarship_field": "study_level",
+        "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện",
+        "evidence_span": "1–2 năm",
+        "note": "Đối chiếu thời lượng chính thức.",
+        "unit": "years"
+      },
+      {
+        "id": "eligible_program",
+        "label": "Ngành thạc sĩ thuộc danh mục SI",
+        "condition_type": "mandatory",
+        "student_field": "facts.si_program_eligible",
+        "operator": "equals",
+        "expected": true,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Đăng ký ngành thạc sĩ đủ điều kiện, thuộc diện đóng học phí; có kinh nghiệm làm việc (đa số quốc gia cần ít nhất 3.000 giờ trước tháng 02/2027) và kinh nghiệm lãnh đạo. Có một số trường hợp loại trừ liên quan đến thời gian sống, học ở Thụy Điển và từng nhận học bổng SI.",
+        "evidence_span": "Đăng ký ngành thạc sĩ đủ điều kiện",
+        "note": "Cần danh mục chương trình đủ điều kiện."
+      },
+      {
+        "id": "tuition_fee",
+        "label": "Thuộc diện đóng học phí",
+        "condition_type": "mandatory",
+        "student_field": "facts.tuition_fee_liable",
+        "operator": "equals",
+        "expected": true,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Đăng ký ngành thạc sĩ đủ điều kiện, thuộc diện đóng học phí; có kinh nghiệm làm việc (đa số quốc gia cần ít nhất 3.000 giờ trước tháng 02/2027) và kinh nghiệm lãnh đạo. Có một số trường hợp loại trừ liên quan đến thời gian sống, học ở Thụy Điển và từng nhận học bổng SI.",
+        "evidence_span": "thuộc diện đóng học phí",
+        "note": "Xác nhận diện học phí."
+      },
+      {
+        "id": "work_experience",
+        "label": "Có kinh nghiệm làm việc",
+        "condition_type": "mandatory",
+        "student_field": "facts.work_experience",
+        "operator": "equals",
+        "expected": true,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Đăng ký ngành thạc sĩ đủ điều kiện, thuộc diện đóng học phí; có kinh nghiệm làm việc (đa số quốc gia cần ít nhất 3.000 giờ trước tháng 02/2027) và kinh nghiệm lãnh đạo. Có một số trường hợp loại trừ liên quan đến thời gian sống, học ở Thụy Điển và từng nhận học bổng SI.",
+        "evidence_span": "có kinh nghiệm làm việc",
+        "note": "Cần minh chứng kinh nghiệm."
+      },
+      {
+        "id": "work_hours",
+        "label": "Số giờ làm việc theo quốc tịch và thời điểm",
+        "condition_type": "mandatory",
+        "student_field": "facts.work_hours",
+        "operator": "manual",
+        "expected": 3000,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Đăng ký ngành thạc sĩ đủ điều kiện, thuộc diện đóng học phí; có kinh nghiệm làm việc (đa số quốc gia cần ít nhất 3.000 giờ trước tháng 02/2027) và kinh nghiệm lãnh đạo. Có một số trường hợp loại trừ liên quan đến thời gian sống, học ở Thụy Điển và từng nhận học bổng SI.",
+        "evidence_span": "đa số quốc gia cần ít nhất 3.000 giờ trước tháng 02/2027",
+        "note": "Không áp 3.000 giờ cho tất cả quốc gia. Xác minh nhóm quốc tịch và thời điểm tính giờ trước khi so sánh.",
+        "unit": "hours",
+        "applicability": "Đa số quốc gia; cần xác nhận danh sách và mốc trước tháng 02/2027",
+        "review_reason": "source_scope_unverified"
+      },
+      {
+        "id": "leadership",
+        "label": "Kinh nghiệm lãnh đạo",
+        "condition_type": "mandatory",
+        "student_field": "facts.leadership",
+        "operator": "manual",
+        "expected": true,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Đăng ký ngành thạc sĩ đủ điều kiện, thuộc diện đóng học phí; có kinh nghiệm làm việc (đa số quốc gia cần ít nhất 3.000 giờ trước tháng 02/2027) và kinh nghiệm lãnh đạo. Có một số trường hợp loại trừ liên quan đến thời gian sống, học ở Thụy Điển và từng nhận học bổng SI.",
+        "evidence_span": "kinh nghiệm lãnh đạo",
+        "note": "Cần minh chứng và tiêu chuẩn đánh giá.",
+        "review_reason": "manual_assessment"
+      },
+      {
+        "id": "residence_exclusion",
+        "label": "Loại trừ theo thời gian sống ở Thụy Điển",
+        "condition_type": "mandatory",
+        "student_field": "facts.residence_exclusion",
+        "operator": "manual",
+        "expected": false,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Đăng ký ngành thạc sĩ đủ điều kiện, thuộc diện đóng học phí; có kinh nghiệm làm việc (đa số quốc gia cần ít nhất 3.000 giờ trước tháng 02/2027) và kinh nghiệm lãnh đạo. Có một số trường hợp loại trừ liên quan đến thời gian sống, học ở Thụy Điển và từng nhận học bổng SI.",
+        "evidence_span": "thời gian sống",
+        "note": "Nguồn chỉ nói có trường hợp loại trừ; cần điều khoản đầy đủ, không tự loại mọi người từng sống/học/nhận SI.",
+        "review_reason": "source_scope_unverified"
+      },
+      {
+        "id": "study_exclusion",
+        "label": "Loại trừ theo lịch sử học ở Thụy Điển",
+        "condition_type": "mandatory",
+        "student_field": "facts.study_exclusion",
+        "operator": "manual",
+        "expected": false,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Đăng ký ngành thạc sĩ đủ điều kiện, thuộc diện đóng học phí; có kinh nghiệm làm việc (đa số quốc gia cần ít nhất 3.000 giờ trước tháng 02/2027) và kinh nghiệm lãnh đạo. Có một số trường hợp loại trừ liên quan đến thời gian sống, học ở Thụy Điển và từng nhận học bổng SI.",
+        "evidence_span": "học ở Thụy Điển",
+        "note": "Nguồn chỉ nói có trường hợp loại trừ; cần điều khoản đầy đủ, không tự loại mọi người từng sống/học/nhận SI.",
+        "review_reason": "source_scope_unverified"
+      },
+      {
+        "id": "prior_si_exclusion",
+        "label": "Loại trừ theo lịch sử nhận học bổng SI",
+        "condition_type": "mandatory",
+        "student_field": "facts.prior_si_exclusion",
+        "operator": "manual",
+        "expected": false,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Đăng ký ngành thạc sĩ đủ điều kiện, thuộc diện đóng học phí; có kinh nghiệm làm việc (đa số quốc gia cần ít nhất 3.000 giờ trước tháng 02/2027) và kinh nghiệm lãnh đạo. Có một số trường hợp loại trừ liên quan đến thời gian sống, học ở Thụy Điển và từng nhận học bổng SI.",
+        "evidence_span": "từng nhận học bổng SI",
+        "note": "Nguồn chỉ nói có trường hợp loại trừ; cần điều khoản đầy đủ, không tự loại mọi người từng sống/học/nhận SI.",
+        "review_reason": "source_scope_unverified"
+      },
+      {
+        "id": "university_application",
+        "label": "Hạn hồ sơ thạc sĩ",
+        "condition_type": "mandatory",
+        "student_field": "applications.scholarship_3_sisgp.university_application.submitted_at",
+        "operator": "manual",
+        "expected": "2027-01-15",
+        "scholarship_field": "deadlines",
+        "evidence_quote": "Hạn: Hồ sơ thạc sĩ đến 15/01/2027; hồ sơ học bổng SI từ 08/02 đến 24/02/2027 (14:59 CET).",
+        "evidence_span": "Hồ sơ thạc sĩ đến 15/01/2027",
+        "note": "Đối chiếu ngày nộp thực tế và chương trình.",
+        "unit": "date",
+        "review_reason": "submission_history_missing"
+      },
+      {
+        "id": "scholarship_application",
+        "label": "Đợt hồ sơ học bổng SI",
+        "condition_type": "mandatory",
+        "student_field": "applications.scholarship_3_sisgp.scholarship_application.submitted_at",
+        "operator": "manual",
+        "expected": "08/02 đến 24/02/2027 (14:59 CET)",
+        "scholarship_field": "deadlines",
+        "evidence_quote": "Hạn: Hồ sơ thạc sĩ đến 15/01/2027; hồ sơ học bổng SI từ 08/02 đến 24/02/2027 (14:59 CET).",
+        "evidence_span": "hồ sơ học bổng SI từ 08/02 đến 24/02/2027 (14:59 CET).",
+        "note": "Giữ khoảng mở–đóng và giờ CET; ngày mở chưa ghi năm riêng, không tự suy.",
+        "unit": "date",
+        "review_reason": "submission_history_missing"
+      }
+    ],
+    "groups": [
+      {
+        "id": "application_conditions",
+        "operator": "AND",
+        "members": [
+          "target_degree",
+          "citizenship",
+          "full_time",
+          "duration",
+          "eligible_program",
+          "tuition_fee",
+          "work_experience",
+          "work_hours",
+          "leadership",
+          "residence_exclusion",
+          "study_exclusion",
+          "prior_si_exclusion"
+        ]
+      },
+      {
+        "id": "submission_conditions",
+        "operator": "AND",
+        "members": [
+          "university_application",
+          "scholarship_application"
+        ]
+      },
+      {
+        "id": "eligibility",
+        "operator": "AND",
+        "members": [
+          "application_conditions",
+          "submission_conditions"
+        ]
+      }
+    ],
+    "root_group": "eligibility"
+  },
+  {
+    "schema_version": "3.0",
+    "scholarship_name": "Chalmers IPOET Scholarships",
+    "source_file": "scholarship_4_chalmers.txt",
+    "coverage_complete": false,
+    "rules": [
+      {
+        "id": "target_degree",
+        "label": "Bậc học muốn ứng tuyển",
+        "condition_type": "mandatory",
+        "student_field": "target_degree",
+        "operator": "equals",
+        "expected": "master",
+        "scholarship_field": "study_level",
+        "evidence_quote": "Bậc học: Thạc sĩ",
+        "evidence_span": "Bậc học: Thạc sĩ",
+        "note": "Chỉ so sánh target_degree; current_degree là trình độ hiện tại, không dùng thay thế."
+      },
+      {
+        "id": "citizenship",
+        "label": "Quốc tịch ngoài EU/EEA",
+        "condition_type": "mandatory",
+        "student_field": "facts.outside_eu_eea",
+        "operator": "equals",
+        "expected": true,
+        "scholarship_field": "eligibility.audience",
+        "evidence_quote": "Đối tượng: Công dân ngoài EU/EEA phải đóng học phí.",
+        "evidence_span": "Công dân ngoài EU/EEA",
+        "note": "Dữ kiện phạm vi quốc tịch phải được khai/xác minh tường minh; engine không suy từ họ tên."
+      },
+      {
+        "id": "admission_gpa",
+        "label": "Ngưỡng GPA đầu vào chưa được nêu",
+        "condition_type": "informational",
+        "student_field": "gpa",
+        "operator": "manual",
+        "expected": null,
+        "scholarship_field": "eligibility.gpa_requirement",
+        "evidence_quote": "GPA tối thiểu: Không công bố ngưỡng cụ thể.",
+        "evidence_span": "GPA tối thiểu: Không công bố ngưỡng cụ thể.",
+        "note": "Nguồn chưa có ngưỡng đầu vào; không suy từ điều kiện gia hạn.",
+        "review_reason": "requirement_unspecified"
+      },
+      {
+        "id": "admission_ielts",
+        "label": "Ngưỡng IELTS chưa được nêu",
+        "condition_type": "informational",
+        "student_field": "ielts",
+        "operator": "manual",
+        "expected": null,
+        "scholarship_field": "eligibility.ielts_requirement",
+        "evidence_quote": "IELTS tối thiểu: Không công bố ngưỡng cụ thể.",
+        "evidence_span": "IELTS tối thiểu: Không công bố ngưỡng cụ thể.",
+        "note": "Không tự đặt ngưỡng IELTS; cần kiểm tra yêu cầu của chương trình.",
+        "review_reason": "requirement_unspecified"
+      },
+      {
+        "id": "tuition_fee",
+        "label": "Thuộc diện đóng học phí",
+        "condition_type": "mandatory",
+        "student_field": "facts.tuition_fee_liable",
+        "operator": "equals",
+        "expected": true,
+        "scholarship_field": "eligibility.audience",
+        "evidence_quote": "Đối tượng: Công dân ngoài EU/EEA phải đóng học phí.",
+        "evidence_span": "phải đóng học phí",
+        "note": "Xác nhận diện học phí."
+      },
+      {
+        "id": "first_year_application",
+        "label": "Đăng ký năm đầu thạc sĩ Chalmers",
+        "condition_type": "mandatory",
+        "student_field": "facts.chalmers_first_year_applied",
+        "operator": "equals",
+        "expected": true,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Đăng ký năm đầu chương trình thạc sĩ tại Chalmers. Xét thành tích học tập, uy tín trường đã học và thứ tự ưu tiên khi nộp đơn.",
+        "evidence_span": "Đăng ký năm đầu chương trình thạc sĩ tại Chalmers",
+        "note": "Xác nhận đăng ký năm đầu tại Chalmers."
+      },
+      {
+        "id": "academic_merit",
+        "label": "Thành tích học tập",
+        "condition_type": "selection",
+        "student_field": "facts.academic_merit",
+        "operator": "manual",
+        "expected": null,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Đăng ký năm đầu chương trình thạc sĩ tại Chalmers. Xét thành tích học tập, uy tín trường đã học và thứ tự ưu tiên khi nộp đơn.",
+        "evidence_span": "thành tích học tập",
+        "note": "Tiêu chí tuyển chọn chưa có ngưỡng xác định trong nguồn.",
+        "review_reason": "manual_assessment"
+      },
+      {
+        "id": "institution",
+        "label": "Uy tín trường đã học",
+        "condition_type": "selection",
+        "student_field": "facts.institution",
+        "operator": "manual",
+        "expected": null,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Đăng ký năm đầu chương trình thạc sĩ tại Chalmers. Xét thành tích học tập, uy tín trường đã học và thứ tự ưu tiên khi nộp đơn.",
+        "evidence_span": "uy tín trường đã học",
+        "note": "Tiêu chí tuyển chọn chưa có ngưỡng xác định trong nguồn.",
+        "review_reason": "manual_assessment"
+      },
+      {
+        "id": "priority",
+        "label": "Thứ tự ưu tiên",
+        "condition_type": "selection",
+        "student_field": "facts.priority",
+        "operator": "manual",
+        "expected": null,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Đăng ký năm đầu chương trình thạc sĩ tại Chalmers. Xét thành tích học tập, uy tín trường đã học và thứ tự ưu tiên khi nộp đơn.",
+        "evidence_span": "thứ tự ưu tiên khi nộp đơn",
+        "note": "Tiêu chí tuyển chọn chưa có ngưỡng xác định trong nguồn.",
+        "review_reason": "manual_assessment"
+      },
+      {
+        "id": "increased_award",
+        "label": "Kết quả năm đầu để xét tăng mức giảm học phí",
+        "condition_type": "renewal",
+        "student_field": "facts.first_year_excellence",
+        "operator": "manual",
+        "expected": true,
+        "scholarship_field": "benefits",
+        "evidence_quote": "Quyền lợi: Giảm 75% học phí trong 4 học kỳ; người có kết quả xuất sắc năm đầu có thể được tăng mức giảm lên 85% trong năm thứ hai. Không trả tiền trực tiếp cho người nhận.",
+        "evidence_span": "người có kết quả xuất sắc năm đầu có thể được tăng mức giảm lên 85% trong năm thứ hai",
+        "note": "Có thể được tăng, không bảo đảm; không dùng làm điều kiện đầu vào.",
+        "review_reason": "manual_assessment"
+      },
+      {
+        "id": "application_deadline",
+        "label": "Hạn theo trang tổng hợp",
+        "condition_type": "mandatory",
+        "student_field": "applications.scholarship_4_chalmers.application_deadline.submitted_at",
+        "operator": "manual",
+        "expected": "2027-01-15",
+        "scholarship_field": "deadlines",
+        "evidence_quote": "Hạn: 15/01/2027 theo trang tổng hợp; trang cũng có nhãn 'applications currently closed', cần xác minh lại ở trang chính thức.",
+        "evidence_span": "15/01/2027 theo trang tổng hợp",
+        "note": "Cần xác minh loại hồ sơ, hạn chính thức và ngày nộp thực tế.",
+        "unit": "date",
+        "review_reason": "submission_history_missing"
+      },
+      {
+        "id": "application_status",
+        "label": "Trạng thái đóng đơn do nguồn ghi nhận",
+        "condition_type": "informational",
+        "student_field": null,
+        "operator": "manual",
+        "expected": "closed",
+        "scholarship_field": "deadlines",
+        "evidence_quote": "Hạn: 15/01/2027 theo trang tổng hợp; trang cũng có nhãn 'applications currently closed', cần xác minh lại ở trang chính thức.",
+        "evidence_span": "applications currently closed",
+        "note": "Cần xác minh trạng thái mở đơn trên trang chính thức. Đây là trạng thái lúc nguồn được thu thập, không khẳng định hiện tại.",
+        "review_reason": "application_status_unverified"
+      }
+    ],
+    "groups": [
+      {
+        "id": "application_conditions",
+        "operator": "AND",
+        "members": [
+          "target_degree",
+          "citizenship",
+          "tuition_fee",
+          "first_year_application"
+        ]
+      },
+      {
+        "id": "submission_conditions",
+        "operator": "AND",
+        "members": [
+          "application_deadline"
+        ]
+      },
+      {
+        "id": "eligibility",
+        "operator": "AND",
+        "members": [
+          "application_conditions",
+          "submission_conditions"
+        ]
+      }
+    ],
+    "root_group": "eligibility"
+  },
+  {
+    "schema_version": "3.0",
+    "scholarship_name": "Reach Oxford Scholarships",
+    "source_file": "scholarship_5_oxford.txt",
+    "coverage_complete": false,
+    "rules": [
+      {
+        "id": "target_degree",
+        "label": "Bậc học muốn ứng tuyển",
+        "condition_type": "mandatory",
+        "student_field": "target_degree",
+        "operator": "equals",
+        "expected": "bachelor",
+        "scholarship_field": "study_level",
+        "evidence_quote": "Bậc học: Cử nhân, trừ Y khoa",
+        "evidence_span": "Bậc học: Cử nhân, trừ Y khoa",
+        "note": "Chỉ so sánh target_degree; current_degree là trình độ hiện tại, không dùng thay thế."
+      },
+      {
+        "id": "citizenship",
+        "label": "Quốc tịch thuộc phạm vi học bổng",
+        "condition_type": "mandatory",
+        "student_field": "facts.citizenship",
+        "operator": "manual",
+        "expected": null,
+        "scholarship_field": "eligibility.audience",
+        "evidence_quote": "Đối tượng: Ứng viên từ các nước thuộc danh sách nhận hỗ trợ phát triển chính thức DAC/OECD.",
+        "evidence_span": "Đối tượng: Ứng viên từ các nước thuộc danh sách nhận hỗ trợ phát triển chính thức DAC/OECD.",
+        "note": "Cần khai quốc tịch và đối chiếu danh sách đầy đủ của chương trình; không suy từ họ tên.",
+        "review_reason": "source_scope_unverified"
+      },
+      {
+        "id": "admission_gpa",
+        "label": "Ngưỡng GPA đầu vào chưa được nêu",
+        "condition_type": "informational",
+        "student_field": "gpa",
+        "operator": "manual",
+        "expected": null,
+        "scholarship_field": "eligibility.gpa_requirement",
+        "evidence_quote": "GPA tối thiểu: Không nêu con số cụ thể.",
+        "evidence_span": "GPA tối thiểu: Không nêu con số cụ thể.",
+        "note": "Nguồn chưa có ngưỡng đầu vào; không suy từ điều kiện gia hạn.",
+        "review_reason": "requirement_unspecified"
+      },
+      {
+        "id": "admission_ielts",
+        "label": "Ngưỡng IELTS chưa được nêu",
+        "condition_type": "informational",
+        "student_field": "ielts",
+        "operator": "manual",
+        "expected": null,
+        "scholarship_field": "eligibility.ielts_requirement",
+        "evidence_quote": "IELTS tối thiểu: Không nêu con số cụ thể.",
+        "evidence_span": "IELTS tối thiểu: Không nêu con số cụ thể.",
+        "note": "Không tự đặt ngưỡng IELTS; cần kiểm tra yêu cầu của chương trình.",
+        "review_reason": "requirement_unspecified"
+      },
+      {
+        "id": "medicine_exclusion",
+        "label": "Chương trình không phải Y khoa",
+        "condition_type": "mandatory",
+        "student_field": "facts.program_is_medicine",
+        "operator": "equals",
+        "expected": false,
+        "scholarship_field": "study_level",
+        "evidence_quote": "Bậc học: Cử nhân, trừ Y khoa",
+        "evidence_span": "trừ Y khoa",
+        "note": "Cần xác định chương trình dự tuyển; không suy từ tên ngành hiện tại."
+      },
+      {
+        "id": "oxford_offer",
+        "label": "Đã nhận thư mời Oxford",
+        "condition_type": "mandatory",
+        "student_field": "facts.oxford_offer",
+        "operator": "equals",
+        "expected": true,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Đã nhận thư mời học Oxford, có năng lực học thuật rất cao, cần hỗ trợ tài chính, có đóng góp xã hội và dự định trở về quốc gia cư trú sau tốt nghiệp. Ưu tiên người chưa học bậc đại học.",
+        "evidence_span": "Đã nhận thư mời học Oxford",
+        "note": "Xác nhận thư mời."
+      },
+      {
+        "id": "academic_merit",
+        "label": "Năng lực học thuật rất cao",
+        "condition_type": "selection",
+        "student_field": "facts.academic_merit",
+        "operator": "manual",
+        "expected": null,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Đã nhận thư mời học Oxford, có năng lực học thuật rất cao, cần hỗ trợ tài chính, có đóng góp xã hội và dự định trở về quốc gia cư trú sau tốt nghiệp. Ưu tiên người chưa học bậc đại học.",
+        "evidence_span": "có năng lực học thuật rất cao",
+        "note": "Đánh giá định tính, không tự đặt ngưỡng GPA.",
+        "review_reason": "manual_assessment"
+      },
+      {
+        "id": "financial_need",
+        "label": "Cần hỗ trợ tài chính",
+        "condition_type": "mandatory",
+        "student_field": "facts.financial_need",
+        "operator": "equals",
+        "expected": true,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Đã nhận thư mời học Oxford, có năng lực học thuật rất cao, cần hỗ trợ tài chính, có đóng góp xã hội và dự định trở về quốc gia cư trú sau tốt nghiệp. Ưu tiên người chưa học bậc đại học.",
+        "evidence_span": "cần hỗ trợ tài chính",
+        "note": "Cần hồ sơ xác nhận nhu cầu tài chính."
+      },
+      {
+        "id": "social_contribution",
+        "label": "Đóng góp xã hội",
+        "condition_type": "mandatory",
+        "student_field": "facts.social_contribution",
+        "operator": "manual",
+        "expected": true,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Đã nhận thư mời học Oxford, có năng lực học thuật rất cao, cần hỗ trợ tài chính, có đóng góp xã hội và dự định trở về quốc gia cư trú sau tốt nghiệp. Ưu tiên người chưa học bậc đại học.",
+        "evidence_span": "có đóng góp xã hội",
+        "note": "Cần minh chứng và tiêu chí đánh giá.",
+        "review_reason": "manual_assessment"
+      },
+      {
+        "id": "return_home",
+        "label": "Dự định trở về sau tốt nghiệp",
+        "condition_type": "mandatory",
+        "student_field": "facts.intends_return_home",
+        "operator": "equals",
+        "expected": true,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Đã nhận thư mời học Oxford, có năng lực học thuật rất cao, cần hỗ trợ tài chính, có đóng góp xã hội và dự định trở về quốc gia cư trú sau tốt nghiệp. Ưu tiên người chưa học bậc đại học.",
+        "evidence_span": "dự định trở về quốc gia cư trú sau tốt nghiệp",
+        "note": "Xác nhận dự định trở về quốc gia cư trú."
+      },
+      {
+        "id": "no_previous_university",
+        "label": "Ưu tiên chưa học bậc đại học",
+        "condition_type": "preference",
+        "student_field": "facts.previous_university",
+        "operator": "manual",
+        "expected": false,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Đã nhận thư mời học Oxford, có năng lực học thuật rất cao, cần hỗ trợ tài chính, có đóng góp xã hội và dự định trở về quốc gia cư trú sau tốt nghiệp. Ưu tiên người chưa học bậc đại học.",
+        "evidence_span": "Ưu tiên người chưa học bậc đại học.",
+        "note": "Đây là ưu tiên, không phải điều kiện loại trừ bắt buộc.",
+        "review_reason": "manual_assessment"
+      },
+      {
+        "id": "ucas_application",
+        "label": "Hạn đăng ký Oxford qua UCAS",
+        "condition_type": "mandatory",
+        "student_field": "applications.scholarship_5_oxford.ucas_application.submitted_at",
+        "operator": "manual",
+        "expected": "2026-10-15",
+        "scholarship_field": "deadlines",
+        "evidence_quote": "Hạn: Đăng ký vào Oxford qua UCAS trước 15/10/2026; nộp đơn học bổng trước 12:00 giờ Anh ngày 26/01/2027.",
+        "evidence_span": "Đăng ký vào Oxford qua UCAS trước 15/10/2026",
+        "note": "Xác minh ngày nộp thực tế, không suy quá hạn là chưa nộp.",
+        "unit": "date",
+        "review_reason": "submission_history_missing"
+      },
+      {
+        "id": "scholarship_application",
+        "label": "Hạn nộp đơn học bổng",
+        "condition_type": "mandatory",
+        "student_field": "applications.scholarship_5_oxford.scholarship_application.submitted_at",
+        "operator": "manual",
+        "expected": "26/01/2027 12:00 giờ Anh",
+        "scholarship_field": "deadlines",
+        "evidence_quote": "Hạn: Đăng ký vào Oxford qua UCAS trước 15/10/2026; nộp đơn học bổng trước 12:00 giờ Anh ngày 26/01/2027.",
+        "evidence_span": "nộp đơn học bổng trước 12:00 giờ Anh ngày 26/01/2027.",
+        "note": "Xác minh ngày/giờ nộp và múi giờ áp dụng; không tự suy UTC offset.",
+        "unit": "date",
+        "review_reason": "submission_history_missing"
+      }
+    ],
+    "groups": [
+      {
+        "id": "application_conditions",
+        "operator": "AND",
+        "members": [
+          "target_degree",
+          "citizenship",
+          "medicine_exclusion",
+          "oxford_offer",
+          "financial_need",
+          "social_contribution",
+          "return_home"
+        ]
+      },
+      {
+        "id": "submission_conditions",
+        "operator": "AND",
+        "members": [
+          "ucas_application",
+          "scholarship_application"
+        ]
+      },
+      {
+        "id": "eligibility",
+        "operator": "AND",
+        "members": [
+          "application_conditions",
+          "submission_conditions"
+        ]
+      }
+    ],
+    "root_group": "eligibility"
+  },
+  {
+    "schema_version": "3.0",
+    "scholarship_name": "Türkiye Scholarships – Undergraduate Programme",
+    "source_file": "scholarship_6_turkiye.txt",
+    "coverage_complete": false,
+    "rules": [
+      {
+        "id": "target_degree",
+        "label": "Bậc học muốn ứng tuyển",
+        "condition_type": "mandatory",
+        "student_field": "target_degree",
+        "operator": "equals",
+        "expected": "bachelor",
+        "scholarship_field": "study_level",
+        "evidence_quote": "Bậc học: Cử nhân",
+        "evidence_span": "Bậc học: Cử nhân",
+        "note": "Chỉ so sánh target_degree; current_degree là trình độ hiện tại, không dùng thay thế."
+      },
+      {
+        "id": "citizenship_exclusion",
+        "label": "Không phải công dân Thổ Nhĩ Kỳ",
+        "condition_type": "mandatory",
+        "student_field": "facts.citizenship",
+        "operator": "not_equals",
+        "expected": "Thổ Nhĩ Kỳ",
+        "scholarship_field": "eligibility.audience",
+        "evidence_quote": "Đối tượng: Công dân mọi quốc gia, trừ công dân Thổ Nhĩ Kỳ và người đã mất quốc tịch Thổ Nhĩ Kỳ.",
+        "evidence_span": "trừ công dân Thổ Nhĩ Kỳ",
+        "note": "Ngoại lệ loại trừ; chỉ so quốc tịch đã khai."
+      },
+      {
+        "id": "lost_citizenship_exclusion",
+        "label": "Không thuộc diện đã mất quốc tịch Thổ Nhĩ Kỳ",
+        "condition_type": "mandatory",
+        "student_field": "facts.lost_turkish_citizenship",
+        "operator": "equals",
+        "expected": false,
+        "scholarship_field": "eligibility.audience",
+        "evidence_quote": "Đối tượng: Công dân mọi quốc gia, trừ công dân Thổ Nhĩ Kỳ và người đã mất quốc tịch Thổ Nhĩ Kỳ.",
+        "evidence_span": "người đã mất quốc tịch Thổ Nhĩ Kỳ",
+        "note": "Xác nhận lịch sử quốc tịch."
+      },
+      {
+        "id": "age_limit",
+        "label": "Dưới 21 tuổi",
+        "condition_type": "mandatory",
+        "student_field": "facts.age",
+        "operator": "maximum",
+        "expected": 20,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Dưới 21 tuổi đối với bậc cử nhân. Đã tốt nghiệp bậc học trước, hoặc sẽ tốt nghiệp trước tháng 8 của năm học hiện tại. Không nhận người đang học tại đại học Thổ Nhĩ Kỳ ở cùng bậc học dự tuyển.",
+        "evidence_span": "Dưới 21 tuổi đối với bậc cử nhân",
+        "note": "Tuổi là số nguyên đã tròn năm, nên “dưới 21” tương đương tối đa 20; engine chưa có toán tử nhỏ hơn. Nguồn không nêu ngày tính tuổi.",
+        "unit": "years"
+      },
+      {
+        "id": "already_graduated",
+        "label": "Đã tốt nghiệp bậc học trước",
+        "condition_type": "mandatory",
+        "student_field": "facts.previous_level_graduated",
+        "operator": "equals",
+        "expected": true,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Dưới 21 tuổi đối với bậc cử nhân. Đã tốt nghiệp bậc học trước, hoặc sẽ tốt nghiệp trước tháng 8 của năm học hiện tại. Không nhận người đang học tại đại học Thổ Nhĩ Kỳ ở cùng bậc học dự tuyển.",
+        "evidence_span": "Đã tốt nghiệp bậc học trước",
+        "note": "Một trong hai nhánh thay thế về tốt nghiệp."
+      },
+      {
+        "id": "graduating_before_august",
+        "label": "Sẽ tốt nghiệp trước tháng 8",
+        "condition_type": "mandatory",
+        "student_field": "facts.graduates_before_august",
+        "operator": "equals",
+        "expected": true,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Dưới 21 tuổi đối với bậc cử nhân. Đã tốt nghiệp bậc học trước, hoặc sẽ tốt nghiệp trước tháng 8 của năm học hiện tại. Không nhận người đang học tại đại học Thổ Nhĩ Kỳ ở cùng bậc học dự tuyển.",
+        "evidence_span": "sẽ tốt nghiệp trước tháng 8 của năm học hiện tại",
+        "note": "Một trong hai nhánh thay thế về tốt nghiệp."
+      },
+      {
+        "id": "current_enrolment_exclusion",
+        "label": "Không đang học cùng bậc tại đại học Thổ Nhĩ Kỳ",
+        "condition_type": "mandatory",
+        "student_field": "facts.enrolled_turkish_university_same_level",
+        "operator": "equals",
+        "expected": false,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Dưới 21 tuổi đối với bậc cử nhân. Đã tốt nghiệp bậc học trước, hoặc sẽ tốt nghiệp trước tháng 8 của năm học hiện tại. Không nhận người đang học tại đại học Thổ Nhĩ Kỳ ở cùng bậc học dự tuyển.",
+        "evidence_span": "Không nhận người đang học tại đại học Thổ Nhĩ Kỳ ở cùng bậc học dự tuyển",
+        "note": "Câu gốc trên trang diễn đạt chưa gọn; trang YTB xác nhận cùng ý."
+      },
+      {
+        "id": "general_field",
+        "label": "Ngành ngoài nhóm Khoa học Sức khỏe",
+        "condition_type": "mandatory",
+        "student_field": "facts.program_field",
+        "operator": "not_in",
+        "expected": [
+          "medicine",
+          "dentistry",
+          "pharmacy"
+        ],
+        "scholarship_field": "eligibility.gpa_requirement",
+        "evidence_quote": "GPA đầu vào tối thiểu: 70/100 đối với ngành ngoài nhóm Khoa học Sức khỏe; 90/100 đối với nhóm Khoa học Sức khỏe (Y, Nha, Dược).",
+        "evidence_span": "ngành ngoài nhóm Khoa học Sức khỏe",
+        "note": "program_field là mã ngành dự tuyển đã khai, không suy từ major. Nguồn chỉ liệt kê Y, Nha, Dược."
+      },
+      {
+        "id": "general_gpa",
+        "label": "Thành tích tối thiểu 70% (ngành thường)",
+        "condition_type": "mandatory",
+        "student_field": "gpa",
+        "operator": "minimum",
+        "expected": 70,
+        "scholarship_field": "eligibility.gpa_requirement",
+        "evidence_quote": "GPA đầu vào tối thiểu: 70/100 đối với ngành ngoài nhóm Khoa học Sức khỏe; 90/100 đối với nhóm Khoa học Sức khỏe (Y, Nha, Dược).",
+        "evidence_span": "70/100 đối với ngành ngoài nhóm Khoa học Sức khỏe",
+        "note": "Nguồn ghi 70%; chỉ so với GPA thang 100, không tự quy đổi.",
+        "gpa_scale": 100
+      },
+      {
+        "id": "health_field",
+        "label": "Ngành thuộc nhóm Khoa học Sức khỏe",
+        "condition_type": "mandatory",
+        "student_field": "facts.program_field",
+        "operator": "in",
+        "expected": [
+          "medicine",
+          "dentistry",
+          "pharmacy"
+        ],
+        "scholarship_field": "eligibility.gpa_requirement",
+        "evidence_quote": "GPA đầu vào tối thiểu: 70/100 đối với ngành ngoài nhóm Khoa học Sức khỏe; 90/100 đối với nhóm Khoa học Sức khỏe (Y, Nha, Dược).",
+        "evidence_span": "nhóm Khoa học Sức khỏe (Y, Nha, Dược)",
+        "note": "Nhóm ngành do nguồn liệt kê tường minh."
+      },
+      {
+        "id": "health_gpa",
+        "label": "Thành tích tối thiểu 90% (Y, Nha, Dược)",
+        "condition_type": "mandatory",
+        "student_field": "gpa",
+        "operator": "minimum",
+        "expected": 90,
+        "scholarship_field": "eligibility.gpa_requirement",
+        "evidence_quote": "GPA đầu vào tối thiểu: 70/100 đối với ngành ngoài nhóm Khoa học Sức khỏe; 90/100 đối với nhóm Khoa học Sức khỏe (Y, Nha, Dược).",
+        "evidence_span": "90/100 đối với nhóm Khoa học Sức khỏe",
+        "note": "Nguồn ghi 90%; chỉ so với GPA thang 100, không tự quy đổi.",
+        "gpa_scale": 100
+      },
+      {
+        "id": "admission_ielts",
+        "label": "Ngưỡng IELTS chưa được nêu",
+        "condition_type": "informational",
+        "student_field": "ielts",
+        "operator": "manual",
+        "expected": null,
+        "scholarship_field": "eligibility.ielts_requirement",
+        "evidence_quote": "IELTS tối thiểu: Không nêu trong hai trang nguồn đã thu thập.",
+        "evidence_span": "IELTS tối thiểu: Không nêu trong hai trang nguồn đã thu thập.",
+        "note": "Không tự đặt ngưỡng IELTS; cần kiểm tra yêu cầu của chương trình.",
+        "review_reason": "requirement_unspecified"
+      },
+      {
+        "id": "scholarship_application",
+        "label": "Hạn nộp đơn học bổng",
+        "condition_type": "mandatory",
+        "student_field": "applications.scholarship_6_turkiye.scholarship_application.submitted_at",
+        "operator": "manual",
+        "expected": "10/01 đến 20/02 hằng năm",
+        "scholarship_field": "deadlines",
+        "evidence_quote": "Hạn: nộp đơn học bổng từ 10/01 đến 20/02 hằng năm; trang nguồn không ghi năm cụ thể.",
+        "evidence_span": "nộp đơn học bổng từ 10/01 đến 20/02 hằng năm",
+        "note": "Nguồn không ghi năm; không tự suy năm cho mốc.",
+        "unit": "date",
+        "review_reason": "submission_history_missing"
+      }
+    ],
+    "groups": [
+      {
+        "id": "graduation_options",
+        "operator": "OR",
+        "members": [
+          "already_graduated",
+          "graduating_before_august"
+        ]
+      },
+      {
+        "id": "general_path",
+        "operator": "AND",
+        "members": [
+          "general_field",
+          "general_gpa"
+        ]
+      },
+      {
+        "id": "health_path",
+        "operator": "AND",
+        "members": [
+          "health_field",
+          "health_gpa"
+        ]
+      },
+      {
+        "id": "academic_options",
+        "operator": "OR",
+        "members": [
+          "general_path",
+          "health_path"
+        ]
+      },
+      {
+        "id": "application_conditions",
+        "operator": "AND",
+        "members": [
+          "target_degree",
+          "citizenship_exclusion",
+          "lost_citizenship_exclusion",
+          "age_limit",
+          "current_enrolment_exclusion",
+          "graduation_options",
+          "academic_options"
+        ]
+      },
+      {
+        "id": "submission_conditions",
+        "operator": "AND",
+        "members": [
+          "scholarship_application"
+        ]
+      },
+      {
+        "id": "eligibility",
+        "operator": "AND",
+        "members": [
+          "application_conditions",
+          "submission_conditions"
+        ]
+      }
+    ],
+    "root_group": "eligibility"
+  },
+  {
+    "schema_version": "3.0",
+    "scholarship_name": "University of Twente Scholarship (UTS)",
+    "source_file": "scholarship_7_twente.txt",
+    "coverage_complete": false,
+    "rules": [
+      {
+        "id": "target_degree",
+        "label": "Bậc học muốn ứng tuyển",
+        "condition_type": "mandatory",
+        "student_field": "target_degree",
+        "operator": "equals",
+        "expected": "master",
+        "scholarship_field": "study_level",
+        "evidence_quote": "Bậc học: Thạc sĩ",
+        "evidence_span": "Bậc học: Thạc sĩ",
+        "note": "Chỉ so sánh target_degree; current_degree là trình độ hiện tại, không dùng thay thế."
+      },
+      {
+        "id": "citizenship",
+        "label": "Quốc tịch ngoài EU/EEA",
+        "condition_type": "mandatory",
+        "student_field": "facts.outside_eu_eea",
+        "operator": "equals",
+        "expected": true,
+        "scholarship_field": "eligibility.audience",
+        "evidence_quote": "Đối tượng: Công dân ngoài EU/EEA, thuộc các nước được liệt kê trên trang học bổng.",
+        "evidence_span": "Công dân ngoài EU/EEA",
+        "note": "Dữ kiện phạm vi quốc tịch phải được khai tường minh."
+      },
+      {
+        "id": "country_list",
+        "label": "Quốc gia thuộc danh sách của trang học bổng",
+        "condition_type": "mandatory",
+        "student_field": "facts.citizenship",
+        "operator": "manual",
+        "expected": null,
+        "scholarship_field": "eligibility.audience",
+        "evidence_quote": "Đối tượng: Công dân ngoài EU/EEA, thuộc các nước được liệt kê trên trang học bổng.",
+        "evidence_span": "thuộc các nước được liệt kê trên trang học bổng",
+        "note": "Chưa chép danh sách nước vào tài liệu; cần đối chiếu trang chính thức.",
+        "review_reason": "source_scope_unverified"
+      },
+      {
+        "id": "ut_admission",
+        "label": "Đã được nhận vào chương trình thạc sĩ UT đủ điều kiện",
+        "condition_type": "mandatory",
+        "student_field": "facts.twente_program_admitted",
+        "operator": "equals",
+        "expected": true,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Đã được nhận (kể cả tạm thời) vào chương trình thạc sĩ UT đủ điều kiện, nhập học tháng 09/2027; loại trừ chương trình của khoa ITC và chương trình dự bị thạc sĩ. Chưa từng tốt nghiệp chương trình nào của UT và không phải sinh viên UT hiện tại. Không thuộc diện học phí luật định và không đủ điều kiện vay sinh viên Hà Lan. Thuộc nhóm 5–10% đứng đầu khóa tốt nghiệp tại trường đã học.",
+        "evidence_span": "Đã được nhận (kể cả tạm thời) vào chương trình thạc sĩ UT đủ điều kiện",
+        "note": "Chấp nhận thư nhận tạm thời."
+      },
+      {
+        "id": "itc_exclusion",
+        "label": "Không thuộc khoa ITC",
+        "condition_type": "mandatory",
+        "student_field": "facts.twente_itc_program",
+        "operator": "equals",
+        "expected": false,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Đã được nhận (kể cả tạm thời) vào chương trình thạc sĩ UT đủ điều kiện, nhập học tháng 09/2027; loại trừ chương trình của khoa ITC và chương trình dự bị thạc sĩ. Chưa từng tốt nghiệp chương trình nào của UT và không phải sinh viên UT hiện tại. Không thuộc diện học phí luật định và không đủ điều kiện vay sinh viên Hà Lan. Thuộc nhóm 5–10% đứng đầu khóa tốt nghiệp tại trường đã học.",
+        "evidence_span": "loại trừ chương trình của khoa ITC",
+        "note": "Ngoại lệ phạm vi chương trình."
+      },
+      {
+        "id": "premaster_exclusion",
+        "label": "Không phải chương trình dự bị thạc sĩ",
+        "condition_type": "mandatory",
+        "student_field": "facts.twente_premaster",
+        "operator": "equals",
+        "expected": false,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Đã được nhận (kể cả tạm thời) vào chương trình thạc sĩ UT đủ điều kiện, nhập học tháng 09/2027; loại trừ chương trình của khoa ITC và chương trình dự bị thạc sĩ. Chưa từng tốt nghiệp chương trình nào của UT và không phải sinh viên UT hiện tại. Không thuộc diện học phí luật định và không đủ điều kiện vay sinh viên Hà Lan. Thuộc nhóm 5–10% đứng đầu khóa tốt nghiệp tại trường đã học.",
+        "evidence_span": "chương trình dự bị thạc sĩ",
+        "note": "Ngoại lệ phạm vi chương trình."
+      },
+      {
+        "id": "ut_graduate_exclusion",
+        "label": "Chưa từng tốt nghiệp UT",
+        "condition_type": "mandatory",
+        "student_field": "facts.ut_graduate",
+        "operator": "equals",
+        "expected": false,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Đã được nhận (kể cả tạm thời) vào chương trình thạc sĩ UT đủ điều kiện, nhập học tháng 09/2027; loại trừ chương trình của khoa ITC và chương trình dự bị thạc sĩ. Chưa từng tốt nghiệp chương trình nào của UT và không phải sinh viên UT hiện tại. Không thuộc diện học phí luật định và không đủ điều kiện vay sinh viên Hà Lan. Thuộc nhóm 5–10% đứng đầu khóa tốt nghiệp tại trường đã học.",
+        "evidence_span": "Chưa từng tốt nghiệp chương trình nào của UT",
+        "note": "Xác nhận lịch sử học tập."
+      },
+      {
+        "id": "ut_student_exclusion",
+        "label": "Không phải sinh viên UT hiện tại",
+        "condition_type": "mandatory",
+        "student_field": "facts.current_ut_student",
+        "operator": "equals",
+        "expected": false,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Đã được nhận (kể cả tạm thời) vào chương trình thạc sĩ UT đủ điều kiện, nhập học tháng 09/2027; loại trừ chương trình của khoa ITC và chương trình dự bị thạc sĩ. Chưa từng tốt nghiệp chương trình nào của UT và không phải sinh viên UT hiện tại. Không thuộc diện học phí luật định và không đủ điều kiện vay sinh viên Hà Lan. Thuộc nhóm 5–10% đứng đầu khóa tốt nghiệp tại trường đã học.",
+        "evidence_span": "không phải sinh viên UT hiện tại",
+        "note": "Xác nhận tình trạng học hiện tại."
+      },
+      {
+        "id": "statutory_fee_exclusion",
+        "label": "Không thuộc diện học phí luật định",
+        "condition_type": "mandatory",
+        "student_field": "facts.statutory_fee_eligible",
+        "operator": "equals",
+        "expected": false,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Đã được nhận (kể cả tạm thời) vào chương trình thạc sĩ UT đủ điều kiện, nhập học tháng 09/2027; loại trừ chương trình của khoa ITC và chương trình dự bị thạc sĩ. Chưa từng tốt nghiệp chương trình nào của UT và không phải sinh viên UT hiện tại. Không thuộc diện học phí luật định và không đủ điều kiện vay sinh viên Hà Lan. Thuộc nhóm 5–10% đứng đầu khóa tốt nghiệp tại trường đã học.",
+        "evidence_span": "Không thuộc diện học phí luật định",
+        "note": "Xác nhận diện học phí tại Hà Lan; không suy từ tuition_fee_liable."
+      },
+      {
+        "id": "dutch_loan_exclusion",
+        "label": "Không đủ điều kiện vay sinh viên Hà Lan",
+        "condition_type": "mandatory",
+        "student_field": "facts.dutch_student_loan_eligible",
+        "operator": "equals",
+        "expected": false,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Đã được nhận (kể cả tạm thời) vào chương trình thạc sĩ UT đủ điều kiện, nhập học tháng 09/2027; loại trừ chương trình của khoa ITC và chương trình dự bị thạc sĩ. Chưa từng tốt nghiệp chương trình nào của UT và không phải sinh viên UT hiện tại. Không thuộc diện học phí luật định và không đủ điều kiện vay sinh viên Hà Lan. Thuộc nhóm 5–10% đứng đầu khóa tốt nghiệp tại trường đã học.",
+        "evidence_span": "không đủ điều kiện vay sinh viên Hà Lan",
+        "note": "Xác nhận diện vay."
+      },
+      {
+        "id": "class_rank",
+        "label": "Thuộc nhóm 5–10% đứng đầu khóa",
+        "condition_type": "mandatory",
+        "student_field": "facts.class_rank_top_percent",
+        "operator": "manual",
+        "expected": null,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Đã được nhận (kể cả tạm thời) vào chương trình thạc sĩ UT đủ điều kiện, nhập học tháng 09/2027; loại trừ chương trình của khoa ITC và chương trình dự bị thạc sĩ. Chưa từng tốt nghiệp chương trình nào của UT và không phải sinh viên UT hiện tại. Không thuộc diện học phí luật định và không đủ điều kiện vay sinh viên Hà Lan. Thuộc nhóm 5–10% đứng đầu khóa tốt nghiệp tại trường đã học.",
+        "evidence_span": "Thuộc nhóm 5–10% đứng đầu khóa tốt nghiệp tại trường đã học",
+        "note": "Nguồn nêu khoảng 5–10%, chưa rõ điểm cắt; cần xác nhận của trường.",
+        "review_reason": "manual_assessment"
+      },
+      {
+        "id": "ielts_overall",
+        "label": "IELTS tổng từ 6.5",
+        "condition_type": "mandatory",
+        "student_field": "ielts",
+        "operator": "minimum",
+        "expected": 6.5,
+        "scholarship_field": "eligibility.ielts_requirement",
+        "evidence_quote": "IELTS tối thiểu: IELTS Academic 6.5 tổng điểm và 6.0 ở từng phần thi; hoặc TOEFL iBT thi trước tháng 01/2026 đạt 100 tổng điểm và 25 ở từng phần thi; hoặc chứng chỉ khác UT chấp nhận và đạt ngưỡng riêng (TOEFL iBT thang mới, Cambridge C1/C2, PTE Academic, LanguageCert Academic); hoặc thuộc diện miễn chính thức của UT.",
+        "evidence_span": "IELTS Academic 6.5 tổng điểm",
+        "note": "Phải là IELTS Academic, không quá hai năm."
+      },
+      {
+        "id": "ielts_sections",
+        "label": "IELTS từng phần từ 6.0",
+        "condition_type": "mandatory",
+        "student_field": "facts.ielts_min_section",
+        "operator": "minimum",
+        "expected": 6.0,
+        "scholarship_field": "eligibility.ielts_requirement",
+        "evidence_quote": "IELTS tối thiểu: IELTS Academic 6.5 tổng điểm và 6.0 ở từng phần thi; hoặc TOEFL iBT thi trước tháng 01/2026 đạt 100 tổng điểm và 25 ở từng phần thi; hoặc chứng chỉ khác UT chấp nhận và đạt ngưỡng riêng (TOEFL iBT thang mới, Cambridge C1/C2, PTE Academic, LanguageCert Academic); hoặc thuộc diện miễn chính thức của UT.",
+        "evidence_span": "6.0 ở từng phần thi",
+        "note": "Nhập điểm thấp nhất trong bốn phần."
+      },
+      {
+        "id": "toefl_overall",
+        "label": "TOEFL iBT thang cũ từ 100",
+        "condition_type": "mandatory",
+        "student_field": "facts.toefl_ibt",
+        "operator": "minimum",
+        "expected": 100,
+        "scholarship_field": "eligibility.ielts_requirement",
+        "evidence_quote": "IELTS tối thiểu: IELTS Academic 6.5 tổng điểm và 6.0 ở từng phần thi; hoặc TOEFL iBT thi trước tháng 01/2026 đạt 100 tổng điểm và 25 ở từng phần thi; hoặc chứng chỉ khác UT chấp nhận và đạt ngưỡng riêng (TOEFL iBT thang mới, Cambridge C1/C2, PTE Academic, LanguageCert Academic); hoặc thuộc diện miễn chính thức của UT.",
+        "evidence_span": "TOEFL iBT thi trước tháng 01/2026 đạt 100 tổng điểm",
+        "note": "Thang 0–120, áp dụng cho kỳ nhập học từ 09/2027."
+      },
+      {
+        "id": "toefl_sections",
+        "label": "TOEFL iBT thang cũ từng phần từ 25",
+        "condition_type": "mandatory",
+        "student_field": "facts.toefl_ibt_min_section",
+        "operator": "minimum",
+        "expected": 25,
+        "scholarship_field": "eligibility.ielts_requirement",
+        "evidence_quote": "IELTS tối thiểu: IELTS Academic 6.5 tổng điểm và 6.0 ở từng phần thi; hoặc TOEFL iBT thi trước tháng 01/2026 đạt 100 tổng điểm và 25 ở từng phần thi; hoặc chứng chỉ khác UT chấp nhận và đạt ngưỡng riêng (TOEFL iBT thang mới, Cambridge C1/C2, PTE Academic, LanguageCert Academic); hoặc thuộc diện miễn chính thức của UT.",
+        "evidence_span": "25 ở từng phần thi",
+        "note": "Nhập điểm thấp nhất trong bốn phần."
+      },
+      {
+        "id": "other_certificate",
+        "label": "Chứng chỉ khác đạt ngưỡng UT",
+        "condition_type": "mandatory",
+        "student_field": "facts.ut_other_certificate_met",
+        "operator": "equals",
+        "expected": true,
+        "scholarship_field": "eligibility.ielts_requirement",
+        "evidence_quote": "IELTS tối thiểu: IELTS Academic 6.5 tổng điểm và 6.0 ở từng phần thi; hoặc TOEFL iBT thi trước tháng 01/2026 đạt 100 tổng điểm và 25 ở từng phần thi; hoặc chứng chỉ khác UT chấp nhận và đạt ngưỡng riêng (TOEFL iBT thang mới, Cambridge C1/C2, PTE Academic, LanguageCert Academic); hoặc thuộc diện miễn chính thức của UT.",
+        "evidence_span": "chứng chỉ khác UT chấp nhận và đạt ngưỡng riêng",
+        "note": "Đối chiếu bảng ngưỡng ở trang yêu cầu ngôn ngữ."
+      },
+      {
+        "id": "english_exemption",
+        "label": "Được UT miễn chứng chỉ tiếng Anh",
+        "condition_type": "mandatory",
+        "student_field": "facts.ut_english_exempt",
+        "operator": "equals",
+        "expected": true,
+        "scholarship_field": "eligibility.ielts_requirement",
+        "evidence_quote": "IELTS tối thiểu: IELTS Academic 6.5 tổng điểm và 6.0 ở từng phần thi; hoặc TOEFL iBT thi trước tháng 01/2026 đạt 100 tổng điểm và 25 ở từng phần thi; hoặc chứng chỉ khác UT chấp nhận và đạt ngưỡng riêng (TOEFL iBT thang mới, Cambridge C1/C2, PTE Academic, LanguageCert Academic); hoặc thuộc diện miễn chính thức của UT.",
+        "evidence_span": "thuộc diện miễn chính thức của UT",
+        "note": "Cần kết quả kiểm tra diện miễn trên trang UT."
+      },
+      {
+        "id": "year_two_grade",
+        "label": "Điểm trung bình để nhận năm thứ hai",
+        "condition_type": "renewal",
+        "student_field": "facts.first_year_results",
+        "operator": "manual",
+        "expected": 7,
+        "scholarship_field": "benefits",
+        "evidence_quote": "Quyền lợi: Từ 3.000 đến 22.000 EUR cho một năm, hỗ trợ một phần chi phí học tập và sinh hoạt, không trả học phí trực tiếp. Chương trình hai năm có thể được cấp thêm năm thứ hai bằng mức năm đầu nếu cuối quý ba năm đầu đạt điểm trung bình từ 7/10 và ít nhất 50% tín chỉ.",
+        "evidence_span": "đạt điểm trung bình từ 7/10",
+        "note": "Điều kiện gia hạn, không dùng làm ngưỡng đầu vào.",
+        "review_reason": "manual_assessment"
+      },
+      {
+        "id": "year_two_credits",
+        "label": "Tín chỉ để nhận năm thứ hai",
+        "condition_type": "renewal",
+        "student_field": "facts.first_year_credits_percent",
+        "operator": "manual",
+        "expected": 50,
+        "scholarship_field": "benefits",
+        "evidence_quote": "Quyền lợi: Từ 3.000 đến 22.000 EUR cho một năm, hỗ trợ một phần chi phí học tập và sinh hoạt, không trả học phí trực tiếp. Chương trình hai năm có thể được cấp thêm năm thứ hai bằng mức năm đầu nếu cuối quý ba năm đầu đạt điểm trung bình từ 7/10 và ít nhất 50% tín chỉ.",
+        "evidence_span": "ít nhất 50% tín chỉ",
+        "note": "Điều kiện gia hạn, không dùng làm ngưỡng đầu vào.",
+        "unit": "percent",
+        "review_reason": "manual_assessment"
+      },
+      {
+        "id": "admission_gpa",
+        "label": "Ngưỡng GPA đầu vào chưa được nêu",
+        "condition_type": "informational",
+        "student_field": "gpa",
+        "operator": "manual",
+        "expected": null,
+        "scholarship_field": "eligibility.gpa_requirement",
+        "evidence_quote": "GPA tối thiểu: Không nêu ngưỡng GPA; nguồn dùng thứ hạng trong khóa.",
+        "evidence_span": "GPA tối thiểu: Không nêu ngưỡng GPA; nguồn dùng thứ hạng trong khóa.",
+        "note": "Nguồn không có ngưỡng GPA; không tự đặt ngưỡng.",
+        "review_reason": "requirement_unspecified"
+      },
+      {
+        "id": "scholarship_application",
+        "label": "Hạn nộp đơn học bổng",
+        "condition_type": "mandatory",
+        "student_field": "applications.scholarship_7_twente.scholarship_application.submitted_at",
+        "operator": "manual",
+        "expected": "15/10/2026 đến 01/04/2027 (16:00 CET)",
+        "scholarship_field": "deadlines",
+        "evidence_quote": "Hạn: nộp đơn học bổng từ 15/10/2026 đến 01/04/2027 (16:00 CET).",
+        "evidence_span": "nộp đơn học bổng từ 15/10/2026 đến 01/04/2027 (16:00 CET).",
+        "note": "Giữ nhãn CET như nguồn, không tự đổi sang giờ mùa hè.",
+        "unit": "date",
+        "review_reason": "submission_history_missing"
+      }
+    ],
+    "groups": [
+      {
+        "id": "ielts_path",
+        "operator": "AND",
+        "members": [
+          "ielts_overall",
+          "ielts_sections"
+        ]
+      },
+      {
+        "id": "toefl_path",
+        "operator": "AND",
+        "members": [
+          "toefl_overall",
+          "toefl_sections"
+        ]
+      },
+      {
+        "id": "english_options",
+        "operator": "OR",
+        "members": [
+          "ielts_path",
+          "toefl_path",
+          "other_certificate",
+          "english_exemption"
+        ]
+      },
+      {
+        "id": "application_conditions",
+        "operator": "AND",
+        "members": [
+          "target_degree",
+          "citizenship",
+          "country_list",
+          "ut_admission",
+          "itc_exclusion",
+          "premaster_exclusion",
+          "ut_graduate_exclusion",
+          "ut_student_exclusion",
+          "statutory_fee_exclusion",
+          "dutch_loan_exclusion",
+          "class_rank",
+          "english_options"
+        ]
+      },
+      {
+        "id": "submission_conditions",
+        "operator": "AND",
+        "members": [
+          "scholarship_application"
+        ]
+      },
+      {
+        "id": "eligibility",
+        "operator": "AND",
+        "members": [
+          "application_conditions",
+          "submission_conditions"
+        ]
+      }
+    ],
+    "root_group": "eligibility"
+  },
+  {
+    "schema_version": "3.0",
+    "scholarship_name": "Commonwealth Shared Scholarships",
+    "source_file": "scholarship_8_commonwealth.txt",
+    "coverage_complete": false,
+    "rules": [
+      {
+        "id": "target_degree",
+        "label": "Bậc học muốn ứng tuyển",
+        "condition_type": "mandatory",
+        "student_field": "target_degree",
+        "operator": "equals",
+        "expected": "master",
+        "scholarship_field": "study_level",
+        "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian",
+        "evidence_span": "Bậc học: Thạc sĩ toàn thời gian",
+        "note": "Chỉ so sánh target_degree; current_degree là trình độ hiện tại, không dùng thay thế."
+      },
+      {
+        "id": "full_time",
+        "label": "Học toàn thời gian",
+        "condition_type": "mandatory",
+        "student_field": "facts.full_time",
+        "operator": "equals",
+        "expected": true,
+        "scholarship_field": "study_level",
+        "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian",
+        "evidence_span": "toàn thời gian",
+        "note": "Chương trình chỉ hỗ trợ học toàn thời gian."
+      },
+      {
+        "id": "citizenship",
+        "label": "Công dân một nước trong danh sách",
+        "condition_type": "mandatory",
+        "student_field": "facts.citizenship",
+        "operator": "in",
+        "expected": [
+          "Bangladesh",
+          "Belize",
+          "Botswana",
+          "Dominica",
+          "Eswatini",
+          "Fiji",
+          "Gabon",
+          "Ghana",
+          "Grenada",
+          "Guyana",
+          "Ấn Độ",
+          "Jamaica",
+          "Kenya",
+          "Kiribati",
+          "Lesotho",
+          "Malawi",
+          "Malaysia",
+          "Maldives",
+          "Mauritius",
+          "Montserrat",
+          "Mozambique",
+          "Namibia",
+          "Nauru",
+          "Nigeria",
+          "Pakistan",
+          "Papua New Guinea",
+          "Rwanda",
+          "Saint Helena",
+          "Saint Lucia",
+          "Saint Vincent và Grenadines",
+          "Samoa",
+          "Sierra Leone",
+          "Quần đảo Solomon",
+          "Nam Phi",
+          "Sri Lanka",
+          "Tanzania",
+          "Gambia",
+          "Togo",
+          "Tonga",
+          "Tuvalu",
+          "Uganda",
+          "Vanuatu",
+          "Zambia"
+        ],
+        "scholarship_field": "eligibility.audience",
+        "evidence_quote": "Đối tượng: Công dân một nước trong danh sách, hoặc người được một nước trong danh sách cấp quy chế tị nạn; đồng thời thường trú tại một nước trong danh sách. Danh sách: Bangladesh, Belize, Botswana, Dominica, Eswatini, Fiji, Gabon, Ghana, Grenada, Guyana, Ấn Độ, Jamaica, Kenya, Kiribati, Lesotho, Malawi, Malaysia, Maldives, Mauritius, Montserrat, Mozambique, Namibia, Nauru, Nigeria, Pakistan, Papua New Guinea, Rwanda, Saint Helena, Saint Lucia, Saint Vincent và Grenadines, Samoa, Sierra Leone, Quần đảo Solomon, Nam Phi, Sri Lanka, Tanzania, Gambia, Togo, Tonga, Tuvalu, Uganda, Vanuatu, Zambia.",
+        "evidence_span": "Công dân một nước trong danh sách",
+        "note": "Một trong hai nhánh; danh sách 43 nước chép từ nguồn, so khớp đúng tên đã khai."
+      },
+      {
+        "id": "refugee_status",
+        "label": "Được một nước trong danh sách cấp quy chế tị nạn",
+        "condition_type": "mandatory",
+        "student_field": "facts.commonwealth_refugee_status",
+        "operator": "equals",
+        "expected": true,
+        "scholarship_field": "eligibility.audience",
+        "evidence_quote": "Đối tượng: Công dân một nước trong danh sách, hoặc người được một nước trong danh sách cấp quy chế tị nạn; đồng thời thường trú tại một nước trong danh sách. Danh sách: Bangladesh, Belize, Botswana, Dominica, Eswatini, Fiji, Gabon, Ghana, Grenada, Guyana, Ấn Độ, Jamaica, Kenya, Kiribati, Lesotho, Malawi, Malaysia, Maldives, Mauritius, Montserrat, Mozambique, Namibia, Nauru, Nigeria, Pakistan, Papua New Guinea, Rwanda, Saint Helena, Saint Lucia, Saint Vincent và Grenadines, Samoa, Sierra Leone, Quần đảo Solomon, Nam Phi, Sri Lanka, Tanzania, Gambia, Togo, Tonga, Tuvalu, Uganda, Vanuatu, Zambia.",
+        "evidence_span": "người được một nước trong danh sách cấp quy chế tị nạn",
+        "note": "Nhánh thay thế cho quốc tịch."
+      },
+      {
+        "id": "permanent_residence",
+        "label": "Thường trú tại một nước trong danh sách",
+        "condition_type": "mandatory",
+        "student_field": "facts.permanent_residence_country",
+        "operator": "in",
+        "expected": [
+          "Bangladesh",
+          "Belize",
+          "Botswana",
+          "Dominica",
+          "Eswatini",
+          "Fiji",
+          "Gabon",
+          "Ghana",
+          "Grenada",
+          "Guyana",
+          "Ấn Độ",
+          "Jamaica",
+          "Kenya",
+          "Kiribati",
+          "Lesotho",
+          "Malawi",
+          "Malaysia",
+          "Maldives",
+          "Mauritius",
+          "Montserrat",
+          "Mozambique",
+          "Namibia",
+          "Nauru",
+          "Nigeria",
+          "Pakistan",
+          "Papua New Guinea",
+          "Rwanda",
+          "Saint Helena",
+          "Saint Lucia",
+          "Saint Vincent và Grenadines",
+          "Samoa",
+          "Sierra Leone",
+          "Quần đảo Solomon",
+          "Nam Phi",
+          "Sri Lanka",
+          "Tanzania",
+          "Gambia",
+          "Togo",
+          "Tonga",
+          "Tuvalu",
+          "Uganda",
+          "Vanuatu",
+          "Zambia"
+        ],
+        "scholarship_field": "eligibility.audience",
+        "evidence_quote": "Đối tượng: Công dân một nước trong danh sách, hoặc người được một nước trong danh sách cấp quy chế tị nạn; đồng thời thường trú tại một nước trong danh sách. Danh sách: Bangladesh, Belize, Botswana, Dominica, Eswatini, Fiji, Gabon, Ghana, Grenada, Guyana, Ấn Độ, Jamaica, Kenya, Kiribati, Lesotho, Malawi, Malaysia, Maldives, Mauritius, Montserrat, Mozambique, Namibia, Nauru, Nigeria, Pakistan, Papua New Guinea, Rwanda, Saint Helena, Saint Lucia, Saint Vincent và Grenadines, Samoa, Sierra Leone, Quần đảo Solomon, Nam Phi, Sri Lanka, Tanzania, Gambia, Togo, Tonga, Tuvalu, Uganda, Vanuatu, Zambia.",
+        "evidence_span": "thường trú tại một nước trong danh sách",
+        "note": "Áp dụng cho cả hai nhánh quốc tịch/tị nạn."
+      },
+      {
+        "id": "degree_upper_second",
+        "label": "Bằng đại học từ hạng 2:1",
+        "condition_type": "mandatory",
+        "student_field": "facts.uk_degree_class",
+        "operator": "in",
+        "expected": [
+          "first",
+          "upper_second"
+        ],
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Đến tháng 09/2027 có bằng đại học đầu tiên từ hạng 2:1 trở lên, hoặc hạng 2:2 kèm bằng sau đại học liên quan (thường là thạc sĩ). Chưa từng học hoặc làm việc từ một năm học trở lên tại nước thu nhập cao. Không đủ khả năng tài chính để học tại Anh nếu không có học bổng. Sẵn sàng bắt đầu học tại Anh khi năm học tháng 09/2027 bắt đầu. Phải đồng thời đăng ký khóa học được duyệt tại đại học tham gia. Có quy định loại trừ đối với nhân viên, cựu nhân viên và người thân của nhân viên Chính phủ Anh; cựu nhân viên có thể nộp sau ba năm nghỉ việc.",
+        "evidence_span": "bằng đại học đầu tiên từ hạng 2:1 trở lên",
+        "note": "Mã: first, upper_second, lower_second, third; cần quy đổi do cơ quan có thẩm quyền xác nhận."
+      },
+      {
+        "id": "degree_lower_second",
+        "label": "Bằng đại học hạng 2:2",
+        "condition_type": "mandatory",
+        "student_field": "facts.uk_degree_class",
+        "operator": "equals",
+        "expected": "lower_second",
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Đến tháng 09/2027 có bằng đại học đầu tiên từ hạng 2:1 trở lên, hoặc hạng 2:2 kèm bằng sau đại học liên quan (thường là thạc sĩ). Chưa từng học hoặc làm việc từ một năm học trở lên tại nước thu nhập cao. Không đủ khả năng tài chính để học tại Anh nếu không có học bổng. Sẵn sàng bắt đầu học tại Anh khi năm học tháng 09/2027 bắt đầu. Phải đồng thời đăng ký khóa học được duyệt tại đại học tham gia. Có quy định loại trừ đối với nhân viên, cựu nhân viên và người thân của nhân viên Chính phủ Anh; cựu nhân viên có thể nộp sau ba năm nghỉ việc.",
+        "evidence_span": "hạng 2:2",
+        "note": "Chỉ đủ khi có thêm bằng sau đại học liên quan."
+      },
+      {
+        "id": "relevant_postgraduate",
+        "label": "Có bằng sau đại học liên quan",
+        "condition_type": "mandatory",
+        "student_field": "facts.relevant_postgraduate_degree",
+        "operator": "equals",
+        "expected": true,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Đến tháng 09/2027 có bằng đại học đầu tiên từ hạng 2:1 trở lên, hoặc hạng 2:2 kèm bằng sau đại học liên quan (thường là thạc sĩ). Chưa từng học hoặc làm việc từ một năm học trở lên tại nước thu nhập cao. Không đủ khả năng tài chính để học tại Anh nếu không có học bổng. Sẵn sàng bắt đầu học tại Anh khi năm học tháng 09/2027 bắt đầu. Phải đồng thời đăng ký khóa học được duyệt tại đại học tham gia. Có quy định loại trừ đối với nhân viên, cựu nhân viên và người thân của nhân viên Chính phủ Anh; cựu nhân viên có thể nộp sau ba năm nghỉ việc.",
+        "evidence_span": "kèm bằng sau đại học liên quan",
+        "note": "Chỉ dùng trong nhánh hạng 2:2."
+      },
+      {
+        "id": "high_income_exclusion",
+        "label": "Chưa học/làm từ một năm học tại nước thu nhập cao",
+        "condition_type": "mandatory",
+        "student_field": "facts.high_income_country_year",
+        "operator": "equals",
+        "expected": false,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Đến tháng 09/2027 có bằng đại học đầu tiên từ hạng 2:1 trở lên, hoặc hạng 2:2 kèm bằng sau đại học liên quan (thường là thạc sĩ). Chưa từng học hoặc làm việc từ một năm học trở lên tại nước thu nhập cao. Không đủ khả năng tài chính để học tại Anh nếu không có học bổng. Sẵn sàng bắt đầu học tại Anh khi năm học tháng 09/2027 bắt đầu. Phải đồng thời đăng ký khóa học được duyệt tại đại học tham gia. Có quy định loại trừ đối với nhân viên, cựu nhân viên và người thân của nhân viên Chính phủ Anh; cựu nhân viên có thể nộp sau ba năm nghỉ việc.",
+        "evidence_span": "Chưa từng học hoặc làm việc từ một năm học trở lên tại nước thu nhập cao",
+        "note": "Học từ xa khi ở nước nhà được nguồn cho phép, phải khai rõ."
+      },
+      {
+        "id": "financial_need",
+        "label": "Không đủ khả năng tài chính nếu không có học bổng",
+        "condition_type": "mandatory",
+        "student_field": "facts.financial_need",
+        "operator": "equals",
+        "expected": true,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Đến tháng 09/2027 có bằng đại học đầu tiên từ hạng 2:1 trở lên, hoặc hạng 2:2 kèm bằng sau đại học liên quan (thường là thạc sĩ). Chưa từng học hoặc làm việc từ một năm học trở lên tại nước thu nhập cao. Không đủ khả năng tài chính để học tại Anh nếu không có học bổng. Sẵn sàng bắt đầu học tại Anh khi năm học tháng 09/2027 bắt đầu. Phải đồng thời đăng ký khóa học được duyệt tại đại học tham gia. Có quy định loại trừ đối với nhân viên, cựu nhân viên và người thân của nhân viên Chính phủ Anh; cựu nhân viên có thể nộp sau ba năm nghỉ việc.",
+        "evidence_span": "Không đủ khả năng tài chính để học tại Anh nếu không có học bổng",
+        "note": "Cần hồ sơ xác nhận nhu cầu tài chính."
+      },
+      {
+        "id": "availability",
+        "label": "Sẵn sàng nhập học tháng 09/2027",
+        "condition_type": "mandatory",
+        "student_field": "facts.available_september_2027",
+        "operator": "equals",
+        "expected": true,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Đến tháng 09/2027 có bằng đại học đầu tiên từ hạng 2:1 trở lên, hoặc hạng 2:2 kèm bằng sau đại học liên quan (thường là thạc sĩ). Chưa từng học hoặc làm việc từ một năm học trở lên tại nước thu nhập cao. Không đủ khả năng tài chính để học tại Anh nếu không có học bổng. Sẵn sàng bắt đầu học tại Anh khi năm học tháng 09/2027 bắt đầu. Phải đồng thời đăng ký khóa học được duyệt tại đại học tham gia. Có quy định loại trừ đối với nhân viên, cựu nhân viên và người thân của nhân viên Chính phủ Anh; cựu nhân viên có thể nộp sau ba năm nghỉ việc.",
+        "evidence_span": "Sẵn sàng bắt đầu học tại Anh khi năm học tháng 09/2027 bắt đầu",
+        "note": "Xác nhận kế hoạch nhập học."
+      },
+      {
+        "id": "course_application",
+        "label": "Đã đăng ký khóa học được duyệt",
+        "condition_type": "mandatory",
+        "student_field": "facts.csc_course_applied",
+        "operator": "equals",
+        "expected": true,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Đến tháng 09/2027 có bằng đại học đầu tiên từ hạng 2:1 trở lên, hoặc hạng 2:2 kèm bằng sau đại học liên quan (thường là thạc sĩ). Chưa từng học hoặc làm việc từ một năm học trở lên tại nước thu nhập cao. Không đủ khả năng tài chính để học tại Anh nếu không có học bổng. Sẵn sàng bắt đầu học tại Anh khi năm học tháng 09/2027 bắt đầu. Phải đồng thời đăng ký khóa học được duyệt tại đại học tham gia. Có quy định loại trừ đối với nhân viên, cựu nhân viên và người thân của nhân viên Chính phủ Anh; cựu nhân viên có thể nộp sau ba năm nghỉ việc.",
+        "evidence_span": "Phải đồng thời đăng ký khóa học được duyệt tại đại học tham gia",
+        "note": "Đối chiếu danh mục khóa học của CSC."
+      },
+      {
+        "id": "uk_government_exclusion",
+        "label": "Loại trừ liên quan Chính phủ Anh",
+        "condition_type": "mandatory",
+        "student_field": "facts.uk_government_relation",
+        "operator": "manual",
+        "expected": false,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Đến tháng 09/2027 có bằng đại học đầu tiên từ hạng 2:1 trở lên, hoặc hạng 2:2 kèm bằng sau đại học liên quan (thường là thạc sĩ). Chưa từng học hoặc làm việc từ một năm học trở lên tại nước thu nhập cao. Không đủ khả năng tài chính để học tại Anh nếu không có học bổng. Sẵn sàng bắt đầu học tại Anh khi năm học tháng 09/2027 bắt đầu. Phải đồng thời đăng ký khóa học được duyệt tại đại học tham gia. Có quy định loại trừ đối với nhân viên, cựu nhân viên và người thân của nhân viên Chính phủ Anh; cựu nhân viên có thể nộp sau ba năm nghỉ việc.",
+        "evidence_span": "Có quy định loại trừ đối với nhân viên, cựu nhân viên và người thân của nhân viên Chính phủ Anh; cựu nhân viên có thể nộp sau ba năm nghỉ việc",
+        "note": "Có ngoại lệ theo thời gian nghỉ việc; cần đọc điều khoản đầy đủ.",
+        "review_reason": "source_scope_unverified"
+      },
+      {
+        "id": "admission_gpa",
+        "label": "Ngưỡng GPA đầu vào chưa được nêu",
+        "condition_type": "informational",
+        "student_field": "gpa",
+        "operator": "manual",
+        "expected": null,
+        "scholarship_field": "eligibility.gpa_requirement",
+        "evidence_quote": "GPA tối thiểu: Không nêu GPA; nguồn dùng hạng bằng theo hệ Anh.",
+        "evidence_span": "GPA tối thiểu: Không nêu GPA; nguồn dùng hạng bằng theo hệ Anh.",
+        "note": "Nguồn không có ngưỡng GPA; không tự đặt ngưỡng.",
+        "review_reason": "requirement_unspecified"
+      },
+      {
+        "id": "admission_ielts",
+        "label": "Ngưỡng IELTS chưa được nêu",
+        "condition_type": "informational",
+        "student_field": "ielts",
+        "operator": "manual",
+        "expected": null,
+        "scholarship_field": "eligibility.ielts_requirement",
+        "evidence_quote": "IELTS tối thiểu: Không nêu ngưỡng chung; theo yêu cầu của từng khóa học.",
+        "evidence_span": "IELTS tối thiểu: Không nêu ngưỡng chung; theo yêu cầu của từng khóa học.",
+        "note": "Không tự đặt ngưỡng IELTS; cần kiểm tra yêu cầu của chương trình.",
+        "review_reason": "requirement_unspecified"
+      },
+      {
+        "id": "scholarship_application",
+        "label": "Hạn nộp đơn học bổng",
+        "condition_type": "mandatory",
+        "student_field": "applications.scholarship_8_commonwealth.scholarship_application.submitted_at",
+        "operator": "manual",
+        "expected": "10/12/2026 16:00 GMT",
+        "scholarship_field": "deadlines",
+        "evidence_quote": "Hạn: nộp đơn học bổng trước 16:00 GMT ngày 10/12/2026; trang chính thức ghi đợt này đã đóng.",
+        "evidence_span": "nộp đơn học bổng trước 16:00 GMT ngày 10/12/2026",
+        "note": "Một số trường đăng hạn 08/12/2026; dùng ngày của CSC và cần đối chiếu hạn riêng của trường.",
+        "unit": "date",
+        "review_reason": "submission_history_missing"
+      }
+    ],
+    "groups": [
+      {
+        "id": "nationality_options",
+        "operator": "OR",
+        "members": [
+          "citizenship",
+          "refugee_status"
+        ]
+      },
+      {
+        "id": "lower_second_path",
+        "operator": "AND",
+        "members": [
+          "degree_lower_second",
+          "relevant_postgraduate"
+        ]
+      },
+      {
+        "id": "degree_options",
+        "operator": "OR",
+        "members": [
+          "degree_upper_second",
+          "lower_second_path"
+        ]
+      },
+      {
+        "id": "application_conditions",
+        "operator": "AND",
+        "members": [
+          "target_degree",
+          "full_time",
+          "nationality_options",
+          "permanent_residence",
+          "degree_options",
+          "high_income_exclusion",
+          "financial_need",
+          "availability",
+          "course_application",
+          "uk_government_exclusion"
+        ]
+      },
+      {
+        "id": "submission_conditions",
+        "operator": "AND",
+        "members": [
+          "scholarship_application"
+        ]
+      },
+      {
+        "id": "eligibility",
+        "operator": "AND",
+        "members": [
+          "application_conditions",
+          "submission_conditions"
+        ]
+      }
+    ],
+    "root_group": "eligibility"
+  },
+  {
+    "schema_version": "3.0",
+    "scholarship_name": "Fulbright Vietnamese Student Program",
+    "source_file": "scholarship_9_fulbright_vn.txt",
+    "coverage_complete": false,
+    "rules": [
+      {
+        "id": "target_degree",
+        "label": "Bậc học muốn ứng tuyển",
+        "condition_type": "mandatory",
+        "student_field": "target_degree",
+        "operator": "equals",
+        "expected": "master",
+        "scholarship_field": "study_level",
+        "evidence_quote": "Bậc học: Thạc sĩ",
+        "evidence_span": "Bậc học: Thạc sĩ",
+        "note": "Chỉ so sánh target_degree; current_degree là trình độ hiện tại, không dùng thay thế."
+      },
+      {
+        "id": "citizenship",
+        "label": "Công dân Việt Nam",
+        "condition_type": "mandatory",
+        "student_field": "facts.citizenship",
+        "operator": "equals",
+        "expected": "Việt Nam",
+        "scholarship_field": "eligibility.audience",
+        "evidence_quote": "Đối tượng: Công dân Việt Nam, không mang hai quốc tịch và cư trú ở Việt Nam trong suốt quá trình dự tuyển.",
+        "evidence_span": "Công dân Việt Nam",
+        "note": "So quốc tịch đã khai."
+      },
+      {
+        "id": "single_nationality",
+        "label": "Không mang hai quốc tịch",
+        "condition_type": "mandatory",
+        "student_field": "facts.dual_citizenship",
+        "operator": "equals",
+        "expected": false,
+        "scholarship_field": "eligibility.audience",
+        "evidence_quote": "Đối tượng: Công dân Việt Nam, không mang hai quốc tịch và cư trú ở Việt Nam trong suốt quá trình dự tuyển.",
+        "evidence_span": "không mang hai quốc tịch",
+        "note": "Không suy từ trường citizenship."
+      },
+      {
+        "id": "residence",
+        "label": "Cư trú ở Việt Nam khi dự tuyển",
+        "condition_type": "mandatory",
+        "student_field": "facts.resident_in_vietnam",
+        "operator": "equals",
+        "expected": true,
+        "scholarship_field": "eligibility.audience",
+        "evidence_quote": "Đối tượng: Công dân Việt Nam, không mang hai quốc tịch và cư trú ở Việt Nam trong suốt quá trình dự tuyển.",
+        "evidence_span": "cư trú ở Việt Nam trong suốt quá trình dự tuyển",
+        "note": "Xác nhận nơi cư trú."
+      },
+      {
+        "id": "bachelor_completed",
+        "label": "Đã tốt nghiệp đại học",
+        "condition_type": "mandatory",
+        "student_field": "facts.bachelor_completed",
+        "operator": "equals",
+        "expected": true,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Đã tốt nghiệp đại học. Có ít nhất 2 năm kinh nghiệm làm việc sau khi tốt nghiệp đại học, tính đến thời điểm nộp hồ sơ. Hỗ trợ tất cả các ngành, trừ y dược, nha khoa và y tá.",
+        "evidence_span": "Đã tốt nghiệp đại học",
+        "note": "Không suy từ current_degree."
+      },
+      {
+        "id": "work_years",
+        "label": "Ít nhất 2 năm kinh nghiệm sau tốt nghiệp",
+        "condition_type": "mandatory",
+        "student_field": "facts.post_graduation_work_years",
+        "operator": "minimum",
+        "expected": 2,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Đã tốt nghiệp đại học. Có ít nhất 2 năm kinh nghiệm làm việc sau khi tốt nghiệp đại học, tính đến thời điểm nộp hồ sơ. Hỗ trợ tất cả các ngành, trừ y dược, nha khoa và y tá.",
+        "evidence_span": "ít nhất 2 năm kinh nghiệm làm việc sau khi tốt nghiệp đại học",
+        "note": "Không quy đổi từ work_hours; không tính thời gian trước tốt nghiệp.",
+        "unit": "years"
+      },
+      {
+        "id": "field_exclusion",
+        "label": "Ngành không thuộc nhóm loại trừ",
+        "condition_type": "mandatory",
+        "student_field": "facts.program_field",
+        "operator": "not_in",
+        "expected": [
+          "medicine",
+          "pharmacy",
+          "dentistry",
+          "nursing"
+        ],
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Đã tốt nghiệp đại học. Có ít nhất 2 năm kinh nghiệm làm việc sau khi tốt nghiệp đại học, tính đến thời điểm nộp hồ sơ. Hỗ trợ tất cả các ngành, trừ y dược, nha khoa và y tá.",
+        "evidence_span": "trừ y dược, nha khoa và y tá",
+        "note": "program_field là mã ngành dự tuyển đã khai."
+      },
+      {
+        "id": "ielts_score",
+        "label": "IELTS từ 6.5",
+        "condition_type": "mandatory",
+        "student_field": "ielts",
+        "operator": "minimum",
+        "expected": 6.5,
+        "scholarship_field": "eligibility.ielts_requirement",
+        "evidence_quote": "IELTS tối thiểu: IELTS từ 6.5; hoặc TOEFL iBT từ 80; hoặc TOEFL Essentials từ 8.5; hoặc Duolingo từ 110.",
+        "evidence_span": "IELTS từ 6.5",
+        "note": "Một trong bốn chứng chỉ thay thế."
+      },
+      {
+        "id": "toefl_score",
+        "label": "TOEFL iBT từ 80",
+        "condition_type": "mandatory",
+        "student_field": "facts.toefl_ibt",
+        "operator": "minimum",
+        "expected": 80,
+        "scholarship_field": "eligibility.ielts_requirement",
+        "evidence_quote": "IELTS tối thiểu: IELTS từ 6.5; hoặc TOEFL iBT từ 80; hoặc TOEFL Essentials từ 8.5; hoặc Duolingo từ 110.",
+        "evidence_span": "TOEFL iBT từ 80",
+        "note": "Một trong bốn chứng chỉ thay thế."
+      },
+      {
+        "id": "toefl_essentials_score",
+        "label": "TOEFL Essentials từ 8.5",
+        "condition_type": "mandatory",
+        "student_field": "facts.toefl_essentials",
+        "operator": "minimum",
+        "expected": 8.5,
+        "scholarship_field": "eligibility.ielts_requirement",
+        "evidence_quote": "IELTS tối thiểu: IELTS từ 6.5; hoặc TOEFL iBT từ 80; hoặc TOEFL Essentials từ 8.5; hoặc Duolingo từ 110.",
+        "evidence_span": "TOEFL Essentials từ 8.5",
+        "note": "Một trong bốn chứng chỉ thay thế."
+      },
+      {
+        "id": "duolingo_score",
+        "label": "Duolingo từ 110",
+        "condition_type": "mandatory",
+        "student_field": "facts.duolingo",
+        "operator": "minimum",
+        "expected": 110,
+        "scholarship_field": "eligibility.ielts_requirement",
+        "evidence_quote": "IELTS tối thiểu: IELTS từ 6.5; hoặc TOEFL iBT từ 80; hoặc TOEFL Essentials từ 8.5; hoặc Duolingo từ 110.",
+        "evidence_span": "Duolingo từ 110",
+        "note": "Một trong bốn chứng chỉ thay thế."
+      },
+      {
+        "id": "admission_gpa",
+        "label": "Ngưỡng GPA đầu vào chưa được nêu",
+        "condition_type": "informational",
+        "student_field": "gpa",
+        "operator": "manual",
+        "expected": null,
+        "scholarship_field": "eligibility.gpa_requirement",
+        "evidence_quote": "GPA tối thiểu: Không nêu trong thông báo.",
+        "evidence_span": "GPA tối thiểu: Không nêu trong thông báo.",
+        "note": "Nguồn không có ngưỡng GPA; không tự đặt ngưỡng.",
+        "review_reason": "requirement_unspecified"
+      },
+      {
+        "id": "scholarship_application",
+        "label": "Hạn nộp đơn học bổng",
+        "condition_type": "mandatory",
+        "student_field": "applications.scholarship_9_fulbright_vn.scholarship_application.submitted_at",
+        "operator": "manual",
+        "expected": "15/04/2026 17:00",
+        "scholarship_field": "deadlines",
+        "evidence_quote": "Hạn: nộp đơn học bổng trước 17:00 ngày 15/04/2026 cho năm học 2027-2028.",
+        "evidence_span": "nộp đơn học bổng trước 17:00 ngày 15/04/2026",
+        "note": "Đợt 2027-2028 đã qua hạn tại thời điểm thu thập; không dùng ngày hiện tại để tự đánh trượt hồ sơ.",
+        "unit": "date",
+        "review_reason": "submission_history_missing"
+      }
+    ],
+    "groups": [
+      {
+        "id": "english_options",
+        "operator": "OR",
+        "members": [
+          "ielts_score",
+          "toefl_score",
+          "toefl_essentials_score",
+          "duolingo_score"
+        ]
+      },
+      {
+        "id": "application_conditions",
+        "operator": "AND",
+        "members": [
+          "target_degree",
+          "citizenship",
+          "single_nationality",
+          "residence",
+          "bachelor_completed",
+          "work_years",
+          "field_exclusion",
+          "english_options"
+        ]
+      },
+      {
+        "id": "submission_conditions",
+        "operator": "AND",
+        "members": [
+          "scholarship_application"
+        ]
+      },
+      {
+        "id": "eligibility",
+        "operator": "AND",
+        "members": [
+          "application_conditions",
+          "submission_conditions"
+        ]
+      }
+    ],
+    "root_group": "eligibility"
+  },
+  {
+    "schema_version": "3.0",
+    "scholarship_name": "France Excellence Eiffel Scholarship – PhD component",
+    "source_file": "scholarship_x10_eiffel.txt",
+    "coverage_complete": false,
+    "rules": [
+      {
+        "id": "target_degree",
+        "label": "Bậc học muốn ứng tuyển",
+        "condition_type": "mandatory",
+        "student_field": "target_degree",
+        "operator": "equals",
+        "expected": "phd",
+        "scholarship_field": "study_level",
+        "evidence_quote": "Bậc học: Tiến sĩ",
+        "evidence_span": "Bậc học: Tiến sĩ",
+        "note": "Chỉ so sánh target_degree; current_degree là trình độ hiện tại, không dùng thay thế."
+      },
+      {
+        "id": "french_nationality_exclusion",
+        "label": "Không mang quốc tịch Pháp, kể cả hai quốc tịch",
+        "condition_type": "mandatory",
+        "student_field": "facts.has_french_nationality",
+        "operator": "equals",
+        "expected": false,
+        "scholarship_field": "eligibility.audience",
+        "evidence_quote": "Đối tượng: Ứng viên quốc tế không mang quốc tịch Pháp; người có hai quốc tịch, trong đó có quốc tịch Pháp, không đủ điều kiện.",
+        "evidence_span": "Ứng viên quốc tế không mang quốc tịch Pháp; người có hai quốc tịch, trong đó có quốc tịch Pháp, không đủ điều kiện",
+        "note": "Không suy từ trường citizenship vì trường đó chỉ lưu một quốc tịch."
+      },
+      {
+        "id": "age_limit",
+        "label": "Không quá 35 tuổi",
+        "condition_type": "mandatory",
+        "student_field": "facts.age",
+        "operator": "maximum",
+        "expected": 35,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Không quá 35 tuổi ở bậc tiến sĩ. Thuộc một trong bảy lĩnh vực: Sinh học và Sức khỏe; Chuyển đổi sinh thái; Toán học và Công nghệ số; Khoa học kỹ thuật; Lịch sử, ngôn ngữ và văn minh Pháp; Luật và Khoa học chính trị; Kinh tế và Quản lý. Hồ sơ phải do một cơ sở giáo dục đại học Pháp nộp, ứng viên không tự nộp. Chỉ nhận người nộp lần đầu ở bậc tiến sĩ. Người đang học tại Pháp vẫn được xét ở bậc tiến sĩ, ưu tiên người đang học ở nước ngoài. Suất 12 hoặc 18 tháng mở cho mọi ứng viên; suất 36 tháng chỉ dành cho người chưa học tại Pháp và chưa ghi danh ở cơ sở Pháp.",
+        "evidence_span": "Không quá 35 tuổi ở bậc tiến sĩ",
+        "note": "Tuổi tròn năm; trang Paris-Saclay ghi mốc sinh sau 31/03/1991, cần đối chiếu ngày sinh khi ở sát ngưỡng.",
+        "unit": "years"
+      },
+      {
+        "id": "field_scope",
+        "label": "Lĩnh vực thuộc danh mục Eiffel",
+        "condition_type": "mandatory",
+        "student_field": "facts.eiffel_field",
+        "operator": "in",
+        "expected": [
+          "biology_health",
+          "ecological_transition",
+          "mathematics_digital",
+          "engineering_sciences",
+          "french_history_language_civilization",
+          "law_political_science",
+          "economics_management"
+        ],
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Không quá 35 tuổi ở bậc tiến sĩ. Thuộc một trong bảy lĩnh vực: Sinh học và Sức khỏe; Chuyển đổi sinh thái; Toán học và Công nghệ số; Khoa học kỹ thuật; Lịch sử, ngôn ngữ và văn minh Pháp; Luật và Khoa học chính trị; Kinh tế và Quản lý. Hồ sơ phải do một cơ sở giáo dục đại học Pháp nộp, ứng viên không tự nộp. Chỉ nhận người nộp lần đầu ở bậc tiến sĩ. Người đang học tại Pháp vẫn được xét ở bậc tiến sĩ, ưu tiên người đang học ở nước ngoài. Suất 12 hoặc 18 tháng mở cho mọi ứng viên; suất 36 tháng chỉ dành cho người chưa học tại Pháp và chưa ghi danh ở cơ sở Pháp.",
+        "evidence_span": "Thuộc một trong bảy lĩnh vực: Sinh học và Sức khỏe; Chuyển đổi sinh thái; Toán học và Công nghệ số; Khoa học kỹ thuật; Lịch sử, ngôn ngữ và văn minh Pháp; Luật và Khoa học chính trị; Kinh tế và Quản lý",
+        "note": "eiffel_field là mã lĩnh vực đã khai; không suy từ major."
+      },
+      {
+        "id": "institution_submission",
+        "label": "Có cơ sở Pháp nhận nộp hồ sơ",
+        "condition_type": "mandatory",
+        "student_field": "facts.eiffel_institution_support",
+        "operator": "equals",
+        "expected": true,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Không quá 35 tuổi ở bậc tiến sĩ. Thuộc một trong bảy lĩnh vực: Sinh học và Sức khỏe; Chuyển đổi sinh thái; Toán học và Công nghệ số; Khoa học kỹ thuật; Lịch sử, ngôn ngữ và văn minh Pháp; Luật và Khoa học chính trị; Kinh tế và Quản lý. Hồ sơ phải do một cơ sở giáo dục đại học Pháp nộp, ứng viên không tự nộp. Chỉ nhận người nộp lần đầu ở bậc tiến sĩ. Người đang học tại Pháp vẫn được xét ở bậc tiến sĩ, ưu tiên người đang học ở nước ngoài. Suất 12 hoặc 18 tháng mở cho mọi ứng viên; suất 36 tháng chỉ dành cho người chưa học tại Pháp và chưa ghi danh ở cơ sở Pháp.",
+        "evidence_span": "Hồ sơ phải do một cơ sở giáo dục đại học Pháp nộp",
+        "note": "Ứng viên không tự nộp trực tiếp."
+      },
+      {
+        "id": "first_application",
+        "label": "Nộp lần đầu ở bậc tiến sĩ",
+        "condition_type": "mandatory",
+        "student_field": "facts.eiffel_first_phd_application",
+        "operator": "equals",
+        "expected": true,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Không quá 35 tuổi ở bậc tiến sĩ. Thuộc một trong bảy lĩnh vực: Sinh học và Sức khỏe; Chuyển đổi sinh thái; Toán học và Công nghệ số; Khoa học kỹ thuật; Lịch sử, ngôn ngữ và văn minh Pháp; Luật và Khoa học chính trị; Kinh tế và Quản lý. Hồ sơ phải do một cơ sở giáo dục đại học Pháp nộp, ứng viên không tự nộp. Chỉ nhận người nộp lần đầu ở bậc tiến sĩ. Người đang học tại Pháp vẫn được xét ở bậc tiến sĩ, ưu tiên người đang học ở nước ngoài. Suất 12 hoặc 18 tháng mở cho mọi ứng viên; suất 36 tháng chỉ dành cho người chưa học tại Pháp và chưa ghi danh ở cơ sở Pháp.",
+        "evidence_span": "Chỉ nhận người nộp lần đầu ở bậc tiến sĩ",
+        "note": "Xác nhận lịch sử nộp Eiffel."
+      },
+      {
+        "id": "short_award",
+        "label": "Đăng ký suất 12 hoặc 18 tháng",
+        "condition_type": "mandatory",
+        "student_field": "facts.eiffel_duration_months",
+        "operator": "in",
+        "expected": [
+          12,
+          18
+        ],
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Không quá 35 tuổi ở bậc tiến sĩ. Thuộc một trong bảy lĩnh vực: Sinh học và Sức khỏe; Chuyển đổi sinh thái; Toán học và Công nghệ số; Khoa học kỹ thuật; Lịch sử, ngôn ngữ và văn minh Pháp; Luật và Khoa học chính trị; Kinh tế và Quản lý. Hồ sơ phải do một cơ sở giáo dục đại học Pháp nộp, ứng viên không tự nộp. Chỉ nhận người nộp lần đầu ở bậc tiến sĩ. Người đang học tại Pháp vẫn được xét ở bậc tiến sĩ, ưu tiên người đang học ở nước ngoài. Suất 12 hoặc 18 tháng mở cho mọi ứng viên; suất 36 tháng chỉ dành cho người chưa học tại Pháp và chưa ghi danh ở cơ sở Pháp.",
+        "evidence_span": "Suất 12 hoặc 18 tháng mở cho mọi ứng viên",
+        "note": "Một trong hai nhánh thời lượng.",
+        "unit": "months"
+      },
+      {
+        "id": "long_award",
+        "label": "Đăng ký suất 36 tháng",
+        "condition_type": "mandatory",
+        "student_field": "facts.eiffel_duration_months",
+        "operator": "equals",
+        "expected": 36,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Không quá 35 tuổi ở bậc tiến sĩ. Thuộc một trong bảy lĩnh vực: Sinh học và Sức khỏe; Chuyển đổi sinh thái; Toán học và Công nghệ số; Khoa học kỹ thuật; Lịch sử, ngôn ngữ và văn minh Pháp; Luật và Khoa học chính trị; Kinh tế và Quản lý. Hồ sơ phải do một cơ sở giáo dục đại học Pháp nộp, ứng viên không tự nộp. Chỉ nhận người nộp lần đầu ở bậc tiến sĩ. Người đang học tại Pháp vẫn được xét ở bậc tiến sĩ, ưu tiên người đang học ở nước ngoài. Suất 12 hoặc 18 tháng mở cho mọi ứng viên; suất 36 tháng chỉ dành cho người chưa học tại Pháp và chưa ghi danh ở cơ sở Pháp.",
+        "evidence_span": "suất 36 tháng",
+        "note": "Chỉ đạt khi chưa học tại Pháp.",
+        "unit": "months"
+      },
+      {
+        "id": "not_enrolled_in_france",
+        "label": "Chưa học hoặc ghi danh tại Pháp",
+        "condition_type": "mandatory",
+        "student_field": "facts.enrolled_in_france",
+        "operator": "equals",
+        "expected": false,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Không quá 35 tuổi ở bậc tiến sĩ. Thuộc một trong bảy lĩnh vực: Sinh học và Sức khỏe; Chuyển đổi sinh thái; Toán học và Công nghệ số; Khoa học kỹ thuật; Lịch sử, ngôn ngữ và văn minh Pháp; Luật và Khoa học chính trị; Kinh tế và Quản lý. Hồ sơ phải do một cơ sở giáo dục đại học Pháp nộp, ứng viên không tự nộp. Chỉ nhận người nộp lần đầu ở bậc tiến sĩ. Người đang học tại Pháp vẫn được xét ở bậc tiến sĩ, ưu tiên người đang học ở nước ngoài. Suất 12 hoặc 18 tháng mở cho mọi ứng viên; suất 36 tháng chỉ dành cho người chưa học tại Pháp và chưa ghi danh ở cơ sở Pháp.",
+        "evidence_span": "chỉ dành cho người chưa học tại Pháp và chưa ghi danh ở cơ sở Pháp",
+        "note": "Chỉ bắt buộc với suất 36 tháng."
+      },
+      {
+        "id": "abroad_preference",
+        "label": "Ưu tiên người đang học ở nước ngoài",
+        "condition_type": "preference",
+        "student_field": "facts.enrolled_in_france",
+        "operator": "manual",
+        "expected": false,
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Không quá 35 tuổi ở bậc tiến sĩ. Thuộc một trong bảy lĩnh vực: Sinh học và Sức khỏe; Chuyển đổi sinh thái; Toán học và Công nghệ số; Khoa học kỹ thuật; Lịch sử, ngôn ngữ và văn minh Pháp; Luật và Khoa học chính trị; Kinh tế và Quản lý. Hồ sơ phải do một cơ sở giáo dục đại học Pháp nộp, ứng viên không tự nộp. Chỉ nhận người nộp lần đầu ở bậc tiến sĩ. Người đang học tại Pháp vẫn được xét ở bậc tiến sĩ, ưu tiên người đang học ở nước ngoài. Suất 12 hoặc 18 tháng mở cho mọi ứng viên; suất 36 tháng chỉ dành cho người chưa học tại Pháp và chưa ghi danh ở cơ sở Pháp.",
+        "evidence_span": "ưu tiên người đang học ở nước ngoài",
+        "note": "Đây là ưu tiên, không phải điều kiện loại.",
+        "review_reason": "manual_assessment"
+      },
+      {
+        "id": "admission_gpa",
+        "label": "Ngưỡng GPA đầu vào chưa được nêu",
+        "condition_type": "informational",
+        "student_field": "gpa",
+        "operator": "manual",
+        "expected": null,
+        "scholarship_field": "eligibility.gpa_requirement",
+        "evidence_quote": "GPA tối thiểu: Không nêu trong các trang nguồn đã thu thập.",
+        "evidence_span": "GPA tối thiểu: Không nêu trong các trang nguồn đã thu thập.",
+        "note": "Nguồn không có ngưỡng GPA; không tự đặt ngưỡng.",
+        "review_reason": "requirement_unspecified"
+      },
+      {
+        "id": "admission_ielts",
+        "label": "Ngưỡng IELTS chưa được nêu",
+        "condition_type": "informational",
+        "student_field": "ielts",
+        "operator": "manual",
+        "expected": null,
+        "scholarship_field": "eligibility.ielts_requirement",
+        "evidence_quote": "IELTS tối thiểu: Không nêu trong các trang nguồn đã thu thập.",
+        "evidence_span": "IELTS tối thiểu: Không nêu trong các trang nguồn đã thu thập.",
+        "note": "Không tự đặt ngưỡng IELTS; cần kiểm tra yêu cầu của chương trình.",
+        "review_reason": "requirement_unspecified"
+      },
+      {
+        "id": "scholarship_application",
+        "label": "Hạn nộp đơn học bổng",
+        "condition_type": "mandatory",
+        "student_field": "applications.scholarship_x10_eiffel.scholarship_application.submitted_at",
+        "operator": "manual",
+        "expected": "2027-01-06",
+        "scholarship_field": "deadlines",
+        "evidence_quote": "Hạn: cơ sở Pháp nộp đơn học bổng cho Campus France đến hết 06/01/2027; hạn nội bộ của từng trường sớm hơn.",
+        "evidence_span": "nộp đơn học bổng cho Campus France đến hết 06/01/2027",
+        "note": "Đây là hạn của cơ sở Pháp; hạn nội bộ của trường sớm hơn và cần hỏi riêng.",
+        "unit": "date",
+        "review_reason": "submission_history_missing"
+      }
+    ],
+    "groups": [
+      {
+        "id": "long_award_path",
+        "operator": "AND",
+        "members": [
+          "long_award",
+          "not_enrolled_in_france"
+        ]
+      },
+      {
+        "id": "duration_options",
+        "operator": "OR",
+        "members": [
+          "short_award",
+          "long_award_path"
+        ]
+      },
+      {
+        "id": "application_conditions",
+        "operator": "AND",
+        "members": [
+          "target_degree",
+          "french_nationality_exclusion",
+          "age_limit",
+          "field_scope",
+          "institution_submission",
+          "first_application",
+          "duration_options"
+        ]
+      },
+      {
+        "id": "submission_conditions",
+        "operator": "AND",
+        "members": [
+          "scholarship_application"
+        ]
+      },
+      {
+        "id": "eligibility",
+        "operator": "AND",
+        "members": [
+          "application_conditions",
+          "submission_conditions"
+        ]
+      }
+    ],
+    "root_group": "eligibility"
+  },
+  {
+    "schema_version": "3.0",
+    "scholarship_name": "Học bổng Giả Lập DEMO",
+    "source_file": "scholarship_x11_demo.txt",
+    "coverage_complete": true,
+    "rules": [
+      {
+        "id": "target_degree",
+        "label": "Bậc học muốn ứng tuyển",
+        "condition_type": "mandatory",
+        "student_field": "target_degree",
+        "operator": "equals",
+        "expected": "master",
+        "scholarship_field": "study_level",
+        "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian",
+        "evidence_span": "Bậc học: Thạc sĩ toàn thời gian",
+        "note": "Chỉ so sánh target_degree; current_degree là trình độ hiện tại, không dùng thay thế."
+      },
+      {
+        "id": "full_time",
+        "label": "Học toàn thời gian",
+        "condition_type": "mandatory",
+        "student_field": "facts.full_time",
+        "operator": "equals",
+        "expected": true,
+        "scholarship_field": "study_level",
+        "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian",
+        "evidence_span": "toàn thời gian",
+        "note": "Xác nhận hình thức học."
+      },
+      {
+        "id": "admission_gpa",
+        "label": "GPA tối thiểu 3.0/4.0",
+        "condition_type": "mandatory",
+        "student_field": "gpa",
+        "operator": "minimum",
+        "expected": 3,
+        "gpa_scale": 4,
+        "scholarship_field": "eligibility.gpa_requirement",
+        "evidence_quote": "GPA đầu vào tối thiểu: 3.0/4.0",
+        "evidence_span": "GPA đầu vào tối thiểu: 3.0/4.0",
+        "note": "Chỉ so với GPA thang 4, không tự quy đổi."
+      },
+      {
+        "id": "admission_ielts",
+        "label": "IELTS tối thiểu 6.5",
+        "condition_type": "mandatory",
+        "student_field": "ielts",
+        "operator": "minimum",
+        "expected": 6.5,
+        "scholarship_field": "eligibility.ielts_requirement",
+        "evidence_quote": "IELTS tối thiểu: 6.5",
+        "evidence_span": "IELTS tối thiểu: 6.5",
+        "note": "So điểm tổng đã khai."
+      },
+      {
+        "id": "scholarship_application",
+        "label": "Nộp hồ sơ chậm nhất 31/03/2027",
+        "condition_type": "mandatory",
+        "student_field": "applications.scholarship_x11_demo.scholarship_application.submitted_at",
+        "operator": "on_or_before",
+        "expected": "2027-03-31",
+        "scholarship_field": "eligibility.requirements",
+        "evidence_quote": "Điều kiện: Hồ sơ phải được nộp chậm nhất ngày 31/03/2027.",
+        "evidence_span": "Hồ sơ phải được nộp chậm nhất ngày 31/03/2027",
+        "note": "So theo ngày lịch; submitted_at phải ghi dạng YYYY-MM-DD.",
+        "unit": "date"
+      }
+    ],
+    "groups": [
+      {
+        "id": "application_conditions",
+        "operator": "AND",
+        "members": [
+          "target_degree",
+          "full_time",
+          "admission_gpa",
+          "admission_ielts"
+        ]
+      },
+      {
+        "id": "submission_conditions",
+        "operator": "AND",
+        "members": [
+          "scholarship_application"
+        ]
+      },
+      {
+        "id": "eligibility",
+        "operator": "AND",
+        "members": [
+          "application_conditions",
+          "submission_conditions"
+        ]
+      }
+    ],
+    "root_group": "eligibility"
+  }
+]

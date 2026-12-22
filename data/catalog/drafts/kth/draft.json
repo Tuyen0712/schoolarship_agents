@@ -1,0 +1,150 @@
+{
+  "id": "kth",
+  "status": "approved",
+  "created_at": "2026-12-20T12:31:36+00:00",
+  "source": {
+    "location": "https://www.scholars4dev.com/kth-tuition-fee-waivers-for-non-eu-students/",
+    "retrieved_at": "2026-12-20",
+    "focus": "",
+    "pages": null,
+    "summary": true
+  },
+  "document_sha256": "40baaadd5ce932b246ed6c85b535791ee557d9233b7966d09b6db275941a0358",
+  "document": "Tên: KTH Scholarship\nĐơn vị: KTH Royal Institute of Technology\nQuốc gia: Thụy Điển\nBậc học: Thạc sĩ\nQuyền lợi: Chi trả học phí KTH trong năm thứ nhất và thứ hai nếu kết quả học năm đầu đạt yêu cầu; không bao gồm sinh hoạt phí.\nĐối tượng: Người thuộc quốc gia ngoài EU/EEA/EFTA và phải đóng học phí.\nĐiều kiện: Chọn chương trình thạc sĩ KTH đủ điều kiện làm nguyện vọng thứ nhất và nộp phí xét tuyển. Xét thành tích học tập, trường cử nhân, nghiên cứu, kinh nghiệm, giải thưởng, hoạt động và đóng góp cho phát triển bền vững.\nHạn: 15/01/2027; hồ sơ chứng minh gửi đến hệ thống tuyển sinh trước 01/02/2027.\nGPA tối thiểu: Không có ngưỡng cụ thể trong thông báo.\nIELTS tối thiểu: Không có ngưỡng cụ thể trong thông báo.\nNguồn: https://www.scholars4dev.com/kth-tuition-fee-waivers-for-non-eu-students/\n",
+  "used_lines": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "scholarship": null,
+  "scholarship_checks": {
+    "requires_review": false,
+    "fields": []
+  },
+  "critic_used": true,
+  "extraction": {
+    "rules": [
+      {
+        "id": "r1",
+        "description": "Bậc học thạc sĩ",
+        "condition_type": "mandatory",
+        "field": "target_degree",
+        "operator": "equals",
+        "values": [
+          "master"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Bậc học: Thạc sĩ"
+      },
+      {
+        "id": "r2",
+        "description": "Công dân ngoài EU/EEA/EFTA",
+        "condition_type": "mandatory",
+        "field": "citizenship_outside_eu_eea_efta",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Đối tượng: Người thuộc quốc gia ngoài EU/EEA/EFTA và phải đóng học phí."
+      },
+      {
+        "id": "r3",
+        "description": "Thuộc diện phải đóng học phí",
+        "condition_type": "mandatory",
+        "field": "tuition_fee_liable",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Đối tượng: Người thuộc quốc gia ngoài EU/EEA/EFTA và phải đóng học phí."
+      },
+      {
+        "id": "r4",
+        "description": "Đặt chương trình thạc sĩ KTH làm nguyện vọng thứ nhất",
+        "condition_type": "mandatory",
+        "field": "host_program_first_choice",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Điều kiện: Chọn chương trình thạc sĩ KTH đủ điều kiện làm nguyện vọng thứ nhất và nộp phí xét tuyển."
+      },
+      {
+        "id": "r5",
+        "description": "Đã nộp phí xét tuyển",
+        "condition_type": "mandatory",
+        "field": "application_fee_paid",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Điều kiện: Chọn chương trình thạc sĩ KTH đủ điều kiện làm nguyện vọng thứ nhất và nộp phí xét tuyển."
+      }
+    ],
+    "groups": [
+      {
+        "id": "g1",
+        "operator": "AND",
+        "members": [
+          "r1",
+          "r2",
+          "r3",
+          "r4",
+          "r5"
+        ]
+      }
+    ],
+    "root_group": "g1"
+  },
+  "outcome": "reused",
+  "conditions": [],
+  "discussion": [],
+  "short_texts": {
+    "r1": "Dự tuyển bậc thạc sĩ",
+    "r2": "Không phải công dân EU/EEA/EFTA",
+    "r4": "Chọn chương trình thạc sĩ KTH đủ điều kiện làm nguyện vọng thứ nhất"
+  },
+  "quote_translations": {},
+  "admin_fields": {
+    "name": "KTH Scholarship",
+    "provider": "KTH Royal Institute of Technology",
+    "country": "Thụy Điển",
+    "deadlines": "15/01/2027",
+    "level": "master",
+    "funding": "partial",
+    "funding_value": "Học phí",
+    "region": "Châu Âu",
+    "code": "KTH",
+    "benefits": "Học phí năm đầu: được miễn toàn bộ; Học phí năm thứ hai: tiếp tục được miễn nếu kết quả năm đầu đạt yêu cầu của trường",
+    "remarks": "Trường không nêu cụ thể kết quả năm đầu thế nào là đạt, hãy hỏi trường; Không áp dụng cho một số chương trình liên kết Erasmus+ và EIT",
+    "intro": "Học bổng của Học viện Công nghệ Hoàng gia KTH (Stockholm, Thụy Điển) cho sinh viên ngoài châu Âu học thạc sĩ tại trường trong 1 hoặc 2 năm.",
+    "not_covered": "Sinh hoạt phí: bạn tự trả toàn bộ tiền ăn ở và đi lại; Phí xét tuyển: phải đóng khi nộp hồ sơ vào trường",
+    "steps": "Nộp hồ sơ thạc sĩ trên universityadmissions.se, đặt chương trình của KTH làm nguyện vọng 1 và đóng phí xét tuyển; Điền đơn học bổng trên trang KTH trước 15/01/2027, trong đó viết bạn sẽ đóng góp gì cho phát triển bền vững; Gửi đủ giấy tờ lên universityadmissions.se trước 01/02/2027; Xem kết quả học bổng ngày 01/04/2027",
+    "terms": "universityadmissions.se: cổng nộp hồ sơ chung của các đại học Thụy Điển; Nguyện vọng 1: lựa chọn đầu tiên trong danh sách, nguyện vọng 2 đến 4 không được xét học bổng",
+    "info_sources": "https://www.kth.se/en/2.985/nanotechnology/2.25746/kth-scholarship-1.72827"
+  },
+  "reused_from": "experiments/results/critic_20261220_153121/run_01.json",
+  "corrections": [],
+  "usage": {
+    "llm_calls": 0,
+    "total_tokens": 0
+  },
+  "milestones": [
+    {
+      "date": "01/02/2027",
+      "title": "Gửi hồ sơ chứng minh đến hệ thống tuyển sinh"
+    }
+  ]
+}

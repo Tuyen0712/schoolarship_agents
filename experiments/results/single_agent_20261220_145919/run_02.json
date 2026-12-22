@@ -1,0 +1,2109 @@
+{
+  "format_version": "1.1",
+  "configuration": "single_agent",
+  "run": 2,
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "started_at": "2026-12-20T08:01:10.056912+00:00",
+  "prompt_sha256": "cd5676f5f9c890cd905c6f9ef30f3dff8516e9e2fd3ac3cffcb49ef88454fcbe",
+  "documents": [
+    {
+      "source_file": "scholarship_1_nus.txt",
+      "document_sha256": "0e7ba4cab6975ca7a74ec45874e32ccaa544648ca882f7df939e1655f22dc49d",
+      "status": "succeeded",
+      "error": null,
+      "extraction": {
+        "rules": [
+          {
+            "id": "rule_target_degree",
+            "description": "Bậc học cử nhân",
+            "condition_type": "mandatory",
+            "field": "target_degree",
+            "operator": "equals",
+            "values": [
+              "bachelor"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Bậc học: Cử nhân toàn thời gian"
+          },
+          {
+            "id": "rule_full_time",
+            "description": "Học toàn thời gian",
+            "condition_type": "mandatory",
+            "field": "full_time",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Bậc học: Cử nhân toàn thời gian"
+          },
+          {
+            "id": "rule_citizenship",
+            "description": "Công dân các nước ASEAN đủ điều kiện, bao gồm Việt Nam (không gồm Singapore)",
+            "condition_type": "mandatory",
+            "field": "citizenship",
+            "operator": "manual",
+            "values": [],
+            "gpa_scale": null,
+            "evidence_quote": "Đối tượng: Công dân các nước ASEAN đủ điều kiện, bao gồm Việt Nam (không gồm Singapore)."
+          },
+          {
+            "id": "rule_transfer_student",
+            "description": "Không áp dụng cho sinh viên chuyển trường",
+            "condition_type": "mandatory",
+            "field": "transfer_student",
+            "operator": "equals",
+            "values": [
+              "false"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "không áp dụng cho sinh viên chuyển trường"
+          },
+          {
+            "id": "rule_academic_merit",
+            "description": "Kết quả trung học xuất sắc",
+            "condition_type": "selection",
+            "field": "academic_merit",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Điều kiện: Kết quả trung học xuất sắc, có năng lực lãnh đạo và hoạt động ngoại khóa."
+          },
+          {
+            "id": "rule_leadership",
+            "description": "Có năng lực lãnh đạo",
+            "condition_type": "selection",
+            "field": "leadership",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "có năng lực lãnh đạo và hoạt động ngoại khóa."
+          },
+          {
+            "id": "rule_extracurricular",
+            "description": "Có hoạt động ngoại khóa",
+            "condition_type": "selection",
+            "field": "extracurricular",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "và hoạt động ngoại khóa."
+          },
+          {
+            "id": "rule_renewal_gpa",
+            "description": "GPA tối thiểu 3.50 để gia hạn",
+            "condition_type": "renewal",
+            "field": "gpa",
+            "operator": "minimum",
+            "values": [
+              "3.50"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Để gia hạn cần GPA tối thiểu 3,50 hoặc tương đương và hạnh kiểm tốt."
+          },
+          {
+            "id": "rule_renewal_conduct",
+            "description": "Hạnh kiểm tốt để gia hạn",
+            "condition_type": "renewal",
+            "field": "other",
+            "operator": "manual",
+            "values": [],
+            "gpa_scale": null,
+            "evidence_quote": "và hạnh kiểm tốt."
+          },
+          {
+            "id": "rule_obligation_work",
+            "description": "Nghĩa vụ làm việc 3 năm",
+            "condition_type": "obligation",
+            "field": "other",
+            "operator": "manual",
+            "values": [],
+            "gpa_scale": null,
+            "evidence_quote": "Nhận MOE Tuition Grant có nghĩa vụ làm việc 3 năm cho công ty đăng ký tại Singapore."
+          }
+        ],
+        "groups": [
+          {
+            "id": "root_group",
+            "operator": "AND",
+            "members": [
+              "rule_target_degree",
+              "rule_full_time",
+              "rule_citizenship",
+              "rule_transfer_student"
+            ]
+          }
+        ],
+        "root_group": "root_group"
+      },
+      "metrics": {
+        "run_id": "6019f1f3-e344-4104-b938-3d0d87f0fafc",
+        "status": "succeeded",
+        "error_type": null,
+        "started_at": "2026-12-20T08:01:15.059296+00:00",
+        "finished_at": "2026-12-20T08:01:18.040663+00:00",
+        "duration_seconds": 2.990067,
+        "timing_scope": "pipeline processing; excludes writing output files",
+        "stage_seconds": {},
+        "llm_calls": 1,
+        "call_count_scope": "SDK requests attempted with retries disabled; not a billing count",
+        "token_totals": {
+          "input_tokens": 3017,
+          "output_tokens": 1096,
+          "total_tokens": 4113
+        },
+        "api_calls": [
+          {
+            "attempt": 1,
+            "provider": "gemini",
+            "model": "gemini-3.5-flash-lite",
+            "endpoint": "chat/completions",
+            "started_at": "2026-12-20T08:01:15.059296+00:00",
+            "finished_at": "2026-12-20T08:01:18.040663+00:00",
+            "duration_seconds": 2.989657,
+            "status": "succeeded",
+            "http_status": 200,
+            "request_id": null,
+            "response_id": "QYsna4fZNbq-vr0P8MjauAs",
+            "tokens": {
+              "input_tokens": 3017,
+              "output_tokens": 1096,
+              "total_tokens": 4113,
+              "cached_input_tokens": null,
+              "reasoning_tokens": null
+            },
+            "error_type": null
+          }
+        ]
+      }
+    },
+    {
+      "source_file": "scholarship_2_kth.txt",
+      "document_sha256": "40baaadd5ce932b246ed6c85b535791ee557d9233b7966d09b6db275941a0358",
+      "status": "succeeded",
+      "error": null,
+      "extraction": {
+        "rules": [
+          {
+            "id": "r1",
+            "description": "Bậc học thạc sĩ",
+            "condition_type": "mandatory",
+            "field": "target_degree",
+            "operator": "equals",
+            "values": [
+              "master"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Bậc học: Thạc sĩ"
+          },
+          {
+            "id": "r2",
+            "description": "Công dân ngoài EU/EEA/EFTA",
+            "condition_type": "mandatory",
+            "field": "citizenship_outside_eu_eea_efta",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Người thuộc quốc gia ngoài EU/EEA/EFTA"
+          },
+          {
+            "id": "r3",
+            "description": "Phải đóng học phí",
+            "condition_type": "mandatory",
+            "field": "tuition_fee_liable",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "phải đóng học phí"
+          },
+          {
+            "id": "r4",
+            "description": "Đặt chương trình thạc sĩ KTH làm nguyện vọng thứ nhất",
+            "condition_type": "mandatory",
+            "field": "host_program_first_choice",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Chọn chương trình thạc sĩ KTH đủ điều kiện làm nguyện vọng thứ nhất"
+          },
+          {
+            "id": "r5",
+            "description": "Nộp phí xét tuyển",
+            "condition_type": "mandatory",
+            "field": "application_fee_paid",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "nộp phí xét tuyển"
+          },
+          {
+            "id": "r6",
+            "description": "Chương trình thạc sĩ KTH đủ điều kiện",
+            "condition_type": "mandatory",
+            "field": "program_in_eligible_list",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Chọn chương trình thạc sĩ KTH đủ điều kiện"
+          }
+        ],
+        "groups": [
+          {
+            "id": "g1",
+            "operator": "AND",
+            "members": [
+              "r1",
+              "r2",
+              "r3",
+              "r4",
+              "r5",
+              "r6"
+            ]
+          }
+        ],
+        "root_group": "g1"
+      },
+      "metrics": {
+        "run_id": "e7ea6630-a4d5-4287-9fc5-70dd887ff8c9",
+        "status": "succeeded",
+        "error_type": null,
+        "started_at": "2026-12-20T08:01:23.055129+00:00",
+        "finished_at": "2026-12-20T08:01:26.078932+00:00",
+        "duration_seconds": 3.024313,
+        "timing_scope": "pipeline processing; excludes writing output files",
+        "stage_seconds": {},
+        "llm_calls": 1,
+        "call_count_scope": "SDK requests attempted with retries disabled; not a billing count",
+        "token_totals": {
+          "input_tokens": 2973,
+          "output_tokens": 726,
+          "total_tokens": 3699
+        },
+        "api_calls": [
+          {
+            "attempt": 1,
+            "provider": "gemini",
+            "model": "gemini-3.5-flash-lite",
+            "endpoint": "chat/completions",
+            "started_at": "2026-12-20T08:01:23.055129+00:00",
+            "finished_at": "2026-12-20T08:01:26.078932+00:00",
+            "duration_seconds": 3.023879,
+            "status": "succeeded",
+            "http_status": 200,
+            "request_id": null,
+            "response_id": "SYsna_idN7mJ0-kPxJDO4AE",
+            "tokens": {
+              "input_tokens": 2973,
+              "output_tokens": 726,
+              "total_tokens": 3699,
+              "cached_input_tokens": null,
+              "reasoning_tokens": null
+            },
+            "error_type": null
+          }
+        ]
+      }
+    },
+    {
+      "source_file": "scholarship_3_sisgp.txt",
+      "document_sha256": "6f4fbc4f7bc4e83fcbf5df099376b99cf6afc527c5c7b4660cee63c38eeaec85",
+      "status": "succeeded",
+      "error": null,
+      "extraction": {
+        "rules": [
+          {
+            "id": "rule_target_degree",
+            "description": "Bậc học là thạc sĩ",
+            "condition_type": "mandatory",
+            "field": "target_degree",
+            "operator": "equals",
+            "values": [
+              "master"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện"
+          },
+          {
+            "id": "rule_full_time",
+            "description": "Học toàn thời gian",
+            "condition_type": "mandatory",
+            "field": "full_time",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện"
+          },
+          {
+            "id": "rule_duration_years",
+            "description": "Thời lượng chương trình học 1 đến 2 năm",
+            "condition_type": "mandatory",
+            "field": "duration_years",
+            "operator": "between",
+            "values": [
+              "1",
+              "2"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện"
+          },
+          {
+            "id": "rule_program_in_eligible_list",
+            "description": "Chương trình thuộc danh mục đủ điều kiện",
+            "condition_type": "mandatory",
+            "field": "program_in_eligible_list",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện"
+          },
+          {
+            "id": "rule_citizenship",
+            "description": "Là công dân của một trong 34 nước được liệt kê",
+            "condition_type": "mandatory",
+            "field": "citizenship",
+            "operator": "manual",
+            "values": [],
+            "gpa_scale": null,
+            "evidence_quote": "Đối tượng: Công dân 34 nước được liệt kê, có Việt Nam."
+          },
+          {
+            "id": "rule_tuition_fee_liable",
+            "description": "Thuộc diện đóng học phí",
+            "condition_type": "mandatory",
+            "field": "tuition_fee_liable",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Điều kiện: Đăng ký ngành thạc sĩ đủ điều kiện, thuộc diện đóng học phí; có kinh nghiệm làm việc (đa số quốc gia cần ít nhất 3.000 giờ trước tháng 02/2027) và kinh nghiệm lãnh đạo."
+          },
+          {
+            "id": "rule_work_experience",
+            "description": "Có kinh nghiệm làm việc",
+            "condition_type": "mandatory",
+            "field": "work_experience",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Điều kiện: Đăng ký ngành thạc sĩ đủ điều kiện, thuộc diện đóng học phí; có kinh nghiệm làm việc (đa số quốc gia cần ít nhất 3.000 giờ trước tháng 02/2027) và kinh nghiệm lãnh đạo."
+          },
+          {
+            "id": "rule_work_hours",
+            "description": "Có ít nhất 3000 giờ làm việc",
+            "condition_type": "mandatory",
+            "field": "work_hours",
+            "operator": "minimum",
+            "values": [
+              "3000"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "có kinh nghiệm làm việc (đa số quốc gia cần ít nhất 3.000 giờ trước tháng 02/2027)"
+          },
+          {
+            "id": "rule_leadership",
+            "description": "Có kinh nghiệm lãnh đạo",
+            "condition_type": "mandatory",
+            "field": "leadership",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "và kinh nghiệm lãnh đạo."
+          },
+          {
+            "id": "rule_lived_in_host_country",
+            "description": "Không vi phạm quy định loại trừ liên quan đến thời gian sống ở Thụy Điển",
+            "condition_type": "mandatory",
+            "field": "lived_in_host_country",
+            "operator": "equals",
+            "values": [
+              "false"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Có một số trường hợp loại trừ liên quan đến thời gian sống, học ở Thụy Điển và từng nhận học bổng SI."
+          },
+          {
+            "id": "rule_studied_in_host_country",
+            "description": "Không vi phạm quy định loại trừ liên quan đến thời gian học ở Thụy Điển",
+            "condition_type": "mandatory",
+            "field": "studied_in_host_country",
+            "operator": "equals",
+            "values": [
+              "false"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Có một số trường hợp loại trừ liên quan đến thời gian sống, học ở Thụy Điển và từng nhận học bổng SI."
+          },
+          {
+            "id": "rule_previous_award_of_provider",
+            "description": "Chưa từng nhận học bổng SI trước đây",
+            "condition_type": "mandatory",
+            "field": "previous_award_of_provider",
+            "operator": "equals",
+            "values": [
+              "false"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Có một số trường hợp loại trừ liên quan đến thời gian sống, học ở Thụy Điển và từng nhận học bổng SI."
+          }
+        ],
+        "groups": [
+          {
+            "id": "group_root",
+            "operator": "AND",
+            "members": [
+              "rule_target_degree",
+              "rule_full_time",
+              "rule_duration_years",
+              "rule_program_in_eligible_list",
+              "rule_citizenship",
+              "rule_tuition_fee_liable",
+              "rule_work_experience",
+              "rule_work_hours",
+              "rule_leadership",
+              "rule_lived_in_host_country",
+              "rule_studied_in_host_country",
+              "rule_previous_award_of_provider"
+            ]
+          }
+        ],
+        "root_group": "group_root"
+      },
+      "metrics": {
+        "run_id": "ccf027f3-796a-4281-9e1f-ab651d8eeb4c",
+        "status": "succeeded",
+        "error_type": null,
+        "started_at": "2026-12-20T08:01:31.085329+00:00",
+        "finished_at": "2026-12-20T08:01:35.499680+00:00",
+        "duration_seconds": 4.426356,
+        "timing_scope": "pipeline processing; excludes writing output files",
+        "stage_seconds": {},
+        "llm_calls": 1,
+        "call_count_scope": "SDK requests attempted with retries disabled; not a billing count",
+        "token_totals": {
+          "input_tokens": 3067,
+          "output_tokens": 1703,
+          "total_tokens": 4770
+        },
+        "api_calls": [
+          {
+            "attempt": 1,
+            "provider": "gemini",
+            "model": "gemini-3.5-flash-lite",
+            "endpoint": "chat/completions",
+            "started_at": "2026-12-20T08:01:31.085329+00:00",
+            "finished_at": "2026-12-20T08:01:35.499680+00:00",
+            "duration_seconds": 4.425863,
+            "status": "succeeded",
+            "http_status": 200,
+            "request_id": null,
+            "response_id": "UYsna6yjOv_IrfcP0sGAkQc",
+            "tokens": {
+              "input_tokens": 3067,
+              "output_tokens": 1703,
+              "total_tokens": 4770,
+              "cached_input_tokens": null,
+              "reasoning_tokens": null
+            },
+            "error_type": null
+          }
+        ]
+      }
+    },
+    {
+      "source_file": "scholarship_4_chalmers.txt",
+      "document_sha256": "4f6525d2190ac1f74c16c4244ce42ea5bdeea2db72453a3e125873563396a336",
+      "status": "succeeded",
+      "error": null,
+      "extraction": {
+        "rules": [
+          {
+            "id": "r1",
+            "description": "Bậc học thạc sĩ",
+            "condition_type": "mandatory",
+            "field": "target_degree",
+            "operator": "equals",
+            "values": [
+              "master"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Bậc học: Thạc sĩ"
+          },
+          {
+            "id": "r2",
+            "description": "Công dân ngoài EU/EEA",
+            "condition_type": "mandatory",
+            "field": "citizenship_outside_eu_eea",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Công dân ngoài EU/EEA"
+          },
+          {
+            "id": "r3",
+            "description": "Phải đóng học phí",
+            "condition_type": "mandatory",
+            "field": "tuition_fee_liable",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "phải đóng học phí."
+          },
+          {
+            "id": "r4",
+            "description": "Đăng ký năm đầu chương trình thạc sĩ tại Chalmers",
+            "condition_type": "mandatory",
+            "field": "program_application_submitted",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Đăng ký năm đầu chương trình thạc sĩ tại Chalmers."
+          },
+          {
+            "id": "r5",
+            "description": "Xét thành tích học tập",
+            "condition_type": "selection",
+            "field": "academic_merit",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Xét thành tích học tập"
+          },
+          {
+            "id": "r6",
+            "description": "Xét uy tín trường đã học",
+            "condition_type": "selection",
+            "field": "other",
+            "operator": "manual",
+            "values": [],
+            "gpa_scale": null,
+            "evidence_quote": "uy tín trường đã học"
+          },
+          {
+            "id": "r7",
+            "description": "Xét thứ tự ưu tiên khi nộp đơn",
+            "condition_type": "selection",
+            "field": "other",
+            "operator": "manual",
+            "values": [],
+            "gpa_scale": null,
+            "evidence_quote": "thứ tự ưu tiên khi nộp đơn"
+          }
+        ],
+        "groups": [
+          {
+            "id": "g1",
+            "operator": "AND",
+            "members": [
+              "r1",
+              "r2",
+              "r3",
+              "r4"
+            ]
+          }
+        ],
+        "root_group": "g1"
+      },
+      "metrics": {
+        "run_id": "74b6865c-a102-4b7c-9753-f5eb0233be4b",
+        "status": "succeeded",
+        "error_type": null,
+        "started_at": "2026-12-20T08:01:40.518423+00:00",
+        "finished_at": "2026-12-20T08:01:43.376412+00:00",
+        "duration_seconds": 2.865692,
+        "timing_scope": "pipeline processing; excludes writing output files",
+        "stage_seconds": {},
+        "llm_calls": 1,
+        "call_count_scope": "SDK requests attempted with retries disabled; not a billing count",
+        "token_totals": {
+          "input_tokens": 2956,
+          "output_tokens": 761,
+          "total_tokens": 3717
+        },
+        "api_calls": [
+          {
+            "attempt": 1,
+            "provider": "gemini",
+            "model": "gemini-3.5-flash-lite",
+            "endpoint": "chat/completions",
+            "started_at": "2026-12-20T08:01:40.519485+00:00",
+            "finished_at": "2026-12-20T08:01:43.376412+00:00",
+            "duration_seconds": 2.865222,
+            "status": "succeeded",
+            "http_status": 200,
+            "request_id": null,
+            "response_id": "W4sna57gF-W32roPy6aI6AI",
+            "tokens": {
+              "input_tokens": 2956,
+              "output_tokens": 761,
+              "total_tokens": 3717,
+              "cached_input_tokens": null,
+              "reasoning_tokens": null
+            },
+            "error_type": null
+          }
+        ]
+      }
+    },
+    {
+      "source_file": "scholarship_5_oxford.txt",
+      "document_sha256": "980071dc8bacceebe38ef621b6f6a9a5e926bef45eb6ce9a6d6a991a7efd59f2",
+      "status": "succeeded",
+      "error": null,
+      "extraction": {
+        "rules": [
+          {
+            "id": "r1",
+            "description": "Bậc học cử nhân",
+            "condition_type": "mandatory",
+            "field": "target_degree",
+            "operator": "equals",
+            "values": [
+              "bachelor"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Bậc học: Cử nhân, trừ Y khoa"
+          },
+          {
+            "id": "r2",
+            "description": "Không học ngành y khoa",
+            "condition_type": "mandatory",
+            "field": "program_field",
+            "operator": "not_in",
+            "values": [
+              "medicine"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Bậc học: Cử nhân, trừ Y khoa"
+          },
+          {
+            "id": "r3",
+            "description": "Ứng viên từ các nước thuộc danh sách nhận hỗ trợ phát triển chính thức DAC/OECD",
+            "condition_type": "mandatory",
+            "field": "citizenship",
+            "operator": "manual",
+            "values": [],
+            "gpa_scale": null,
+            "evidence_quote": "Đối tượng: Ứng viên từ các nước thuộc danh sách nhận hỗ trợ phát triển chính thức DAC/OECD."
+          },
+          {
+            "id": "r4",
+            "description": "Đã nhận thư mời học Oxford",
+            "condition_type": "mandatory",
+            "field": "admission_offer",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Điều kiện: Đã nhận thư mời học Oxford"
+          },
+          {
+            "id": "r5",
+            "description": "Có năng lực học thuật rất cao",
+            "condition_type": "mandatory",
+            "field": "academic_merit",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "có năng lực học thuật rất cao"
+          },
+          {
+            "id": "r6",
+            "description": "Cần hỗ trợ tài chính",
+            "condition_type": "mandatory",
+            "field": "financial_need",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "cần hỗ trợ tài chính"
+          },
+          {
+            "id": "r7",
+            "description": "Có đóng góp xã hội",
+            "condition_type": "mandatory",
+            "field": "social_contribution",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "có đóng góp xã hội"
+          },
+          {
+            "id": "r8",
+            "description": "Dự định trở về quốc gia cư trú sau tốt nghiệp",
+            "condition_type": "mandatory",
+            "field": "intends_return_home",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "dự định trở về quốc gia cư trú sau tốt nghiệp."
+          },
+          {
+            "id": "r9",
+            "description": "Ưu tiên người chưa học bậc đại học",
+            "condition_type": "preference",
+            "field": "previous_university_study",
+            "operator": "equals",
+            "values": [
+              "false"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Ưu tiên người chưa học bậc đại học."
+          }
+        ],
+        "groups": [
+          {
+            "id": "g_root",
+            "operator": "AND",
+            "members": [
+              "r1",
+              "r2",
+              "r3",
+              "r4",
+              "r5",
+              "r6",
+              "r7",
+              "r8"
+            ]
+          }
+        ],
+        "root_group": "g_root"
+      },
+      "metrics": {
+        "run_id": "5b784bdd-730f-425c-a8ce-6fca2cbaaa12",
+        "status": "succeeded",
+        "error_type": null,
+        "started_at": "2026-12-20T08:01:48.392811+00:00",
+        "finished_at": "2026-12-20T08:01:52.682945+00:00",
+        "duration_seconds": 4.28985,
+        "timing_scope": "pipeline processing; excludes writing output files",
+        "stage_seconds": {},
+        "llm_calls": 1,
+        "call_count_scope": "SDK requests attempted with retries disabled; not a billing count",
+        "token_totals": {
+          "input_tokens": 2986,
+          "output_tokens": 1030,
+          "total_tokens": 4016
+        },
+        "api_calls": [
+          {
+            "attempt": 1,
+            "provider": "gemini",
+            "model": "gemini-3.5-flash-lite",
+            "endpoint": "chat/completions",
+            "started_at": "2026-12-20T08:01:48.392811+00:00",
+            "finished_at": "2026-12-20T08:01:52.680936+00:00",
+            "duration_seconds": 4.289217,
+            "status": "succeeded",
+            "http_status": 200,
+            "request_id": null,
+            "response_id": "Y4sna62mC5eWvr0P3KiJsQ8",
+            "tokens": {
+              "input_tokens": 2986,
+              "output_tokens": 1030,
+              "total_tokens": 4016,
+              "cached_input_tokens": null,
+              "reasoning_tokens": null
+            },
+            "error_type": null
+          }
+        ]
+      }
+    },
+    {
+      "source_file": "scholarship_6_turkiye.txt",
+      "document_sha256": "fee2061b86e916386675bf496a348e8af39d9de8e6bcee6b84ffcfaca07ba9ba",
+      "status": "succeeded",
+      "error": null,
+      "extraction": {
+        "rules": [
+          {
+            "id": "rule_target_degree",
+            "description": "Bậc học của chương trình dự tuyển phải là cử nhân",
+            "condition_type": "mandatory",
+            "field": "target_degree",
+            "operator": "equals",
+            "values": [
+              "bachelor"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Bậc học: Cử nhân"
+          },
+          {
+            "id": "rule_citizenship_exclude_turkey",
+            "description": "Không phải công dân Thổ Nhĩ Kỳ",
+            "condition_type": "mandatory",
+            "field": "has_host_country_nationality",
+            "operator": "equals",
+            "values": [
+              "false"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "trừ công dân Thổ Nhĩ Kỳ và người đã mất quốc tịch Thổ Nhĩ Kỳ."
+          },
+          {
+            "id": "rule_citizenship_exclude_lost",
+            "description": "Chưa từng mất quốc tịch Thổ Nhĩ Kỳ",
+            "condition_type": "mandatory",
+            "field": "lost_host_country_citizenship",
+            "operator": "equals",
+            "values": [
+              "false"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "trừ công dân Thổ Nhĩ Kỳ và người đã mất quốc tịch Thổ Nhĩ Kỳ."
+          },
+          {
+            "id": "rule_age",
+            "description": "Dưới 21 tuổi đối với bậc cử nhân",
+            "condition_type": "mandatory",
+            "field": "age",
+            "operator": "maximum",
+            "values": [
+              "20"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Dưới 21 tuổi đối với bậc cử nhân."
+          },
+          {
+            "id": "rule_previous_level_graduated",
+            "description": "Đã tốt nghiệp bậc học trước, hoặc sẽ tốt nghiệp trước tháng 8 của năm học hiện tại",
+            "condition_type": "mandatory",
+            "field": "previous_level_graduated",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Đã tốt nghiệp bậc học trước, hoặc sẽ tốt nghiệp trước tháng 8 của năm học hiện tại."
+          },
+          {
+            "id": "rule_enrolled_same_level_in_host_country",
+            "description": "Không nhận người đang học tại đại học Thổ Nhĩ Kỳ ở cùng bậc học dự tuyển",
+            "condition_type": "mandatory",
+            "field": "enrolled_same_level_in_host_country",
+            "operator": "equals",
+            "values": [
+              "false"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Không nhận người đang học tại đại học Thổ Nhĩ Kỳ ở cùng bậc học dự tuyển."
+          },
+          {
+            "id": "rule_gpa_general",
+            "description": "GPA đầu vào tối thiểu 70 trên 100 đối với ngành ngoài nhóm Khoa học Sức khỏe",
+            "condition_type": "mandatory",
+            "field": "gpa",
+            "operator": "minimum",
+            "values": [
+              "70"
+            ],
+            "gpa_scale": 100.0,
+            "evidence_quote": "GPA đầu vào tối thiểu: 70/100 đối với ngành ngoài nhóm Khoa học Sức khỏe"
+          },
+          {
+            "id": "rule_not_health_field",
+            "description": "Thuộc ngành ngoài nhóm Khoa học Sức khỏe",
+            "condition_type": "mandatory",
+            "field": "program_field",
+            "operator": "not_in",
+            "values": [
+              "medicine",
+              "dentistry",
+              "pharmacy",
+              "nursing",
+              "public_health"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "70/100 đối với ngành ngoài nhóm Khoa học Sức khỏe"
+          },
+          {
+            "id": "rule_gpa_health",
+            "description": "GPA đầu vào tối thiểu 90 trên 100 đối với nhóm Khoa học Sức khỏe",
+            "condition_type": "mandatory",
+            "field": "gpa",
+            "operator": "minimum",
+            "values": [
+              "90"
+            ],
+            "gpa_scale": 100.0,
+            "evidence_quote": "90/100 đối với nhóm Khoa học Sức khỏe (Y, Nha, Dược)."
+          },
+          {
+            "id": "rule_is_health_field",
+            "description": "Thuộc nhóm Khoa học Sức khỏe",
+            "condition_type": "mandatory",
+            "field": "program_field",
+            "operator": "in",
+            "values": [
+              "medicine",
+              "dentistry",
+              "pharmacy"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "90/100 đối với nhóm Khoa học Sức khỏe (Y, Nha, Dược)."
+          }
+        ],
+        "groups": [
+          {
+            "id": "group_gpa_cases",
+            "operator": "OR",
+            "members": [
+              "group_general_gpa_branch",
+              "group_health_gpa_branch"
+            ]
+          },
+          {
+            "id": "group_general_gpa_branch",
+            "operator": "AND",
+            "members": [
+              "rule_gpa_general",
+              "rule_not_health_field"
+            ]
+          },
+          {
+            "id": "group_health_gpa_branch",
+            "operator": "AND",
+            "members": [
+              "rule_gpa_health",
+              "rule_is_health_field"
+            ]
+          },
+          {
+            "id": "root_group",
+            "operator": "AND",
+            "members": [
+              "rule_target_degree",
+              "rule_citizenship_exclude_turkey",
+              "rule_citizenship_exclude_lost",
+              "rule_age",
+              "rule_previous_level_graduated",
+              "rule_enrolled_same_level_in_host_country",
+              "group_gpa_cases"
+            ]
+          }
+        ],
+        "root_group": "root_group"
+      },
+      "metrics": {
+        "run_id": "692a3ba7-a929-4f2c-8e27-37be9392d51a",
+        "status": "succeeded",
+        "error_type": null,
+        "started_at": "2026-12-20T08:01:57.691632+00:00",
+        "finished_at": "2026-12-20T08:02:02.982878+00:00",
+        "duration_seconds": 5.305627,
+        "timing_scope": "pipeline processing; excludes writing output files",
+        "stage_seconds": {},
+        "llm_calls": 1,
+        "call_count_scope": "SDK requests attempted with retries disabled; not a billing count",
+        "token_totals": {
+          "input_tokens": 3089,
+          "output_tokens": 1606,
+          "total_tokens": 4695
+        },
+        "api_calls": [
+          {
+            "attempt": 1,
+            "provider": "gemini",
+            "model": "gemini-3.5-flash-lite",
+            "endpoint": "chat/completions",
+            "started_at": "2026-12-20T08:01:57.691632+00:00",
+            "finished_at": "2026-12-20T08:02:02.982878+00:00",
+            "duration_seconds": 5.305147,
+            "status": "succeeded",
+            "http_status": 200,
+            "request_id": null,
+            "response_id": "bIsna_2jL7Hhvr0Pp8bl-A8",
+            "tokens": {
+              "input_tokens": 3089,
+              "output_tokens": 1606,
+              "total_tokens": 4695,
+              "cached_input_tokens": null,
+              "reasoning_tokens": null
+            },
+            "error_type": null
+          }
+        ]
+      }
+    },
+    {
+      "source_file": "scholarship_7_twente.txt",
+      "document_sha256": "04e519b6e46e9b0983b3395d4ebc9f2e54f1b469b9a6fd661699e20ba3246e51",
+      "status": "succeeded",
+      "error": null,
+      "extraction": {
+        "rules": [
+          {
+            "id": "rule_target_degree",
+            "description": "Bậc học Thạc sĩ",
+            "condition_type": "mandatory",
+            "field": "target_degree",
+            "operator": "equals",
+            "values": [
+              "master"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Bậc học: Thạc sĩ"
+          },
+          {
+            "id": "rule_citizenship",
+            "description": "Công dân ngoài EU/EEA, thuộc các nước được liệt kê trên trang học bổng",
+            "condition_type": "mandatory",
+            "field": "citizenship",
+            "operator": "manual",
+            "values": [],
+            "gpa_scale": null,
+            "evidence_quote": "Công dân ngoài EU/EEA, thuộc các nước được liệt kê trên trang học bổng."
+          },
+          {
+            "id": "rule_citizenship_outside_eu_eea",
+            "description": "Công dân ngoài EU/EEA",
+            "condition_type": "mandatory",
+            "field": "citizenship_outside_eu_eea",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Công dân ngoài EU/EEA"
+          },
+          {
+            "id": "rule_admission_offer",
+            "description": "Đã được nhận (kể cả tạm thời) vào chương trình thạc sĩ UT đủ điều kiện",
+            "condition_type": "mandatory",
+            "field": "admission_offer",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Đã được nhận (kể cả tạm thời) vào chương trình thạc sĩ UT đủ điều kiện"
+          },
+          {
+            "id": "rule_excluded_faculty_program",
+            "description": "Loại trừ chương trình của khoa ITC",
+            "condition_type": "mandatory",
+            "field": "excluded_faculty_program",
+            "operator": "equals",
+            "values": [
+              "false"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "loại trừ chương trình của khoa ITC"
+          },
+          {
+            "id": "rule_preparatory_program",
+            "description": "Không phải chương trình dự bị thạc sĩ",
+            "condition_type": "mandatory",
+            "field": "preparatory_program",
+            "operator": "equals",
+            "values": [
+              "false"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "chương trình dự bị thạc sĩ"
+          },
+          {
+            "id": "rule_graduate_of_host_institution",
+            "description": "Chưa từng tốt nghiệp chương trình nào của UT",
+            "condition_type": "mandatory",
+            "field": "graduate_of_host_institution",
+            "operator": "equals",
+            "values": [
+              "false"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Chưa từng tốt nghiệp chương trình nào của UT"
+          },
+          {
+            "id": "rule_current_student_of_host_institution",
+            "description": "Không phải sinh viên UT hiện tại",
+            "condition_type": "mandatory",
+            "field": "current_student_of_host_institution",
+            "operator": "equals",
+            "values": [
+              "false"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "không phải sinh viên UT hiện tại"
+          },
+          {
+            "id": "rule_statutory_fee_eligible",
+            "description": "Không thuộc diện học phí luật định",
+            "condition_type": "mandatory",
+            "field": "statutory_fee_eligible",
+            "operator": "equals",
+            "values": [
+              "false"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Không thuộc diện học phí luật định"
+          },
+          {
+            "id": "rule_host_student_loan_eligible",
+            "description": "Không đủ điều kiện vay sinh viên Hà Lan",
+            "condition_type": "mandatory",
+            "field": "host_student_loan_eligible",
+            "operator": "equals",
+            "values": [
+              "false"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "không đủ điều kiện vay sinh viên Hà Lan"
+          },
+          {
+            "id": "rule_class_rank_top_percent",
+            "description": "Thuộc nhóm 5-10% đứng đầu khóa tốt nghiệp tại trường đã học",
+            "condition_type": "mandatory",
+            "field": "class_rank_top_percent",
+            "operator": "between",
+            "values": [
+              "5",
+              "10"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Thuộc nhóm 5–10% đứng đầu khóa tốt nghiệp tại trường đã học."
+          },
+          {
+            "id": "rule_ielts",
+            "description": "IELTS Academic 6.5 tổng điểm",
+            "condition_type": "mandatory",
+            "field": "ielts",
+            "operator": "minimum",
+            "values": [
+              "6.5"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "IELTS Academic 6.5 tổng điểm"
+          },
+          {
+            "id": "rule_ielts_min_section",
+            "description": "IELTS 6.0 ở từng phần thi",
+            "condition_type": "mandatory",
+            "field": "ielts_min_section",
+            "operator": "minimum",
+            "values": [
+              "6.0"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "6.0 ở từng phần thi"
+          },
+          {
+            "id": "rule_toefl_ibt",
+            "description": "TOEFL iBT 100 tổng điểm",
+            "condition_type": "mandatory",
+            "field": "toefl_ibt",
+            "operator": "minimum",
+            "values": [
+              "100"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "TOEFL iBT thi trước tháng 01/2026 đạt 100 tổng điểm"
+          },
+          {
+            "id": "rule_toefl_ibt_min_section",
+            "description": "TOEFL iBT 25 ở từng phần thi",
+            "condition_type": "mandatory",
+            "field": "toefl_ibt_min_section",
+            "operator": "minimum",
+            "values": [
+              "25"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "25 ở từng phần thi"
+          },
+          {
+            "id": "rule_other_english_certificate_met",
+            "description": "Chứng chỉ khác UT chấp nhận và đạt ngưỡng riêng",
+            "condition_type": "mandatory",
+            "field": "other_english_certificate_met",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "chứng chỉ khác UT chấp nhận và đạt ngưỡng riêng"
+          },
+          {
+            "id": "rule_english_exemption",
+            "description": "Thuộc diện miễn chính thức của UT",
+            "condition_type": "mandatory",
+            "field": "english_exemption",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "thuộc diện miễn chính thức của UT"
+          },
+          {
+            "id": "rule_renewal_gpa",
+            "description": "Điểm trung bình từ 7/10 vào cuối quý ba năm đầu",
+            "condition_type": "renewal",
+            "field": "gpa",
+            "operator": "minimum",
+            "values": [
+              "7"
+            ],
+            "gpa_scale": 10.0,
+            "evidence_quote": "cuối quý ba năm đầu đạt điểm trung bình từ 7/10"
+          }
+        ],
+        "groups": [
+          {
+            "id": "group_english_or",
+            "operator": "OR",
+            "members": [
+              "group_ielts_and",
+              "group_toefl_and",
+              "rule_other_english_certificate_met",
+              "rule_english_exemption"
+            ]
+          },
+          {
+            "id": "group_ielts_and",
+            "operator": "AND",
+            "members": [
+              "rule_ielts",
+              "rule_ielts_min_section"
+            ]
+          },
+          {
+            "id": "group_toefl_and",
+            "operator": "AND",
+            "members": [
+              "rule_toefl_ibt",
+              "rule_toefl_ibt_min_section"
+            ]
+          },
+          {
+            "id": "root_group",
+            "operator": "AND",
+            "members": [
+              "rule_target_degree",
+              "rule_citizenship",
+              "rule_citizenship_outside_eu_eea",
+              "rule_admission_offer",
+              "rule_excluded_faculty_program",
+              "rule_preparatory_program",
+              "rule_graduate_of_host_institution",
+              "rule_current_student_of_host_institution",
+              "rule_statutory_fee_eligible",
+              "rule_host_student_loan_eligible",
+              "rule_class_rank_top_percent",
+              "group_english_or"
+            ]
+          }
+        ],
+        "root_group": "root_group"
+      },
+      "metrics": {
+        "run_id": "96d10690-6f4f-4eb5-b432-e3bd8f7b4bbc",
+        "status": "succeeded",
+        "error_type": null,
+        "started_at": "2026-12-20T08:02:08.008690+00:00",
+        "finished_at": "2026-12-20T08:02:14.818547+00:00",
+        "duration_seconds": 6.819591,
+        "timing_scope": "pipeline processing; excludes writing output files",
+        "stage_seconds": {},
+        "llm_calls": 1,
+        "call_count_scope": "SDK requests attempted with retries disabled; not a billing count",
+        "token_totals": {
+          "input_tokens": 3231,
+          "output_tokens": 2442,
+          "total_tokens": 5673
+        },
+        "api_calls": [
+          {
+            "attempt": 1,
+            "provider": "gemini",
+            "model": "gemini-3.5-flash-lite",
+            "endpoint": "chat/completions",
+            "started_at": "2026-12-20T08:02:08.008690+00:00",
+            "finished_at": "2026-12-20T08:02:14.818547+00:00",
+            "duration_seconds": 6.819227,
+            "status": "succeeded",
+            "http_status": 200,
+            "request_id": null,
+            "response_id": "dosna8WtNais0-kP6eaUiAM",
+            "tokens": {
+              "input_tokens": 3231,
+              "output_tokens": 2442,
+              "total_tokens": 5673,
+              "cached_input_tokens": null,
+              "reasoning_tokens": null
+            },
+            "error_type": null
+          }
+        ]
+      }
+    },
+    {
+      "source_file": "scholarship_8_commonwealth.txt",
+      "document_sha256": "26443cceab1346003e4b37799dbc6d01d0aaf0ac44ce4b253a692661c1ea31b1",
+      "status": "succeeded",
+      "error": null,
+      "extraction": {
+        "rules": [
+          {
+            "id": "r1",
+            "description": "Bậc học thạc sĩ",
+            "condition_type": "mandatory",
+            "field": "target_degree",
+            "operator": "equals",
+            "values": [
+              "master"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian"
+          },
+          {
+            "id": "r2",
+            "description": "Học toàn thời gian",
+            "condition_type": "mandatory",
+            "field": "full_time",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian"
+          },
+          {
+            "id": "r3",
+            "description": "Công dân một nước trong danh sách hoặc được cấp quy chế tị nạn",
+            "condition_type": "mandatory",
+            "field": "citizenship",
+            "operator": "in",
+            "values": [
+              "Bangladesh",
+              "Belize",
+              "Botswana",
+              "Dominica",
+              "Eswatini",
+              "Fiji",
+              "Gabon",
+              "Ghana",
+              "Grenada",
+              "Guyana",
+              "Ấn Độ",
+              "Jamaica",
+              "Kenya",
+              "Kiribati",
+              "Lesotho",
+              "Malawi",
+              "Malaysia",
+              "Maldives",
+              "Mauritius",
+              "Montserrat",
+              "Mozambique",
+              "Namibia",
+              "Nauru",
+              "Nigeria",
+              "Pakistan",
+              "Papua New Guinea",
+              "Rwanda",
+              "Saint Helena",
+              "Saint Lucia",
+              "Saint Vincent và Grenadines",
+              "Samoa",
+              "Sierra Leone",
+              "Quần đảo Solomon",
+              "Nam Phi",
+              "Sri Lanka",
+              "Tanzania",
+              "Gambia",
+              "Togo",
+              "Tonga",
+              "Tuvalu",
+              "Uganda",
+              "Vanuatu",
+              "Zambia"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Đối tượng: Công dân một nước trong danh sách, hoặc người được một nước trong danh sách cấp quy chế tị nạn"
+          },
+          {
+            "id": "r4",
+            "description": "Được cấp quy chế tị nạn bởi một nước trong danh sách",
+            "condition_type": "mandatory",
+            "field": "refugee_status_granted",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "hoặc người được một nước trong danh sách cấp quy chế tị nạn"
+          },
+          {
+            "id": "r5",
+            "description": "Thường trú tại một nước trong danh sách",
+            "condition_type": "mandatory",
+            "field": "permanent_residence_country",
+            "operator": "in",
+            "values": [
+              "Bangladesh",
+              "Belize",
+              "Botswana",
+              "Dominica",
+              "Eswatini",
+              "Fiji",
+              "Gabon",
+              "Ghana",
+              "Grenada",
+              "Guyana",
+              "Ấn Độ",
+              "Jamaica",
+              "Kenya",
+              "Kiribati",
+              "Lesotho",
+              "Malawi",
+              "Malaysia",
+              "Maldives",
+              "Mauritius",
+              "Montserrat",
+              "Mozambique",
+              "Namibia",
+              "Nauru",
+              "Nigeria",
+              "Pakistan",
+              "Papua New Guinea",
+              "Rwanda",
+              "Saint Helena",
+              "Saint Lucia",
+              "Saint Vincent và Grenadines",
+              "Samoa",
+              "Sierra Leone",
+              "Quần đảo Solomon",
+              "Nam Phi",
+              "Sri Lanka",
+              "Tanzania",
+              "Gambia",
+              "Togo",
+              "Tonga",
+              "Tuvalu",
+              "Uganda",
+              "Vanuatu",
+              "Zambia"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "đồng thời thường trú tại một nước trong danh sách."
+          },
+          {
+            "id": "r6",
+            "description": "Bằng đại học đầu tiên từ hạng 2:1 trở lên",
+            "condition_type": "mandatory",
+            "field": "uk_degree_class",
+            "operator": "in",
+            "values": [
+              "first",
+              "upper_second"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Đến tháng 09/2027 có bằng đại học đầu tiên từ hạng 2:1 trở lên"
+          },
+          {
+            "id": "r7",
+            "description": "Bằng đại học đầu tiên hạng 2:2",
+            "condition_type": "mandatory",
+            "field": "uk_degree_class",
+            "operator": "equals",
+            "values": [
+              "lower_second"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "hoặc hạng 2:2"
+          },
+          {
+            "id": "r8",
+            "description": "Có bằng sau đại học liên quan khi có bằng đại học hạng 2:2",
+            "condition_type": "mandatory",
+            "field": "relevant_postgraduate_degree",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "kèm bằng sau đại học liên quan (thường là thạc sĩ)."
+          },
+          {
+            "id": "r9",
+            "description": "Chưa từng học hoặc làm việc từ một năm học trở lên tại nước thu nhập cao",
+            "condition_type": "mandatory",
+            "field": "high_income_country_year",
+            "operator": "equals",
+            "values": [
+              "false"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Chưa từng học hoặc làm việc từ một năm học trở lên tại nước thu nhập cao."
+          },
+          {
+            "id": "r10",
+            "description": "Không đủ khả năng tài chính để học tại Anh nếu không có học bổng",
+            "condition_type": "mandatory",
+            "field": "financial_need",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Không đủ khả năng tài chính để học tại Anh nếu không có học bổng."
+          },
+          {
+            "id": "r11",
+            "description": "Sẵn sàng bắt đầu học tại Anh khi năm học tháng 09/2027 bắt đầu",
+            "condition_type": "mandatory",
+            "field": "available_at_start",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Sẵn sàng bắt đầu học tại Anh khi năm học tháng 09/2027 bắt đầu."
+          },
+          {
+            "id": "r12",
+            "description": "Đồng thời đăng ký khóa học được duyệt tại đại học tham gia",
+            "condition_type": "mandatory",
+            "field": "program_application_submitted",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Phải đồng thời đăng ký khóa học được duyệt tại đại học tham gia."
+          },
+          {
+            "id": "r13",
+            "description": "Không thuộc diện loại trừ liên quan đến quan hệ với Chính phủ Anh",
+            "condition_type": "mandatory",
+            "field": "host_government_relation",
+            "operator": "equals",
+            "values": [
+              "false"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Có quy định loại trừ đối với nhân viên, cựu nhân viên và người thân của nhân viên Chính phủ Anh; cựu nhân viên có thể nộp sau ba năm nghỉ việc."
+          }
+        ],
+        "groups": [
+          {
+            "id": "g_citizenship",
+            "operator": "OR",
+            "members": [
+              "r3",
+              "r4"
+            ]
+          },
+          {
+            "id": "g_degree_path",
+            "operator": "OR",
+            "members": [
+              "r6",
+              "g_degree_path_2"
+            ]
+          },
+          {
+            "id": "g_degree_path_2",
+            "operator": "AND",
+            "members": [
+              "r7",
+              "r8"
+            ]
+          },
+          {
+            "id": "root_group",
+            "operator": "AND",
+            "members": [
+              "r1",
+              "r2",
+              "g_citizenship",
+              "r5",
+              "g_degree_path",
+              "r9",
+              "r10",
+              "r11",
+              "r12",
+              "r13"
+            ]
+          }
+        ],
+        "root_group": "root_group"
+      },
+      "metrics": {
+        "run_id": "6db8e00a-0099-43fc-9b8c-81805863f351",
+        "status": "succeeded",
+        "error_type": null,
+        "started_at": "2026-12-20T08:02:19.832794+00:00",
+        "finished_at": "2026-12-20T08:02:26.238551+00:00",
+        "duration_seconds": 6.407091,
+        "timing_scope": "pipeline processing; excludes writing output files",
+        "stage_seconds": {},
+        "llm_calls": 1,
+        "call_count_scope": "SDK requests attempted with retries disabled; not a billing count",
+        "token_totals": {
+          "input_tokens": 3272,
+          "output_tokens": 2317,
+          "total_tokens": 5589
+        },
+        "api_calls": [
+          {
+            "attempt": 1,
+            "provider": "gemini",
+            "model": "gemini-3.5-flash-lite",
+            "endpoint": "chat/completions",
+            "started_at": "2026-12-20T08:02:19.832794+00:00",
+            "finished_at": "2026-12-20T08:02:26.238551+00:00",
+            "duration_seconds": 6.406873,
+            "status": "succeeded",
+            "http_status": 200,
+            "request_id": null,
+            "response_id": "gosna6LQJtO20-kPidSSwQw",
+            "tokens": {
+              "input_tokens": 3272,
+              "output_tokens": 2317,
+              "total_tokens": 5589,
+              "cached_input_tokens": null,
+              "reasoning_tokens": null
+            },
+            "error_type": null
+          }
+        ]
+      }
+    },
+    {
+      "source_file": "scholarship_9_fulbright_vn.txt",
+      "document_sha256": "c73abe66e550fcd177d75c99369723334bdac396aebb3e6c391dd2bcf55c66e9",
+      "status": "succeeded",
+      "error": null,
+      "extraction": {
+        "rules": [
+          {
+            "id": "rule_degree",
+            "description": "Bậc học Thạc sĩ",
+            "condition_type": "mandatory",
+            "field": "target_degree",
+            "operator": "equals",
+            "values": [
+              "master"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Bậc học: Thạc sĩ"
+          },
+          {
+            "id": "rule_citizenship",
+            "description": "Công dân Việt Nam",
+            "condition_type": "mandatory",
+            "field": "citizenship",
+            "operator": "in",
+            "values": [
+              "Việt Nam"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Công dân Việt Nam"
+          },
+          {
+            "id": "rule_dual_citizenship",
+            "description": "Không mang hai quốc tịch",
+            "condition_type": "mandatory",
+            "field": "dual_citizenship",
+            "operator": "equals",
+            "values": [
+              "false"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "không mang hai quốc tịch"
+          },
+          {
+            "id": "rule_residence",
+            "description": "Cư trú ở Việt Nam trong suốt quá trình dự tuyển",
+            "condition_type": "mandatory",
+            "field": "resident_in_home_country",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "cư trú ở Việt Nam trong suốt quá trình dự tuyển"
+          },
+          {
+            "id": "rule_bachelor_completed",
+            "description": "Đã tốt nghiệp đại học",
+            "condition_type": "mandatory",
+            "field": "bachelor_completed",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Đã tốt nghiệp đại học."
+          },
+          {
+            "id": "rule_work_experience",
+            "description": "Có ít nhất 2 năm kinh nghiệm làm việc sau khi tốt nghiệp đại học",
+            "condition_type": "mandatory",
+            "field": "post_graduation_work_years",
+            "operator": "minimum",
+            "values": [
+              "2"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Có ít nhất 2 năm kinh nghiệm làm việc sau khi tốt nghiệp đại học, tính đến thời điểm nộp hồ sơ."
+          },
+          {
+            "id": "rule_exclude_medicine",
+            "description": "Không thuộc ngành y",
+            "condition_type": "mandatory",
+            "field": "program_field",
+            "operator": "not_in",
+            "values": [
+              "medicine"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Hỗ trợ tất cả các ngành, trừ y dược, nha khoa và y tá."
+          },
+          {
+            "id": "rule_exclude_pharmacy",
+            "description": "Không thuộc ngành dược",
+            "condition_type": "mandatory",
+            "field": "program_field",
+            "operator": "not_in",
+            "values": [
+              "pharmacy"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Hỗ trợ tất cả các ngành, trừ y dược, nha khoa và y tá."
+          },
+          {
+            "id": "rule_exclude_dentistry",
+            "description": "Không thuộc ngành nha khoa",
+            "condition_type": "mandatory",
+            "field": "program_field",
+            "operator": "not_in",
+            "values": [
+              "dentistry"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Hỗ trợ tất cả các ngành, trừ y dược, nha khoa và y tá."
+          },
+          {
+            "id": "rule_exclude_nursing",
+            "description": "Không thuộc ngành y tá",
+            "condition_type": "mandatory",
+            "field": "program_field",
+            "operator": "not_in",
+            "values": [
+              "nursing"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Hỗ trợ tất cả các ngành, trừ y dược, nha khoa và y tá."
+          },
+          {
+            "id": "rule_ielts",
+            "description": "IELTS từ 6.5",
+            "condition_type": "mandatory",
+            "field": "ielts",
+            "operator": "minimum",
+            "values": [
+              "6.5"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "IELTS từ 6.5"
+          },
+          {
+            "id": "rule_toefl_ibt",
+            "description": "TOEFL iBT từ 80",
+            "condition_type": "mandatory",
+            "field": "toefl_ibt",
+            "operator": "minimum",
+            "values": [
+              "80"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "TOEFL iBT từ 80"
+          },
+          {
+            "id": "rule_toefl_essentials",
+            "description": "TOEFL Essentials từ 8.5",
+            "condition_type": "mandatory",
+            "field": "toefl_essentials",
+            "operator": "minimum",
+            "values": [
+              "8.5"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "TOEFL Essentials từ 8.5"
+          },
+          {
+            "id": "rule_duolingo",
+            "description": "Duolingo từ 110",
+            "condition_type": "mandatory",
+            "field": "duolingo",
+            "operator": "minimum",
+            "values": [
+              "110"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Duolingo từ 110"
+          }
+        ],
+        "groups": [
+          {
+            "id": "group_english",
+            "operator": "OR",
+            "members": [
+              "rule_ielts",
+              "rule_toefl_ibt",
+              "rule_toefl_essentials",
+              "rule_duolingo"
+            ]
+          },
+          {
+            "id": "root_group",
+            "operator": "AND",
+            "members": [
+              "rule_degree",
+              "rule_citizenship",
+              "rule_dual_citizenship",
+              "rule_residence",
+              "rule_bachelor_completed",
+              "rule_work_experience",
+              "rule_exclude_medicine",
+              "rule_exclude_pharmacy",
+              "rule_exclude_dentistry",
+              "rule_exclude_nursing",
+              "group_english"
+            ]
+          }
+        ],
+        "root_group": "root_group"
+      },
+      "metrics": {
+        "run_id": "e151c5ba-1aac-4d21-8722-f64d95f1982f",
+        "status": "succeeded",
+        "error_type": null,
+        "started_at": "2026-12-20T08:02:31.248044+00:00",
+        "finished_at": "2026-12-20T08:02:37.408019+00:00",
+        "duration_seconds": 6.163801,
+        "timing_scope": "pipeline processing; excludes writing output files",
+        "stage_seconds": {},
+        "llm_calls": 1,
+        "call_count_scope": "SDK requests attempted with retries disabled; not a billing count",
+        "token_totals": {
+          "input_tokens": 3126,
+          "output_tokens": 1739,
+          "total_tokens": 4865
+        },
+        "api_calls": [
+          {
+            "attempt": 1,
+            "provider": "gemini",
+            "model": "gemini-3.5-flash-lite",
+            "endpoint": "chat/completions",
+            "started_at": "2026-12-20T08:02:31.248044+00:00",
+            "finished_at": "2026-12-20T08:02:37.408019+00:00",
+            "duration_seconds": 6.163321,
+            "status": "succeeded",
+            "http_status": 200,
+            "request_id": null,
+            "response_id": "josna-CmA5HR1e8P8MWIiAs",
+            "tokens": {
+              "input_tokens": 3126,
+              "output_tokens": 1739,
+              "total_tokens": 4865,
+              "cached_input_tokens": null,
+              "reasoning_tokens": null
+            },
+            "error_type": null
+          }
+        ]
+      }
+    },
+    {
+      "source_file": "scholarship_x10_eiffel.txt",
+      "document_sha256": "4e31185327317df97763252030ac1b71578ba44cec830bb9e3b54905826ca5e0",
+      "status": "succeeded",
+      "error": null,
+      "extraction": {
+        "rules": [
+          {
+            "id": "rule_target_degree",
+            "description": "Bậc học tiến sĩ",
+            "condition_type": "mandatory",
+            "field": "target_degree",
+            "operator": "equals",
+            "values": [
+              "phd"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Bậc học: Tiến sĩ"
+          },
+          {
+            "id": "rule_citizenship",
+            "description": "Ứng viên quốc tế không mang quốc tịch Pháp",
+            "condition_type": "mandatory",
+            "field": "has_host_country_nationality",
+            "operator": "equals",
+            "values": [
+              "false"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Ứng viên quốc tế không mang quốc tịch Pháp"
+          },
+          {
+            "id": "rule_age",
+            "description": "Không quá 35 tuổi ở bậc tiến sĩ",
+            "condition_type": "mandatory",
+            "field": "age",
+            "operator": "maximum",
+            "values": [
+              "35"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Không quá 35 tuổi ở bậc tiến sĩ."
+          },
+          {
+            "id": "rule_field",
+            "description": "Thuộc một trong bảy lĩnh vực được quy định",
+            "condition_type": "mandatory",
+            "field": "scholarship_field_area",
+            "operator": "in",
+            "values": [
+              "biology_health",
+              "ecological_transition",
+              "mathematics_digital",
+              "engineering_sciences",
+              "french_history_language_civilization",
+              "law_political_science",
+              "economics_management"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Thuộc một trong bảy lĩnh vực: Sinh học và Sức khỏe; Chuyển đổi sinh thái; Toán học và Công nghệ số; Khoa học kỹ thuật; Lịch sử, ngôn ngữ và văn minh Pháp; Luật và Khoa học chính trị; Kinh tế và Quản lý."
+          },
+          {
+            "id": "rule_nomination",
+            "description": "Hồ sơ phải do cơ sở giáo dục đại học Pháp nộp",
+            "condition_type": "mandatory",
+            "field": "host_institution_nomination",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Hồ sơ phải do một cơ sở giáo dục đại học Pháp nộp, ứng viên không tự nộp."
+          },
+          {
+            "id": "rule_first_app",
+            "description": "Chỉ nhận người nộp lần đầu ở bậc tiến sĩ",
+            "condition_type": "mandatory",
+            "field": "first_application_to_scheme",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Chỉ nhận người nộp lần đầu ở bậc tiến sĩ."
+          }
+        ],
+        "groups": [
+          {
+            "id": "root_group",
+            "operator": "AND",
+            "members": [
+              "rule_target_degree",
+              "rule_citizenship",
+              "rule_age",
+              "rule_field",
+              "rule_nomination",
+              "rule_first_app"
+            ]
+          }
+        ],
+        "root_group": "root_group"
+      },
+      "metrics": {
+        "run_id": "dcb3bc3d-b238-4e64-afe5-23d613b8b108",
+        "status": "succeeded",
+        "error_type": null,
+        "started_at": "2026-12-20T08:02:42.426721+00:00",
+        "finished_at": "2026-12-20T08:02:46.148039+00:00",
+        "duration_seconds": 3.727212,
+        "timing_scope": "pipeline processing; excludes writing output files",
+        "stage_seconds": {},
+        "llm_calls": 1,
+        "call_count_scope": "SDK requests attempted with retries disabled; not a billing count",
+        "token_totals": {
+          "input_tokens": 3259,
+          "output_tokens": 871,
+          "total_tokens": 4130
+        },
+        "api_calls": [
+          {
+            "attempt": 1,
+            "provider": "gemini",
+            "model": "gemini-3.5-flash-lite",
+            "endpoint": "chat/completions",
+            "started_at": "2026-12-20T08:02:42.426721+00:00",
+            "finished_at": "2026-12-20T08:02:46.148039+00:00",
+            "duration_seconds": 3.726739,
+            "status": "succeeded",
+            "http_status": 200,
+            "request_id": null,
+            "response_id": "mYsna8jkD5an1e8PxqfpgAg",
+            "tokens": {
+              "input_tokens": 3259,
+              "output_tokens": 871,
+              "total_tokens": 4130,
+              "cached_input_tokens": null,
+              "reasoning_tokens": null
+            },
+            "error_type": null
+          }
+        ]
+      }
+    }
+  ],
+  "finished_at": "2026-12-20T08:02:46.148039+00:00"
+}

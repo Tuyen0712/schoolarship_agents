@@ -1,0 +1,83 @@
+{
+  "data_origin": "synthetic",
+  "warning": "Học bổng DEMO chỉ có một điều kiện để chuẩn bị ca kỳ vọng; tuyệt đối không gán coverage_complete=true cho 5 học bổng thật theo fixture này.",
+  "document": "Tên: DEMO chỉ xét bậc học\nBậc học: Thạc sĩ\n",
+  "scholarship": {
+    "name": {
+      "value": "DEMO chỉ xét bậc học",
+      "evidence_quote": "Tên: DEMO chỉ xét bậc học"
+    },
+    "provider": {
+      "value": null,
+      "evidence_quote": null
+    },
+    "country": {
+      "value": null,
+      "evidence_quote": null
+    },
+    "study_level": {
+      "value": "Thạc sĩ",
+      "evidence_quote": "Bậc học: Thạc sĩ"
+    },
+    "benefits": {
+      "value": null,
+      "evidence_quote": null
+    },
+    "eligibility": {
+      "audience": {
+        "value": null,
+        "evidence_quote": null
+      },
+      "requirements": {
+        "value": null,
+        "evidence_quote": null
+      },
+      "gpa_requirement": {
+        "value": null,
+        "evidence_quote": null
+      },
+      "ielts_requirement": {
+        "value": null,
+        "evidence_quote": null
+      }
+    },
+    "deadlines": {
+      "value": null,
+      "evidence_quote": null
+    },
+    "source_url": {
+      "value": null,
+      "evidence_quote": null
+    }
+  },
+  "policy": {
+    "schema_version": "3.0",
+    "scholarship_name": "DEMO chỉ xét bậc học",
+    "source_file": "synthetic_demo.txt",
+    "coverage_complete": true,
+    "rules": [
+      {
+        "id": "target_degree",
+        "label": "Bậc học đích",
+        "condition_type": "mandatory",
+        "student_field": "target_degree",
+        "operator": "equals",
+        "expected": "master",
+        "scholarship_field": "study_level",
+        "evidence_quote": "Bậc học: Thạc sĩ",
+        "evidence_span": "Bậc học: Thạc sĩ",
+        "note": "Fixture tổng hợp chỉ có đúng một điều kiện."
+      }
+    ],
+    "groups": [
+      {
+        "id": "eligibility",
+        "operator": "AND",
+        "members": [
+          "target_degree"
+        ]
+      }
+    ],
+    "root_group": "eligibility"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "document_title": "Tên: Reach Oxford Scholarships",
+  "run": 2,
+  "model": "gemini-3.5-flash-lite",
+  "conditions": [
+    {
+      "id": "C1",
+      "clause_number": 1,
+      "kind": "requirement",
+      "condition": "Bậc học cử nhân",
+      "applies_when": ""
+    },
+    {
+      "id": "C2",
+      "clause_number": 1,
+      "kind": "requirement",
+      "condition": "Không thuộc ngành Y khoa",
+      "applies_when": ""
+    },
+    {
+      "id": "C3",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Ứng viên từ các nước thuộc danh sách nhận hỗ trợ phát triển chính thức DAC/OECD",
+      "applies_when": ""
+    },
+    {
+      "id": "C4",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Đã nhận thư mời học Oxford",
+      "applies_when": ""
+    },
+    {
+      "id": "C5",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Có năng lực học thuật rất cao",
+      "applies_when": ""
+    },
+    {
+      "id": "C6",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Cần hỗ trợ tài chính",
+      "applies_when": ""
+    },
+    {
+      "id": "C7",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Có đóng góp xã hội",
+      "applies_when": ""
+    },
+    {
+      "id": "C8",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Có dự định trở về quốc gia cư trú sau tốt nghiệp",
+      "applies_when": ""
+    },
+    {
+      "id": "C9",
+      "clause_number": 4,
+      "kind": "selection",
+      "condition": "Ưu tiên người chưa học bậc đại học",
+      "applies_when": ""
+    }
+  ],
+  "notes": {
+    "skipped_clauses": [],
+    "unsplit_clauses": [],
+    "never_read": []
+  },
+  "api_calls": [
+    {
+      "attempt": 1,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-20T08:35:56.136877+00:00",
+      "finished_at": "2026-12-20T08:35:58.731819+00:00",
+      "duration_seconds": 2.595368,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "YpMna93LHJig0-kPh5XXqQ0",
+      "tokens": {
+        "input_tokens": 813,
+        "output_tokens": 418,
+        "total_tokens": 1231,
+        "cached_input_tokens": null,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    }
+  ]
+}

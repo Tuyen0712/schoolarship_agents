@@ -1,0 +1,1328 @@
+{
+  "format_version": "1.0",
+  "data_origin": "synthetic",
+  "oracle_status": "draft_expected_results_require_independent_review",
+  "instructions": "Kỳ vọng được viết tay từ tài liệu nguồn và hồ sơ, không chép từ kết quả engine. Chạy bằng tests/test_dataset_cases.py; không gọi LLM. Chỉ học bổng giả lập scholarship_x11_demo có coverage_complete=true nên chỉ học bổng này có thể cho eligible; 10 học bổng thật vẫn là false.",
+  "student_cases": [
+    {
+      "student_id": "S01",
+      "data_quality": "complete",
+      "behavior": "Hồ sơ đầy đủ, có mốc đã nộp và mốc đang lên kế hoạch; vẫn cần rà soát vì hạn nộp phải đối chiếu thủ công.",
+      "expected_assessments": [
+        {
+          "source_file": "scholarship_2_kth.txt",
+          "status": "needs_review",
+          "groups": {
+            "application_conditions": "pass",
+            "submission_conditions": "unknown"
+          },
+          "rules": {}
+        },
+        {
+          "source_file": "scholarship_9_fulbright_vn.txt",
+          "status": "ineligible",
+          "groups": {
+            "english_options": "pass"
+          },
+          "rules": {
+            "work_years": "fail"
+          }
+        }
+      ],
+      "expected_validation": [
+        {
+          "field": "applications.scholarship_2_kth.unclassified_deadline.submitted_at",
+          "status": "verified"
+        },
+        {
+          "field": "applications.scholarship_2_kth.supporting_documents.submitted_at",
+          "status": "not_submitted"
+        },
+        {
+          "field": "applications.scholarship_3_sisgp.scholarship_application.submitted_at",
+          "status": "not_submitted"
+        },
+        {
+          "field": "applications.scholarship_4_chalmers.application_deadline.submitted_at",
+          "status": "not_submitted"
+        }
+      ]
+    },
+    {
+      "student_id": "S02",
+      "data_quality": "complete",
+      "behavior": "Lịch dự định không phải đã nộp; GPA thang 4 không tự quy đổi sang thang 100; đạt nhánh sắp tốt nghiệp.",
+      "expected_assessments": [
+        {
+          "source_file": "scholarship_6_turkiye.txt",
+          "status": "needs_review",
+          "groups": {
+            "graduation_options": "pass",
+            "academic_options": "unknown"
+          },
+          "rules": {
+            "already_graduated": "fail",
+            "graduating_before_august": "pass",
+            "general_gpa": "unknown"
+          }
+        },
+        {
+          "source_file": "scholarship_1_nus.txt",
+          "status": "needs_review",
+          "groups": {},
+          "rules": {}
+        }
+      ],
+      "expected_validation": [
+        {
+          "field": "applications.scholarship_1_nus.application_deadline.submitted_at",
+          "status": "not_submitted"
+        }
+      ]
+    },
+    {
+      "student_id": "S03",
+      "data_quality": "complete",
+      "behavior": "Không thuộc diện học phí nên trượt KTH; đúng 2 năm kinh nghiệm thì đạt ngưỡng Fulbright.",
+      "expected_assessments": [
+        {
+          "source_file": "scholarship_2_kth.txt",
+          "status": "ineligible",
+          "groups": {
+            "application_conditions": "fail"
+          },
+          "rules": {
+            "tuition_fee": "fail"
+          }
+        },
+        {
+          "source_file": "scholarship_9_fulbright_vn.txt",
+          "status": "needs_review",
+          "groups": {
+            "application_conditions": "pass"
+          },
+          "rules": {
+            "work_years": "pass"
+          }
+        }
+      ],
+      "expected_validation": [
+        {
+          "field": "applications.scholarship_9_fulbright_vn.scholarship_application.submitted_at",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "student_id": "S04",
+      "data_quality": "complete",
+      "behavior": "Bậc tiến sĩ có học bổng phù hợp; suất 36 tháng hợp lệ khi chưa học tại Pháp.",
+      "expected_assessments": [
+        {
+          "source_file": "scholarship_x10_eiffel.txt",
+          "status": "needs_review",
+          "groups": {
+            "application_conditions": "pass",
+            "long_award_path": "pass",
+            "duration_options": "pass"
+          },
+          "rules": {
+            "short_award": "fail"
+          }
+        },
+        {
+          "source_file": "scholarship_2_kth.txt",
+          "status": "ineligible",
+          "groups": {},
+          "rules": {
+            "target_degree": "fail"
+          }
+        }
+      ],
+      "expected_validation": [
+        {
+          "field": "applications.scholarship_x10_eiffel.scholarship_application.submitted_at",
+          "status": "not_submitted"
+        }
+      ]
+    },
+    {
+      "student_id": "S05",
+      "data_quality": "complete",
+      "behavior": "Hai sự kiện của cùng học bổng có trạng thái riêng; học bán thời gian trượt NUS.",
+      "expected_assessments": [
+        {
+          "source_file": "scholarship_1_nus.txt",
+          "status": "ineligible",
+          "groups": {},
+          "rules": {
+            "full_time": "fail"
+          }
+        },
+        {
+          "source_file": "scholarship_5_oxford.txt",
+          "status": "needs_review",
+          "groups": {},
+          "rules": {}
+        }
+      ],
+      "expected_validation": [
+        {
+          "field": "applications.scholarship_5_oxford.ucas_application.submitted_at",
+          "status": "verified"
+        },
+        {
+          "field": "applications.scholarship_5_oxford.scholarship_application.submitted_at",
+          "status": "not_submitted"
+        }
+      ]
+    },
+    {
+      "student_id": "S06",
+      "data_quality": "incomplete",
+      "behavior": "Công dân EU trượt điều kiện quốc tịch; leadership còn thiếu.",
+      "expected_assessments": [
+        {
+          "source_file": "scholarship_2_kth.txt",
+          "status": "ineligible",
+          "groups": {},
+          "rules": {
+            "citizenship": "fail"
+          }
+        },
+        {
+          "source_file": "scholarship_4_chalmers.txt",
+          "status": "ineligible",
+          "groups": {},
+          "rules": {
+            "citizenship": "fail"
+          }
+        },
+        {
+          "source_file": "scholarship_9_fulbright_vn.txt",
+          "status": "ineligible",
+          "groups": {},
+          "rules": {
+            "citizenship": "fail"
+          }
+        }
+      ],
+      "expected_validation": [
+        {
+          "field": "applications.scholarship_4_chalmers.application_deadline.submitted_at",
+          "status": "not_submitted"
+        }
+      ],
+      "known_gap": "Công dân Pháp nhưng khai thuộc diện đóng học phí ở Thụy Điển; validation chưa đối chiếu hai trường này."
+    },
+    {
+      "student_id": "S07",
+      "data_quality": "contradictory",
+      "behavior": "Trạng thái planned nhưng lại có submitted_at: báo value_mismatch, không coi là đã nộp.",
+      "expected_assessments": [
+        {
+          "source_file": "scholarship_1_nus.txt",
+          "status": "ineligible",
+          "groups": {},
+          "rules": {
+            "not_transfer": "fail"
+          }
+        },
+        {
+          "source_file": "scholarship_5_oxford.txt",
+          "status": "ineligible",
+          "groups": {},
+          "rules": {
+            "financial_need": "fail",
+            "scholarship_application": "unknown"
+          }
+        }
+      ],
+      "expected_validation": [
+        {
+          "field": "applications.scholarship_5_oxford.scholarship_application.submitted_at",
+          "status": "value_mismatch"
+        },
+        {
+          "field": "applications.scholarship_5_oxford.ucas_application.submitted_at",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "student_id": "S08",
+      "data_quality": "incomplete",
+      "behavior": "Giá trị null là chưa biết, không phải false; không bị loại vì thiếu dữ liệu.",
+      "expected_assessments": [
+        {
+          "source_file": "scholarship_2_kth.txt",
+          "status": "needs_review",
+          "groups": {
+            "application_conditions": "unknown"
+          },
+          "rules": {
+            "tuition_fee": "unknown",
+            "first_choice": "unknown",
+            "application_fee": "unknown"
+          }
+        },
+        {
+          "source_file": "scholarship_9_fulbright_vn.txt",
+          "status": "needs_review",
+          "groups": {
+            "english_options": "unknown"
+          },
+          "rules": {
+            "ielts_score": "unknown",
+            "bachelor_completed": "unknown"
+          }
+        }
+      ],
+      "expected_validation": [
+        {
+          "field": "ielts",
+          "status": "missing"
+        },
+        {
+          "field": "applications.scholarship_2_kth.unclassified_deadline.submitted_at",
+          "status": "missing"
+        },
+        {
+          "field": "applications.scholarship_3_sisgp.scholarship_application.submitted_at",
+          "status": "missing"
+        }
+      ]
+    },
+    {
+      "student_id": "S09",
+      "data_quality": "incomplete",
+      "behavior": "Khai đã nộp nhưng thiếu ngày nộp: báo missing, không lấy ngày khác thay thế.",
+      "expected_assessments": [
+        {
+          "source_file": "scholarship_5_oxford.txt",
+          "status": "needs_review",
+          "groups": {},
+          "rules": {}
+        },
+        {
+          "source_file": "scholarship_1_nus.txt",
+          "status": "needs_review",
+          "groups": {},
+          "rules": {
+            "nus_application": "unknown"
+          }
+        }
+      ],
+      "expected_validation": [
+        {
+          "field": "applications.scholarship_5_oxford.ucas_application.submitted_at",
+          "status": "missing"
+        },
+        {
+          "field": "applications.scholarship_1_nus.application_deadline.submitted_at",
+          "status": "not_submitted"
+        }
+      ]
+    },
+    {
+      "student_id": "S10",
+      "data_quality": "invalid",
+      "behavior": "Ngày nộp không tồn tại trên lịch (31/11): báo invalid_date, không đánh trượt.",
+      "expected_assessments": [
+        {
+          "source_file": "scholarship_x10_eiffel.txt",
+          "status": "needs_review",
+          "groups": {
+            "application_conditions": "pass",
+            "submission_conditions": "unknown"
+          },
+          "rules": {
+            "scholarship_application": "unknown"
+          }
+        }
+      ],
+      "expected_validation": [
+        {
+          "field": "applications.scholarship_x10_eiffel.scholarship_application.submitted_at",
+          "status": "invalid_date"
+        }
+      ]
+    },
+    {
+      "student_id": "S11",
+      "data_quality": "complete",
+      "behavior": "Đúng ngưỡng 70/100 và đúng 20 tuổi đều đạt; đi theo nhánh ngành thường.",
+      "expected_assessments": [
+        {
+          "source_file": "scholarship_6_turkiye.txt",
+          "status": "needs_review",
+          "groups": {
+            "application_conditions": "pass",
+            "general_path": "pass",
+            "health_path": "fail",
+            "academic_options": "pass"
+          },
+          "rules": {
+            "age_limit": "pass",
+            "general_gpa": "pass"
+          }
+        }
+      ],
+      "expected_validation": []
+    },
+    {
+      "student_id": "S12",
+      "data_quality": "complete",
+      "behavior": "Ngành Y dùng ngưỡng 90/100: 85 điểm trượt dù vượt ngưỡng 70 của ngành thường.",
+      "expected_assessments": [
+        {
+          "source_file": "scholarship_6_turkiye.txt",
+          "status": "ineligible",
+          "groups": {
+            "general_path": "fail",
+            "health_path": "fail",
+            "academic_options": "fail"
+          },
+          "rules": {
+            "general_gpa": "pass",
+            "general_field": "fail",
+            "health_field": "pass",
+            "health_gpa": "fail"
+          }
+        }
+      ],
+      "expected_validation": []
+    },
+    {
+      "student_id": "S13",
+      "data_quality": "complete",
+      "behavior": "GPA thang 10 so với ngưỡng thang 100: chưa kết luận, không tự nhân hệ số.",
+      "expected_assessments": [
+        {
+          "source_file": "scholarship_6_turkiye.txt",
+          "status": "needs_review",
+          "groups": {
+            "academic_options": "unknown",
+            "health_path": "fail"
+          },
+          "rules": {
+            "general_gpa": "unknown",
+            "health_field": "fail"
+          }
+        }
+      ],
+      "expected_validation": [
+        {
+          "field": "gpa",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "student_id": "S14",
+      "data_quality": "complete",
+      "behavior": "Ngoại lệ quốc tịch của nước cấp học bổng (not_equals).",
+      "expected_assessments": [
+        {
+          "source_file": "scholarship_6_turkiye.txt",
+          "status": "ineligible",
+          "groups": {
+            "academic_options": "pass"
+          },
+          "rules": {
+            "citizenship_exclusion": "fail"
+          }
+        }
+      ],
+      "expected_validation": []
+    },
+    {
+      "student_id": "S15",
+      "data_quality": "complete",
+      "behavior": "Hạng 2:2 kèm bằng sau đại học: đạt nhờ nhánh thay thế lồng AND trong OR.",
+      "expected_assessments": [
+        {
+          "source_file": "scholarship_8_commonwealth.txt",
+          "status": "needs_review",
+          "groups": {
+            "nationality_options": "pass",
+            "lower_second_path": "pass",
+            "degree_options": "pass"
+          },
+          "rules": {
+            "degree_upper_second": "fail"
+          }
+        }
+      ],
+      "expected_validation": [
+        {
+          "field": "applications.scholarship_8_commonwealth.scholarship_application.submitted_at",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "student_id": "S16",
+      "data_quality": "complete",
+      "behavior": "Hạng 2:2 nhưng không có bằng sau đại học: cả hai nhánh bằng cấp đều trượt.",
+      "expected_assessments": [
+        {
+          "source_file": "scholarship_8_commonwealth.txt",
+          "status": "ineligible",
+          "groups": {
+            "lower_second_path": "fail",
+            "degree_options": "fail"
+          },
+          "rules": {
+            "relevant_postgraduate": "fail"
+          }
+        }
+      ],
+      "expected_validation": []
+    },
+    {
+      "student_id": "S17",
+      "data_quality": "complete",
+      "behavior": "Quốc tịch ngoài danh sách nhưng có quy chế tị nạn do nước trong danh sách cấp: đạt nhánh thay thế.",
+      "expected_assessments": [
+        {
+          "source_file": "scholarship_8_commonwealth.txt",
+          "status": "needs_review",
+          "groups": {
+            "nationality_options": "pass",
+            "degree_options": "pass"
+          },
+          "rules": {
+            "citizenship": "fail",
+            "refugee_status": "pass",
+            "permanent_residence": "pass"
+          }
+        }
+      ],
+      "expected_validation": []
+    },
+    {
+      "student_id": "S18",
+      "data_quality": "incomplete",
+      "behavior": "Thiếu IELTS nhưng Duolingo 115 đạt: một nhánh OR đạt là đủ.",
+      "expected_assessments": [
+        {
+          "source_file": "scholarship_9_fulbright_vn.txt",
+          "status": "needs_review",
+          "groups": {
+            "english_options": "pass",
+            "application_conditions": "pass"
+          },
+          "rules": {
+            "ielts_score": "unknown",
+            "duolingo_score": "pass"
+          }
+        }
+      ],
+      "expected_validation": [
+        {
+          "field": "ielts",
+          "status": "missing"
+        }
+      ]
+    },
+    {
+      "student_id": "S19",
+      "data_quality": "incomplete",
+      "behavior": "IELTS trượt, các chứng chỉ thay thế chưa khai: OR giữ unknown, không kết luận trượt.",
+      "expected_assessments": [
+        {
+          "source_file": "scholarship_9_fulbright_vn.txt",
+          "status": "needs_review",
+          "groups": {
+            "english_options": "unknown"
+          },
+          "rules": {
+            "ielts_score": "fail",
+            "toefl_score": "unknown",
+            "duolingo_score": "unknown"
+          }
+        }
+      ],
+      "expected_validation": []
+    },
+    {
+      "student_id": "S20",
+      "data_quality": "complete",
+      "behavior": "Mọi điều kiện khác đạt, chỉ trượt vì ngành bị loại trừ (not_in).",
+      "expected_assessments": [
+        {
+          "source_file": "scholarship_9_fulbright_vn.txt",
+          "status": "ineligible",
+          "groups": {
+            "english_options": "pass"
+          },
+          "rules": {
+            "field_exclusion": "fail",
+            "work_years": "pass"
+          }
+        }
+      ],
+      "expected_validation": []
+    },
+    {
+      "student_id": "S21",
+      "data_quality": "complete",
+      "behavior": "IELTS tổng đạt nhưng điểm thành phần trượt, mọi nhánh khác cũng trượt: OR trượt.",
+      "expected_assessments": [
+        {
+          "source_file": "scholarship_7_twente.txt",
+          "status": "ineligible",
+          "groups": {
+            "ielts_path": "fail",
+            "toefl_path": "fail",
+            "english_options": "fail"
+          },
+          "rules": {
+            "ielts_overall": "pass",
+            "ielts_sections": "fail"
+          }
+        }
+      ],
+      "expected_validation": [
+        {
+          "field": "applications.scholarship_7_twente.scholarship_application.submitted_at",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "student_id": "S22",
+      "data_quality": "incomplete",
+      "behavior": "Không có chứng chỉ nhưng thuộc diện miễn tiếng Anh: đạt nhánh ngoại lệ.",
+      "expected_assessments": [
+        {
+          "source_file": "scholarship_7_twente.txt",
+          "status": "needs_review",
+          "groups": {
+            "english_options": "pass"
+          },
+          "rules": {
+            "ielts_overall": "unknown",
+            "english_exemption": "pass"
+          }
+        }
+      ],
+      "expected_validation": [
+        {
+          "field": "ielts",
+          "status": "missing"
+        }
+      ]
+    },
+    {
+      "student_id": "S23",
+      "data_quality": "complete",
+      "behavior": "Suất 36 tháng không dành cho người đã học tại Pháp: cả hai nhánh thời lượng trượt.",
+      "expected_assessments": [
+        {
+          "source_file": "scholarship_x10_eiffel.txt",
+          "status": "ineligible",
+          "groups": {
+            "long_award_path": "fail",
+            "duration_options": "fail"
+          },
+          "rules": {
+            "not_enrolled_in_france": "fail",
+            "field_scope": "pass"
+          }
+        }
+      ],
+      "expected_validation": [
+        {
+          "field": "gpa",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "student_id": "S24",
+      "data_quality": "complete",
+      "behavior": "citizenship ghi Canada nhưng có thêm quốc tịch Pháp: ngoại lệ hai quốc tịch gây trượt.",
+      "expected_assessments": [
+        {
+          "source_file": "scholarship_x10_eiffel.txt",
+          "status": "ineligible",
+          "groups": {
+            "duration_options": "pass"
+          },
+          "rules": {
+            "french_nationality_exclusion": "fail"
+          }
+        }
+      ],
+      "expected_validation": []
+    },
+    {
+      "student_id": "S25",
+      "data_quality": "complete",
+      "behavior": "Đúng 35 tuổi và suất 12 tháng: đang học tại Pháp vẫn đạt.",
+      "expected_assessments": [
+        {
+          "source_file": "scholarship_x10_eiffel.txt",
+          "status": "needs_review",
+          "groups": {
+            "long_award_path": "fail",
+            "duration_options": "pass",
+            "application_conditions": "pass"
+          },
+          "rules": {
+            "age_limit": "pass",
+            "not_enrolled_in_france": "fail"
+          }
+        }
+      ],
+      "expected_validation": [
+        {
+          "field": "applications.scholarship_x10_eiffel.scholarship_application.submitted_at",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "student_id": "S26",
+      "data_quality": "contradictory",
+      "behavior": "Quốc tịch Đức nhưng khai ngoài EU: báo value_mismatch và giữ điều kiện quốc tịch ở unknown.",
+      "expected_assessments": [
+        {
+          "source_file": "scholarship_2_kth.txt",
+          "status": "needs_review",
+          "groups": {
+            "application_conditions": "unknown"
+          },
+          "rules": {
+            "citizenship": "unknown"
+          }
+        },
+        {
+          "source_file": "scholarship_4_chalmers.txt",
+          "status": "needs_review",
+          "groups": {
+            "application_conditions": "unknown"
+          },
+          "rules": {
+            "citizenship": "unknown"
+          }
+        },
+        {
+          "source_file": "scholarship_3_sisgp.txt",
+          "status": "ineligible",
+          "groups": {},
+          "rules": {
+            "work_experience": "fail"
+          }
+        }
+      ],
+      "expected_validation": [
+        {
+          "field": "facts.outside_eu_eea",
+          "status": "value_mismatch"
+        },
+        {
+          "field": "facts.outside_eu_eea_efta",
+          "status": "value_mismatch"
+        }
+      ],
+      "known_gap": "work_experience=false nhưng work_hours=4000; validation chưa đối chiếu hai trường này."
+    },
+    {
+      "student_id": "S27",
+      "data_quality": "invalid",
+      "behavior": "Nhiều lỗi nhập liệu cùng lúc: báo đúng từng trường và không biến lỗi dữ liệu thành trượt.",
+      "expected_assessments": [
+        {
+          "source_file": "scholarship_2_kth.txt",
+          "status": "needs_review",
+          "groups": {
+            "application_conditions": "unknown"
+          },
+          "rules": {
+            "tuition_fee": "unknown"
+          }
+        },
+        {
+          "source_file": "scholarship_9_fulbright_vn.txt",
+          "status": "needs_review",
+          "groups": {
+            "english_options": "unknown"
+          },
+          "rules": {
+            "ielts_score": "unknown"
+          }
+        }
+      ],
+      "expected_validation": [
+        {
+          "field": "gpa",
+          "status": "invalid_number"
+        },
+        {
+          "field": "ielts",
+          "status": "invalid_number"
+        },
+        {
+          "field": "facts.work_hours",
+          "status": "invalid_number"
+        },
+        {
+          "field": "facts.tuition_fee_liable",
+          "status": "value_mismatch"
+        },
+        {
+          "field": "applications.scholarship_2_kth.unclassified_deadline.submitted_at",
+          "status": "invalid_date"
+        },
+        {
+          "field": "applications.scholarship_4_chalmers.application_deadline.submitted_at",
+          "status": "invalid_date"
+        }
+      ]
+    },
+    {
+      "student_id": "S28",
+      "data_quality": "incomplete",
+      "behavior": "Hồ sơ gần như trống: chỉ kết luận được bậc học, phần còn lại là thiếu dữ liệu.",
+      "expected_assessments": [
+        {
+          "source_file": "scholarship_4_chalmers.txt",
+          "status": "needs_review",
+          "groups": {
+            "application_conditions": "unknown"
+          },
+          "rules": {
+            "target_degree": "pass",
+            "citizenship": "unknown"
+          }
+        },
+        {
+          "source_file": "scholarship_6_turkiye.txt",
+          "status": "ineligible",
+          "groups": {},
+          "rules": {
+            "target_degree": "fail"
+          }
+        }
+      ],
+      "expected_validation": [
+        {
+          "field": "gpa",
+          "status": "missing"
+        },
+        {
+          "field": "gpa_scale",
+          "status": "missing"
+        },
+        {
+          "field": "ielts",
+          "status": "missing"
+        }
+      ]
+    }
+  ],
+  "review_stage_cases": [
+    {"student_id": "S01", "source_file": "scholarship_2_kth.txt", "stage": "conditions_met_pending_deadline", "submission_state": "partly_submitted"},
+    {"student_id": "S01", "source_file": "scholarship_4_chalmers.txt", "stage": "conditions_met_pending_deadline", "submission_state": "not_submitted"},
+    {"student_id": "S03", "source_file": "scholarship_9_fulbright_vn.txt", "stage": "conditions_met_pending_deadline", "submission_state": "submitted"},
+    {"student_id": "S04", "source_file": "scholarship_x10_eiffel.txt", "stage": "conditions_met_pending_deadline", "submission_state": "not_submitted"},
+    {"student_id": "S10", "source_file": "scholarship_x10_eiffel.txt", "stage": "conditions_met_pending_deadline", "submission_state": "invalid"},
+    {"student_id": "S11", "source_file": "scholarship_6_turkiye.txt", "stage": "conditions_met_pending_deadline", "submission_state": "not_submitted"},
+    {"student_id": "S18", "source_file": "scholarship_9_fulbright_vn.txt", "stage": "conditions_met_pending_deadline", "submission_state": "submitted"},
+    {"student_id": "S25", "source_file": "scholarship_x10_eiffel.txt", "stage": "conditions_met_pending_deadline", "submission_state": "submitted"},
+    {"student_id": "S15", "source_file": "scholarship_8_commonwealth.txt", "stage": "awaiting_reviewer", "submission_state": "submitted"},
+    {"student_id": "S22", "source_file": "scholarship_7_twente.txt", "stage": "awaiting_reviewer", "submission_state": "not_submitted"},
+    {"student_id": "S08", "source_file": "scholarship_2_kth.txt", "stage": "needs_profile_data", "submission_state": "missing"},
+    {"student_id": "S13", "source_file": "scholarship_6_turkiye.txt", "stage": "needs_profile_data", "submission_state": "not_submitted"},
+    {"student_id": "S26", "source_file": "scholarship_2_kth.txt", "stage": "profile_data_invalid", "submission_state": "not_submitted"},
+    {"student_id": "S26", "source_file": "scholarship_4_chalmers.txt", "stage": "profile_data_invalid", "submission_state": "not_submitted"},
+    {"student_id": "S27", "source_file": "scholarship_2_kth.txt", "stage": "profile_data_invalid", "submission_state": "invalid"}
+  ],
+  "demo_assessments": {
+    "eligible": ["S01", "S17", "S21"],
+    "needs_review": ["S03", "S06", "S08", "S15", "S16", "S18", "S20", "S22", "S26", "S27", "S28"]
+  },
+  "demo_cases": [
+    {"student": "S01", "submitted_at": "2027-03-31", "status": "eligible", "reason": "Nộp đúng ngày cuối vẫn đạt."},
+    {"student": "S01", "submitted_at": "2027-04-01", "status": "ineligible", "reason": "Nộp sau hạn một ngày."},
+    {"student": "S19", "submitted_at": "2026-12-18", "status": "ineligible", "reason": "IELTS 6.0 dưới ngưỡng 6.5 dù đã nộp đúng hạn."},
+    {"student": "S18", "submitted_at": "2026-12-18", "status": "needs_review", "reason": "Thiếu IELTS thì chưa kết luận, không tự coi là trượt."}
+  ],
+  "deadline_alert_as_of": "2026-12-20",
+  "deadline_alert_pairs": {
+    "scholarship_5_oxford.txt": ["S11", "S13", "S14"],
+    "scholarship_8_commonwealth.txt": ["S03", "S06", "S08", "S18", "S19", "S20", "S21", "S22", "S26", "S27", "S28"],
+    "scholarship_9_fulbright_vn.txt": ["S08", "S19", "S27", "S28"]
+  },
+  "threshold_cases": [
+    {
+      "id": "T01",
+      "source_file": "scholarship_6_turkiye.txt",
+      "student": {
+        "gpa": 69.9,
+        "gpa_scale": 100,
+        "facts": {
+          "program_field": "economics"
+        }
+      },
+      "expected_rules": {
+        "general_gpa": "fail"
+      },
+      "expected_groups": {
+        "academic_options": "fail"
+      },
+      "reason": "Ngay dưới ngưỡng ngành thường."
+    },
+    {
+      "id": "T02",
+      "source_file": "scholarship_6_turkiye.txt",
+      "student": {
+        "gpa": 90,
+        "gpa_scale": 100,
+        "facts": {
+          "program_field": "pharmacy"
+        }
+      },
+      "expected_rules": {
+        "health_gpa": "pass"
+      },
+      "expected_groups": {
+        "health_path": "pass",
+        "academic_options": "pass"
+      },
+      "reason": "Đúng ngưỡng ngành sức khỏe."
+    },
+    {
+      "id": "T03",
+      "source_file": "scholarship_6_turkiye.txt",
+      "student": {
+        "gpa": 75,
+        "gpa_scale": 100,
+        "facts": {
+          "program_field": "nursing"
+        }
+      },
+      "expected_rules": {
+        "general_field": "pass",
+        "health_field": "fail"
+      },
+      "expected_groups": {
+        "academic_options": "pass"
+      },
+      "reason": "Điều dưỡng không nằm trong danh sách Y, Nha, Dược của nguồn nên dùng ngưỡng 70."
+    },
+    {
+      "id": "T04",
+      "source_file": "scholarship_6_turkiye.txt",
+      "student": {
+        "gpa": 60,
+        "gpa_scale": 100
+      },
+      "expected_rules": {
+        "general_field": "unknown",
+        "health_field": "unknown"
+      },
+      "expected_groups": {
+        "academic_options": "fail"
+      },
+      "reason": "Chưa khai ngành nhưng điểm dưới cả hai ngưỡng: trượt được xác định."
+    },
+    {
+      "id": "T05",
+      "source_file": "scholarship_6_turkiye.txt",
+      "student": {
+        "gpa": 95,
+        "gpa_scale": 100
+      },
+      "expected_rules": {
+        "general_gpa": "pass",
+        "health_gpa": "pass"
+      },
+      "expected_groups": {
+        "academic_options": "unknown"
+      },
+      "reason": "Chưa khai ngành, điểm vượt cả hai ngưỡng: logic ba trạng thái vẫn giữ unknown."
+    },
+    {
+      "id": "T06",
+      "source_file": "scholarship_6_turkiye.txt",
+      "student": {
+        "facts": {
+          "age": 21
+        }
+      },
+      "expected_rules": {
+        "age_limit": "fail"
+      },
+      "expected_groups": {},
+      "reason": "21 tuổi không còn dưới 21."
+    },
+    {
+      "id": "T07",
+      "source_file": "scholarship_6_turkiye.txt",
+      "student": {
+        "facts": {
+          "previous_level_graduated": false,
+          "graduates_before_august": false
+        }
+      },
+      "expected_rules": {},
+      "expected_groups": {
+        "graduation_options": "fail"
+      },
+      "reason": "Cả hai nhánh tốt nghiệp đều false."
+    },
+    {
+      "id": "T08",
+      "source_file": "scholarship_7_twente.txt",
+      "student": {
+        "ielts": 6.5
+      },
+      "expected_rules": {
+        "ielts_overall": "pass",
+        "ielts_sections": "unknown"
+      },
+      "expected_groups": {
+        "ielts_path": "unknown",
+        "english_options": "unknown"
+      },
+      "reason": "Điểm thành phần còn thiếu: nhánh IELTS chưa kết luận."
+    },
+    {
+      "id": "T09",
+      "source_file": "scholarship_7_twente.txt",
+      "student": {
+        "ielts": 6.5,
+        "facts": {
+          "ielts_min_section": 6
+        }
+      },
+      "expected_rules": {},
+      "expected_groups": {
+        "ielts_path": "pass",
+        "english_options": "pass"
+      },
+      "reason": "Đúng ngưỡng IELTS tổng và thành phần."
+    },
+    {
+      "id": "T10",
+      "source_file": "scholarship_7_twente.txt",
+      "student": {
+        "facts": {
+          "toefl_ibt": 90,
+          "toefl_ibt_min_section": 25
+        }
+      },
+      "expected_rules": {
+        "toefl_overall": "fail"
+      },
+      "expected_groups": {
+        "toefl_path": "fail"
+      },
+      "reason": "TOEFL 90 là ngưỡng kỳ 02/2027; kỳ 09/2027 cần 100."
+    },
+    {
+      "id": "T11",
+      "source_file": "scholarship_7_twente.txt",
+      "student": {
+        "facts": {
+          "twente_itc_program": true
+        }
+      },
+      "expected_rules": {
+        "itc_exclusion": "fail"
+      },
+      "expected_groups": {
+        "application_conditions": "fail"
+      },
+      "reason": "Chương trình ITC bị loại trừ."
+    },
+    {
+      "id": "T12",
+      "source_file": "scholarship_8_commonwealth.txt",
+      "student": {
+        "facts": {
+          "uk_degree_class": "first"
+        }
+      },
+      "expected_rules": {
+        "degree_upper_second": "pass"
+      },
+      "expected_groups": {
+        "degree_options": "pass"
+      },
+      "reason": "Hạng first cao hơn 2:1 nên đạt."
+    },
+    {
+      "id": "T13",
+      "source_file": "scholarship_8_commonwealth.txt",
+      "student": {
+        "facts": {
+          "uk_degree_class": "third",
+          "relevant_postgraduate_degree": true
+        }
+      },
+      "expected_rules": {
+        "relevant_postgraduate": "pass"
+      },
+      "expected_groups": {
+        "degree_options": "fail"
+      },
+      "reason": "Hạng third trượt cả hai nhánh dù có bằng sau đại học."
+    },
+    {
+      "id": "T14",
+      "source_file": "scholarship_8_commonwealth.txt",
+      "student": {
+        "facts": {
+          "uk_degree_class": "lower_second"
+        }
+      },
+      "expected_rules": {
+        "degree_lower_second": "pass"
+      },
+      "expected_groups": {
+        "degree_options": "unknown"
+      },
+      "reason": "Hạng 2:2, chưa khai bằng sau đại học: chưa kết luận."
+    },
+    {
+      "id": "T15",
+      "source_file": "scholarship_8_commonwealth.txt",
+      "student": {
+        "facts": {
+          "citizenship": "Ghana",
+          "permanent_residence_country": "Canada"
+        }
+      },
+      "expected_rules": {
+        "citizenship": "pass",
+        "permanent_residence": "fail"
+      },
+      "expected_groups": {
+        "nationality_options": "pass",
+        "application_conditions": "fail"
+      },
+      "reason": "Quốc tịch trong danh sách nhưng thường trú ngoài danh sách vẫn trượt."
+    },
+    {
+      "id": "T16",
+      "source_file": "scholarship_9_fulbright_vn.txt",
+      "student": {
+        "facts": {
+          "post_graduation_work_years": 1.9
+        }
+      },
+      "expected_rules": {
+        "work_years": "fail"
+      },
+      "expected_groups": {
+        "application_conditions": "fail"
+      },
+      "reason": "Dưới ngưỡng kinh nghiệm."
+    },
+    {
+      "id": "T17",
+      "source_file": "scholarship_9_fulbright_vn.txt",
+      "student": {
+        "facts": {
+          "post_graduation_work_years": "2"
+        }
+      },
+      "expected_rules": {
+        "work_years": "unknown"
+      },
+      "expected_groups": {},
+      "reason": "Kiểu chuỗi không được ép thành số."
+    },
+    {
+      "id": "T18",
+      "source_file": "scholarship_9_fulbright_vn.txt",
+      "student": {
+        "ielts": 6,
+        "facts": {
+          "toefl_ibt": 79,
+          "toefl_essentials": 8,
+          "duolingo": 109
+        }
+      },
+      "expected_rules": {},
+      "expected_groups": {
+        "english_options": "fail"
+      },
+      "reason": "Cả bốn chứng chỉ dưới ngưỡng: OR trượt."
+    },
+    {
+      "id": "T19",
+      "source_file": "scholarship_9_fulbright_vn.txt",
+      "student": {
+        "facts": {
+          "toefl_ibt": 80
+        }
+      },
+      "expected_rules": {
+        "toefl_score": "pass"
+      },
+      "expected_groups": {
+        "english_options": "pass"
+      },
+      "reason": "Đúng ngưỡng TOEFL iBT."
+    },
+    {
+      "id": "T20",
+      "source_file": "scholarship_9_fulbright_vn.txt",
+      "student": {
+        "facts": {
+          "dual_citizenship": true
+        }
+      },
+      "expected_rules": {
+        "single_nationality": "fail"
+      },
+      "expected_groups": {
+        "application_conditions": "fail"
+      },
+      "reason": "Hai quốc tịch không đủ điều kiện."
+    },
+    {
+      "id": "T21",
+      "source_file": "scholarship_x10_eiffel.txt",
+      "student": {
+        "facts": {
+          "age": 36
+        }
+      },
+      "expected_rules": {
+        "age_limit": "fail"
+      },
+      "expected_groups": {
+        "application_conditions": "fail"
+      },
+      "reason": "36 tuổi vượt giới hạn."
+    },
+    {
+      "id": "T22",
+      "source_file": "scholarship_x10_eiffel.txt",
+      "student": {
+        "facts": {
+          "eiffel_field": "performing_arts"
+        }
+      },
+      "expected_rules": {
+        "field_scope": "fail"
+      },
+      "expected_groups": {
+        "application_conditions": "fail"
+      },
+      "reason": "Lĩnh vực ngoài bảy mã của danh mục."
+    },
+    {
+      "id": "T23",
+      "source_file": "scholarship_x10_eiffel.txt",
+      "student": {
+        "facts": {
+          "eiffel_duration_months": 36
+        }
+      },
+      "expected_rules": {
+        "long_award": "pass",
+        "not_enrolled_in_france": "unknown"
+      },
+      "expected_groups": {
+        "duration_options": "unknown"
+      },
+      "reason": "Suất 36 tháng, chưa khai tình trạng học tại Pháp."
+    },
+    {
+      "id": "T24",
+      "source_file": "scholarship_x10_eiffel.txt",
+      "student": {
+        "facts": {
+          "eiffel_duration_months": 24,
+          "enrolled_in_france": false
+        }
+      },
+      "expected_rules": {},
+      "expected_groups": {
+        "duration_options": "fail"
+      },
+      "reason": "Thời lượng 24 tháng không có trong nguồn."
+    }
+  ],
+  "invalid_payload_cases": [
+    {
+      "id": "I01",
+      "payload": {
+        "id": "I01",
+        "name": "Giả lập",
+        "data_origin": "synthetic",
+        "current_degree": "Thạc sĩ"
+      },
+      "expected_schema_status": "verified",
+      "expected_field": {
+        "field": "target_degree",
+        "status": "missing"
+      },
+      "reason": "Không suy bậc học đích từ current_degree."
+    },
+    {
+      "id": "I02",
+      "payload": {
+        "id": "I02",
+        "name": "Giả lập",
+        "data_origin": "synthetic",
+        "target_degree": "master",
+        "ielts": "6.5"
+      },
+      "expected_schema_status": "schema_invalid",
+      "expected_field": {
+        "field": "ielts.float",
+        "status": "schema_invalid"
+      },
+      "reason": "Điểm dạng chuỗi bị từ chối ở schema."
+    },
+    {
+      "id": "I03",
+      "payload": {
+        "id": "I03",
+        "name": "Giả lập",
+        "data_origin": "synthetic",
+        "target_degree": "master",
+        "applications": {
+          "scholarship_7_twente": {
+            "scholarship_application": {
+              "status": "da_nop"
+            }
+          }
+        }
+      },
+      "expected_schema_status": "schema_invalid",
+      "expected_field": {
+        "field": "applications.scholarship_7_twente.scholarship_application.status",
+        "status": "schema_invalid"
+      },
+      "reason": "Trạng thái nộp chỉ nhận not_started, planned, submitted hoặc null."
+    },
+    {
+      "id": "I04",
+      "payload": {
+        "id": "I04",
+        "name": "Giả lập",
+        "data_origin": "synthetic",
+        "target_degree": "master",
+        "facts": {
+          "scholarship_application": "2026-12-01"
+        }
+      },
+      "expected_schema_status": "verified",
+      "expected_field": {
+        "field": "facts.scholarship_application",
+        "status": "semantic_unverified"
+      },
+      "reason": "Ngày nộp kiểu cũ không rõ thuộc học bổng nào."
+    }
+  ]
+}

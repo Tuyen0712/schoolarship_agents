@@ -1,0 +1,317 @@
+{
+  "$defs": {
+    "Deadline": {
+      "additionalProperties": false,
+      "properties": {
+        "stage": {
+          "anyOf": [
+            {
+              "enum": [
+                "university_application",
+                "scholarship_application",
+                "supporting_documents"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Loại mốc được nguồn xác định rõ; không rõ thì null, không đoán.",
+          "title": "Stage"
+        },
+        "date_text": {
+          "description": "Ngày hoặc khoảng thời gian của đúng sự kiện này, giữ cách viết trong nguồn.",
+          "minLength": 1,
+          "title": "Date Text",
+          "type": "string"
+        },
+        "time_text": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Giờ trong nguồn, không nêu thì null.",
+          "title": "Time Text"
+        },
+        "timezone": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Múi giờ trong nguồn, không tự suy từ quốc gia.",
+          "title": "Timezone"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Phạm vi áp dụng hoặc ghi chú cần xác minh của mốc này.",
+          "title": "Note"
+        },
+        "application_status": {
+          "anyOf": [
+            {
+              "enum": [
+                "open",
+                "closed"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Trạng thái nguồn ghi nhận tại thời điểm thu thập, KHÔNG phải trạng thái hiện tại. Không nêu rõ thì null; không suy từ ngày hạn. Được hỗ trợ bởi evidence_quote của mốc.",
+          "title": "Application Status"
+        },
+        "verification_required": {
+          "default": false,
+          "description": "Cờ xử lý do hệ thống xác định, không phải dữ kiện nguồn: true khi cần xác minh, false khi không; không dùng null.",
+          "title": "Verification Required",
+          "type": "boolean"
+        },
+        "verification_note": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Việc cần xác minh, không phải dữ kiện mới về học bổng; không cần ghi chú thì null.",
+          "title": "Verification Note"
+        },
+        "evidence_quote": {
+          "description": "Câu hoặc dòng nguồn copy nguyên văn cho riêng mốc này.",
+          "minLength": 1,
+          "title": "Evidence Quote",
+          "type": "string"
+        }
+      },
+      "required": [
+        "stage",
+        "date_text",
+        "time_text",
+        "timezone",
+        "note",
+        "evidence_quote"
+      ],
+      "title": "Deadline",
+      "type": "object"
+    },
+    "Deadlines": {
+      "additionalProperties": false,
+      "description": "One structured item per event, plus the original overall deadline quote.",
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "items": {
+                "$ref": "#/$defs/Deadline"
+              },
+              "minItems": 1,
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Giá trị được nguồn nêu rõ; thiếu thông tin dùng null.",
+          "title": "Value"
+        },
+        "evidence_quote": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Câu hoặc dòng có nhãn được copy nguyên văn từ tài liệu; thiếu thông tin dùng null.",
+          "title": "Evidence Quote"
+        }
+      },
+      "required": [
+        "value",
+        "evidence_quote"
+      ],
+      "title": "Deadlines",
+      "type": "object"
+    },
+    "Eligibility": {
+      "additionalProperties": false,
+      "properties": {
+        "audience": {
+          "$ref": "#/$defs/Evidence_Annotated_str__StringConstraints__",
+          "description": "Đối tượng được đăng ký."
+        },
+        "requirements": {
+          "$ref": "#/$defs/Evidence_Annotated_str__StringConstraints__",
+          "description": "Điều kiện tuyển chọn, gia hạn và nghĩa vụ; giữ nguyên các ngoại lệ."
+        },
+        "gpa_requirement": {
+          "$ref": "#/$defs/Evidence_Annotated_str__StringConstraints__",
+          "description": "GPA đầu vào hoặc ghi chú không công bố; không dùng GPA gia hạn thay thế."
+        },
+        "ielts_requirement": {
+          "$ref": "#/$defs/Evidence_Annotated_str__StringConstraints__",
+          "description": "Yêu cầu IELTS hoặc ghi chú không công bố; không tự suy đoán điểm."
+        }
+      },
+      "required": [
+        "audience",
+        "requirements",
+        "gpa_requirement",
+        "ielts_requirement"
+      ],
+      "title": "Eligibility",
+      "type": "object"
+    },
+    "Evidence_Annotated_HttpUrl__WithJsonSchema__": {
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "maxLength": 2083,
+              "pattern": "^https?://",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Giá trị được nguồn nêu rõ; thiếu thông tin dùng null.",
+          "title": "Value"
+        },
+        "evidence_quote": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Câu hoặc dòng có nhãn được copy nguyên văn từ tài liệu; thiếu thông tin dùng null.",
+          "title": "Evidence Quote"
+        }
+      },
+      "required": [
+        "value",
+        "evidence_quote"
+      ],
+      "title": "Evidence[Annotated[HttpUrl, WithJsonSchema]]",
+      "type": "object"
+    },
+    "Evidence_Annotated_str__StringConstraints__": {
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Giá trị được nguồn nêu rõ; thiếu thông tin dùng null.",
+          "title": "Value"
+        },
+        "evidence_quote": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Câu hoặc dòng có nhãn được copy nguyên văn từ tài liệu; thiếu thông tin dùng null.",
+          "title": "Evidence Quote"
+        }
+      },
+      "required": [
+        "value",
+        "evidence_quote"
+      ],
+      "title": "Evidence[Annotated[str, StringConstraints]]",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Exactly eight top-level fields; missing source values must be explicit nulls.",
+  "properties": {
+    "name": {
+      "$ref": "#/$defs/Evidence_Annotated_str__StringConstraints__",
+      "description": "Tên học bổng."
+    },
+    "provider": {
+      "$ref": "#/$defs/Evidence_Annotated_str__StringConstraints__",
+      "description": "Đơn vị cấp và đơn vị tham gia."
+    },
+    "country": {
+      "$ref": "#/$defs/Evidence_Annotated_str__StringConstraints__",
+      "description": "Quốc gia theo tài liệu nguồn."
+    },
+    "study_level": {
+      "$ref": "#/$defs/Evidence_Annotated_str__StringConstraints__",
+      "description": "Bậc học, hình thức, thời lượng và ngoại lệ được nêu trong nguồn."
+    },
+    "benefits": {
+      "$ref": "#/$defs/Evidence_Annotated_str__StringConstraints__",
+      "description": "Quyền lợi, tiền tệ, chu kỳ chi trả và các khoản không được hỗ trợ."
+    },
+    "eligibility": {
+      "$ref": "#/$defs/Eligibility",
+      "description": "Đối tượng và các yêu cầu của học bổng."
+    },
+    "deadlines": {
+      "$ref": "#/$defs/Deadlines",
+      "description": "Mỗi mốc một đối tượng có quote riêng; giữ ngày, giờ, múi giờ, phạm vi và ghi chú xác minh."
+    },
+    "source_url": {
+      "$ref": "#/$defs/Evidence_Annotated_HttpUrl__WithJsonSchema__",
+      "description": "URL nguồn được ghi trong tài liệu."
+    }
+  },
+  "required": [
+    "name",
+    "provider",
+    "country",
+    "study_level",
+    "benefits",
+    "eligibility",
+    "deadlines",
+    "source_url"
+  ],
+  "title": "Scholarship",
+  "type": "object"
+}

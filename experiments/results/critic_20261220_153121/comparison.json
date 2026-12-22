@@ -1,0 +1,662 @@
+{
+  "folders": [
+    "single_agent_20261220_145919",
+    "python_feedback_20261220_150459",
+    "critic_20261220_153121"
+  ],
+  "overall": {
+    "single_agent": {
+      "evidence_grounding": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "rule_completeness": {
+        "mean": 0.8877,
+        "stdev": 0.0322,
+        "min": 0.8526,
+        "max": 0.9158,
+        "n": 3
+      },
+      "rule_detection": {
+        "mean": 0.9193,
+        "stdev": 0.0322,
+        "min": 0.8842,
+        "max": 0.9474,
+        "n": 3
+      },
+      "rule_precision": {
+        "mean": 0.9404,
+        "stdev": 0.0136,
+        "min": 0.931,
+        "max": 0.956,
+        "n": 3
+      },
+      "rule_f1": {
+        "mean": 0.9132,
+        "stdev": 0.0227,
+        "min": 0.8901,
+        "max": 0.9355,
+        "n": 3
+      },
+      "operator_accuracy": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "value_accuracy": {
+        "mean": 0.9915,
+        "stdev": 0.0074,
+        "min": 0.9872,
+        "max": 1.0,
+        "n": 3
+      },
+      "logic_accuracy": {
+        "mean": 0.6667,
+        "stdev": 0.0825,
+        "min": 0.5714,
+        "max": 0.7143,
+        "n": 3
+      },
+      "eligibility_accuracy": {
+        "mean": 0.9468,
+        "stdev": 0.035,
+        "min": 0.9076,
+        "max": 0.9748,
+        "n": 3
+      },
+      "eligibility_macro_f1": {
+        "mean": 0.9132,
+        "stdev": 0.0503,
+        "min": 0.8592,
+        "max": 0.9588,
+        "n": 3
+      },
+      "unknown_recall": {
+        "mean": 0.9398,
+        "stdev": 0.0434,
+        "min": 0.8916,
+        "max": 0.9759,
+        "n": 3
+      },
+      "unnecessary_unknown_rate": {
+        "mean": 0.0,
+        "stdev": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 3
+      },
+      "false_eligible": {
+        "mean": 2.3333,
+        "stdev": 1.1547,
+        "min": 1,
+        "max": 3,
+        "n": 3
+      },
+      "false_ineligible": {
+        "mean": 4,
+        "stdev": 3.4641,
+        "min": 2,
+        "max": 8,
+        "n": 3
+      },
+      "pairs": {
+        "mean": 119,
+        "stdev": 0.0,
+        "min": 119,
+        "max": 119,
+        "n": 3
+      },
+      "eligibility_accuracy_all_pairs": {
+        "mean": 0.9774,
+        "stdev": 0.0149,
+        "min": 0.9607,
+        "max": 0.9893,
+        "n": 3
+      },
+      "failed_documents": {
+        "mean": 0,
+        "stdev": 0.0,
+        "min": 0,
+        "max": 0,
+        "n": 3
+      },
+      "seconds_per_document": {
+        "mean": 4.504,
+        "stdev": 0.1553,
+        "min": 4.325,
+        "max": 4.602,
+        "n": 3
+      },
+      "llm_calls": {
+        "mean": 10,
+        "stdev": 0.0,
+        "min": 10,
+        "max": 10,
+        "n": 3
+      },
+      "total_tokens": {
+        "mean": 44858,
+        "stdev": 667.2713,
+        "min": 44088,
+        "max": 45267,
+        "n": 3
+      },
+      "server_retries": {
+        "mean": 0.3333,
+        "stdev": 0.5774,
+        "min": 0,
+        "max": 1,
+        "n": 3
+      }
+    },
+    "python_feedback": {
+      "evidence_grounding": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "rule_completeness": {
+        "mean": 0.8912,
+        "stdev": 0.037,
+        "min": 0.8526,
+        "max": 0.9263,
+        "n": 3
+      },
+      "rule_detection": {
+        "mean": 0.9228,
+        "stdev": 0.037,
+        "min": 0.8842,
+        "max": 0.9579,
+        "n": 3
+      },
+      "rule_precision": {
+        "mean": 0.9405,
+        "stdev": 0.0139,
+        "min": 0.931,
+        "max": 0.9565,
+        "n": 3
+      },
+      "rule_f1": {
+        "mean": 0.9151,
+        "stdev": 0.0256,
+        "min": 0.8901,
+        "max": 0.9412,
+        "n": 3
+      },
+      "operator_accuracy": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "value_accuracy": {
+        "mean": 0.9915,
+        "stdev": 0.0074,
+        "min": 0.9872,
+        "max": 1.0,
+        "n": 3
+      },
+      "logic_accuracy": {
+        "mean": 0.6667,
+        "stdev": 0.0825,
+        "min": 0.5714,
+        "max": 0.7143,
+        "n": 3
+      },
+      "eligibility_accuracy": {
+        "mean": 0.9468,
+        "stdev": 0.035,
+        "min": 0.9076,
+        "max": 0.9748,
+        "n": 3
+      },
+      "eligibility_macro_f1": {
+        "mean": 0.9151,
+        "stdev": 0.0472,
+        "min": 0.865,
+        "max": 0.9588,
+        "n": 3
+      },
+      "unknown_recall": {
+        "mean": 0.9398,
+        "stdev": 0.0434,
+        "min": 0.8916,
+        "max": 0.9759,
+        "n": 3
+      },
+      "unnecessary_unknown_rate": {
+        "mean": 0.0,
+        "stdev": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 3
+      },
+      "false_eligible": {
+        "mean": 2.6667,
+        "stdev": 1.5275,
+        "min": 1,
+        "max": 4,
+        "n": 3
+      },
+      "false_ineligible": {
+        "mean": 3.6667,
+        "stdev": 2.8868,
+        "min": 2,
+        "max": 7,
+        "n": 3
+      },
+      "pairs": {
+        "mean": 119,
+        "stdev": 0.0,
+        "min": 119,
+        "max": 119,
+        "n": 3
+      },
+      "eligibility_accuracy_all_pairs": {
+        "mean": 0.9774,
+        "stdev": 0.0149,
+        "min": 0.9607,
+        "max": 0.9893,
+        "n": 3
+      },
+      "failed_documents": {
+        "mean": 0,
+        "stdev": 0.0,
+        "min": 0,
+        "max": 0,
+        "n": 3
+      },
+      "seconds_per_document": {
+        "mean": 6.9657,
+        "stdev": 0.6143,
+        "min": 6.334,
+        "max": 7.561,
+        "n": 3
+      },
+      "llm_calls": {
+        "mean": 15,
+        "stdev": 1.0,
+        "min": 14,
+        "max": 16,
+        "n": 3
+      },
+      "total_tokens": {
+        "mean": 77433.6667,
+        "stdev": 5325.1983,
+        "min": 71845,
+        "max": 82449,
+        "n": 3
+      },
+      "server_retries": {
+        "mean": 0.3333,
+        "stdev": 0.5774,
+        "min": 0,
+        "max": 1,
+        "n": 3
+      }
+    },
+    "critic": {
+      "evidence_grounding": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "rule_completeness": {
+        "mean": 0.9334,
+        "stdev": 0.0243,
+        "min": 0.9053,
+        "max": 0.9474,
+        "n": 3
+      },
+      "rule_detection": {
+        "mean": 0.9509,
+        "stdev": 0.0304,
+        "min": 0.9158,
+        "max": 0.9684,
+        "n": 3
+      },
+      "rule_precision": {
+        "mean": 0.9334,
+        "stdev": 0.005,
+        "min": 0.9278,
+        "max": 0.9375,
+        "n": 3
+      },
+      "rule_f1": {
+        "mean": 0.9332,
+        "stdev": 0.0119,
+        "min": 0.9198,
+        "max": 0.9424,
+        "n": 3
+      },
+      "operator_accuracy": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "value_accuracy": {
+        "mean": 0.9917,
+        "stdev": 0.0072,
+        "min": 0.9875,
+        "max": 1.0,
+        "n": 3
+      },
+      "logic_accuracy": {
+        "mean": 0.8095,
+        "stdev": 0.0824,
+        "min": 0.7143,
+        "max": 0.8571,
+        "n": 3
+      },
+      "eligibility_accuracy": {
+        "mean": 0.9832,
+        "stdev": 0.0084,
+        "min": 0.9748,
+        "max": 0.9916,
+        "n": 3
+      },
+      "eligibility_macro_f1": {
+        "mean": 0.9448,
+        "stdev": 0.0327,
+        "min": 0.9096,
+        "max": 0.9743,
+        "n": 3
+      },
+      "unknown_recall": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "unnecessary_unknown_rate": {
+        "mean": 0.0093,
+        "stdev": 0.0161,
+        "min": 0.0,
+        "max": 0.0278,
+        "n": 3
+      },
+      "false_eligible": {
+        "mean": 1,
+        "stdev": 1.0,
+        "min": 0,
+        "max": 2,
+        "n": 3
+      },
+      "false_ineligible": {
+        "mean": 0.6667,
+        "stdev": 1.1547,
+        "min": 0,
+        "max": 2,
+        "n": 3
+      },
+      "pairs": {
+        "mean": 119,
+        "stdev": 0.0,
+        "min": 119,
+        "max": 119,
+        "n": 3
+      },
+      "eligibility_accuracy_all_pairs": {
+        "mean": 0.9929,
+        "stdev": 0.0036,
+        "min": 0.9893,
+        "max": 0.9964,
+        "n": 3
+      },
+      "failed_documents": {
+        "mean": 0,
+        "stdev": 0.0,
+        "min": 0,
+        "max": 0,
+        "n": 3
+      },
+      "seconds_per_document": {
+        "mean": 18.4873,
+        "stdev": 1.3643,
+        "min": 17.422,
+        "max": 20.025,
+        "n": 3
+      },
+      "llm_calls": {
+        "mean": 53.6667,
+        "stdev": 2.0817,
+        "min": 52,
+        "max": 56,
+        "n": 3
+      },
+      "total_tokens": {
+        "mean": 258277.6667,
+        "stdev": 8861.1414,
+        "min": 251782,
+        "max": 268372,
+        "n": 3
+      },
+      "server_retries": {
+        "mean": 1.6667,
+        "stdev": 1.1547,
+        "min": 1,
+        "max": 3,
+        "n": 3
+      }
+    }
+  },
+  "steps": [
+    {
+      "errors_fixed": 2,
+      "errors_introduced": 1,
+      "pairs_fixed": 1,
+      "pairs_broken": 1,
+      "fixed": [
+        [
+          2,
+          "scholarship_1_nus.txt",
+          "gold",
+          "nus_application"
+        ],
+        [
+          3,
+          "scholarship_6_turkiye.txt",
+          "orphan_rule",
+          "Luật bắt buộc không nằm trong cây; được coi là điều kiện AND."
+        ]
+      ],
+      "introduced": [
+        [
+          3,
+          "scholarship_6_turkiye.txt",
+          "wrong_logic",
+          "Nhóm OR không có trong đáp án: general_gpa, health_gpa"
+        ]
+      ]
+    },
+    {
+      "errors_fixed": 15,
+      "errors_introduced": 10,
+      "pairs_fixed": 16,
+      "pairs_broken": 3,
+      "fixed": [
+        [
+          1,
+          "scholarship_3_sisgp.txt",
+          "gold",
+          "work_hours"
+        ],
+        [
+          1,
+          "scholarship_6_turkiye.txt",
+          "gold",
+          "graduating_before_august"
+        ],
+        [
+          1,
+          "scholarship_6_turkiye.txt",
+          "wrong_logic",
+          "Nhóm OR thiếu hoặc khác cấu trúc: already_graduated, graduating_before_august"
+        ],
+        [
+          1,
+          "scholarship_7_twente.txt",
+          "gold",
+          "country_list"
+        ],
+        [
+          1,
+          "scholarship_x10_eiffel.txt",
+          "gold",
+          "long_award"
+        ],
+        [
+          1,
+          "scholarship_x10_eiffel.txt",
+          "gold",
+          "not_enrolled_in_france"
+        ],
+        [
+          2,
+          "scholarship_3_sisgp.txt",
+          "gold",
+          "work_hours"
+        ],
+        [
+          2,
+          "scholarship_6_turkiye.txt",
+          "gold",
+          "graduating_before_august"
+        ],
+        [
+          2,
+          "scholarship_6_turkiye.txt",
+          "wrong_logic",
+          "Nhóm OR thiếu hoặc khác cấu trúc: already_graduated, graduating_before_august"
+        ],
+        [
+          3,
+          "scholarship_3_sisgp.txt",
+          "gold",
+          "citizenship"
+        ],
+        [
+          3,
+          "scholarship_3_sisgp.txt",
+          "gold",
+          "prior_si_exclusion"
+        ],
+        [
+          3,
+          "scholarship_3_sisgp.txt",
+          "gold",
+          "work_hours"
+        ],
+        [
+          3,
+          "scholarship_6_turkiye.txt",
+          "gold",
+          "graduating_before_august"
+        ],
+        [
+          3,
+          "scholarship_6_turkiye.txt",
+          "wrong_logic",
+          "Nhóm OR thiếu hoặc khác cấu trúc: already_graduated, graduating_before_august"
+        ],
+        [
+          3,
+          "scholarship_7_twente.txt",
+          "gold",
+          "country_list"
+        ]
+      ],
+      "introduced": [
+        [
+          1,
+          "scholarship_8_commonwealth.txt",
+          "extra_rule",
+          "other"
+        ],
+        [
+          1,
+          "scholarship_8_commonwealth.txt",
+          "wrong_logic",
+          "Nhóm OR không có trong đáp án: extra, uk_government_exclusion"
+        ],
+        [
+          1,
+          "scholarship_x10_eiffel.txt",
+          "extra_rule",
+          "studied_in_host_country"
+        ],
+        [
+          2,
+          "scholarship_7_twente.txt",
+          "extra_rule",
+          "available_at_start"
+        ],
+        [
+          2,
+          "scholarship_8_commonwealth.txt",
+          "extra_rule",
+          "other"
+        ],
+        [
+          2,
+          "scholarship_8_commonwealth.txt",
+          "extra_rule",
+          "other"
+        ],
+        [
+          2,
+          "scholarship_8_commonwealth.txt",
+          "wrong_logic",
+          "Nhóm OR không có trong đáp án: extra, uk_government_exclusion"
+        ],
+        [
+          3,
+          "scholarship_7_twente.txt",
+          "extra_rule",
+          "other"
+        ],
+        [
+          3,
+          "scholarship_8_commonwealth.txt",
+          "extra_rule",
+          "other"
+        ],
+        [
+          3,
+          "scholarship_8_commonwealth.txt",
+          "wrong_logic",
+          "Nhóm OR không có trong đáp án: extra, uk_government_exclusion"
+        ]
+      ]
+    }
+  ],
+  "cascades": [
+    null,
+    {
+      "Lỗi lan truyền: lỗi mới nhưng Critic vẫn duyệt": 2,
+      "Lỗi lan truyền: điều kiện còn thiếu dù góp ý đúng chỗ đã bị rút lại": 0,
+      "Lỗi lan truyền: cặp xét sai ở học bổng Critic đã duyệt": 1,
+      "Hời hợt: câu Critic bỏ qua khi đọc lần đầu": 0,
+      "Hời hợt: câu có 'hoặc' phải đọc lại": 21,
+      "Hời hợt: điều kiện Critic quên đối chiếu": 0,
+      "Hời hợt: Extractor không trả lời": 0,
+      "Hời hợt: từ chối không có trích dẫn thật": 0,
+      "Hời hợt: nói đã sửa nhưng bộ luật không đổi": 3,
+      "Python không cho Critic đóng góp ý": 0,
+      "Luật bị đổi ngoài góp ý": 1
+    }
+  ]
+}

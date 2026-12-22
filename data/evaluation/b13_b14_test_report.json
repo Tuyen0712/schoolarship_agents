@@ -1,0 +1,18 @@
+{
+  "scope": "B1 regression including B1.3 Validation & Decision Logic and B1.4 Progress & Explainability",
+  "command": ".\\.venv\\Scripts\\python.exe -m unittest discover -s tests -p 'test_b1_*.py'",
+  "execution": "local_offline",
+  "tests_run": 55,
+  "new_b13_b14_tests": 15,
+  "failures": 0,
+  "errors": 0,
+  "duration_seconds": 0.084,
+  "llm_requests": 0,
+  "baseline_output_regenerated": false,
+  "production_policy_coverage_changed": false,
+  "limitations": [
+    "Targeted B1 suites only, not all historical tests.",
+    "Synthetic fixtures do not establish real-world eligibility accuracy.",
+    "No live provider API compatibility or LLM recommendation call was tested."
+  ]
+}

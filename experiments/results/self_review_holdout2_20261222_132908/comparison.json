@@ -1,0 +1,866 @@
+{
+  "folders": [
+    "single_agent_holdout2_20261222_130900",
+    "python_feedback_holdout2_20261222_131636",
+    "self_review_holdout2_20261222_132908"
+  ],
+  "overall": {
+    "single_agent": {
+      "evidence_grounding": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "rule_completeness": {
+        "mean": 0.4737,
+        "stdev": 0.1147,
+        "min": 0.3947,
+        "max": 0.6053,
+        "n": 3
+      },
+      "rule_detection": {
+        "mean": 0.4737,
+        "stdev": 0.1147,
+        "min": 0.3947,
+        "max": 0.6053,
+        "n": 3
+      },
+      "rule_precision": {
+        "mean": 0.8401,
+        "stdev": 0.1423,
+        "min": 0.7273,
+        "max": 1.0,
+        "n": 3
+      },
+      "rule_f1": {
+        "mean": 0.5953,
+        "stdev": 0.0807,
+        "min": 0.5334,
+        "max": 0.6866,
+        "n": 3
+      },
+      "operator_accuracy": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "value_accuracy": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "logic_accuracy": {
+        "mean": 0.0833,
+        "stdev": 0.1443,
+        "min": 0.0,
+        "max": 0.25,
+        "n": 3
+      },
+      "eligibility_accuracy": {
+        "mean": 0.3819,
+        "stdev": 0.1747,
+        "min": 0.2708,
+        "max": 0.5833,
+        "n": 3
+      },
+      "eligibility_macro_f1": {
+        "mean": 0.2975,
+        "stdev": 0.0836,
+        "min": 0.2011,
+        "max": 0.351,
+        "n": 3
+      },
+      "unknown_recall": {
+        "mean": 0.3294,
+        "stdev": 0.1733,
+        "min": 0.2235,
+        "max": 0.5294,
+        "n": 3
+      },
+      "unnecessary_unknown_rate": {
+        "mean": 0.0303,
+        "stdev": 0.0525,
+        "min": 0.0,
+        "max": 0.0909,
+        "n": 3
+      },
+      "false_eligible": {
+        "mean": 30.6667,
+        "stdev": 30.5341,
+        "min": 1,
+        "max": 62,
+        "n": 3
+      },
+      "false_ineligible": {
+        "mean": 28.3333,
+        "stdev": 19.3477,
+        "min": 6,
+        "max": 40,
+        "n": 3
+      },
+      "pairs": {
+        "mean": 96,
+        "stdev": 0.0,
+        "min": 96,
+        "max": 96,
+        "n": 3
+      },
+      "eligibility_accuracy_all_pairs": {
+        "mean": 0.4795,
+        "stdev": 0.1471,
+        "min": 0.386,
+        "max": 0.6491,
+        "n": 3
+      },
+      "failed_documents": {
+        "mean": 0,
+        "stdev": 0.0,
+        "min": 0,
+        "max": 0,
+        "n": 3
+      },
+      "seconds_per_document": {
+        "mean": 8.0277,
+        "stdev": 2.5337,
+        "min": 6.53,
+        "max": 10.953,
+        "n": 3
+      },
+      "llm_calls": {
+        "mean": 3,
+        "stdev": 0.0,
+        "min": 3,
+        "max": 3,
+        "n": 3
+      },
+      "total_tokens": {
+        "mean": 12294.3333,
+        "stdev": 828.6207,
+        "min": 11474,
+        "max": 13131,
+        "n": 3
+      },
+      "server_retries": {
+        "mean": 0.6667,
+        "stdev": 1.1547,
+        "min": 0,
+        "max": 2,
+        "n": 3
+      }
+    },
+    "python_feedback": {
+      "evidence_grounding": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "rule_completeness": {
+        "mean": 0.7018,
+        "stdev": 0.0662,
+        "min": 0.6316,
+        "max": 0.7632,
+        "n": 3
+      },
+      "rule_detection": {
+        "mean": 0.7193,
+        "stdev": 0.0804,
+        "min": 0.6316,
+        "max": 0.7895,
+        "n": 3
+      },
+      "rule_precision": {
+        "mean": 0.7604,
+        "stdev": 0.1058,
+        "min": 0.675,
+        "max": 0.8788,
+        "n": 3
+      },
+      "rule_f1": {
+        "mean": 0.7284,
+        "stdev": 0.077,
+        "min": 0.6761,
+        "max": 0.8169,
+        "n": 3
+      },
+      "operator_accuracy": {
+        "mean": 0.9833,
+        "stdev": 0.0289,
+        "min": 0.95,
+        "max": 1.0,
+        "n": 3
+      },
+      "value_accuracy": {
+        "mean": 0.9675,
+        "stdev": 0.0282,
+        "min": 0.95,
+        "max": 1.0,
+        "n": 3
+      },
+      "logic_accuracy": {
+        "mean": 0.2083,
+        "stdev": 0.1909,
+        "min": 0.0,
+        "max": 0.375,
+        "n": 3
+      },
+      "eligibility_accuracy": {
+        "mean": 0.493,
+        "stdev": 0.1563,
+        "min": 0.3125,
+        "max": 0.5833,
+        "n": 3
+      },
+      "eligibility_macro_f1": {
+        "mean": 0.4165,
+        "stdev": 0.1621,
+        "min": 0.23,
+        "max": 0.5236,
+        "n": 3
+      },
+      "unknown_recall": {
+        "mean": 0.4431,
+        "stdev": 0.1809,
+        "min": 0.2353,
+        "max": 0.5647,
+        "n": 3
+      },
+      "unnecessary_unknown_rate": {
+        "mean": 0.1212,
+        "stdev": 0.1389,
+        "min": 0.0,
+        "max": 0.2727,
+        "n": 3
+      },
+      "false_eligible": {
+        "mean": 7.3333,
+        "stdev": 12.7017,
+        "min": 0,
+        "max": 22,
+        "n": 3
+      },
+      "false_ineligible": {
+        "mean": 40,
+        "stdev": 3.0,
+        "min": 37,
+        "max": 43,
+        "n": 3
+      },
+      "pairs": {
+        "mean": 96,
+        "stdev": 0.0,
+        "min": 96,
+        "max": 96,
+        "n": 3
+      },
+      "eligibility_accuracy_all_pairs": {
+        "mean": 0.5731,
+        "stdev": 0.1316,
+        "min": 0.4211,
+        "max": 0.6491,
+        "n": 3
+      },
+      "failed_documents": {
+        "mean": 0,
+        "stdev": 0.0,
+        "min": 0,
+        "max": 0,
+        "n": 3
+      },
+      "seconds_per_document": {
+        "mean": 16.6103,
+        "stdev": 1.4495,
+        "min": 14.949,
+        "max": 17.617,
+        "n": 3
+      },
+      "llm_calls": {
+        "mean": 5.6667,
+        "stdev": 0.5774,
+        "min": 5,
+        "max": 6,
+        "n": 3
+      },
+      "total_tokens": {
+        "mean": 29951,
+        "stdev": 2861.6259,
+        "min": 26657,
+        "max": 31824,
+        "n": 3
+      },
+      "server_retries": {
+        "mean": 1,
+        "stdev": 1.0,
+        "min": 0,
+        "max": 2,
+        "n": 3
+      }
+    },
+    "self_review": {
+      "evidence_grounding": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "rule_completeness": {
+        "mean": 0.7632,
+        "stdev": 0.0264,
+        "min": 0.7368,
+        "max": 0.7895,
+        "n": 3
+      },
+      "rule_detection": {
+        "mean": 0.7807,
+        "stdev": 0.0402,
+        "min": 0.7368,
+        "max": 0.8158,
+        "n": 3
+      },
+      "rule_precision": {
+        "mean": 0.7419,
+        "stdev": 0.0821,
+        "min": 0.6744,
+        "max": 0.8333,
+        "n": 3
+      },
+      "rule_f1": {
+        "mean": 0.7514,
+        "stdev": 0.0518,
+        "min": 0.7161,
+        "max": 0.8108,
+        "n": 3
+      },
+      "operator_accuracy": {
+        "mean": 0.9833,
+        "stdev": 0.0289,
+        "min": 0.95,
+        "max": 1.0,
+        "n": 3
+      },
+      "value_accuracy": {
+        "mean": 0.9675,
+        "stdev": 0.0282,
+        "min": 0.95,
+        "max": 1.0,
+        "n": 3
+      },
+      "logic_accuracy": {
+        "mean": 0.3333,
+        "stdev": 0.1443,
+        "min": 0.25,
+        "max": 0.5,
+        "n": 3
+      },
+      "eligibility_accuracy": {
+        "mean": 0.6076,
+        "stdev": 0.0217,
+        "min": 0.5833,
+        "max": 0.625,
+        "n": 3
+      },
+      "eligibility_macro_f1": {
+        "mean": 0.5298,
+        "stdev": 0.0307,
+        "min": 0.4958,
+        "max": 0.5553,
+        "n": 3
+      },
+      "unknown_recall": {
+        "mean": 0.5726,
+        "stdev": 0.0068,
+        "min": 0.5647,
+        "max": 0.5765,
+        "n": 3
+      },
+      "unnecessary_unknown_rate": {
+        "mean": 0.1212,
+        "stdev": 0.1389,
+        "min": 0.0,
+        "max": 0.2727,
+        "n": 3
+      },
+      "false_eligible": {
+        "mean": 0,
+        "stdev": 0.0,
+        "min": 0,
+        "max": 0,
+        "n": 3
+      },
+      "false_ineligible": {
+        "mean": 36.3333,
+        "stdev": 0.5774,
+        "min": 36,
+        "max": 37,
+        "n": 3
+      },
+      "pairs": {
+        "mean": 96,
+        "stdev": 0.0,
+        "min": 96,
+        "max": 96,
+        "n": 3
+      },
+      "eligibility_accuracy_all_pairs": {
+        "mean": 0.6696,
+        "stdev": 0.0183,
+        "min": 0.6491,
+        "max": 0.6842,
+        "n": 3
+      },
+      "failed_documents": {
+        "mean": 0,
+        "stdev": 0.0,
+        "min": 0,
+        "max": 0,
+        "n": 3
+      },
+      "seconds_per_document": {
+        "mean": 59.3633,
+        "stdev": 2.3927,
+        "min": 56.602,
+        "max": 60.824,
+        "n": 3
+      },
+      "llm_calls": {
+        "mean": 19.6667,
+        "stdev": 1.1547,
+        "min": 19,
+        "max": 21,
+        "n": 3
+      },
+      "total_tokens": {
+        "mean": 148765.6667,
+        "stdev": 6384.614,
+        "min": 143278,
+        "max": 155773,
+        "n": 3
+      },
+      "server_retries": {
+        "mean": 2.3333,
+        "stdev": 1.1547,
+        "min": 1,
+        "max": 3,
+        "n": 3
+      }
+    }
+  },
+  "steps": [
+    {
+      "errors_fixed": 29,
+      "errors_introduced": 16,
+      "pairs_fixed": 33,
+      "pairs_broken": 1,
+      "fixed": [
+        [
+          1,
+          "h6_stipendium_hungaricum.txt",
+          "gold",
+          "citizenship"
+        ],
+        [
+          1,
+          "h6_stipendium_hungaricum.txt",
+          "gold",
+          "dance_exception"
+        ],
+        [
+          1,
+          "h6_stipendium_hungaricum.txt",
+          "gold",
+          "final_year"
+        ],
+        [
+          1,
+          "h6_stipendium_hungaricum.txt",
+          "gold",
+          "higher_level_exception"
+        ],
+        [
+          1,
+          "h6_stipendium_hungaricum.txt",
+          "gold",
+          "previous_level"
+        ],
+        [
+          1,
+          "h6_stipendium_hungaricum.txt",
+          "gold",
+          "same_school_exception"
+        ],
+        [
+          1,
+          "h8_erasmus_mundus_eimas.txt",
+          "gold",
+          "exemption"
+        ],
+        [
+          1,
+          "h8_erasmus_mundus_eimas.txt",
+          "gold",
+          "ielts"
+        ],
+        [
+          2,
+          "h6_stipendium_hungaricum.txt",
+          "gold",
+          "dance_exception"
+        ],
+        [
+          2,
+          "h6_stipendium_hungaricum.txt",
+          "gold",
+          "degree"
+        ],
+        [
+          2,
+          "h6_stipendium_hungaricum.txt",
+          "gold",
+          "final_year"
+        ],
+        [
+          2,
+          "h6_stipendium_hungaricum.txt",
+          "gold",
+          "language"
+        ],
+        [
+          2,
+          "h6_stipendium_hungaricum.txt",
+          "gold",
+          "previous_level"
+        ],
+        [
+          2,
+          "h6_stipendium_hungaricum.txt",
+          "gold",
+          "same_school_exception"
+        ],
+        [
+          2,
+          "h6_stipendium_hungaricum.txt",
+          "wrong_logic",
+          "Nhóm OR thiếu hoặc khác cấu trúc: age_18, dance_exception"
+        ],
+        [
+          2,
+          "h7_adb_japan_scholarship.txt",
+          "gold",
+          "age_waiver"
+        ],
+        [
+          2,
+          "h7_adb_japan_scholarship.txt",
+          "gold",
+          "citizenship"
+        ],
+        [
+          2,
+          "h7_adb_japan_scholarship.txt",
+          "gold",
+          "english"
+        ],
+        [
+          2,
+          "h7_adb_japan_scholarship.txt",
+          "gold",
+          "no_adb_relation"
+        ],
+        [
+          2,
+          "h7_adb_japan_scholarship.txt",
+          "gold",
+          "not_institution_staff"
+        ],
+        [
+          2,
+          "h7_adb_japan_scholarship.txt",
+          "wrong_logic",
+          "Nhóm OR thiếu hoặc khác cấu trúc: age_35, age_waiver"
+        ],
+        [
+          2,
+          "h8_erasmus_mundus_eimas.txt",
+          "gold",
+          "exemption"
+        ],
+        [
+          2,
+          "h8_erasmus_mundus_eimas.txt",
+          "gold",
+          "ielts"
+        ],
+        [
+          2,
+          "h8_erasmus_mundus_eimas.txt",
+          "gold",
+          "toefl"
+        ],
+        [
+          3,
+          "h6_stipendium_hungaricum.txt",
+          "gold",
+          "citizenship"
+        ],
+        [
+          3,
+          "h6_stipendium_hungaricum.txt",
+          "gold",
+          "dance_exception"
+        ],
+        [
+          3,
+          "h6_stipendium_hungaricum.txt",
+          "gold",
+          "previous_level"
+        ],
+        [
+          3,
+          "h6_stipendium_hungaricum.txt",
+          "gold",
+          "same_school_exception"
+        ],
+        [
+          3,
+          "h6_stipendium_hungaricum.txt",
+          "wrong_logic",
+          "Nhóm OR thiếu hoặc khác cấu trúc: age_18, dance_exception"
+        ]
+      ],
+      "introduced": [
+        [
+          1,
+          "h6_stipendium_hungaricum.txt",
+          "extra_rule",
+          "bachelor_completed"
+        ],
+        [
+          1,
+          "h6_stipendium_hungaricum.txt",
+          "extra_rule",
+          "other"
+        ],
+        [
+          1,
+          "h6_stipendium_hungaricum.txt",
+          "extra_rule",
+          "other"
+        ],
+        [
+          1,
+          "h8_erasmus_mundus_eimas.txt",
+          "wrong_logic",
+          "Nhóm OR không có trong đáp án: exemption, ielts"
+        ],
+        [
+          2,
+          "h6_stipendium_hungaricum.txt",
+          "extra_rule",
+          "previous_level_graduated"
+        ],
+        [
+          2,
+          "h8_erasmus_mundus_eimas.txt",
+          "extra_rule",
+          "other"
+        ],
+        [
+          2,
+          "h8_erasmus_mundus_eimas.txt",
+          "extra_rule",
+          "other"
+        ],
+        [
+          2,
+          "h8_erasmus_mundus_eimas.txt",
+          "wrong_logic",
+          "Nhóm OR không có trong đáp án: exemption, extra, ielts, toefl"
+        ],
+        [
+          3,
+          "h6_stipendium_hungaricum.txt",
+          "extra_rule",
+          "admission_offer"
+        ],
+        [
+          3,
+          "h6_stipendium_hungaricum.txt",
+          "extra_rule",
+          "current_student_of_host_institution"
+        ],
+        [
+          3,
+          "h6_stipendium_hungaricum.txt",
+          "extra_rule",
+          "other"
+        ],
+        [
+          3,
+          "h6_stipendium_hungaricum.txt",
+          "extra_rule",
+          "other"
+        ],
+        [
+          3,
+          "h6_stipendium_hungaricum.txt",
+          "extra_rule",
+          "other"
+        ],
+        [
+          3,
+          "h6_stipendium_hungaricum.txt",
+          "extra_rule",
+          "other"
+        ],
+        [
+          3,
+          "h6_stipendium_hungaricum.txt",
+          "wrong_logic",
+          "Nhóm OR không có trong đáp án: extra, extra, extra, same_school_exception"
+        ],
+        [
+          3,
+          "h6_stipendium_hungaricum.txt",
+          "wrong_logic",
+          "Nhóm OR không có trong đáp án: extra, previous_level"
+        ]
+      ]
+    },
+    {
+      "errors_fixed": 11,
+      "errors_introduced": 6,
+      "pairs_fixed": 33,
+      "pairs_broken": 0,
+      "fixed": [
+        [
+          1,
+          "h7_adb_japan_scholarship.txt",
+          "gold",
+          "age_waiver"
+        ],
+        [
+          1,
+          "h7_adb_japan_scholarship.txt",
+          "wrong_logic",
+          "Nhóm OR thiếu hoặc khác cấu trúc: age_35, age_waiver"
+        ],
+        [
+          1,
+          "h8_erasmus_mundus_eimas.txt",
+          "gold",
+          "cambridge"
+        ],
+        [
+          1,
+          "h8_erasmus_mundus_eimas.txt",
+          "gold",
+          "final_year"
+        ],
+        [
+          1,
+          "h8_erasmus_mundus_eimas.txt",
+          "gold",
+          "toefl"
+        ],
+        [
+          1,
+          "h8_erasmus_mundus_eimas.txt",
+          "wrong_logic",
+          "Nhóm OR không có trong đáp án: exemption, ielts"
+        ],
+        [
+          1,
+          "h8_erasmus_mundus_eimas.txt",
+          "wrong_logic",
+          "Nhóm OR thiếu hoặc khác cấu trúc: bachelor, final_year"
+        ],
+        [
+          2,
+          "h7_adb_japan_scholarship.txt",
+          "gold",
+          "merit"
+        ],
+        [
+          3,
+          "h7_adb_japan_scholarship.txt",
+          "gold",
+          "age_waiver"
+        ],
+        [
+          3,
+          "h7_adb_japan_scholarship.txt",
+          "wrong_logic",
+          "Nhóm OR thiếu hoặc khác cấu trúc: age_35, age_waiver"
+        ],
+        [
+          3,
+          "h8_erasmus_mundus_eimas.txt",
+          "gold",
+          "field"
+        ]
+      ],
+      "introduced": [
+        [
+          1,
+          "h8_erasmus_mundus_eimas.txt",
+          "extra_rule",
+          "english_exemption"
+        ],
+        [
+          1,
+          "h8_erasmus_mundus_eimas.txt",
+          "extra_rule",
+          "other"
+        ],
+        [
+          1,
+          "h8_erasmus_mundus_eimas.txt",
+          "wrong_logic",
+          "Nhóm OR không có trong đáp án: cambridge, exemption, extra, ielts, toefl"
+        ],
+        [
+          2,
+          "h6_stipendium_hungaricum.txt",
+          "extra_rule",
+          "other"
+        ],
+        [
+          2,
+          "h6_stipendium_hungaricum.txt",
+          "extra_rule",
+          "other"
+        ],
+        [
+          3,
+          "h8_erasmus_mundus_eimas.txt",
+          "extra_rule",
+          "other"
+        ]
+      ]
+    }
+  ],
+  "cascades": [
+    null,
+    {
+      "Lỗi lan truyền: lỗi mới nhưng Critic vẫn duyệt": 5,
+      "Lỗi lan truyền: điều kiện còn thiếu dù góp ý đúng chỗ đã bị rút lại": 3,
+      "Lỗi lan truyền: cặp xét sai ở học bổng Critic đã duyệt": 109,
+      "Hời hợt: câu Critic bỏ qua khi đọc lần đầu": 0,
+      "Hời hợt: câu có 'hoặc' phải đọc lại": 6,
+      "Hời hợt: điều kiện Critic quên đối chiếu": 0,
+      "Hời hợt: Extractor không trả lời": 0,
+      "Hời hợt: từ chối không có trích dẫn thật": 0,
+      "Hời hợt: nói đã sửa nhưng bộ luật không đổi": 0,
+      "Python không cho Critic đóng góp ý": 0,
+      "Luật bị đổi ngoài góp ý": 1
+    }
+  ]
+}

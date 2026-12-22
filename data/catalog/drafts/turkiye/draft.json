@@ -1,0 +1,263 @@
+{
+  "id": "turkiye",
+  "status": "approved",
+  "created_at": "2026-12-20T12:31:37+00:00",
+  "source": {
+    "location": "https://turkiyeburslari.gov.tr/scholarshipsprograms",
+    "retrieved_at": "2026-12-20",
+    "focus": "",
+    "pages": null,
+    "summary": true
+  },
+  "document_sha256": "2e2fd4989fba50caf54b76a3a4385e9bda3d1b2dd3e26a5ed05a7a135a9ee32b",
+  "document": "Tên: Türkiye Scholarships – Undergraduate Programme\nĐơn vị: Presidency for Turks Abroad and Related Communities (YTB)\nQuốc gia: Thổ Nhĩ Kỳ\nBậc học: Cử nhân\nQuyền lợi: Xếp trường và ngành, học phí, trợ cấp 6.500 TL/tháng cho bậc cử nhân, bảo hiểm y tế, chỗ ở, một năm học tiếng Thổ Nhĩ Kỳ, vé máy bay một lần cho lượt đến và lượt về.\nĐối tượng: Công dân mọi quốc gia, trừ công dân Thổ Nhĩ Kỳ và người đã mất quốc tịch Thổ Nhĩ Kỳ.\nĐiều kiện: Dưới 21 tuổi đối với bậc cử nhân. Đã tốt nghiệp bậc học trước, hoặc sẽ tốt nghiệp trước tháng 8 của năm học hiện tại. Không nhận người đang học tại đại học Thổ Nhĩ Kỳ ở cùng bậc học dự tuyển.\nHạn: nộp đơn học bổng từ 10/01 đến 20/02 hằng năm; trang nguồn không ghi năm cụ thể.\nGPA đầu vào tối thiểu: 70/100 đối với ngành ngoài nhóm Khoa học Sức khỏe; 90/100 đối với nhóm Khoa học Sức khỏe (Y, Nha, Dược).\nIELTS tối thiểu: Không nêu trong hai trang nguồn đã thu thập.\nNguồn: https://turkiyeburslari.gov.tr/scholarshipsprograms\nNguồn bổ sung: https://dkp.ytb.gov.tr/en/departments/international-students (quyền lợi, thời gian nhận đơn)\nThời điểm thu thập: 20/12/2026\n",
+  "used_lines": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "scholarship": null,
+  "scholarship_checks": {
+    "requires_review": false,
+    "fields": []
+  },
+  "critic_used": true,
+  "extraction": {
+    "rules": [
+      {
+        "id": "rule_target_degree",
+        "description": "Bậc học của chương trình dự tuyển phải là cử nhân",
+        "condition_type": "mandatory",
+        "field": "target_degree",
+        "operator": "equals",
+        "values": [
+          "bachelor"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Bậc học: Cử nhân"
+      },
+      {
+        "id": "rule_citizenship_exclude_turkey",
+        "description": "Không phải công dân Thổ Nhĩ Kỳ",
+        "condition_type": "mandatory",
+        "field": "has_host_country_nationality",
+        "operator": "equals",
+        "values": [
+          "false"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "trừ công dân Thổ Nhĩ Kỳ"
+      },
+      {
+        "id": "rule_citizenship_exclude_lost",
+        "description": "Không phải người đã mất quốc tịch Thổ Nhĩ Kỳ",
+        "condition_type": "mandatory",
+        "field": "lost_host_country_citizenship",
+        "operator": "equals",
+        "values": [
+          "false"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "và người đã mất quốc tịch Thổ Nhĩ Kỳ."
+      },
+      {
+        "id": "rule_age",
+        "description": "Dưới 21 tuổi đối với bậc cử nhân",
+        "condition_type": "mandatory",
+        "field": "age",
+        "operator": "maximum",
+        "values": [
+          "20"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Dưới 21 tuổi đối với bậc cử nhân."
+      },
+      {
+        "id": "rule_graduation",
+        "description": "Đã tốt nghiệp bậc học trước",
+        "condition_type": "mandatory",
+        "field": "previous_level_graduated",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Đã tốt nghiệp bậc học trước, hoặc sẽ tốt nghiệp trước tháng 8 của năm học hiện tại."
+      },
+      {
+        "id": "rule_graduating_soon",
+        "description": "Sẽ tốt nghiệp trước tháng 8 của năm học hiện tại",
+        "condition_type": "mandatory",
+        "field": "graduates_within_allowed_time",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Đã tốt nghiệp bậc học trước, hoặc sẽ tốt nghiệp trước tháng 8 của năm học hiện tại."
+      },
+      {
+        "id": "rule_current_student",
+        "description": "Không nhận người đang học tại đại học Thổ Nhĩ Kỳ ở cùng bậc học dự tuyển",
+        "condition_type": "mandatory",
+        "field": "enrolled_same_level_in_host_country",
+        "operator": "equals",
+        "values": [
+          "false"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Không nhận người đang học tại đại học Thổ Nhĩ Kỳ ở cùng bậc học dự tuyển."
+      },
+      {
+        "id": "rule_gpa_non_health",
+        "description": "GPA đầu vào tối thiểu 70 trên thang 100 đối với ngành ngoài nhóm Khoa học Sức khỏe",
+        "condition_type": "mandatory",
+        "field": "gpa",
+        "operator": "minimum",
+        "values": [
+          "70"
+        ],
+        "gpa_scale": 100.0,
+        "evidence_quote": "GPA đầu vào tối thiểu: 70/100 đối với ngành ngoài nhóm Khoa học Sức khỏe"
+      },
+      {
+        "id": "rule_field_non_health",
+        "description": "Chương trình dự tuyển thuộc ngành ngoài nhóm Khoa học Sức khỏe",
+        "condition_type": "mandatory",
+        "field": "program_field",
+        "operator": "not_in",
+        "values": [
+          "medicine",
+          "dentistry",
+          "pharmacy"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "GPA đầu vào tối thiểu: 70/100 đối với ngành ngoài nhóm Khoa học Sức khỏe"
+      },
+      {
+        "id": "rule_gpa_health",
+        "description": "GPA đầu vào tối thiểu 90 trên thang 100 đối với nhóm Khoa học Sức khỏe",
+        "condition_type": "mandatory",
+        "field": "gpa",
+        "operator": "minimum",
+        "values": [
+          "90"
+        ],
+        "gpa_scale": 100.0,
+        "evidence_quote": "90/100 đối với nhóm Khoa học Sức khỏe (Y, Nha, Dược)."
+      },
+      {
+        "id": "rule_field_health",
+        "description": "Chương trình dự tuyển thuộc nhóm Khoa học Sức khỏe",
+        "condition_type": "mandatory",
+        "field": "program_field",
+        "operator": "in",
+        "values": [
+          "medicine",
+          "dentistry",
+          "pharmacy"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "90/100 đối với nhóm Khoa học Sức khỏe (Y, Nha, Dược)."
+      }
+    ],
+    "groups": [
+      {
+        "id": "group_graduation_condition",
+        "operator": "OR",
+        "members": [
+          "rule_graduation",
+          "rule_graduating_soon"
+        ]
+      },
+      {
+        "id": "group_gpa_condition",
+        "operator": "OR",
+        "members": [
+          "group_non_health",
+          "group_health"
+        ]
+      },
+      {
+        "id": "group_non_health",
+        "operator": "AND",
+        "members": [
+          "rule_field_non_health",
+          "rule_gpa_non_health"
+        ]
+      },
+      {
+        "id": "group_health",
+        "operator": "AND",
+        "members": [
+          "rule_field_health",
+          "rule_gpa_health"
+        ]
+      },
+      {
+        "id": "root_group",
+        "operator": "AND",
+        "members": [
+          "rule_target_degree",
+          "rule_citizenship_exclude_turkey",
+          "rule_citizenship_exclude_lost",
+          "rule_age",
+          "group_graduation_condition",
+          "rule_current_student",
+          "group_gpa_condition"
+        ]
+      }
+    ],
+    "root_group": "root_group"
+  },
+  "outcome": "reused",
+  "conditions": [],
+  "discussion": [],
+  "short_texts": {
+    "rule_target_degree": "Dự tuyển bậc cử nhân",
+    "rule_citizenship_exclude_lost": "Không phải người từng có và đã mất quốc tịch Thổ Nhĩ Kỳ",
+    "rule_age": "Dưới 21 tuổi",
+    "rule_current_student": "Không đang học tại đại học Thổ Nhĩ Kỳ ở cùng bậc học dự tuyển",
+    "rule_gpa_non_health": "Điểm đầu vào từ 70/100 (ngành ngoài Y, Nha, Dược)",
+    "rule_field_non_health": "Dự tuyển ngành ngoài nhóm Y, Nha, Dược",
+    "rule_gpa_health": "Điểm đầu vào từ 90/100 (ngành Y, Nha, Dược)",
+    "rule_field_health": "Dự tuyển ngành Y, Nha hoặc Dược"
+  },
+  "quote_translations": {},
+  "admin_fields": {
+    "name": "Türkiye Scholarships – Undergraduate Programme",
+    "provider": "Presidency for Turks Abroad and Related Communities (YTB)",
+    "country": "Thổ Nhĩ Kỳ",
+    "deadlines": "20/02/2027",
+    "level": "bachelor",
+    "funding": "full",
+    "funding_value": "Học phí + 6.500 TL/tháng",
+    "region": "Trung Đông",
+    "code": "YTB",
+    "benefits": "Học phí: được trả toàn bộ; Tiền sinh hoạt: 6.500 TL/tháng ở bậc cử nhân; Chỗ ở: được bố trí; Bảo hiểm y tế: có; Học tiếng Thổ Nhĩ Kỳ: một năm; Vé máy bay: một vé khi sang học và một vé khi tốt nghiệp về nước",
+    "remarks": "Mức trợ cấp được điều chỉnh theo thời gian và một trang khác của chương trình vẫn ghi 3.500 TL, hãy xem lại khi mở đơn; Nguồn ghi đợt nhận đơn hằng năm, chưa nêu riêng hạn năm 2027",
+    "intro": "Học bổng của Chính phủ Thổ Nhĩ Kỳ cho học sinh quốc tế dưới 21 tuổi học đại học tại Thổ Nhĩ Kỳ. Chương trình xếp luôn trường và ngành cho bạn.",
+    "not_covered": "Về nước giữa khóa: vé máy bay chỉ trả cho lượt đến và lượt về khi tốt nghiệp; Visa và chi tiêu vượt mức trợ cấp: nguồn không nhắc tới, hãy hỏi chương trình",
+    "steps": "Tìm chương trình phù hợp trên trang Türkiye Bursları; Nộp đơn trực tuyến miễn phí trên cổng TBBS, thường từ 10/01 đến 20/02; Hồ sơ đạt vòng đầu sẽ được chuyên gia đánh giá; Phỏng vấn khoảng 15 đến 30 phút",
+    "terms": "TBBS: cổng nộp đơn của Türkiye Bursları; TL: đồng lira Thổ Nhĩ Kỳ",
+    "info_sources": "https://turkiyeburslari.gov.tr/fulltimeprograms; https://dkp.ytb.gov.tr/en/departments/international-students"
+  },
+  "reused_from": "experiments/results/critic_20261220_153121/run_01.json",
+  "corrections": [
+    "Nhóm ngoài Khoa học Sức khỏe chỉ loại Y, Nha, Dược như nguồn; trước đó loại thêm điều dưỡng và y tế công cộng"
+  ],
+  "usage": {
+    "llm_calls": 0,
+    "total_tokens": 0
+  }
+}

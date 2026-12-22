@@ -1,0 +1,140 @@
+{
+  "document_title": "Tên: France Excellence Eiffel Scholarship – PhD component",
+  "run": 1,
+  "model": "gemini-3.5-flash-lite",
+  "conditions": [
+    {
+      "id": "C1",
+      "clause_number": 1,
+      "kind": "requirement",
+      "condition": "Tiến sĩ",
+      "applies_when": ""
+    },
+    {
+      "id": "C2",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Ứng viên quốc tế không mang quốc tịch Pháp",
+      "applies_when": ""
+    },
+    {
+      "id": "C3",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Không mang quốc tịch Pháp nếu có hai quốc tịch",
+      "applies_when": "Người có hai quốc tịch"
+    },
+    {
+      "id": "C4",
+      "clause_number": 4,
+      "kind": "requirement",
+      "condition": "Không quá 35 tuổi ở bậc tiến sĩ",
+      "applies_when": ""
+    },
+    {
+      "id": "C5",
+      "clause_number": 5,
+      "kind": "requirement",
+      "condition": "Thuộc lĩnh vực Sinh học và Sức khỏe",
+      "applies_when": ""
+    },
+    {
+      "id": "C6",
+      "clause_number": 6,
+      "kind": "requirement",
+      "condition": "Thuộc lĩnh vực Chuyển đổi sinh thái",
+      "applies_when": ""
+    },
+    {
+      "id": "C7",
+      "clause_number": 7,
+      "kind": "requirement",
+      "condition": "Thuộc lĩnh vực Toán học và Công nghệ số",
+      "applies_when": ""
+    },
+    {
+      "id": "C8",
+      "clause_number": 8,
+      "kind": "requirement",
+      "condition": "Thuộc lĩnh vực Khoa học kỹ thuật",
+      "applies_when": ""
+    },
+    {
+      "id": "C9",
+      "clause_number": 9,
+      "kind": "requirement",
+      "condition": "Thuộc lĩnh vực Lịch sử, ngôn ngữ và văn minh Pháp",
+      "applies_when": ""
+    },
+    {
+      "id": "C10",
+      "clause_number": 10,
+      "kind": "requirement",
+      "condition": "Thuộc lĩnh vực Luật và Khoa học chính trị",
+      "applies_when": ""
+    },
+    {
+      "id": "C11",
+      "clause_number": 11,
+      "kind": "requirement",
+      "condition": "Thuộc lĩnh vực Kinh tế và Quản lý",
+      "applies_when": ""
+    },
+    {
+      "id": "C12",
+      "clause_number": 12,
+      "kind": "requirement",
+      "condition": "Hồ sơ phải do một cơ sở giáo dục đại học Pháp nộp",
+      "applies_when": ""
+    },
+    {
+      "id": "C13",
+      "clause_number": 13,
+      "kind": "requirement",
+      "condition": "Chỉ nhận người nộp lần đầu ở bậc tiến sĩ",
+      "applies_when": ""
+    },
+    {
+      "id": "C14",
+      "clause_number": 14,
+      "kind": "selection",
+      "condition": "Ưu tiên người đang học ở nước ngoài",
+      "applies_when": "Người đang học tại Pháp"
+    },
+    {
+      "id": "C15",
+      "clause_number": 16,
+      "kind": "requirement",
+      "condition": "Chưa học tại Pháp và chưa ghi danh ở cơ sở Pháp",
+      "applies_when": "Đăng ký suất 36 tháng"
+    }
+  ],
+  "notes": {
+    "skipped_clauses": [],
+    "unsplit_clauses": [],
+    "never_read": []
+  },
+  "api_calls": [
+    {
+      "attempt": 3,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-21T17:49:03.299871+00:00",
+      "finished_at": "2026-12-21T17:49:06.177328+00:00",
+      "duration_seconds": 2.877814,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "hGYpa7iqFoCh2roP_OSImQw",
+      "tokens": {
+        "input_tokens": 5322,
+        "output_tokens": 1052,
+        "total_tokens": 6374,
+        "cached_input_tokens": null,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    }
+  ]
+}

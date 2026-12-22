@@ -1,0 +1,378 @@
+{
+  "format_version": "1.0",
+  "data_origin": "synthetic",
+  "execution_status": "passed_in_targeted_b1_tests",
+  "execution_report": "data/evaluation/b1_test_report.json",
+  "oracle_status": "draft_expected_results_require_independent_review",
+  "instructions": "Các kỳ vọng được viết trước và đã chạy qua tests/test_b1_consistency.py; không phải độ chính xác thực tế hoặc ground truth được duyệt độc lập. Chỉ dùng fixture; không gọi LLM. Trường profile vắng mặt dùng mặc định schema.",
+  "production_references": {
+    "policies": "data/rules/scholarship_rules.json",
+    "extractions": "examples/scholarships.json",
+    "source_dir": "dataset"
+  },
+  "rule_cases": [
+    {
+      "id": "R01",
+      "scholarship": "KTH Scholarship",
+      "rule_id": "target_degree",
+      "student": {
+        "id": "CASE01",
+        "name": "Giả lập",
+        "current_degree": "Cử nhân",
+        "target_degree": "Thạc sĩ"
+      },
+      "expected": {
+        "status": "pass"
+      },
+      "reason": "So bậc học đích, không so trình độ hiện tại."
+    },
+    {
+      "id": "R02",
+      "scholarship": "ASEAN Undergraduate Scholarship",
+      "rule_id": "target_degree",
+      "student": {
+        "id": "CASE02",
+        "name": "Giả lập",
+        "current_degree": "Cử nhân",
+        "target_degree": "Thạc sĩ"
+      },
+      "expected": {
+        "status": "fail"
+      }
+    },
+    {
+      "id": "R03",
+      "scholarship": "KTH Scholarship",
+      "rule_id": "target_degree",
+      "student": {
+        "id": "CASE03",
+        "name": "Giả lập",
+        "current_degree": "Thạc sĩ"
+      },
+      "expected": {
+        "status": "unknown",
+        "reason_types_contains": "degree_semantics_unverified"
+      }
+    },
+    {
+      "id": "R04",
+      "scholarship": "KTH Scholarship",
+      "rule_id": "application_fee",
+      "student": {
+        "id": "CASE04",
+        "name": "Giả lập",
+        "facts": {
+          "application_fee_paid": false
+        }
+      },
+      "expected": {
+        "status": "fail"
+      }
+    },
+    {
+      "id": "R05",
+      "scholarship": "KTH Scholarship",
+      "rule_id": "application_fee",
+      "student": {
+        "id": "CASE05",
+        "name": "Giả lập",
+        "facts": {
+          "application_fee_paid": null
+        }
+      },
+      "expected": {
+        "status": "unknown",
+        "reason_types_contains": "student_data_missing"
+      }
+    },
+    {
+      "id": "R06",
+      "scholarship": "ASEAN Undergraduate Scholarship",
+      "rule_id": "full_time",
+      "student": {
+        "id": "CASE06",
+        "name": "Giả lập",
+        "facts": {
+          "full_time": false
+        }
+      },
+      "expected": {
+        "status": "fail"
+      }
+    },
+    {
+      "id": "R07",
+      "scholarship": "Swedish Institute Scholarships for Global Professionals (SISGP)",
+      "rule_id": "duration",
+      "student": {
+        "id": "CASE07",
+        "name": "Giả lập",
+        "facts": {
+          "duration_years": 1.5
+        }
+      },
+      "expected": {
+        "status": "pass"
+      },
+      "reason": "1–2 là khoảng bao gồm 1,5; không chỉ hai giá trị đầu mút."
+    },
+    {
+      "id": "R08",
+      "scholarship": "Swedish Institute Scholarships for Global Professionals (SISGP)",
+      "rule_id": "duration",
+      "student": {
+        "id": "CASE08",
+        "name": "Giả lập",
+        "facts": {
+          "duration_years": 3
+        }
+      },
+      "expected": {
+        "status": "fail"
+      }
+    },
+    {
+      "id": "R09",
+      "scholarship": "Chalmers IPOET Scholarships",
+      "rule_id": "citizenship",
+      "student": {
+        "id": "CASE09",
+        "name": "Giả lập",
+        "facts": {
+          "outside_eu_eea": false
+        }
+      },
+      "expected": {
+        "status": "fail"
+      }
+    },
+    {
+      "id": "R10",
+      "scholarship": "Swedish Institute Scholarships for Global Professionals (SISGP)",
+      "rule_id": "work_hours",
+      "student": {
+        "id": "CASE10",
+        "name": "Giả lập",
+        "facts": {
+          "work_hours": 2500
+        }
+      },
+      "expected": {
+        "status": "unknown",
+        "reason_types_contains": "source_scope_unverified"
+      },
+      "reason": "Không tự áp 3000 giờ khi chưa xác minh nhóm quốc tịch."
+    },
+    {
+      "id": "R11",
+      "scholarship": "KTH Scholarship",
+      "rule_id": "academic_merit",
+      "student": {
+        "id": "CASE11",
+        "name": "Giả lập",
+        "facts": {
+          "academic_merit": "Học lực tốt"
+        }
+      },
+      "expected": {
+        "status": "unknown",
+        "reason_types_contains": "manual_assessment",
+        "reason_types_excludes": "requirement_unspecified"
+      }
+    },
+    {
+      "id": "R12",
+      "scholarship": "KTH Scholarship",
+      "rule_id": "admission_ielts",
+      "student": {
+        "id": "CASE12",
+        "name": "Giả lập",
+        "ielts": null
+      },
+      "expected": {
+        "status": "unknown",
+        "reason_types_contains_all": [
+          "requirement_unspecified",
+          "student_data_missing"
+        ]
+      }
+    }
+  ],
+  "group_cases": [
+    {
+      "id": "G01",
+      "operator": "AND",
+      "child_statuses": [
+        "pass",
+        "unknown"
+      ],
+      "expected": "unknown"
+    },
+    {
+      "id": "G02",
+      "operator": "AND",
+      "child_statuses": [
+        "fail",
+        "unknown"
+      ],
+      "expected": "fail"
+    },
+    {
+      "id": "G03",
+      "operator": "OR",
+      "child_statuses": [
+        "fail",
+        "unknown"
+      ],
+      "expected": "unknown"
+    },
+    {
+      "id": "G04",
+      "operator": "OR",
+      "child_statuses": [
+        "pass",
+        "unknown"
+      ],
+      "expected": "pass"
+    },
+    {
+      "id": "G05",
+      "operator": "OR",
+      "child_statuses": [
+        "fail",
+        "fail"
+      ],
+      "expected": "fail"
+    },
+    {
+      "id": "G06",
+      "operator": "AND",
+      "child_statuses": [
+        "pass",
+        "pass"
+      ],
+      "expected": "pass"
+    }
+  ],
+  "validation_cases": [
+    {
+      "id": "V01",
+      "operation": "validate_student",
+      "payload": {
+        "id": "V01",
+        "name": "Giả lập",
+        "target_degree": "Thạc sĩ",
+        "gpa": 4.2,
+        "gpa_scale": 4
+      },
+      "expected_field": {
+        "field": "gpa",
+        "status": "invalid_number"
+      }
+    },
+    {
+      "id": "V02",
+      "operation": "validate_student",
+      "payload": {
+        "id": "V02",
+        "name": "Giả lập",
+        "target_degree": "Thạc sĩ",
+        "ielts": 6.3
+      },
+      "expected_field": {
+        "field": "ielts",
+        "status": "invalid_number"
+      }
+    },
+    {
+      "id": "V03",
+      "operation": "date_check",
+      "text": "30/02/2027",
+      "expected": "invalid_date"
+    },
+    {
+      "id": "V04",
+      "operation": "validate_text",
+      "field": "eligibility.gpa_requirement",
+      "value": "2.3/4.0",
+      "quote": "GPA đầu vào tối thiểu: 3.2/4.0",
+      "document": "GPA đầu vào tối thiểu: 3.2/4.0",
+      "expected": "value_mismatch"
+    },
+    {
+      "id": "V05",
+      "operation": "validate_text",
+      "field": "study_level",
+      "value": "Thạc sĩ",
+      "quote": "Bậc học: Thạc sĩ",
+      "document": "Bậc học: Cử nhân",
+      "expected": "quote_not_found"
+    },
+    {
+      "id": "V06",
+      "operation": "validate_scholarship",
+      "extraction_index": 4,
+      "source_file": "scholarship_5_oxford.txt",
+      "expected_fields": [
+        {
+          "field": "deadlines.value[0].time_text",
+          "status": "not_provided_by_source",
+          "requires_review": false
+        },
+        {
+          "field": "deadlines.value[0].timezone",
+          "status": "not_provided_by_source",
+          "requires_review": false
+        }
+      ],
+      "reason": "Giờ ở mốc học bổng không được gán sang mốc UCAS."
+    }
+  ],
+  "decision_cases": [
+    {
+      "id": "D01",
+      "fixture": "data/evaluation/fixtures/demo.json",
+      "student": {
+        "id": "D01",
+        "name": "Giả lập",
+        "current_degree": "Cử nhân",
+        "target_degree": "Thạc sĩ"
+      },
+      "expected": "eligible"
+    },
+    {
+      "id": "D02",
+      "fixture": "data/evaluation/fixtures/demo.json",
+      "student": {
+        "id": "D02",
+        "name": "Giả lập",
+        "current_degree": "Thạc sĩ",
+        "target_degree": "Cử nhân"
+      },
+      "expected": "ineligible"
+    },
+    {
+      "id": "D03",
+      "fixture": "data/evaluation/fixtures/demo.json",
+      "student": {
+        "id": "D03",
+        "name": "Giả lập",
+        "current_degree": "Thạc sĩ"
+      },
+      "expected": "needs_review"
+    },
+    {
+      "id": "D04",
+      "fixture": "data/evaluation/fixtures/demo.json",
+      "policy_overrides": {
+        "coverage_complete": false
+      },
+      "student": {
+        "id": "D04",
+        "name": "Giả lập",
+        "target_degree": "Thạc sĩ"
+      },
+      "expected": "needs_review"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "B1.1 Data & Schema Consistency; B1.2 Rule Evaluation",
+  "command": ".\\.venv\\Scripts\\python.exe -m unittest discover -s tests -p test_b1_consistency.py -v",
+  "execution": "local_offline",
+  "tests_run": 40,
+  "failures": 0,
+  "errors": 0,
+  "duration_seconds": 0.231,
+  "prepared_acceptance_cases_run": 28,
+  "additional_consistency_tests": 12,
+  "llm_requests": 0,
+  "baseline_output_regenerated": false,
+  "limitations": [
+    "Targeted B1 tests only; not the entire historical test suite.",
+    "Synthetic fixtures and local source examples; not real-world eligibility accuracy.",
+    "Expected results still need independent domain review.",
+    "Live provider Structured Outputs compatibility was not tested."
+  ]
+}

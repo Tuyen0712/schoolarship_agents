@@ -1,0 +1,346 @@
+{
+  "format_version": "1.0",
+  "configuration": "single_agent",
+  "run": 1,
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "started_at": "2026-12-20T06:24:46.437624+00:00",
+  "prompt_sha256": "95d2562fca4b0aa7649cf3cd8b7d20643add91582a0aed8583fc8e7f4fe37f20",
+  "documents": [
+    {
+      "source_file": "scholarship_8_commonwealth.txt",
+      "document_sha256": "26443cceab1346003e4b37799dbc6d01d0aaf0ac44ce4b253a692661c1ea31b1",
+      "status": "succeeded",
+      "error": null,
+      "extraction": {
+        "rules": [
+          {
+            "id": "r1",
+            "description": "Bậc học thạc sĩ",
+            "condition_type": "mandatory",
+            "field": "target_degree",
+            "operator": "equals",
+            "values": [
+              "master"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian"
+          },
+          {
+            "id": "r2",
+            "description": "Học toàn thời gian",
+            "condition_type": "mandatory",
+            "field": "full_time",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Thạc sĩ toàn thời gian"
+          },
+          {
+            "id": "r3",
+            "description": "Quốc tịch thuộc danh sách hoặc được cấp quy chế tị nạn",
+            "condition_type": "mandatory",
+            "field": "citizenship",
+            "operator": "in",
+            "values": [
+              "Bangladesh",
+              "Belize",
+              "Botswana",
+              "Dominica",
+              "Eswatini",
+              "Fiji",
+              "Gabon",
+              "Ghana",
+              "Grenada",
+              "Guyana",
+              "Ấn Độ",
+              "Jamaica",
+              "Kenya",
+              "Kiribati",
+              "Lesotho",
+              "Malawi",
+              "Malaysia",
+              "Maldives",
+              "Mauritius",
+              "Montserrat",
+              "Mozambique",
+              "Namibia",
+              "Nauru",
+              "Nigeria",
+              "Pakistan",
+              "Papua New Guinea",
+              "Rwanda",
+              "Saint Helena",
+              "Saint Lucia",
+              "Saint Vincent và Grenadines",
+              "Samoa",
+              "Sierra Leone",
+              "Quần đảo Solomon",
+              "Nam Phi",
+              "Sri Lanka",
+              "Tanzania",
+              "Gambia",
+              "Togo",
+              "Tonga",
+              "Tuvalu",
+              "Uganda",
+              "Vanuatu",
+              "Zambia"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Công dân một nước trong danh sách, hoặc người được một nước trong danh sách cấp quy chế tị nạn"
+          },
+          {
+            "id": "r4",
+            "description": "Được cấp quy chế tị nạn bởi một nước trong danh sách",
+            "condition_type": "mandatory",
+            "field": "refugee_status_granted",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "hoặc người được một nước trong danh sách cấp quy chế tị nạn"
+          },
+          {
+            "id": "r5",
+            "description": "Thường trú tại một nước trong danh sách",
+            "condition_type": "mandatory",
+            "field": "permanent_residence_country",
+            "operator": "in",
+            "values": [
+              "Bangladesh",
+              "Belize",
+              "Botswana",
+              "Dominica",
+              "Eswatini",
+              "Fiji",
+              "Gabon",
+              "Ghana",
+              "Grenada",
+              "Guyana",
+              "Ấn Độ",
+              "Jamaica",
+              "Kenya",
+              "Kiribati",
+              "Lesotho",
+              "Malawi",
+              "Malaysia",
+              "Maldives",
+              "Mauritius",
+              "Montserrat",
+              "Mozambique",
+              "Namibia",
+              "Nauru",
+              "Nigeria",
+              "Pakistan",
+              "Papua New Guinea",
+              "Rwanda",
+              "Saint Helena",
+              "Saint Lucia",
+              "Saint Vincent và Grenadines",
+              "Samoa",
+              "Sierra Leone",
+              "Quần đảo Solomon",
+              "Nam Phi",
+              "Sri Lanka",
+              "Tanzania",
+              "Gambia",
+              "Togo",
+              "Tonga",
+              "Tuvalu",
+              "Uganda",
+              "Vanuatu",
+              "Zambia"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "thường trú tại một nước trong danh sách."
+          },
+          {
+            "id": "r6",
+            "description": "Bằng đại học từ hạng 2:1 trở lên",
+            "condition_type": "mandatory",
+            "field": "uk_degree_class",
+            "operator": "in",
+            "values": [
+              "first",
+              "upper_second"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "có bằng đại học đầu tiên từ hạng 2:1 trở lên"
+          },
+          {
+            "id": "r7",
+            "description": "Bằng đại học hạng 2:2",
+            "condition_type": "mandatory",
+            "field": "uk_degree_class",
+            "operator": "equals",
+            "values": [
+              "lower_second"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "hạng 2:2"
+          },
+          {
+            "id": "r8",
+            "description": "Có bằng sau đại học liên quan khi có bằng đại học hạng 2:2",
+            "condition_type": "mandatory",
+            "field": "relevant_postgraduate_degree",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "kèm bằng sau đại học liên quan (thường là thạc sĩ)"
+          },
+          {
+            "id": "r9",
+            "description": "Chưa từng học hoặc làm việc từ một năm học trở lên tại nước thu nhập cao",
+            "condition_type": "mandatory",
+            "field": "high_income_country_year",
+            "operator": "equals",
+            "values": [
+              "false"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Chưa từng học hoặc làm việc từ một năm học trở lên tại nước thu nhập cao."
+          },
+          {
+            "id": "r10",
+            "description": "Không đủ khả năng tài chính để học tại Anh nếu không có học bổng",
+            "condition_type": "mandatory",
+            "field": "financial_need",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Không đủ khả năng tài chính để học tại Anh nếu không có học bổng."
+          },
+          {
+            "id": "r11",
+            "description": "Sẵn sàng bắt đầu học tại Anh khi năm học tháng 09/2027 bắt đầu",
+            "condition_type": "mandatory",
+            "field": "available_at_start",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Sẵn sàng bắt đầu học tại Anh khi năm học tháng 09/2027 bắt đầu."
+          },
+          {
+            "id": "r12",
+            "description": "Đồng thời đăng ký khóa học được duyệt tại đại học tham gia",
+            "condition_type": "mandatory",
+            "field": "program_in_eligible_list",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Phải đồng thời đăng ký khóa học được duyệt tại đại học tham gia."
+          },
+          {
+            "id": "r13",
+            "description": "Không thuộc diện nhân viên, cựu nhân viên hoặc người thân của nhân viên Chính phủ Anh",
+            "condition_type": "mandatory",
+            "field": "host_government_relation",
+            "operator": "equals",
+            "values": [
+              "false"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Có quy định loại trừ đối với nhân viên, cựu nhân viên và người thân của nhân viên Chính phủ Anh; cựu nhân viên có thể nộp sau ba năm nghỉ việc."
+          }
+        ],
+        "groups": [
+          {
+            "id": "g_citizenship",
+            "operator": "OR",
+            "members": [
+              "r3",
+              "r4"
+            ]
+          },
+          {
+            "id": "g_academic_path",
+            "operator": "OR",
+            "members": [
+              "r6",
+              "g_degree_2_2"
+            ]
+          },
+          {
+            "id": "g_degree_2_2",
+            "operator": "AND",
+            "members": [
+              "r7",
+              "r8"
+            ]
+          },
+          {
+            "id": "root_group",
+            "operator": "AND",
+            "members": [
+              "r1",
+              "r2",
+              "g_citizenship",
+              "r5",
+              "g_academic_path",
+              "r9",
+              "r10",
+              "r11",
+              "r12",
+              "r13"
+            ]
+          }
+        ],
+        "root_group": "root_group"
+      },
+      "metrics": {
+        "run_id": "f66030fa-c0a8-4b76-b38b-f4bf0e744d11",
+        "status": "succeeded",
+        "error_type": null,
+        "started_at": "2026-12-20T06:24:46.439627+00:00",
+        "finished_at": "2026-12-20T06:24:52.284064+00:00",
+        "duration_seconds": 5.844458,
+        "timing_scope": "pipeline processing; excludes writing output files",
+        "stage_seconds": {},
+        "llm_calls": 1,
+        "call_count_scope": "SDK requests attempted with retries disabled; not a billing count",
+        "token_totals": {
+          "input_tokens": 3103,
+          "output_tokens": 2301,
+          "total_tokens": 5404
+        },
+        "api_calls": [
+          {
+            "attempt": 1,
+            "provider": "gemini",
+            "model": "gemini-3.5-flash-lite",
+            "endpoint": "chat/completions",
+            "started_at": "2026-12-20T06:24:46.439627+00:00",
+            "finished_at": "2026-12-20T06:24:52.284064+00:00",
+            "duration_seconds": 5.844172,
+            "status": "succeeded",
+            "http_status": 200,
+            "request_id": null,
+            "response_id": "pnQna7azEe-mvr0P88eMqAU",
+            "tokens": {
+              "input_tokens": 3103,
+              "output_tokens": 2301,
+              "total_tokens": 5404,
+              "cached_input_tokens": null,
+              "reasoning_tokens": null
+            },
+            "error_type": null
+          }
+        ]
+      }
+    }
+  ],
+  "finished_at": "2026-12-20T06:24:52.284064+00:00"
+}

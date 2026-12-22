@@ -1,0 +1,1175 @@
+{
+  "format_version": "1.1",
+  "configuration": "python_feedback",
+  "run": 1,
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "started_at": "2026-12-22T06:16:36.986918+00:00",
+  "prompt_sha256": "e7788e7555f5251246c250490ef83a68684a723e646e3c8aabd979271df9d3cf",
+  "documents": [
+    {
+      "source_file": "h6_stipendium_hungaricum.txt",
+      "document_sha256": "c81e5720eefac0b3d1ef5952a0dc34ebec8b10d57066a522994e740c2f0937a2",
+      "status": "succeeded",
+      "error": null,
+      "extraction": {
+        "rules": [
+          {
+            "id": "r1",
+            "description": "Bậc học cử nhân hoặc thạc sĩ",
+            "condition_type": "mandatory",
+            "field": "target_degree",
+            "operator": "in",
+            "values": [
+              "bachelor",
+              "master"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Bậc học: Cử nhân, Thạc sĩ"
+          },
+          {
+            "id": "r2",
+            "description": "Không mang quốc tịch Hungary",
+            "condition_type": "mandatory",
+            "field": "has_host_country_nationality",
+            "operator": "equals",
+            "values": [
+              "false"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Không mang quốc tịch Hungary"
+          },
+          {
+            "id": "r3",
+            "description": "Không mang hai quốc tịch Hungary",
+            "condition_type": "mandatory",
+            "field": "dual_citizenship",
+            "operator": "equals",
+            "values": [
+              "false"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "kể cả người có hai quốc tịch"
+          },
+          {
+            "id": "r4",
+            "description": "Đủ 18 tuổi tính đến ngày 31/08/2027",
+            "condition_type": "mandatory",
+            "field": "age",
+            "operator": "minimum",
+            "values": [
+              "18"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Ứng viên phải đủ 18 tuổi tính đến ngày 31/08/2027"
+          },
+          {
+            "id": "r5",
+            "description": "Đạt trình độ ngoại ngữ tối thiểu",
+            "condition_type": "mandatory",
+            "field": "other_english_certificate_met",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Đạt trình độ ngoại ngữ tối thiểu mà chương trình đã chọn yêu cầu, thường là tiếng Anh."
+          },
+          {
+            "id": "r6",
+            "description": "Công dân Việt Nam nộp hồ sơ qua Bộ Giáo dục và Đào tạo",
+            "condition_type": "mandatory",
+            "field": "citizenship",
+            "operator": "equals",
+            "values": [
+              "Việt Nam"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Công dân Việt Nam nộp hồ sơ qua Bộ Giáo dục và Đào tạo."
+          },
+          {
+            "id": "r7",
+            "description": "Mỗi người chỉ được nộp qua một đối tác cử ứng viên",
+            "condition_type": "mandatory",
+            "field": "other",
+            "operator": "manual",
+            "values": [],
+            "gpa_scale": null,
+            "evidence_quote": "Mỗi người chỉ được nộp qua một đối tác cử ứng viên."
+          },
+          {
+            "id": "r8",
+            "description": "Chương trình múa không giới hạn độ tuổi",
+            "condition_type": "mandatory",
+            "field": "other",
+            "operator": "manual",
+            "values": [],
+            "gpa_scale": null,
+            "evidence_quote": "giới hạn tuổi này không áp dụng cho các chương trình múa."
+          },
+          {
+            "id": "r9",
+            "description": "Ứng viên cử nhân đã tốt nghiệp trung học phổ thông",
+            "condition_type": "mandatory",
+            "field": "previous_level_graduated",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Ứng viên cử nhân phải tốt nghiệp trung học phổ thông"
+          },
+          {
+            "id": "r10",
+            "description": "Ứng viên thạc sĩ đã có bằng cử nhân",
+            "condition_type": "mandatory",
+            "field": "bachelor_completed",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "ứng viên thạc sĩ phải có bằng cử nhân"
+          },
+          {
+            "id": "r11",
+            "description": "Người đang học năm cuối vẫn được nộp nếu tốt nghiệp trước khi nhập học",
+            "condition_type": "mandatory",
+            "field": "graduates_within_allowed_time",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "người đang học năm cuối vẫn được nộp nếu tốt nghiệp trước khi nhập học."
+          },
+          {
+            "id": "r12",
+            "description": "Người từng nhận học bổng toàn khóa chỉ được nộp cho bậc học cao hơn",
+            "condition_type": "mandatory",
+            "field": "other",
+            "operator": "manual",
+            "values": [],
+            "gpa_scale": null,
+            "evidence_quote": "Người từng nhận học bổng Stipendium Hungaricum toàn khóa chỉ được nộp cho bậc học cao hơn bậc đã nhận."
+          },
+          {
+            "id": "r13",
+            "description": "Người đang tự túc học tại Hungary không nộp trừ khi đúng bậc, đúng trường, được nhận và điểm cao hơn trung bình",
+            "condition_type": "mandatory",
+            "field": "other",
+            "operator": "manual",
+            "values": [],
+            "gpa_scale": null,
+            "evidence_quote": "Người đang tự túc học tại Hungary không được nộp, trừ khi nộp cho đúng bậc đang học tại chính trường đang học, đã được trường nhận và có điểm trung bình tích lũy cao hơn mức trung bình của chương trình."
+          },
+          {
+            "id": "r14",
+            "description": "Chọn tối đa hai chương trình theo thứ tự ưu tiên",
+            "condition_type": "mandatory",
+            "field": "other",
+            "operator": "manual",
+            "values": [],
+            "gpa_scale": null,
+            "evidence_quote": "Chọn tối đa hai chương trình theo thứ tự ưu tiên."
+          }
+        ],
+        "groups": [
+          {
+            "id": "g1",
+            "operator": "AND",
+            "members": [
+              "r1",
+              "r2",
+              "r3",
+              "r4",
+              "r5",
+              "r6",
+              "r7",
+              "r8",
+              "r9",
+              "r10",
+              "r11",
+              "r12",
+              "r13",
+              "r14"
+            ]
+          }
+        ],
+        "root_group": "g1"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "sent": [
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7",
+            "F8",
+            "F9",
+            "F10"
+          ],
+          "accepted": true,
+          "changed": true
+        },
+        {
+          "round": 2,
+          "sent": [],
+          "accepted": null
+        }
+      ],
+      "discussion": [
+        {
+          "id": "F1",
+          "round": 1,
+          "source": "python",
+          "type": "uncovered_clause",
+          "rule_ids": [],
+          "evidence_quote": "",
+          "detail": "Công dân Việt Nam nộp hồ sơ qua Bộ Giáo dục và Đào tạo.",
+          "suggestion": "",
+          "status": "answered",
+          "replies": [
+            {
+              "round": 1,
+              "decision": "accepted",
+              "reason": "Thêm luật yêu cầu công dân Việt Nam và nộp qua Bộ Giáo dục và Đào tạo.",
+              "applied": true
+            }
+          ],
+          "reviews": []
+        },
+        {
+          "id": "F2",
+          "round": 1,
+          "source": "python",
+          "type": "uncovered_clause",
+          "rule_ids": [],
+          "evidence_quote": "",
+          "detail": "Mỗi người chỉ được nộp qua một đối tác cử ứng viên.",
+          "suggestion": "",
+          "status": "answered",
+          "replies": [
+            {
+              "round": 1,
+              "decision": "accepted",
+              "reason": "Thêm luật yêu cầu mỗi người chỉ nộp qua một đối tác.",
+              "applied": true
+            }
+          ],
+          "reviews": []
+        },
+        {
+          "id": "F3",
+          "round": 1,
+          "source": "python",
+          "type": "uncovered_clause",
+          "rule_ids": [],
+          "evidence_quote": "",
+          "detail": "giới hạn tuổi này không áp dụng cho các chương trình múa.",
+          "suggestion": "",
+          "status": "answered",
+          "replies": [
+            {
+              "round": 1,
+              "decision": "accepted",
+              "reason": "Thêm điều kiện ngoại lệ độ tuổi cho chương trình múa.",
+              "applied": true
+            }
+          ],
+          "reviews": []
+        },
+        {
+          "id": "F4",
+          "round": 1,
+          "source": "python",
+          "type": "uncovered_clause",
+          "rule_ids": [],
+          "evidence_quote": "",
+          "detail": "Ứng viên cử nhân phải tốt nghiệp trung học phổ thông, ứng viên thạc sĩ phải có bằng cử nhân;",
+          "suggestion": "",
+          "status": "answered",
+          "replies": [
+            {
+              "round": 1,
+              "decision": "accepted",
+              "reason": "Thêm điều kiện tốt nghiệp bậc trước theo bậc học.",
+              "applied": true
+            }
+          ],
+          "reviews": []
+        },
+        {
+          "id": "F5",
+          "round": 1,
+          "source": "python",
+          "type": "uncovered_clause",
+          "rule_ids": [],
+          "evidence_quote": "",
+          "detail": "người đang học năm cuối vẫn được nộp nếu tốt nghiệp trước khi nhập học.",
+          "suggestion": "",
+          "status": "answered",
+          "replies": [
+            {
+              "round": 1,
+              "decision": "accepted",
+              "reason": "Thêm điều kiện cho người đang học năm cuối.",
+              "applied": true
+            }
+          ],
+          "reviews": []
+        },
+        {
+          "id": "F6",
+          "round": 1,
+          "source": "python",
+          "type": "uncovered_clause",
+          "rule_ids": [],
+          "evidence_quote": "",
+          "detail": "Người từng nhận học bổng Stipendium Hungaricum toàn khóa chỉ được nộp cho bậc học cao hơn bậc đã nhận.",
+          "suggestion": "",
+          "status": "answered",
+          "replies": [
+            {
+              "round": 1,
+              "decision": "accepted",
+              "reason": "Thêm điều kiện về người từng nhận học bổng.",
+              "applied": true
+            }
+          ],
+          "reviews": []
+        },
+        {
+          "id": "F7",
+          "round": 1,
+          "source": "python",
+          "type": "uncovered_clause",
+          "rule_ids": [],
+          "evidence_quote": "",
+          "detail": "Người đang tự túc học tại Hungary không được nộp, trừ khi nộp cho đúng bậc đang học tại chính trường đang học, đã được trường nhận và có điểm trung bình tích lũy cao hơn mức trung bình của chương trình.",
+          "suggestion": "",
+          "status": "answered",
+          "replies": [
+            {
+              "round": 1,
+              "decision": "accepted",
+              "reason": "Thêm điều kiện liên quan đến người đang tự túc học tại Hungary.",
+              "applied": true
+            }
+          ],
+          "reviews": []
+        },
+        {
+          "id": "F8",
+          "round": 1,
+          "source": "python",
+          "type": "uncovered_clause",
+          "rule_ids": [],
+          "evidence_quote": "",
+          "detail": "Chọn tối đa hai chương trình theo thứ tự ưu tiên.",
+          "suggestion": "",
+          "status": "answered",
+          "replies": [
+            {
+              "round": 1,
+              "decision": "accepted",
+              "reason": "Thêm quy định chọn tối đa hai chương trình.",
+              "applied": true
+            }
+          ],
+          "reviews": []
+        },
+        {
+          "id": "F9",
+          "round": 1,
+          "source": "python",
+          "type": "uncovered_clause",
+          "rule_ids": [],
+          "evidence_quote": "",
+          "detail": "Bộ Giáo dục và Đào tạo xét hồ sơ và gửi danh sách đề cử trước ngày 28/02/2027.",
+          "suggestion": "",
+          "status": "answered",
+          "replies": [
+            {
+              "round": 1,
+              "decision": "rejected",
+              "reason": "Đây là mốc thời gian xử lý của cơ quan, không phải điều kiện xét hồ sơ của ứng viên.",
+              "applied": true
+            }
+          ],
+          "reviews": []
+        },
+        {
+          "id": "F10",
+          "round": 1,
+          "source": "python",
+          "type": "uncovered_clause",
+          "rule_ids": [],
+          "evidence_quote": "",
+          "detail": "Trường Hungary tổ chức thi tuyển từ giữa tháng 3 đến cuối tháng 5/2027.",
+          "suggestion": "",
+          "status": "answered",
+          "replies": [
+            {
+              "round": 1,
+              "decision": "rejected",
+              "reason": "Đây là lịch trình thi tuyển, không phải điều kiện xét hồ sơ.",
+              "applied": true
+            }
+          ],
+          "reviews": []
+        }
+      ],
+      "outcome": "approved",
+      "metrics": {
+        "run_id": "bdeb1721-4cb7-4604-84ae-9714a2d44ac6",
+        "status": "succeeded",
+        "error_type": null,
+        "started_at": "2026-12-22T06:16:36.986918+00:00",
+        "finished_at": "2026-12-22T06:17:11.947021+00:00",
+        "duration_seconds": 34.950323,
+        "timing_scope": "pipeline processing; excludes writing output files",
+        "stage_seconds": {},
+        "llm_calls": 2,
+        "call_count_scope": "SDK requests attempted with retries disabled; not a billing count",
+        "token_totals": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null
+        },
+        "api_calls": [
+          {
+            "attempt": 1,
+            "provider": "gemini",
+            "model": "gemini-3.5-flash-lite",
+            "endpoint": "chat/completions",
+            "started_at": "2026-12-22T06:16:36.986918+00:00",
+            "finished_at": "2026-12-22T06:16:40.104406+00:00",
+            "duration_seconds": 3.10659,
+            "status": "failed",
+            "http_status": 503,
+            "request_id": null,
+            "response_id": null,
+            "tokens": {
+              "input_tokens": null,
+              "output_tokens": null,
+              "total_tokens": null,
+              "cached_input_tokens": null,
+              "reasoning_tokens": null
+            },
+            "error_type": "InternalServerError"
+          },
+          {
+            "attempt": 2,
+            "provider": "gemini",
+            "model": "gemini-3.5-flash-lite",
+            "endpoint": "chat/completions",
+            "started_at": "2026-12-22T06:17:00.110323+00:00",
+            "finished_at": "2026-12-22T06:17:11.943584+00:00",
+            "duration_seconds": 11.834476,
+            "status": "succeeded",
+            "http_status": 200,
+            "request_id": null,
+            "response_id": "0RUqa7G8FPCi9tMPw5WA2Ao",
+            "tokens": {
+              "input_tokens": 4954,
+              "output_tokens": 2190,
+              "total_tokens": 7144,
+              "cached_input_tokens": null,
+              "reasoning_tokens": null
+            },
+            "error_type": null
+          }
+        ]
+      },
+      "metrics_history": [
+        {
+          "run_id": "8a1a5509-2738-4009-bc35-dda61ea1ec42",
+          "status": "succeeded",
+          "error_type": null,
+          "started_at": "2026-12-22T06:09:01.124715+00:00",
+          "finished_at": "2026-12-22T06:09:04.089353+00:00",
+          "duration_seconds": 2.977203,
+          "timing_scope": "pipeline processing; excludes writing output files",
+          "stage_seconds": {},
+          "llm_calls": 1,
+          "call_count_scope": "SDK requests attempted with retries disabled; not a billing count",
+          "token_totals": {
+            "input_tokens": 3221,
+            "output_tokens": 638,
+            "total_tokens": 3859
+          },
+          "api_calls": [
+            {
+              "attempt": 1,
+              "provider": "gemini",
+              "model": "gemini-3.5-flash-lite",
+              "endpoint": "chat/completions",
+              "started_at": "2026-12-22T06:09:01.124715+00:00",
+              "finished_at": "2026-12-22T06:09:04.089353+00:00",
+              "duration_seconds": 2.977052,
+              "status": "succeeded",
+              "http_status": 200,
+              "request_id": null,
+              "response_id": "8xMqa4bWEfHn1e8Pw4ajkAY",
+              "tokens": {
+                "input_tokens": 3221,
+                "output_tokens": 638,
+                "total_tokens": 3859,
+                "cached_input_tokens": null,
+                "reasoning_tokens": null
+              },
+              "error_type": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_file": "h7_adb_japan_scholarship.txt",
+      "document_sha256": "2b35a48f6fc65583df00b6ccf1fa456e52ba8eae4c568ee451f5cae198e3fc86",
+      "status": "succeeded",
+      "error": null,
+      "extraction": {
+        "rules": [
+          {
+            "id": "rule_target_degree",
+            "description": "Bậc học thạc sĩ",
+            "condition_type": "mandatory",
+            "field": "target_degree",
+            "operator": "equals",
+            "values": [
+              "master"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Bậc học: Thạc sĩ"
+          },
+          {
+            "id": "rule_citizenship",
+            "description": "Công dân một nước thành viên vay vốn của ADB đồng thời thuộc diện nhận học bổng ODA",
+            "condition_type": "mandatory",
+            "field": "citizenship",
+            "operator": "manual",
+            "values": [],
+            "gpa_scale": null,
+            "evidence_quote": "Công dân một nước thành viên vay vốn của ADB đồng thời thuộc diện nhận học bổng ODA của Nhật Bản, theo danh sách trên trang của ADB."
+          },
+          {
+            "id": "rule_dual_citizenship",
+            "description": "Không mang thêm quốc tịch của bất kỳ nước phát triển nào",
+            "condition_type": "mandatory",
+            "field": "dual_citizenship",
+            "operator": "manual",
+            "values": [],
+            "gpa_scale": null,
+            "evidence_quote": "Không mang thêm quốc tịch của bất kỳ nước phát triển nào."
+          },
+          {
+            "id": "rule_admission_offer",
+            "description": "Đã được nhận vào một chương trình thạc sĩ được phê duyệt tại một cơ sở đào tạo được chỉ định",
+            "condition_type": "mandatory",
+            "field": "admission_offer",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Đã được nhận vào một chương trình thạc sĩ được phê duyệt tại một cơ sở đào tạo được chỉ định."
+          },
+          {
+            "id": "rule_bachelor_completed",
+            "description": "Có bằng cử nhân hoặc tương đương",
+            "condition_type": "mandatory",
+            "field": "bachelor_completed",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Có bằng cử nhân hoặc tương đương"
+          },
+          {
+            "id": "rule_academic_merit",
+            "description": "Kết quả học tập xuất sắc",
+            "condition_type": "mandatory",
+            "field": "academic_merit",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "với kết quả học tập xuất sắc."
+          },
+          {
+            "id": "rule_work_experience",
+            "description": "Có ít nhất hai năm kinh nghiệm làm việc chuyên môn toàn thời gian sau khi tốt nghiệp đại học",
+            "condition_type": "mandatory",
+            "field": "work_experience",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Có ít nhất hai năm kinh nghiệm làm việc chuyên môn toàn thời gian sau khi tốt nghiệp đại học, tính đến thời điểm nộp đơn."
+          },
+          {
+            "id": "rule_other_english",
+            "description": "Sử dụng thành thạo tiếng Anh nói và viết",
+            "condition_type": "mandatory",
+            "field": "other_english_certificate_met",
+            "operator": "manual",
+            "values": [],
+            "gpa_scale": null,
+            "evidence_quote": "Sử dụng thành thạo tiếng Anh nói và viết."
+          },
+          {
+            "id": "rule_age",
+            "description": "Không quá 35 tuổi khi nộp đơn",
+            "condition_type": "mandatory",
+            "field": "age",
+            "operator": "maximum",
+            "values": [
+              "35"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Không quá 35 tuổi khi nộp đơn"
+          },
+          {
+            "id": "rule_health",
+            "description": "Có sức khỏe tốt",
+            "condition_type": "mandatory",
+            "field": "health_certificate",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Có sức khỏe tốt."
+          },
+          {
+            "id": "rule_intends_return",
+            "description": "Cam kết trở về và làm việc tại nước mình ít nhất hai năm sau khi học xong",
+            "condition_type": "mandatory",
+            "field": "intends_return_home",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Cam kết trở về và làm việc tại nước mình ít nhất hai năm sau khi học xong."
+          },
+          {
+            "id": "rule_resident",
+            "description": "Không đang sống hoặc làm việc ở một nước khác ngoài nước mình",
+            "condition_type": "mandatory",
+            "field": "resident_in_home_country",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Không đang sống hoặc làm việc ở một nước khác ngoài nước mình."
+          },
+          {
+            "id": "rule_not_enrolled",
+            "description": "Không đang theo học một chương trình sau đại học",
+            "condition_type": "mandatory",
+            "field": "previous_level_graduated",
+            "operator": "manual",
+            "values": [],
+            "gpa_scale": null,
+            "evidence_quote": "Không đang theo học một chương trình sau đại học."
+          },
+          {
+            "id": "rule_adb_relation",
+            "description": "Giám đốc điều hành, ban lãnh đạo, nhân viên và chuyên gia tư vấn của ADB, cùng người thân không được nộp",
+            "condition_type": "mandatory",
+            "field": "host_government_relation",
+            "operator": "manual",
+            "values": [],
+            "gpa_scale": null,
+            "evidence_quote": "Giám đốc điều hành, ban lãnh đạo, nhân viên và chuyên gia tư vấn của ADB, cùng người thân của họ (vợ hoặc chồng, cha mẹ, anh chị em, con, cô dì chú bác, cháu), không được nộp."
+          },
+          {
+            "id": "rule_institution_staff",
+            "description": "Nhân viên của các cơ sở đào tạo được chỉ định trong chương trình không được nộp",
+            "condition_type": "mandatory",
+            "field": "other",
+            "operator": "manual",
+            "values": [],
+            "gpa_scale": null,
+            "evidence_quote": "Nhân viên của các cơ sở đào tạo được chỉ định trong chương trình cũng không được nộp."
+          }
+        ],
+        "groups": [
+          {
+            "id": "root_group",
+            "operator": "AND",
+            "members": [
+              "rule_target_degree",
+              "rule_citizenship",
+              "rule_dual_citizenship",
+              "rule_admission_offer",
+              "rule_bachelor_completed",
+              "rule_academic_merit",
+              "rule_work_experience",
+              "rule_other_english",
+              "rule_age",
+              "rule_health",
+              "rule_intends_return",
+              "rule_resident",
+              "rule_not_enrolled",
+              "rule_adb_relation",
+              "rule_institution_staff"
+            ]
+          }
+        ],
+        "root_group": "root_group"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "sent": [
+            "F1"
+          ],
+          "accepted": true,
+          "changed": false
+        }
+      ],
+      "discussion": [
+        {
+          "id": "F1",
+          "round": 1,
+          "source": "python",
+          "type": "uncovered_clause",
+          "rule_ids": [],
+          "evidence_quote": "",
+          "detail": "giới hạn này chỉ được miễn trong trường hợp đặc biệt có xác nhận của Chính phủ Nhật Bản.",
+          "suggestion": "",
+          "status": "answered",
+          "replies": [
+            {
+              "round": 1,
+              "decision": "rejected",
+              "reason": "Điều kiện miễn tuổi trong trường hợp đặc biệt là ngoại lệ đối với giới hạn độ tuổi chứ không phải là một điều kiện độc lập bắt buộc phải có, nên không cần tách thành một luật riêng.",
+              "applied": false
+            }
+          ],
+          "reviews": []
+        }
+      ],
+      "outcome": "unchanged",
+      "metrics": {
+        "run_id": "395fec4a-a29a-43e1-ae0a-38437aa5665f",
+        "status": "succeeded",
+        "error_type": null,
+        "started_at": "2026-12-22T06:17:11.949027+00:00",
+        "finished_at": "2026-12-22T06:17:22.213832+00:00",
+        "duration_seconds": 10.263796,
+        "timing_scope": "pipeline processing; excludes writing output files",
+        "stage_seconds": {},
+        "llm_calls": 1,
+        "call_count_scope": "SDK requests attempted with retries disabled; not a billing count",
+        "token_totals": {
+          "input_tokens": 5096,
+          "output_tokens": 2005,
+          "total_tokens": 7101
+        },
+        "api_calls": [
+          {
+            "attempt": 1,
+            "provider": "gemini",
+            "model": "gemini-3.5-flash-lite",
+            "endpoint": "chat/completions",
+            "started_at": "2026-12-22T06:17:12.954089+00:00",
+            "finished_at": "2026-12-22T06:17:22.213832+00:00",
+            "duration_seconds": 9.259625,
+            "status": "succeeded",
+            "http_status": 200,
+            "request_id": null,
+            "response_id": "3RUqa_XsOeuH2roPwueHgA8",
+            "tokens": {
+              "input_tokens": 5096,
+              "output_tokens": 2005,
+              "total_tokens": 7101,
+              "cached_input_tokens": null,
+              "reasoning_tokens": null
+            },
+            "error_type": null
+          }
+        ]
+      },
+      "metrics_history": [
+        {
+          "run_id": "04685b3c-2e6f-4c39-aedf-991c7d9497bb",
+          "status": "succeeded",
+          "error_type": null,
+          "started_at": "2026-12-22T06:09:05.113105+00:00",
+          "finished_at": "2026-12-22T06:09:14.114574+00:00",
+          "duration_seconds": 9.005304,
+          "timing_scope": "pipeline processing; excludes writing output files",
+          "stage_seconds": {},
+          "llm_calls": 1,
+          "call_count_scope": "SDK requests attempted with retries disabled; not a billing count",
+          "token_totals": {
+            "input_tokens": 3135,
+            "output_tokens": 1913,
+            "total_tokens": 5048
+          },
+          "api_calls": [
+            {
+              "attempt": 1,
+              "provider": "gemini",
+              "model": "gemini-3.5-flash-lite",
+              "endpoint": "chat/completions",
+              "started_at": "2026-12-22T06:09:05.113105+00:00",
+              "finished_at": "2026-12-22T06:09:14.114574+00:00",
+              "duration_seconds": 9.005082,
+              "status": "succeeded",
+              "http_status": 200,
+              "request_id": null,
+              "response_id": "9hMqa6TxBcyivr0P-5eiqQ8",
+              "tokens": {
+                "input_tokens": 3135,
+                "output_tokens": 1913,
+                "total_tokens": 5048,
+                "cached_input_tokens": null,
+                "reasoning_tokens": null
+              },
+              "error_type": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_file": "h8_erasmus_mundus_eimas.txt",
+      "document_sha256": "d16f46ec9e742b0b76564a68d9a3c547e777a97618897ddcc18907e73249c939",
+      "status": "succeeded",
+      "error": null,
+      "extraction": {
+        "rules": [
+          {
+            "id": "r1",
+            "description": "Bậc học là Thạc sĩ",
+            "condition_type": "mandatory",
+            "field": "target_degree",
+            "operator": "equals",
+            "values": [
+              "master"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Bậc học: Thạc sĩ"
+          },
+          {
+            "id": "r2",
+            "description": "Có bằng cử nhân hoặc đang học năm cuối và tốt nghiệp trước khi chương trình thạc sĩ bắt đầu",
+            "condition_type": "mandatory",
+            "field": "bachelor_completed",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Có bằng cử nhân, hoặc đang học năm cuối và tốt nghiệp trước khi chương trình thạc sĩ bắt đầu."
+          },
+          {
+            "id": "r3",
+            "description": "Đạt điểm IELTS từ 7.0 trở lên hoặc TOEFL iBT từ 95 trở lên",
+            "condition_type": "mandatory",
+            "field": "ielts",
+            "operator": "minimum",
+            "values": [
+              "7.0"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Trình độ C1, chứng minh bằng IELTS 7.0, hoặc TOEFL 95, hoặc chứng chỉ Cambridge C2 Proficiency."
+          },
+          {
+            "id": "r4",
+            "description": "Được miễn chứng chỉ tiếng Anh theo quy định",
+            "condition_type": "mandatory",
+            "field": "english_exemption",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Người bản ngữ, và người đến từ hoặc có bằng đại học từ các nước trong danh sách của chương trình, được miễn;"
+          }
+        ],
+        "groups": [
+          {
+            "id": "g_english",
+            "operator": "OR",
+            "members": [
+              "r3",
+              "r4"
+            ]
+          },
+          {
+            "id": "root_group",
+            "operator": "AND",
+            "members": [
+              "r1",
+              "r2",
+              "g_english"
+            ]
+          }
+        ],
+        "root_group": "root_group"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "sent": [
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7"
+          ],
+          "accepted": true,
+          "changed": true
+        },
+        {
+          "round": 2,
+          "sent": [],
+          "accepted": null
+        }
+      ],
+      "discussion": [
+        {
+          "id": "F1",
+          "round": 1,
+          "source": "python",
+          "type": "uncovered_clause",
+          "rule_ids": [],
+          "evidence_quote": "",
+          "detail": "Sinh viên thuộc mọi quốc tịch.",
+          "suggestion": "",
+          "status": "answered",
+          "replies": [
+            {
+              "round": 1,
+              "decision": "rejected",
+              "reason": "Điều kiện 'Sinh viên thuộc mọi quốc tịch' không hạn chế quốc tịch nào nên không cần tạo luật giới hạn.",
+              "applied": true
+            }
+          ],
+          "reviews": []
+        },
+        {
+          "id": "F2",
+          "round": 1,
+          "source": "python",
+          "type": "uncovered_clause",
+          "rule_ids": [],
+          "evidence_quote": "",
+          "detail": "Bằng cử nhân thuộc khối khoa học xã hội hoặc nhân văn, ví dụ ngôn ngữ và văn hóa châu Phi, lịch sử, khoa học chính trị, xã hội học, địa lý;",
+          "suggestion": "",
+          "status": "answered",
+          "replies": [
+            {
+              "round": 1,
+              "decision": "rejected",
+              "reason": "Điều khoản này nêu ví dụ ngành học và cho phép học ngành khác nếu thuyết phục nên thuộc nhóm tiêu chí xét chọn hoặc không bắt buộc cứng nhắc, không tạo luật mandatory.",
+              "applied": true
+            }
+          ],
+          "reviews": []
+        },
+        {
+          "id": "F3",
+          "round": 1,
+          "source": "python",
+          "type": "uncovered_clause",
+          "rule_ids": [],
+          "evidence_quote": "",
+          "detail": "người học ngành khác vẫn được xét nếu hồ sơ đủ thuyết phục.",
+          "suggestion": "",
+          "status": "answered",
+          "replies": [
+            {
+              "round": 1,
+              "decision": "rejected",
+              "reason": "Đây là điều khoản định tính mở cho các ngành khác nên không lập luật mandatory.",
+              "applied": true
+            }
+          ],
+          "reviews": []
+        },
+        {
+          "id": "F4",
+          "round": 1,
+          "source": "python",
+          "type": "uncovered_clause",
+          "rule_ids": [],
+          "evidence_quote": "",
+          "detail": "Kết quả bậc cử nhân đạt loại \"rất tốt (B)\" theo bảng quy đổi điểm của chương trình.",
+          "suggestion": "",
+          "status": "answered",
+          "replies": [
+            {
+              "round": 1,
+              "decision": "rejected",
+              "reason": "Yêu cầu kết quả dựa trên bảng quy đổi điểm riêng của chương trình không có ngưỡng số tiêu chuẩn hoặc trường tương ứng trong danh mục để trích xuất luật tự động.",
+              "applied": true
+            }
+          ],
+          "reviews": []
+        },
+        {
+          "id": "F5",
+          "round": 1,
+          "source": "python",
+          "type": "uncovered_clause",
+          "rule_ids": [],
+          "evidence_quote": "",
+          "detail": "Trình độ C1, chứng minh bằng IELTS 7.0, hoặc TOEFL 95, hoặc chứng chỉ Cambridge C2 Proficiency.",
+          "suggestion": "",
+          "status": "answered",
+          "replies": [
+            {
+              "round": 1,
+              "decision": "accepted",
+              "reason": "Đã thêm luật yêu cầu chứng chỉ tiếng Anh (IELTS hoặc TOEFL) tương đương trình độ C1.",
+              "applied": true
+            }
+          ],
+          "reviews": []
+        },
+        {
+          "id": "F6",
+          "round": 1,
+          "source": "python",
+          "type": "uncovered_clause",
+          "rule_ids": [],
+          "evidence_quote": "",
+          "detail": "Người bản ngữ, và người đến từ hoặc có bằng đại học từ các nước trong danh sách của chương trình, được miễn;",
+          "suggestion": "",
+          "status": "answered",
+          "replies": [
+            {
+              "round": 1,
+              "decision": "accepted",
+              "reason": "Đã thêm luật ngoại lệ miễn chứng chỉ tiếng Anh dựa trên quy định nguồn.",
+              "applied": true
+            }
+          ],
+          "reviews": []
+        },
+        {
+          "id": "F7",
+          "round": 1,
+          "source": "python",
+          "type": "uncovered_clause",
+          "rule_ids": [],
+          "evidence_quote": "",
+          "detail": "ngoài ra không có ngoại lệ nào khác.",
+          "suggestion": "",
+          "status": "answered",
+          "replies": [
+            {
+              "round": 1,
+              "decision": "rejected",
+              "reason": "Câu này mang tính khẳng định bổ sung cho quy định miễn giảm, không tạo luật độc lập.",
+              "applied": true
+            }
+          ],
+          "reviews": []
+        }
+      ],
+      "outcome": "approved",
+      "metrics": {
+        "run_id": "501dc5d5-9ffa-40ec-8966-fbf5da9acf28",
+        "status": "succeeded",
+        "error_type": null,
+        "started_at": "2026-12-22T06:17:22.230912+00:00",
+        "finished_at": "2026-12-22T06:17:34.342928+00:00",
+        "duration_seconds": 12.115349,
+        "timing_scope": "pipeline processing; excludes writing output files",
+        "stage_seconds": {},
+        "llm_calls": 1,
+        "call_count_scope": "SDK requests attempted with retries disabled; not a billing count",
+        "token_totals": {
+          "input_tokens": 4286,
+          "output_tokens": 1015,
+          "total_tokens": 5301
+        },
+        "api_calls": [
+          {
+            "attempt": 1,
+            "provider": "gemini",
+            "model": "gemini-3.5-flash-lite",
+            "endpoint": "chat/completions",
+            "started_at": "2026-12-22T06:17:23.235602+00:00",
+            "finished_at": "2026-12-22T06:17:34.342928+00:00",
+            "duration_seconds": 11.111524,
+            "status": "succeeded",
+            "http_status": 200,
+            "request_id": null,
+            "response_id": "6BUqa8D-DJ2i9tMPxorDoQ0",
+            "tokens": {
+              "input_tokens": 4286,
+              "output_tokens": 1015,
+              "total_tokens": 5301,
+              "cached_input_tokens": null,
+              "reasoning_tokens": null
+            },
+            "error_type": null
+          }
+        ]
+      },
+      "metrics_history": [
+        {
+          "run_id": "94a35469-5dd1-4c7d-8524-e1307f873a33",
+          "status": "succeeded",
+          "error_type": null,
+          "started_at": "2026-12-22T06:09:15.120933+00:00",
+          "finished_at": "2026-12-22T06:09:22.729173+00:00",
+          "duration_seconds": 7.608683,
+          "timing_scope": "pipeline processing; excludes writing output files",
+          "stage_seconds": {},
+          "llm_calls": 1,
+          "call_count_scope": "SDK requests attempted with retries disabled; not a billing count",
+          "token_totals": {
+            "input_tokens": 3069,
+            "output_tokens": 302,
+            "total_tokens": 3371
+          },
+          "api_calls": [
+            {
+              "attempt": 1,
+              "provider": "gemini",
+              "model": "gemini-3.5-flash-lite",
+              "endpoint": "chat/completions",
+              "started_at": "2026-12-22T06:09:15.120933+00:00",
+              "finished_at": "2026-12-22T06:09:22.729173+00:00",
+              "duration_seconds": 7.608418,
+              "status": "succeeded",
+              "http_status": 200,
+              "request_id": null,
+              "response_id": "ABQqa9-gBt232roPjKqO2AU",
+              "tokens": {
+                "input_tokens": 3069,
+                "output_tokens": 302,
+                "total_tokens": 3371,
+                "cached_input_tokens": null,
+                "reasoning_tokens": null
+              },
+              "error_type": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "finished_at": "2026-12-22T06:17:34.342928+00:00"
+}

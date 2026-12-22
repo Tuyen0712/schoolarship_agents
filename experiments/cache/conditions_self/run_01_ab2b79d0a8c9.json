@@ -1,0 +1,147 @@
+{
+  "document_title": "Tên: Stipendium Hungaricum – Việt Nam, năm học 2027/2028",
+  "run": 1,
+  "model": "gemini-3.5-flash-lite",
+  "conditions": [
+    {
+      "id": "C1",
+      "clause_number": 1,
+      "kind": "requirement",
+      "condition": "Bậc học là cử nhân hoặc thạc sĩ",
+      "applies_when": ""
+    },
+    {
+      "id": "C2",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Là công dân Việt Nam",
+      "applies_when": ""
+    },
+    {
+      "id": "C3",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Nộp hồ sơ qua Bộ Giáo dục và Đào tạo",
+      "applies_when": ""
+    },
+    {
+      "id": "C4",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Mỗi người chỉ được nộp qua một đối tác cử ứng viên",
+      "applies_when": ""
+    },
+    {
+      "id": "C5",
+      "clause_number": 4,
+      "kind": "requirement",
+      "condition": "Không mang quốc tịch Hungary",
+      "applies_when": ""
+    },
+    {
+      "id": "C6",
+      "clause_number": 4,
+      "kind": "requirement",
+      "condition": "Không mang hai quốc tịch",
+      "applies_when": ""
+    },
+    {
+      "id": "C7",
+      "clause_number": 5,
+      "kind": "requirement",
+      "condition": "Đủ 18 tuổi tính đến ngày 31/08/2027",
+      "applies_when": "Ứng viên không thuộc chương trình múa"
+    },
+    {
+      "id": "C8",
+      "clause_number": 6,
+      "kind": "requirement",
+      "condition": "Giới hạn tuổi không áp dụng",
+      "applies_when": "Đăng ký các chương trình múa"
+    },
+    {
+      "id": "C9",
+      "clause_number": 7,
+      "kind": "requirement",
+      "condition": "Tốt nghiệp trung học phổ thông",
+      "applies_when": "Ứng viên cử nhân"
+    },
+    {
+      "id": "C10",
+      "clause_number": 7,
+      "kind": "requirement",
+      "condition": "Có bằng cử nhân",
+      "applies_when": "Ứng viên thạc sĩ"
+    },
+    {
+      "id": "C11",
+      "clause_number": 8,
+      "kind": "requirement",
+      "condition": "Sẽ tốt nghiệp trước khi nhập học",
+      "applies_when": "Người đang học năm cuối"
+    },
+    {
+      "id": "C12",
+      "clause_number": 9,
+      "kind": "requirement",
+      "condition": "Chỉ được nộp cho bậc học cao hơn bậc đã nhận",
+      "applies_when": "Người từng nhận học bổng Stipendium Hungaricum toàn khóa"
+    },
+    {
+      "id": "C13",
+      "clause_number": 10,
+      "kind": "requirement",
+      "condition": "Không được nộp",
+      "applies_when": "Người đang tự túc học tại Hungary"
+    },
+    {
+      "id": "C14",
+      "clause_number": 10,
+      "kind": "requirement",
+      "condition": "Nộp cho đúng bậc đang học tại chính trường đang học, đã được trường nhận và có điểm trung bình tích lũy cao hơn mức trung bình của chương trình",
+      "applies_when": "Người đang tự túc học tại Hungary muốn nộp đơn ngoại lệ"
+    },
+    {
+      "id": "C15",
+      "clause_number": 11,
+      "kind": "requirement",
+      "condition": "Đạt trình độ ngoại ngữ tối thiểu mà chương trình đã chọn yêu cầu",
+      "applies_when": ""
+    },
+    {
+      "id": "C16",
+      "clause_number": 12,
+      "kind": "requirement",
+      "condition": "Chọn tối đa hai chương trình theo thứ tự ưu tiên",
+      "applies_when": ""
+    }
+  ],
+  "notes": {
+    "skipped_clauses": [],
+    "unsplit_clauses": [],
+    "never_read": []
+  },
+  "api_calls": [
+    {
+      "attempt": 1,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-22T06:29:09.031550+00:00",
+      "finished_at": "2026-12-22T06:29:18.245783+00:00",
+      "duration_seconds": 9.213087,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "qhgqa5KzO-Gd0-kPuLPY2A8",
+      "tokens": {
+        "input_tokens": 5894,
+        "output_tokens": 1075,
+        "total_tokens": 6969,
+        "cached_input_tokens": null,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    }
+  ]
+}

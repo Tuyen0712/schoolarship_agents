@@ -1,0 +1,203 @@
+{
+  "document_title": "Bậc học: EUROPEAN INTERDISCIPLINARY MASTER AFRICAN STUDIES; The First Erasmus Mundus Joint Master Degree in African Studies;",
+  "run": 1,
+  "model": "gemini-3.5-flash-lite",
+  "conditions": [
+    {
+      "id": "C1",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Có bằng cử nhân từ một trường đại học được công nhận thuộc lĩnh vực khoa học xã hội hoặc nhân văn",
+      "applies_when": ""
+    },
+    {
+      "id": "C2",
+      "clause_number": 4,
+      "kind": "requirement",
+      "condition": "Có bằng cử nhân ngành Ngôn ngữ và Văn hóa Châu Phi",
+      "applies_when": ""
+    },
+    {
+      "id": "C3",
+      "clause_number": 5,
+      "kind": "requirement",
+      "condition": "Có bằng cử nhân ngành Nhân học Văn hóa",
+      "applies_when": ""
+    },
+    {
+      "id": "C4",
+      "clause_number": 6,
+      "kind": "requirement",
+      "condition": "Có bằng cử nhân ngành Nghiên cứu Phát triển",
+      "applies_when": ""
+    },
+    {
+      "id": "C5",
+      "clause_number": 7,
+      "kind": "requirement",
+      "condition": "Có bằng cử nhân ngành Địa lý",
+      "applies_when": ""
+    },
+    {
+      "id": "C6",
+      "clause_number": 8,
+      "kind": "requirement",
+      "condition": "Có bằng cử nhân ngành Lịch sử",
+      "applies_when": ""
+    },
+    {
+      "id": "C7",
+      "clause_number": 9,
+      "kind": "requirement",
+      "condition": "Có bằng cử nhân ngành Khoa học Chính trị",
+      "applies_when": ""
+    },
+    {
+      "id": "C8",
+      "clause_number": 10,
+      "kind": "requirement",
+      "condition": "Có bằng cử nhân ngành Quản trị Công",
+      "applies_when": ""
+    },
+    {
+      "id": "C9",
+      "clause_number": 11,
+      "kind": "requirement",
+      "condition": "Có bằng cử nhân ngành Nghiên cứu Tôn giáo",
+      "applies_when": ""
+    },
+    {
+      "id": "C10",
+      "clause_number": 12,
+      "kind": "requirement",
+      "condition": "Có bằng cử nhân ngành Nhân học Xã hội",
+      "applies_when": ""
+    },
+    {
+      "id": "C11",
+      "clause_number": 13,
+      "kind": "requirement",
+      "condition": "Có bằng cử nhân ngành Xã hội học",
+      "applies_when": ""
+    },
+    {
+      "id": "C12",
+      "clause_number": 14,
+      "kind": "requirement",
+      "condition": "Có hồ sơ thuyết phục từ các ngành học khác",
+      "applies_when": ""
+    },
+    {
+      "id": "C13",
+      "clause_number": 16,
+      "kind": "selection",
+      "condition": "Thành tích học tập chiếm 30% ở bước 1",
+      "applies_when": "Ở bước 1"
+    },
+    {
+      "id": "C14",
+      "clause_number": 17,
+      "kind": "selection",
+      "condition": "Thư động lực chiếm 30% ở bước 1",
+      "applies_when": "Ở bước 1"
+    },
+    {
+      "id": "C15",
+      "clause_number": 18,
+      "kind": "selection",
+      "condition": "Thành tích ngoại khóa chiếm 30% ở bước 1",
+      "applies_when": "Ở bước 1"
+    },
+    {
+      "id": "C16",
+      "clause_number": 19,
+      "kind": "selection",
+      "condition": "Thư giới thiệu chiếm 10% ở bước 1",
+      "applies_when": "Ở bước 1"
+    },
+    {
+      "id": "C17",
+      "clause_number": 21,
+      "kind": "selection",
+      "condition": "Hồ sơ viết chiếm 60% ở bước 2",
+      "applies_when": "Ở bước 2"
+    },
+    {
+      "id": "C18",
+      "clause_number": 22,
+      "kind": "selection",
+      "condition": "Kết quả phỏng vấn chiếm 40% ở bước 2",
+      "applies_when": "Ở bước 2"
+    },
+    {
+      "id": "C19",
+      "clause_number": 24,
+      "kind": "requirement",
+      "condition": "Ngưỡng điểm xét tuyển đối với ứng viên là 70%",
+      "applies_when": ""
+    },
+    {
+      "id": "C20",
+      "clause_number": 25,
+      "kind": "requirement",
+      "condition": "Đạt điểm tổng kết chương trình cử nhân ở mức rất tốt (B)",
+      "applies_when": ""
+    },
+    {
+      "id": "C21",
+      "clause_number": 26,
+      "kind": "requirement",
+      "condition": "Có trình độ tiếng Anh rất tốt đạt mức C1 theo Khung tham chiếu ngôn ngữ chung Châu Âu (CEFR)",
+      "applies_when": ""
+    },
+    {
+      "id": "C22",
+      "clause_number": 27,
+      "kind": "requirement",
+      "condition": "Nộp chứng chỉ IELTS 7.0",
+      "applies_when": "Áp dụng cho ứng viên không phải người bản xứ và không đến từ hoặc chưa có bằng tốt nghiệp/đại học từ các quốc gia trong danh sách"
+    },
+    {
+      "id": "C23",
+      "clause_number": 27,
+      "kind": "requirement",
+      "condition": "Nộp chứng chỉ TOEFL 95",
+      "applies_when": "Áp dụng cho ứng viên không phải người bản xứ và không đến từ hoặc chưa có bằng tốt nghiệp/đại học từ các quốc gia trong danh sách"
+    },
+    {
+      "id": "C24",
+      "clause_number": 27,
+      "kind": "requirement",
+      "condition": "Nộp chứng chỉ Cambridge C2 Proficiency",
+      "applies_when": "Áp dụng cho ứng viên không phải người bản xứ và không đến từ hoặc chưa có bằng tốt nghiệp/đại học từ các quốc gia trong danh sách"
+    }
+  ],
+  "notes": {
+    "skipped_clauses": [],
+    "unsplit_clauses": [],
+    "never_read": []
+  },
+  "api_calls": [
+    {
+      "attempt": 7,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-22T14:46:37.139053+00:00",
+      "finished_at": "2026-12-22T14:47:03.020508+00:00",
+      "duration_seconds": 25.882262,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "Qo0qa83tF4fN1e8P0ZBT",
+      "tokens": {
+        "input_tokens": 1314,
+        "output_tokens": 1882,
+        "total_tokens": 3196,
+        "cached_input_tokens": null,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    }
+  ]
+}

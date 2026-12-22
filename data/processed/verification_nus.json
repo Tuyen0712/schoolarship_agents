@@ -1,0 +1,98 @@
+{
+  "requires_review": false,
+  "fields": [
+    {
+      "field": "name",
+      "value": "ASEAN Undergraduate Scholarship",
+      "evidence_quote": "Tên: ASEAN Undergraduate Scholarship",
+      "verified": true,
+      "status": "matched",
+      "action": null
+    },
+    {
+      "field": "provider",
+      "value": "National University of Singapore (NUS)",
+      "evidence_quote": "Đơn vị: National University of Singapore (NUS)",
+      "verified": true,
+      "status": "matched",
+      "action": null
+    },
+    {
+      "field": "country",
+      "value": "Singapore",
+      "evidence_quote": "Quốc gia: Singapore",
+      "verified": true,
+      "status": "matched",
+      "action": null
+    },
+    {
+      "field": "study_level",
+      "value": "Cử nhân toàn thời gian",
+      "evidence_quote": "Bậc học: Cử nhân toàn thời gian",
+      "verified": true,
+      "status": "matched",
+      "action": null
+    },
+    {
+      "field": "benefits",
+      "value": "Miễn 100% học phí đã trợ cấp theo MOE Tuition Grant; hỗ trợ sinh hoạt 5.800 SGD/năm, chỗ ở 3.000 SGD/năm, máy tính 1.750 SGD một lần.",
+      "evidence_quote": "Quyền lợi: Miễn 100% học phí đã trợ cấp theo MOE Tuition Grant; hỗ trợ sinh hoạt 5.800 SGD/năm, chỗ ở 3.000 SGD/năm, máy tính 1.750 SGD một lần.",
+      "verified": true,
+      "status": "matched",
+      "action": null
+    },
+    {
+      "field": "deadlines",
+      "value": [
+        "17/02/2027 đối với nhóm hồ sơ quốc tế/IB nêu trong thông báo."
+      ],
+      "evidence_quote": "Hạn: 17/02/2027 đối với nhóm hồ sơ quốc tế/IB nêu trong thông báo.",
+      "verified": true,
+      "status": "matched",
+      "action": null
+    },
+    {
+      "field": "source_url",
+      "value": "https://www.scholars4dev.com/asean-undergraduate-scholarships-national-university-of-singapore/",
+      "evidence_quote": "Nguồn: https://www.scholars4dev.com/asean-undergraduate-scholarships-national-university-of-singapore/",
+      "verified": true,
+      "status": "matched",
+      "action": null
+    },
+    {
+      "field": "eligibility.audience",
+      "value": "Công dân các nước ASEAN đủ điều kiện, bao gồm Việt Nam (không gồm Singapore).",
+      "evidence_quote": "Đối tượng: Công dân các nước ASEAN đủ điều kiện, bao gồm Việt Nam (không gồm Singapore).",
+      "verified": true,
+      "status": "matched",
+      "action": null
+    },
+    {
+      "field": "eligibility.requirements",
+      "value": "Kết quả trung học xuất sắc, có năng lực lãnh đạo và hoạt động ngoại khóa. Phải đăng ký chương trình cử nhân NUS; không áp dụng cho sinh viên chuyển trường. Để gia hạn cần GPA tối thiểu 3,50 hoặc tương đương và hạnh kiểm tốt. Nhận MOE Tuition Grant có nghĩa vụ làm việc 3 năm cho công ty đăng ký tại Singapore.",
+      "evidence_quote": "Điều kiện: Kết quả trung học xuất sắc, có năng lực lãnh đạo và hoạt động ngoại khóa. Phải đăng ký chương trình cử nhân NUS; không áp dụng cho sinh viên chuyển trường. Để gia hạn cần GPA tối thiểu 3,50 hoặc tương đương và hạnh kiểm tốt. Nhận MOE Tuition Grant có nghĩa vụ làm việc 3 năm cho công ty đăng ký tại Singapore.",
+      "verified": true,
+      "status": "matched",
+      "action": null
+    },
+    {
+      "field": "eligibility.gpa_requirement",
+      "value": "Không công bố con số cụ thể.",
+      "evidence_quote": "GPA đầu vào tối thiểu: Không công bố con số cụ thể.",
+      "verified": true,
+      "status": "matched",
+      "action": null
+    },
+    {
+      "field": "eligibility.ielts_requirement",
+      "value": "Không công bố trong trang tóm tắt.",
+      "evidence_quote": "IELTS tối thiểu: Không công bố trong trang tóm tắt.",
+      "verified": true,
+      "status": "matched",
+      "action": null
+    }
+  ],
+  "source_file": "D:\\thanhtuyen\\agents\\dataset\\scholarship_1_nus.txt",
+  "extraction_file": "D:\\thanhtuyen\\agents\\examples\\scholarships.json",
+  "record_index": 0
+}

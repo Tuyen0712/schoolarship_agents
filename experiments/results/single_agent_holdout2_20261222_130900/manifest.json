@@ -1,0 +1,13 @@
+{
+  "dataset": "holdout2",
+  "configuration": "single_agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256": "cd5676f5f9c890cd905c6f9ef30f3dff8516e9e2fd3ac3cffcb49ef88454fcbe",
+  "sources": [
+    "h6_stipendium_hungaricum.txt",
+    "h7_adb_japan_scholarship.txt",
+    "h8_erasmus_mundus_eimas.txt"
+  ],
+  "runs": 3
+}

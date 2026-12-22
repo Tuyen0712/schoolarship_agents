@@ -1,0 +1,126 @@
+{
+  "document_title": "Tên: Swedish Institute Scholarships for Global Professionals (SISGP)",
+  "run": 2,
+  "model": "gemini-3.5-flash-lite",
+  "conditions": [
+    {
+      "id": "C1",
+      "clause_number": 1,
+      "kind": "requirement",
+      "condition": "Bậc học thạc sĩ",
+      "applies_when": ""
+    },
+    {
+      "id": "C2",
+      "clause_number": 1,
+      "kind": "requirement",
+      "condition": "Học toàn thời gian",
+      "applies_when": ""
+    },
+    {
+      "id": "C3",
+      "clause_number": 1,
+      "kind": "requirement",
+      "condition": "Thời lượng 1-2 năm",
+      "applies_when": ""
+    },
+    {
+      "id": "C4",
+      "clause_number": 1,
+      "kind": "requirement",
+      "condition": "Thuộc danh mục đủ điều kiện",
+      "applies_when": ""
+    },
+    {
+      "id": "C5",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Là công dân của một trong 34 nước được liệt kê",
+      "applies_when": ""
+    },
+    {
+      "id": "C6",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Đăng ký ngành thạc sĩ đủ điều kiện",
+      "applies_when": ""
+    },
+    {
+      "id": "C7",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Thuộc diện đóng học phí",
+      "applies_when": ""
+    },
+    {
+      "id": "C8",
+      "clause_number": 4,
+      "kind": "requirement",
+      "condition": "Có kinh nghiệm làm việc",
+      "applies_when": ""
+    },
+    {
+      "id": "C9",
+      "clause_number": 4,
+      "kind": "requirement",
+      "condition": "Có ít nhất 3.000 giờ làm việc",
+      "applies_when": "đa số quốc gia"
+    },
+    {
+      "id": "C10",
+      "clause_number": 4,
+      "kind": "requirement",
+      "condition": "Có kinh nghiệm lãnh đạo",
+      "applies_when": ""
+    },
+    {
+      "id": "C11",
+      "clause_number": 5,
+      "kind": "requirement",
+      "condition": "Không vi phạm quy định loại trừ liên quan đến thời gian sống ở Thụy Điển",
+      "applies_when": ""
+    },
+    {
+      "id": "C12",
+      "clause_number": 5,
+      "kind": "requirement",
+      "condition": "Không vi phạm quy định loại trừ liên quan đến thời gian học ở Thụy Điển",
+      "applies_when": ""
+    },
+    {
+      "id": "C13",
+      "clause_number": 5,
+      "kind": "requirement",
+      "condition": "Chưa từng nhận học bổng SI trước đây",
+      "applies_when": ""
+    }
+  ],
+  "notes": {
+    "skipped_clauses": [],
+    "unsplit_clauses": [],
+    "never_read": []
+  },
+  "api_calls": [
+    {
+      "attempt": 1,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-21T17:51:31.676499+00:00",
+      "finished_at": "2026-12-21T17:51:33.720688+00:00",
+      "duration_seconds": 2.043977,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "GGcpa5nOLouw0-kPm4vd-Q4",
+      "tokens": {
+        "input_tokens": 5338,
+        "output_tokens": 591,
+        "total_tokens": 5929,
+        "cached_input_tokens": null,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    }
+  ]
+}

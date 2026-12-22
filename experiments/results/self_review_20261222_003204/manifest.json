@@ -1,0 +1,24 @@
+{
+  "mode": "self",
+  "upstream": "D:\\thanhtuyen\\agents\\experiments\\results\\python_feedback_20261220_150459",
+  "max_rounds": 2,
+  "dataset": "dev",
+  "configuration": "self_review",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "sources": [
+    "scholarship_1_nus.txt",
+    "scholarship_2_kth.txt",
+    "scholarship_3_sisgp.txt",
+    "scholarship_4_chalmers.txt",
+    "scholarship_5_oxford.txt",
+    "scholarship_6_turkiye.txt",
+    "scholarship_7_twente.txt",
+    "scholarship_8_commonwealth.txt",
+    "scholarship_9_fulbright_vn.txt",
+    "scholarship_x10_eiffel.txt"
+  ],
+  "runs": 3,
+  "prompt_sha256": "b60c477e07d79fa44863ff28fdd8214155bfb65a0d0eae4ffaa60597ac580670",
+  "extractor_sha256": "cd5676f5f9c890cd905c6f9ef30f3dff8516e9e2fd3ac3cffcb49ef88454fcbe"
+}

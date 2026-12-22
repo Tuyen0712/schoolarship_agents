@@ -1,0 +1,44 @@
+{
+  "run_id": "50d92913-37f2-4c97-9ee1-dfa7d5a5524e",
+  "status": "succeeded",
+  "error_type": null,
+  "started_at": "2026-12-20T05:54:09.333161+00:00",
+  "finished_at": "2026-12-20T05:54:31.431575+00:00",
+  "duration_seconds": 22.101252,
+  "timing_scope": "pipeline processing; excludes writing output files",
+  "stage_seconds": {
+    "preflight": 0.007202,
+    "extraction": 21.31455,
+    "eligibility": 0.448051
+  },
+  "llm_calls": 1,
+  "call_count_scope": "SDK requests attempted with retries disabled; not a billing count",
+  "token_totals": {
+    "input_tokens": 5920,
+    "output_tokens": 11738,
+    "total_tokens": 17658
+  },
+  "api_calls": [
+    {
+      "attempt": 1,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-20T05:54:09.664377+00:00",
+      "finished_at": "2026-12-20T05:54:30.988867+00:00",
+      "duration_seconds": 21.314462,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "eW0na_G4EIeE1e8PiKeRyAY",
+      "tokens": {
+        "input_tokens": 5920,
+        "output_tokens": 11738,
+        "total_tokens": 17658,
+        "cached_input_tokens": null,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    }
+  ]
+}

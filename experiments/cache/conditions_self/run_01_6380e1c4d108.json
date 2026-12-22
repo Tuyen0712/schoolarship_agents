@@ -1,0 +1,163 @@
+{
+  "document_title": "Tên: Chevening Scholarships",
+  "run": 1,
+  "model": "gemini-3.5-flash-lite",
+  "conditions": [
+    {
+      "id": "C1",
+      "clause_number": 1,
+      "kind": "requirement",
+      "condition": "Bậc học: Thạc sĩ",
+      "applies_when": ""
+    },
+    {
+      "id": "C2",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Công dân một nước hoặc vùng lãnh thổ thuộc diện Chevening",
+      "applies_when": ""
+    },
+    {
+      "id": "C3",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Đã hoàn thành bậc đại học",
+      "applies_when": ""
+    },
+    {
+      "id": "C4",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Có bằng đủ để vào chương trình thạc sĩ tại Anh",
+      "applies_when": ""
+    },
+    {
+      "id": "C5",
+      "clause_number": 4,
+      "kind": "requirement",
+      "condition": "Có ít nhất 2.800 giờ làm việc, tính sau khi tốt nghiệp đại học",
+      "applies_when": ""
+    },
+    {
+      "id": "C6",
+      "clause_number": 5,
+      "kind": "requirement",
+      "condition": "Đăng ký ba khóa học khác nhau tại các đại học Anh",
+      "applies_when": ""
+    },
+    {
+      "id": "C7",
+      "clause_number": 5,
+      "kind": "requirement",
+      "condition": "Nhận được thư mời học không điều kiện từ ít nhất một khóa",
+      "applies_when": ""
+    },
+    {
+      "id": "C8",
+      "clause_number": 6,
+      "kind": "after_award",
+      "condition": "Cam kết trở về nước ít nhất hai năm sau khi kết thúc học bổng",
+      "applies_when": ""
+    },
+    {
+      "id": "C9",
+      "clause_number": 7,
+      "kind": "requirement",
+      "condition": "Không mang quốc tịch Anh",
+      "applies_when": ""
+    },
+    {
+      "id": "C10",
+      "clause_number": 8,
+      "kind": "requirement",
+      "condition": "Là công dân Lãnh thổ hải ngoại thuộc Anh",
+      "applies_when": ""
+    },
+    {
+      "id": "C11",
+      "clause_number": 8,
+      "kind": "requirement",
+      "condition": "Là người có tư cách BN(O) nộp đơn từ Hồng Kông",
+      "applies_when": ""
+    },
+    {
+      "id": "C12",
+      "clause_number": 9,
+      "kind": "requirement",
+      "condition": "Không phải nhân viên của cơ quan chính phủ, Hội đồng Anh hoặc đại học Anh đối tác",
+      "applies_when": ""
+    },
+    {
+      "id": "C13",
+      "clause_number": 9,
+      "kind": "requirement",
+      "condition": "Không phải người thân trực hệ của nhân viên cơ quan chính phủ, Hội đồng Anh hoặc đại học Anh đối tác",
+      "applies_when": ""
+    },
+    {
+      "id": "C14",
+      "clause_number": 10,
+      "kind": "requirement",
+      "condition": "Cựu nhân viên nghỉ việc trong vòng hai năm trước ngày mở đơn bị loại",
+      "applies_when": "Là cựu nhân viên"
+    },
+    {
+      "id": "C15",
+      "clause_number": 11,
+      "kind": "requirement",
+      "condition": "Chưa từng học tại Anh bằng học bổng của Chính phủ Anh",
+      "applies_when": ""
+    }
+  ],
+  "notes": {
+    "skipped_clauses": [],
+    "unsplit_clauses": [
+      2
+    ],
+    "never_read": []
+  },
+  "api_calls": [
+    {
+      "attempt": 1,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-21T18:26:29.449410+00:00",
+      "finished_at": "2026-12-21T18:26:32.645022+00:00",
+      "duration_seconds": 3.203455,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "S28pa9PYIsXZ9tMPs4fDqAk",
+      "tokens": {
+        "input_tokens": 5201,
+        "output_tokens": 604,
+        "total_tokens": 5805,
+        "cached_input_tokens": null,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    },
+    {
+      "attempt": 2,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-21T18:26:33.657010+00:00",
+      "finished_at": "2026-12-21T18:26:34.857594+00:00",
+      "duration_seconds": 1.201579,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "Tm8pa9qQIZqyvr0P4_rwiQE",
+      "tokens": {
+        "input_tokens": 4918,
+        "output_tokens": 80,
+        "total_tokens": 4998,
+        "cached_input_tokens": 2628,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    }
+  ]
+}

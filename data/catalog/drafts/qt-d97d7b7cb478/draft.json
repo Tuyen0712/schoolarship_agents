@@ -1,0 +1,331 @@
+{
+  "id": "qt-d97d7b7cb478",
+  "status": "approved",
+  "created_at": "2026-12-22T16:34:44+00:00",
+  "source": {
+    "location": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/scholarship-types/scholarships-for-international-students/postgraduate-scholarships-for-international-students.html?utm_source=chatgpt.com",
+    "retrieved_at": "2026-12-22T16:34:44+00:00",
+    "focus": "",
+    "pages": null
+  },
+  "document_sha256": "e860e3e4a07587ce6477060920e8074df9fcd41a8763b9ee934a9384a50f1bb5",
+  "document": "Tên: University of Auckland International Student Excellence Scholarship;\nQuốc gia: Postgraduate scholarships for international students – University of Auckland;\nBậc học: Find information on scholarships for international students enrolled in masters, postgraduate honours, or postgraduate diplomas at the University of Auckland.\nQuyền lợi: Scholarships are offered twice a year to assist new international masters students with the cost of tuition fees. No application is required, eligible masters applicants will be invited to complete a supplementary application form for scholarship consideration.\nĐối tượng: You are a new international student holding an offer for a master's degree programme.\nGPA tối thiểu: You have an Admissions GPE of 7.0 or above (this means you must have supplied all necessary academic transcripts so that your GPE can be calculated).\nHạn: You hold a conditional or unconditional offer of study issued before 20 October 2026.\nNguồn: https://www.auckland.ac.nz/en/study/scholarships-and-awards/scholarship-types/scholarships-for-international-students/postgraduate-scholarships-for-international-students.html?utm_source=chatgpt.com\n",
+  "used_lines": [
+    1,
+    10,
+    12,
+    13,
+    31,
+    32,
+    33
+  ],
+  "scholarship": {
+    "name": {
+      "value": "University of Auckland International Student Excellence Scholarship",
+      "evidence_quote": "Tên: University of Auckland International Student Excellence Scholarship;"
+    },
+    "provider": {
+      "value": "University of Auckland",
+      "evidence_quote": "Quốc gia: Postgraduate scholarships for international students – University of Auckland;"
+    },
+    "country": {
+      "value": null,
+      "evidence_quote": null
+    },
+    "study_level": {
+      "value": "masters, postgraduate honours, or postgraduate diplomas",
+      "evidence_quote": "Bậc học: Find information on scholarships for international students enrolled in masters, postgraduate honours, or postgraduate diplomas at the University of Auckland."
+    },
+    "benefits": {
+      "value": "Scholarships are offered twice a year to assist new international masters students with the cost of tuition fees.",
+      "evidence_quote": "Quyền lợi: Scholarships are offered twice a year to assist new international masters students with the cost of tuition fees. No application is required, eligible masters applicants will be invited to complete a supplementary application form for scholarship consideration."
+    },
+    "eligibility": {
+      "audience": {
+        "value": "new international student holding an offer for a master's degree programme",
+        "evidence_quote": "Đối tượng: You are a new international student holding an offer for a master's degree programme."
+      },
+      "requirements": {
+        "value": "You hold a conditional or unconditional offer of study issued before 20 October 2026.",
+        "evidence_quote": "Hạn: You hold a conditional or unconditional offer of study issued before 20 October 2026."
+      },
+      "gpa_requirement": {
+        "value": "Admissions GPE of 7.0 or above",
+        "evidence_quote": "GPA tối thiểu: You have an Admissions GPE of 7.0 or above (this means you must have supplied all necessary academic transcripts so that your GPE can be calculated)."
+      },
+      "ielts_requirement": {
+        "value": null,
+        "evidence_quote": null
+      }
+    },
+    "deadlines": {
+      "value": [
+        {
+          "stage": null,
+          "date_text": "20 October 2026",
+          "time_text": null,
+          "timezone": null,
+          "note": "You hold a conditional or unconditional offer of study issued before 20 October 2026.",
+          "application_status": null,
+          "verification_required": true,
+          "verification_note": "Cần xác minh mốc 20 October 2026 là hạn nộp hồ sơ, hạn phát hành offer hay hạn học bổng.",
+          "evidence_quote": "Hạn: You hold a conditional or unconditional offer of study issued before 20 October 2026."
+        }
+      ],
+      "evidence_quote": "Hạn: You hold a conditional or unconditional offer of study issued before 20 October 2026."
+    },
+    "source_url": {
+      "value": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/scholarship-types/scholarships-for-international-students/postgraduate-scholarships-for-international-students.html?utm_source=chatgpt.com",
+      "evidence_quote": "Nguồn: https://www.auckland.ac.nz/en/study/scholarships-and-awards/scholarship-types/scholarships-for-international-students/postgraduate-scholarships-for-international-students.html?utm_source=chatgpt.com"
+    }
+  },
+  "scholarship_checks": {
+    "requires_review": true,
+    "fields": [
+      {
+        "field": "name",
+        "status": "semantic_unverified",
+        "reason": "Quote có thật nhưng Python chưa chứng minh diễn đạt lại giữ đúng nghĩa.",
+        "severity": "review",
+        "requires_review": true
+      },
+      {
+        "field": "provider",
+        "status": "semantic_unverified",
+        "reason": "Quote có thật nhưng Python chưa chứng minh diễn đạt lại giữ đúng nghĩa.",
+        "severity": "review",
+        "requires_review": true
+      },
+      {
+        "field": "country",
+        "status": "missing",
+        "reason": "Nguồn chưa cung cấp giá trị.",
+        "severity": "review",
+        "requires_review": true
+      },
+      {
+        "field": "study_level",
+        "status": "semantic_unverified",
+        "reason": "Quote có thật nhưng Python chưa chứng minh diễn đạt lại giữ đúng nghĩa.",
+        "severity": "review",
+        "requires_review": true
+      },
+      {
+        "field": "benefits",
+        "status": "semantic_unverified",
+        "reason": "Quote có thật nhưng Python chưa chứng minh diễn đạt lại giữ đúng nghĩa.",
+        "severity": "review",
+        "requires_review": true
+      },
+      {
+        "field": "eligibility.audience",
+        "status": "semantic_unverified",
+        "reason": "Quote có thật nhưng Python chưa chứng minh diễn đạt lại giữ đúng nghĩa.",
+        "severity": "review",
+        "requires_review": true
+      },
+      {
+        "field": "eligibility.gpa_requirement",
+        "status": "semantic_unverified",
+        "reason": "Quote có thật nhưng Python chưa chứng minh diễn đạt lại giữ đúng nghĩa.",
+        "severity": "review",
+        "requires_review": true
+      },
+      {
+        "field": "eligibility.ielts_requirement",
+        "status": "missing",
+        "reason": "Nguồn chưa cung cấp giá trị.",
+        "severity": "review",
+        "requires_review": true
+      },
+      {
+        "field": "deadlines.value[0].date_text",
+        "status": "semantic_unverified",
+        "reason": "Kiểm tra ngày lịch; không suy năm cho ngày thiếu năm, không xác nhận trạng thái mở đơn.",
+        "severity": "review",
+        "requires_review": true
+      },
+      {
+        "field": "deadlines.value[0].stage",
+        "status": "missing",
+        "reason": "Chỉ xác minh loại mốc khi nhãn và ngày thuộc cùng mệnh đề nguồn.",
+        "severity": "review",
+        "requires_review": true
+      }
+    ]
+  },
+  "critic_used": true,
+  "extraction": {
+    "rules": [
+      {
+        "id": "rule_degree",
+        "description": "Bậc học thạc sĩ",
+        "condition_type": "mandatory",
+        "field": "target_degree",
+        "operator": "equals",
+        "values": [
+          "master"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Find information on scholarships for international students enrolled in masters, postgraduate honours, or postgraduate diplomas at the University of Auckland."
+      },
+      {
+        "id": "rule_student_status",
+        "description": "Là sinh viên quốc tế mới",
+        "condition_type": "mandatory",
+        "field": "citizenship_outside_eu_eea_efta",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "You are a new international student holding an offer for a master's degree programme."
+      },
+      {
+        "id": "rule_admission_offer",
+        "description": "Có thư mời học chương trình thạc sĩ",
+        "condition_type": "mandatory",
+        "field": "admission_offer",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "You are a new international student holding an offer for a master's degree programme."
+      },
+      {
+        "id": "rule_gpa",
+        "description": "GPA tối thiểu 7.0",
+        "condition_type": "mandatory",
+        "field": "gpa",
+        "operator": "minimum",
+        "values": [
+          "7.0"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "You have an Admissions GPE of 7.0 or above"
+      }
+    ],
+    "groups": [
+      {
+        "id": "root_group",
+        "operator": "AND",
+        "members": [
+          "rule_degree",
+          "rule_student_status",
+          "rule_admission_offer",
+          "rule_gpa"
+        ]
+      }
+    ],
+    "root_group": "root_group"
+  },
+  "outcome": "approved",
+  "conditions": [
+    {
+      "id": "C1",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "You are a new international student",
+      "applies_when": ""
+    },
+    {
+      "id": "C2",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "You hold an offer for a master's degree programme",
+      "applies_when": ""
+    },
+    {
+      "id": "C3",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "You have an Admissions GPE of 7.0 or above",
+      "applies_when": ""
+    },
+    {
+      "id": "C4",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "You must have supplied all necessary academic transcripts so that your GPE can be calculated",
+      "applies_when": ""
+    }
+  ],
+  "discussion": [
+    {
+      "id": "P1",
+      "round": 1,
+      "source": "python",
+      "type": "uncovered_clause",
+      "rule_ids": [],
+      "evidence_quote": "",
+      "detail": "You have an Admissions GPE of 7.0 or above (this means you must have supplied all necessary academic transcripts so that your GPE can be calculated).",
+      "suggestion": "",
+      "status": "answered",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "rejected",
+          "reason": "Điều kiện về cung cấp bảng điểm đã được bao gồm và thể hiện trực tiếp qua luật rule_gpa (GPA tối thiểu 7.0 dựa trên Admissions GPE).",
+          "applied": false
+        }
+      ],
+      "reviews": [],
+      "stage": "python"
+    },
+    {
+      "id": "C1",
+      "round": 1,
+      "source": "critic",
+      "type": "missing_condition",
+      "rule_ids": [],
+      "evidence_quote": "this means you must have supplied all necessary academic transcripts so that your GPE can be calculated",
+      "detail": "Tài liệu yêu cầu ứng viên phải cung cấp đầy đủ bảng điểm để tính GPE, nhưng chưa có luật tương ứng trong bộ luật.",
+      "suggestion": "Thêm luật cho yêu cầu cung cấp bảng điểm, có thể dùng field khác hoặc other với operator manual.",
+      "status": "withdrawn",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "rejected",
+          "reason": "Yêu cầu cung cấp bảng điểm chỉ là lời giải thích về cách tính GPE (this means you must have supplied all necessary academic transcripts so that your GPE can be calculated), không phải là một điều kiện xét duyệt độc lập ngoài yêu cầu GPA tối thiểu.",
+          "applied": false,
+          "evidence_quote": "You have an Admissions GPE of 7.0 or above (this means you must have supplied all necessary academic transcripts so that your GPE can be calculated).",
+          "grounded": true
+        }
+      ],
+      "reviews": [
+        {
+          "round": 2,
+          "verdict": "withdrawn",
+          "explanation": "Đoạn văn trong ngoặc đơn chỉ là lời giải thích kỹ thuật cho việc làm thế nào GPE được tính (this means you must have supplied all necessary academic transcripts so that your GPE can be calculated), không phải là một tiêu chí độc lập tách rời khỏi yêu cầu GPA tối thiểu."
+        }
+      ],
+      "stage": "critic"
+    }
+  ],
+  "short_texts": {
+    "rule_degree": "Áp dụng cho bậc thạc sĩ và sau đại học.",
+    "rule_student_status": "Là sinh viên quốc tế mới.",
+    "rule_admission_offer": "Có thư mời học chương trình thạc sĩ.",
+    "rule_gpa": "Điểm GPE tuyển sinh từ 7.0 trở lên."
+  },
+  "quote_translations": {
+    "rule_degree": "Find information on scholarships for international students enrolled in masters, postgraduate honours, or postgraduate diplomas at the University of Auckland.",
+    "rule_student_status": "You are a new international student holding an offer for a master's degree programme.",
+    "rule_admission_offer": "You are a new international student holding an offer for a master's degree programme.",
+    "rule_gpa": "You have an Admissions GPE of 7.0 or above"
+  },
+  "usage": {
+    "llm_calls": 13,
+    "total_tokens": null
+  },
+  "trust": {
+    "level": "official",
+    "signals": [
+      {
+        "kind": "good",
+        "text": "auckland.ac.nz là tên miền của cơ quan nhà nước, trường học hoặc đơn vị cấp đã biết",
+        "quote": ""
+      }
+    ]
+  },
+  "submitted": false
+}

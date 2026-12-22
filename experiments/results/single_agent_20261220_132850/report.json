@@ -1,0 +1,3805 @@
+{
+  "configuration": "single_agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "decision_scope": "document-only, deadlines excluded",
+  "oracle_status": "hand_written_rules_require_independent_review",
+  "overall": {
+    "evidence_grounding": {
+      "mean": 1.0,
+      "stdev": 0.0,
+      "min": 1.0,
+      "max": 1.0,
+      "n": 3
+    },
+    "rule_completeness": {
+      "mean": 0.5965,
+      "stdev": 0.1685,
+      "min": 0.4316,
+      "max": 0.7684,
+      "n": 3
+    },
+    "rule_detection": {
+      "mean": 0.6035,
+      "stdev": 0.1737,
+      "min": 0.4316,
+      "max": 0.7789,
+      "n": 3
+    },
+    "rule_precision": {
+      "mean": 0.9212,
+      "stdev": 0.0512,
+      "min": 0.875,
+      "max": 0.9762,
+      "n": 3
+    },
+    "rule_f1": {
+      "mean": 0.7124,
+      "stdev": 0.1181,
+      "min": 0.5986,
+      "max": 0.8343,
+      "n": 3
+    },
+    "operator_accuracy": {
+      "mean": 1.0,
+      "stdev": 0.0,
+      "min": 1.0,
+      "max": 1.0,
+      "n": 3
+    },
+    "value_accuracy": {
+      "mean": 0.989,
+      "stdev": 0.0097,
+      "min": 0.9818,
+      "max": 1.0,
+      "n": 3
+    },
+    "logic_accuracy": {
+      "mean": 0.3809,
+      "stdev": 0.1649,
+      "min": 0.2857,
+      "max": 0.5714,
+      "n": 3
+    },
+    "eligibility_accuracy": {
+      "mean": 0.8768,
+      "stdev": 0.0608,
+      "min": 0.8067,
+      "max": 0.916,
+      "n": 3
+    },
+    "eligibility_macro_f1": {
+      "mean": 0.7545,
+      "stdev": 0.1477,
+      "min": 0.5847,
+      "max": 0.853,
+      "n": 3
+    },
+    "unknown_recall": {
+      "mean": 0.9679,
+      "stdev": 0.0184,
+      "min": 0.9518,
+      "max": 0.988,
+      "n": 3
+    },
+    "unnecessary_unknown_rate": {
+      "mean": 0.3148,
+      "stdev": 0.1891,
+      "min": 0.1667,
+      "max": 0.5278,
+      "n": 3
+    },
+    "false_eligible": {
+      "mean": 2.6667,
+      "stdev": 1.5275,
+      "min": 1,
+      "max": 4,
+      "n": 3
+    },
+    "false_ineligible": {
+      "mean": 0.6667,
+      "stdev": 0.5774,
+      "min": 0,
+      "max": 1,
+      "n": 3
+    },
+    "pairs": {
+      "mean": 119,
+      "stdev": 0.0,
+      "min": 119,
+      "max": 119,
+      "n": 3
+    },
+    "eligibility_accuracy_all_pairs": {
+      "mean": 0.7678,
+      "stdev": 0.1485,
+      "min": 0.6,
+      "max": 0.8821,
+      "n": 3
+    },
+    "failed_documents": {
+      "mean": 3,
+      "stdev": 2.0,
+      "min": 1,
+      "max": 5,
+      "n": 3
+    },
+    "seconds_per_document": {
+      "mean": 3.4193,
+      "stdev": 0.4692,
+      "min": 2.887,
+      "max": 3.773,
+      "n": 3
+    },
+    "llm_calls": {
+      "mean": 10,
+      "stdev": 0.0,
+      "min": 10,
+      "max": 10,
+      "n": 3
+    },
+    "total_tokens": null
+  },
+  "by_complexity": {
+    "simple": {
+      "evidence_grounding": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "rule_completeness": {
+        "mean": 0.6212,
+        "stdev": 0.2242,
+        "min": 0.3636,
+        "max": 0.7727,
+        "n": 3
+      },
+      "rule_detection": {
+        "mean": 0.6212,
+        "stdev": 0.2242,
+        "min": 0.3636,
+        "max": 0.7727,
+        "n": 3
+      },
+      "rule_precision": {
+        "mean": 0.9304,
+        "stdev": 0.0756,
+        "min": 0.85,
+        "max": 1.0,
+        "n": 3
+      },
+      "rule_f1": {
+        "mean": 0.7211,
+        "stdev": 0.1627,
+        "min": 0.5333,
+        "max": 0.8205,
+        "n": 3
+      },
+      "operator_accuracy": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "value_accuracy": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "logic_accuracy": null,
+      "eligibility_accuracy": {
+        "mean": 0.8986,
+        "stdev": 0.0628,
+        "min": 0.8261,
+        "max": 0.9348,
+        "n": 3
+      },
+      "eligibility_macro_f1": {
+        "mean": 0.7747,
+        "stdev": 0.1208,
+        "min": 0.6358,
+        "max": 0.8548,
+        "n": 3
+      },
+      "unknown_recall": {
+        "mean": 0.9619,
+        "stdev": 0.033,
+        "min": 0.9429,
+        "max": 1.0,
+        "n": 3
+      },
+      "unnecessary_unknown_rate": {
+        "mean": 0.303,
+        "stdev": 0.2288,
+        "min": 0.0909,
+        "max": 0.5455,
+        "n": 3
+      },
+      "false_eligible": {
+        "mean": 1.3333,
+        "stdev": 1.1547,
+        "min": 0,
+        "max": 2,
+        "n": 3
+      },
+      "false_ineligible": {
+        "mean": 0,
+        "stdev": 0.0,
+        "min": 0,
+        "max": 0,
+        "n": 3
+      },
+      "pairs": {
+        "mean": 46,
+        "stdev": 0.0,
+        "min": 46,
+        "max": 46,
+        "n": 3
+      },
+      "eligibility_accuracy_all_pairs": {
+        "mean": 0.8214,
+        "stdev": 0.1724,
+        "min": 0.6339,
+        "max": 0.9732,
+        "n": 3
+      },
+      "failed_documents": {
+        "mean": 1,
+        "stdev": 1.0,
+        "min": 0,
+        "max": 2,
+        "n": 3
+      },
+      "seconds_per_document": {
+        "mean": 3.3367,
+        "stdev": 1.0248,
+        "min": 2.429,
+        "max": 4.448,
+        "n": 3
+      },
+      "llm_calls": {
+        "mean": 4,
+        "stdev": 0.0,
+        "min": 4,
+        "max": 4,
+        "n": 3
+      },
+      "total_tokens": {
+        "mean": 14873,
+        "stdev": null,
+        "min": 14873,
+        "max": 14873,
+        "n": 1
+      }
+    },
+    "medium": {
+      "evidence_grounding": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "rule_completeness": {
+        "mean": 0.6812,
+        "stdev": 0.2145,
+        "min": 0.4348,
+        "max": 0.8261,
+        "n": 3
+      },
+      "rule_detection": {
+        "mean": 0.7102,
+        "stdev": 0.2055,
+        "min": 0.4783,
+        "max": 0.8696,
+        "n": 3
+      },
+      "rule_precision": {
+        "mean": 0.8293,
+        "stdev": 0.1166,
+        "min": 0.7143,
+        "max": 0.9474,
+        "n": 3
+      },
+      "rule_f1": {
+        "mean": 0.7413,
+        "stdev": 0.1745,
+        "min": 0.5406,
+        "max": 0.8572,
+        "n": 3
+      },
+      "operator_accuracy": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "value_accuracy": {
+        "mean": 0.9501,
+        "stdev": 0.0461,
+        "min": 0.9091,
+        "max": 1.0,
+        "n": 3
+      },
+      "logic_accuracy": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "eligibility_accuracy": {
+        "mean": 0.9444,
+        "stdev": 0.0509,
+        "min": 0.9,
+        "max": 1.0,
+        "n": 3
+      },
+      "eligibility_macro_f1": {
+        "mean": 0.8573,
+        "stdev": 0.2039,
+        "min": 0.6238,
+        "max": 1.0,
+        "n": 3
+      },
+      "unknown_recall": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "unnecessary_unknown_rate": {
+        "mean": 0.1282,
+        "stdev": 0.1175,
+        "min": 0.0,
+        "max": 0.2308,
+        "n": 3
+      },
+      "false_eligible": {
+        "mean": 0,
+        "stdev": 0.0,
+        "min": 0,
+        "max": 0,
+        "n": 3
+      },
+      "false_ineligible": {
+        "mean": 0,
+        "stdev": 0.0,
+        "min": 0,
+        "max": 0,
+        "n": 3
+      },
+      "pairs": {
+        "mean": 30,
+        "stdev": 0.0,
+        "min": 30,
+        "max": 30,
+        "n": 3
+      },
+      "eligibility_accuracy_all_pairs": {
+        "mean": 0.8928,
+        "stdev": 0.1418,
+        "min": 0.7321,
+        "max": 1.0,
+        "n": 3
+      },
+      "failed_documents": {
+        "mean": 0.3333,
+        "stdev": 0.5774,
+        "min": 0,
+        "max": 1,
+        "n": 3
+      },
+      "seconds_per_document": {
+        "mean": 3.8933,
+        "stdev": 1.1103,
+        "min": 2.713,
+        "max": 4.917,
+        "n": 3
+      },
+      "llm_calls": {
+        "mean": 2,
+        "stdev": 0.0,
+        "min": 2,
+        "max": 2,
+        "n": 3
+      },
+      "total_tokens": {
+        "mean": 8377.5,
+        "stdev": 383.959,
+        "min": 8106,
+        "max": 8649,
+        "n": 2
+      }
+    },
+    "complex": {
+      "evidence_grounding": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "rule_completeness": {
+        "mean": 0.5467,
+        "stdev": 0.2248,
+        "min": 0.3,
+        "max": 0.74,
+        "n": 3
+      },
+      "rule_detection": {
+        "mean": 0.5467,
+        "stdev": 0.2248,
+        "min": 0.3,
+        "max": 0.74,
+        "n": 3
+      },
+      "rule_precision": {
+        "mean": 0.9697,
+        "stdev": 0.0525,
+        "min": 0.9091,
+        "max": 1.0,
+        "n": 3
+      },
+      "rule_f1": {
+        "mean": 0.6783,
+        "stdev": 0.1983,
+        "min": 0.4615,
+        "max": 0.8506,
+        "n": 3
+      },
+      "operator_accuracy": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "value_accuracy": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "logic_accuracy": {
+        "mean": 0.2778,
+        "stdev": 0.1924,
+        "min": 0.1667,
+        "max": 0.5,
+        "n": 3
+      },
+      "eligibility_accuracy": {
+        "mean": 0.8062,
+        "stdev": 0.0748,
+        "min": 0.7209,
+        "max": 0.8605,
+        "n": 3
+      },
+      "eligibility_macro_f1": {
+        "mean": 0.6082,
+        "stdev": 0.1807,
+        "min": 0.4095,
+        "max": 0.7628,
+        "n": 3
+      },
+      "unknown_recall": {
+        "mean": 0.957,
+        "stdev": 0.0186,
+        "min": 0.9355,
+        "max": 0.9677,
+        "n": 3
+      },
+      "unnecessary_unknown_rate": {
+        "mean": 0.5278,
+        "stdev": 0.2679,
+        "min": 0.3333,
+        "max": 0.8333,
+        "n": 3
+      },
+      "false_eligible": {
+        "mean": 1.3333,
+        "stdev": 0.5774,
+        "min": 1,
+        "max": 2,
+        "n": 3
+      },
+      "false_ineligible": {
+        "mean": 0.6667,
+        "stdev": 0.5774,
+        "min": 0,
+        "max": 1,
+        "n": 3
+      },
+      "pairs": {
+        "mean": 43,
+        "stdev": 0.0,
+        "min": 43,
+        "max": 43,
+        "n": 3
+      },
+      "eligibility_accuracy_all_pairs": {
+        "mean": 0.6518,
+        "stdev": 0.2295,
+        "min": 0.3929,
+        "max": 0.8304,
+        "n": 3
+      },
+      "failed_documents": {
+        "mean": 1.6667,
+        "stdev": 1.1547,
+        "min": 1,
+        "max": 3,
+        "n": 3
+      },
+      "seconds_per_document": {
+        "mean": 3.2653,
+        "stdev": 0.6717,
+        "min": 2.526,
+        "max": 3.838,
+        "n": 3
+      },
+      "llm_calls": {
+        "mean": 4,
+        "stdev": 0.0,
+        "min": 4,
+        "max": 4,
+        "n": 3
+      },
+      "total_tokens": null
+    }
+  },
+  "error_counts": {
+    "missing_rule": 30,
+    "extra_rule": 13,
+    "wrong_condition_type": 2,
+    "wrong_logic": 7,
+    "wrong_value": 2,
+    "document_failed": 9
+  },
+  "python_detectable_errors": 9,
+  "semantic_errors": 54,
+  "runs": [
+    {
+      "run": 1,
+      "overall": {
+        "evidence_grounding": 1.0,
+        "rule_completeness": 0.7684,
+        "rule_detection": 0.7789,
+        "rule_precision": 0.9125,
+        "rule_f1": 0.8343,
+        "operator_accuracy": 1.0,
+        "value_accuracy": 0.9853,
+        "logic_accuracy": 0.5714,
+        "eligibility_accuracy": 0.916,
+        "eligibility_macro_f1": 0.8258,
+        "unknown_recall": 0.9639,
+        "unnecessary_unknown_rate": 0.1667,
+        "false_eligible": 3,
+        "false_ineligible": 1,
+        "pairs": 119,
+        "eligibility_accuracy_all_pairs": 0.8821,
+        "failed_documents": 1,
+        "seconds_per_document": 3.598,
+        "llm_calls": 10,
+        "total_tokens": null
+      },
+      "by_complexity": {
+        "simple": {
+          "evidence_grounding": 1.0,
+          "rule_completeness": 0.7727,
+          "rule_detection": 0.7727,
+          "rule_precision": 0.85,
+          "rule_f1": 0.8095,
+          "operator_accuracy": 1.0,
+          "value_accuracy": 1.0,
+          "logic_accuracy": null,
+          "eligibility_accuracy": 0.9348,
+          "eligibility_macro_f1": 0.8548,
+          "unknown_recall": 0.9429,
+          "unnecessary_unknown_rate": 0.0909,
+          "false_eligible": 2,
+          "false_ineligible": 0,
+          "pairs": 46,
+          "eligibility_accuracy_all_pairs": 0.9732,
+          "failed_documents": 0,
+          "seconds_per_document": 3.133,
+          "llm_calls": 4,
+          "total_tokens": 14873
+        },
+        "medium": {
+          "evidence_grounding": 1.0,
+          "rule_completeness": 0.8261,
+          "rule_detection": 0.8696,
+          "rule_precision": 0.8261,
+          "rule_f1": 0.8261,
+          "operator_accuracy": 1.0,
+          "value_accuracy": 0.9412,
+          "logic_accuracy": 1.0,
+          "eligibility_accuracy": 1.0,
+          "eligibility_macro_f1": 1.0,
+          "unknown_recall": 1.0,
+          "unnecessary_unknown_rate": 0.0,
+          "false_eligible": 0,
+          "false_ineligible": 0,
+          "pairs": 30,
+          "eligibility_accuracy_all_pairs": 1.0,
+          "failed_documents": 0,
+          "seconds_per_document": 4.05,
+          "llm_calls": 2,
+          "total_tokens": 8649
+        },
+        "complex": {
+          "evidence_grounding": 1.0,
+          "rule_completeness": 0.74,
+          "rule_detection": 0.74,
+          "rule_precision": 1.0,
+          "rule_f1": 0.8506,
+          "operator_accuracy": 1.0,
+          "value_accuracy": 1.0,
+          "logic_accuracy": 0.5,
+          "eligibility_accuracy": 0.8372,
+          "eligibility_macro_f1": 0.6522,
+          "unknown_recall": 0.9677,
+          "unnecessary_unknown_rate": 0.4167,
+          "false_eligible": 1,
+          "false_ineligible": 1,
+          "pairs": 43,
+          "eligibility_accuracy_all_pairs": 0.7321,
+          "failed_documents": 1,
+          "seconds_per_document": 3.838,
+          "llm_calls": 4,
+          "total_tokens": null
+        }
+      },
+      "documents": [
+        {
+          "source_file": "scholarship_1_nus.txt",
+          "complexity": "simple",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 5,
+            "gold_auto": 4,
+            "gold_or": 0,
+            "quotes": 8,
+            "quotes_ok": 8,
+            "extracted": 3,
+            "found": 3,
+            "correct": 3,
+            "compared": 3,
+            "operator_ok": 3,
+            "value_ok": 3,
+            "or_ok": 0,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.6,
+            "rule_detection": 0.6,
+            "rule_precision": 1.0,
+            "rule_f1": 0.75,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": null
+          },
+          "seconds": 4.017127,
+          "llm_calls": 1,
+          "total_tokens": 3718
+        },
+        {
+          "source_file": "scholarship_2_kth.txt",
+          "complexity": "simple",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 6,
+            "gold_auto": 6,
+            "gold_or": 0,
+            "quotes": 9,
+            "quotes_ok": 9,
+            "extracted": 5,
+            "found": 5,
+            "correct": 5,
+            "compared": 5,
+            "operator_ok": 5,
+            "value_ok": 5,
+            "or_ok": 0,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.8333,
+            "rule_detection": 0.8333,
+            "rule_precision": 1.0,
+            "rule_f1": 0.9091,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": null
+          },
+          "seconds": 2.73189,
+          "llm_calls": 1,
+          "total_tokens": 3916
+        },
+        {
+          "source_file": "scholarship_3_sisgp.txt",
+          "complexity": "medium",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 12,
+            "gold_auto": 6,
+            "gold_or": 0,
+            "quotes": 9,
+            "quotes_ok": 9,
+            "extracted": 9,
+            "found": 9,
+            "correct": 9,
+            "compared": 6,
+            "operator_ok": 6,
+            "value_ok": 6,
+            "or_ok": 0,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.75,
+            "rule_detection": 0.75,
+            "rule_precision": 1.0,
+            "rule_f1": 0.8571,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": null
+          },
+          "seconds": 3.050171,
+          "llm_calls": 1,
+          "total_tokens": 4033
+        },
+        {
+          "source_file": "scholarship_4_chalmers.txt",
+          "complexity": "simple",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 4,
+            "gold_auto": 4,
+            "gold_or": 0,
+            "quotes": 5,
+            "quotes_ok": 5,
+            "extracted": 4,
+            "found": 4,
+            "correct": 4,
+            "compared": 4,
+            "operator_ok": 4,
+            "value_ok": 4,
+            "or_ok": 0,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 1.0,
+            "rule_detection": 1.0,
+            "rule_precision": 1.0,
+            "rule_f1": 1.0,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": null
+          },
+          "seconds": 2.11608,
+          "llm_calls": 1,
+          "total_tokens": 3404
+        },
+        {
+          "source_file": "scholarship_5_oxford.txt",
+          "complexity": "simple",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 7,
+            "gold_auto": 5,
+            "gold_or": 0,
+            "quotes": 9,
+            "quotes_ok": 9,
+            "extracted": 8,
+            "found": 5,
+            "correct": 5,
+            "compared": 4,
+            "operator_ok": 4,
+            "value_ok": 4,
+            "or_ok": 0,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.7143,
+            "rule_detection": 0.7143,
+            "rule_precision": 0.625,
+            "rule_f1": 0.6667,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": null
+          },
+          "seconds": 3.666347,
+          "llm_calls": 1,
+          "total_tokens": 3835
+        },
+        {
+          "source_file": "scholarship_6_turkiye.txt",
+          "complexity": "complex",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 11,
+            "gold_auto": 11,
+            "gold_or": 2,
+            "quotes": 8,
+            "quotes_ok": 8,
+            "extracted": 8,
+            "found": 8,
+            "correct": 8,
+            "compared": 8,
+            "operator_ok": 8,
+            "value_ok": 8,
+            "or_ok": 0,
+            "or_extra": 1
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.7273,
+            "rule_detection": 0.7273,
+            "rule_precision": 1.0,
+            "rule_f1": 0.8421,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": 0.0
+          },
+          "seconds": 3.182369,
+          "llm_calls": 1,
+          "total_tokens": 4003
+        },
+        {
+          "source_file": "scholarship_7_twente.txt",
+          "complexity": "complex",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 17,
+            "gold_auto": 15,
+            "gold_or": 1,
+            "quotes": 17,
+            "quotes_ok": 17,
+            "extracted": 16,
+            "found": 16,
+            "correct": 16,
+            "compared": 15,
+            "operator_ok": 15,
+            "value_ok": 15,
+            "or_ok": 1,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.9412,
+            "rule_detection": 0.9412,
+            "rule_precision": 1.0,
+            "rule_f1": 0.9697,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": 1.0
+          },
+          "seconds": 5.707606,
+          "llm_calls": 1,
+          "total_tokens": 5208
+        },
+        {
+          "source_file": "scholarship_8_commonwealth.txt",
+          "complexity": "complex",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 13,
+            "gold_auto": 12,
+            "gold_or": 2,
+            "quotes": 13,
+            "quotes_ok": 13,
+            "extracted": 13,
+            "found": 13,
+            "correct": 13,
+            "compared": 12,
+            "operator_ok": 12,
+            "value_ok": 12,
+            "or_ok": 2,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 1.0,
+            "rule_detection": 1.0,
+            "rule_precision": 1.0,
+            "rule_f1": 1.0,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": 1.0
+          },
+          "seconds": 5.441128,
+          "llm_calls": 1,
+          "total_tokens": 5364
+        },
+        {
+          "source_file": "scholarship_9_fulbright_vn.txt",
+          "complexity": "medium",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 11,
+            "gold_auto": 11,
+            "gold_or": 1,
+            "quotes": 14,
+            "quotes_ok": 14,
+            "extracted": 14,
+            "found": 11,
+            "correct": 10,
+            "compared": 11,
+            "operator_ok": 11,
+            "value_ok": 10,
+            "or_ok": 1,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.9091,
+            "rule_detection": 1.0,
+            "rule_precision": 0.7143,
+            "rule_f1": 0.8,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 0.9091,
+            "logic_accuracy": 1.0
+          },
+          "seconds": 5.049505,
+          "llm_calls": 1,
+          "total_tokens": 4616
+        },
+        {
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "status": "failed",
+          "counts": {
+            "gold_rules": 9,
+            "gold_auto": 9,
+            "gold_or": 1,
+            "missed_by_failure": 9
+          },
+          "metrics": {
+            "evidence_grounding": null,
+            "rule_completeness": 0.0,
+            "rule_detection": 0.0,
+            "rule_precision": null,
+            "rule_f1": null,
+            "operator_accuracy": null,
+            "value_accuracy": null,
+            "logic_accuracy": 0.0
+          },
+          "seconds": 1.020484,
+          "llm_calls": 1,
+          "total_tokens": null
+        }
+      ],
+      "error_counts": {
+        "missing_rule": 12,
+        "extra_rule": 5,
+        "wrong_condition_type": 1,
+        "wrong_logic": 3,
+        "wrong_value": 1,
+        "document_failed": 1
+      },
+      "python_detectable_errors": 1,
+      "semantic_errors": 22,
+      "errors": [
+        {
+          "source_file": "scholarship_1_nus.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "citizenship",
+          "rule_id": null,
+          "detail": "citizenship"
+        },
+        {
+          "source_file": "scholarship_1_nus.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "nus_application",
+          "rule_id": null,
+          "detail": "program_application_submitted"
+        },
+        {
+          "source_file": "scholarship_2_kth.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "eligible_program",
+          "rule_id": null,
+          "detail": "program_in_eligible_list"
+        },
+        {
+          "source_file": "scholarship_3_sisgp.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "residence_exclusion",
+          "rule_id": null,
+          "detail": "lived_in_host_country"
+        },
+        {
+          "source_file": "scholarship_3_sisgp.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "study_exclusion",
+          "rule_id": null,
+          "detail": "studied_in_host_country"
+        },
+        {
+          "source_file": "scholarship_3_sisgp.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "prior_si_exclusion",
+          "rule_id": null,
+          "detail": "previous_award_of_provider"
+        },
+        {
+          "source_file": "scholarship_5_oxford.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "citizenship",
+          "rule_id": null,
+          "detail": "citizenship"
+        },
+        {
+          "source_file": "scholarship_5_oxford.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "medicine_exclusion",
+          "rule_id": null,
+          "detail": "program_field"
+        },
+        {
+          "source_file": "scholarship_5_oxford.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "r2",
+          "detail": "excluded_faculty_program"
+        },
+        {
+          "source_file": "scholarship_5_oxford.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "r3",
+          "detail": "other"
+        },
+        {
+          "source_file": "scholarship_5_oxford.txt",
+          "type": "wrong_condition_type",
+          "gold_rule_id": null,
+          "rule_id": "r5",
+          "detail": "academic_merit thuộc loại selection, không phải bắt buộc"
+        },
+        {
+          "source_file": "scholarship_6_turkiye.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "graduating_before_august",
+          "rule_id": null,
+          "detail": "graduates_within_allowed_time"
+        },
+        {
+          "source_file": "scholarship_6_turkiye.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "general_field",
+          "rule_id": null,
+          "detail": "program_field"
+        },
+        {
+          "source_file": "scholarship_6_turkiye.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "health_field",
+          "rule_id": null,
+          "detail": "program_field"
+        },
+        {
+          "source_file": "scholarship_6_turkiye.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: general_field, general_gpa, health_field, health_gpa"
+        },
+        {
+          "source_file": "scholarship_6_turkiye.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: already_graduated, graduating_before_august"
+        },
+        {
+          "source_file": "scholarship_6_turkiye.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR không có trong đáp án: general_gpa, health_gpa"
+        },
+        {
+          "source_file": "scholarship_7_twente.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "country_list",
+          "rule_id": null,
+          "detail": "citizenship"
+        },
+        {
+          "source_file": "scholarship_9_fulbright_vn.txt",
+          "type": "wrong_value",
+          "gold_rule_id": "field_exclusion",
+          "rule_id": "r7",
+          "detail": "đáp án program_field not_in dentistry, medicine, nursing, pharmacy; trích program_field not_in medicine"
+        },
+        {
+          "source_file": "scholarship_9_fulbright_vn.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "r10",
+          "detail": "program_field"
+        },
+        {
+          "source_file": "scholarship_9_fulbright_vn.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "r8",
+          "detail": "program_field"
+        },
+        {
+          "source_file": "scholarship_9_fulbright_vn.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "r9",
+          "detail": "program_field"
+        },
+        {
+          "source_file": "scholarship_x10_eiffel.txt",
+          "type": "document_failed",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "provider=gemini | model=gemini-3.5-flash-lite | InternalServerError | HTTP 503 | Server-side failure; no automatic retry was made. Retry this command later if the service is temporarily unavailable."
+        }
+      ],
+      "wrong_pairs": [
+        {
+          "student_id": "S02",
+          "source_file": "scholarship_1_nus.txt",
+          "complexity": "simple",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "S09",
+          "source_file": "scholarship_1_nus.txt",
+          "complexity": "simple",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "S12",
+          "source_file": "scholarship_5_oxford.txt",
+          "complexity": "simple",
+          "degree_matched": true,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S02",
+          "source_file": "scholarship_6_turkiye.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "S12",
+          "source_file": "scholarship_6_turkiye.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "ineligible",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "S01",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S02",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S03",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S04",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "eligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S05",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S06",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S07",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S08",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S09",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S10",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "eligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S11",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S12",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S13",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S14",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S15",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S16",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S17",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S18",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S19",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S20",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S21",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S22",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S23",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S24",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S25",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "eligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S26",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S27",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S28",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        }
+      ]
+    },
+    {
+      "run": 2,
+      "overall": {
+        "evidence_grounding": 1.0,
+        "rule_completeness": 0.5895,
+        "rule_detection": 0.6,
+        "rule_precision": 0.875,
+        "rule_f1": 0.7044,
+        "operator_accuracy": 1.0,
+        "value_accuracy": 0.9818,
+        "logic_accuracy": 0.2857,
+        "eligibility_accuracy": 0.9076,
+        "eligibility_macro_f1": 0.853,
+        "unknown_recall": 0.988,
+        "unnecessary_unknown_rate": 0.25,
+        "false_eligible": 1,
+        "false_ineligible": 1,
+        "pairs": 119,
+        "eligibility_accuracy_all_pairs": 0.8214,
+        "failed_documents": 3,
+        "seconds_per_document": 2.887,
+        "llm_calls": 10,
+        "total_tokens": null
+      },
+      "by_complexity": {
+        "simple": {
+          "evidence_grounding": 1.0,
+          "rule_completeness": 0.7273,
+          "rule_detection": 0.7273,
+          "rule_precision": 0.9412,
+          "rule_f1": 0.8205,
+          "operator_accuracy": 1.0,
+          "value_accuracy": 1.0,
+          "logic_accuracy": null,
+          "eligibility_accuracy": 0.9348,
+          "eligibility_macro_f1": 0.8335,
+          "unknown_recall": 1.0,
+          "unnecessary_unknown_rate": 0.2727,
+          "false_eligible": 0,
+          "false_ineligible": 0,
+          "pairs": 46,
+          "eligibility_accuracy_all_pairs": 0.8571,
+          "failed_documents": 1,
+          "seconds_per_document": 2.429,
+          "llm_calls": 4,
+          "total_tokens": null
+        },
+        "medium": {
+          "evidence_grounding": 1.0,
+          "rule_completeness": 0.4348,
+          "rule_detection": 0.4783,
+          "rule_precision": 0.7143,
+          "rule_f1": 0.5406,
+          "operator_accuracy": 1.0,
+          "value_accuracy": 0.9091,
+          "logic_accuracy": 1.0,
+          "eligibility_accuracy": 0.9333,
+          "eligibility_macro_f1": 0.9481,
+          "unknown_recall": 1.0,
+          "unnecessary_unknown_rate": 0.1538,
+          "false_eligible": 0,
+          "false_ineligible": 0,
+          "pairs": 30,
+          "eligibility_accuracy_all_pairs": 0.7321,
+          "failed_documents": 1,
+          "seconds_per_document": 2.713,
+          "llm_calls": 2,
+          "total_tokens": null
+        },
+        "complex": {
+          "evidence_grounding": 1.0,
+          "rule_completeness": 0.6,
+          "rule_detection": 0.6,
+          "rule_precision": 0.9091,
+          "rule_f1": 0.7229,
+          "operator_accuracy": 1.0,
+          "value_accuracy": 1.0,
+          "logic_accuracy": 0.1667,
+          "eligibility_accuracy": 0.8605,
+          "eligibility_macro_f1": 0.7628,
+          "unknown_recall": 0.9677,
+          "unnecessary_unknown_rate": 0.3333,
+          "false_eligible": 1,
+          "false_ineligible": 1,
+          "pairs": 43,
+          "eligibility_accuracy_all_pairs": 0.8304,
+          "failed_documents": 1,
+          "seconds_per_document": 3.432,
+          "llm_calls": 4,
+          "total_tokens": null
+        }
+      },
+      "documents": [
+        {
+          "source_file": "scholarship_1_nus.txt",
+          "complexity": "simple",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 5,
+            "gold_auto": 4,
+            "gold_or": 0,
+            "quotes": 11,
+            "quotes_ok": 11,
+            "extracted": 5,
+            "found": 4,
+            "correct": 4,
+            "compared": 4,
+            "operator_ok": 4,
+            "value_ok": 4,
+            "or_ok": 0,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.8,
+            "rule_detection": 0.8,
+            "rule_precision": 0.8,
+            "rule_f1": 0.8,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": null
+          },
+          "seconds": 2.84176,
+          "llm_calls": 1,
+          "total_tokens": 4050
+        },
+        {
+          "source_file": "scholarship_2_kth.txt",
+          "complexity": "simple",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 6,
+            "gold_auto": 6,
+            "gold_or": 0,
+            "quotes": 10,
+            "quotes_ok": 10,
+            "extracted": 6,
+            "found": 6,
+            "correct": 6,
+            "compared": 6,
+            "operator_ok": 6,
+            "value_ok": 6,
+            "or_ok": 0,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 1.0,
+            "rule_detection": 1.0,
+            "rule_precision": 1.0,
+            "rule_f1": 1.0,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": null
+          },
+          "seconds": 3.166449,
+          "llm_calls": 1,
+          "total_tokens": 4012
+        },
+        {
+          "source_file": "scholarship_3_sisgp.txt",
+          "complexity": "medium",
+          "status": "failed",
+          "counts": {
+            "gold_rules": 12,
+            "gold_auto": 6,
+            "gold_or": 0,
+            "missed_by_failure": 12
+          },
+          "metrics": {
+            "evidence_grounding": null,
+            "rule_completeness": 0.0,
+            "rule_detection": 0.0,
+            "rule_precision": null,
+            "rule_f1": null,
+            "operator_accuracy": null,
+            "value_accuracy": null,
+            "logic_accuracy": null
+          },
+          "seconds": 1.802528,
+          "llm_calls": 1,
+          "total_tokens": null
+        },
+        {
+          "source_file": "scholarship_4_chalmers.txt",
+          "complexity": "simple",
+          "status": "failed",
+          "counts": {
+            "gold_rules": 4,
+            "gold_auto": 4,
+            "gold_or": 0,
+            "missed_by_failure": 4
+          },
+          "metrics": {
+            "evidence_grounding": null,
+            "rule_completeness": 0.0,
+            "rule_detection": 0.0,
+            "rule_precision": null,
+            "rule_f1": null,
+            "operator_accuracy": null,
+            "value_accuracy": null,
+            "logic_accuracy": null
+          },
+          "seconds": 1.291743,
+          "llm_calls": 1,
+          "total_tokens": null
+        },
+        {
+          "source_file": "scholarship_5_oxford.txt",
+          "complexity": "simple",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 7,
+            "gold_auto": 5,
+            "gold_or": 0,
+            "quotes": 8,
+            "quotes_ok": 8,
+            "extracted": 6,
+            "found": 6,
+            "correct": 6,
+            "compared": 5,
+            "operator_ok": 5,
+            "value_ok": 5,
+            "or_ok": 0,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.8571,
+            "rule_detection": 0.8571,
+            "rule_precision": 1.0,
+            "rule_f1": 0.9231,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": null
+          },
+          "seconds": 2.416573,
+          "llm_calls": 1,
+          "total_tokens": 3717
+        },
+        {
+          "source_file": "scholarship_6_turkiye.txt",
+          "complexity": "complex",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 11,
+            "gold_auto": 11,
+            "gold_or": 2,
+            "quotes": 10,
+            "quotes_ok": 10,
+            "extracted": 10,
+            "found": 8,
+            "correct": 8,
+            "compared": 8,
+            "operator_ok": 8,
+            "value_ok": 8,
+            "or_ok": 0,
+            "or_extra": 1
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.7273,
+            "rule_detection": 0.7273,
+            "rule_precision": 0.8,
+            "rule_f1": 0.7619,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": 0.0
+          },
+          "seconds": 4.695666,
+          "llm_calls": 1,
+          "total_tokens": 4344
+        },
+        {
+          "source_file": "scholarship_7_twente.txt",
+          "complexity": "complex",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 17,
+            "gold_auto": 15,
+            "gold_or": 1,
+            "quotes": 19,
+            "quotes_ok": 19,
+            "extracted": 17,
+            "found": 16,
+            "correct": 16,
+            "compared": 15,
+            "operator_ok": 15,
+            "value_ok": 15,
+            "or_ok": 1,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.9412,
+            "rule_detection": 0.9412,
+            "rule_precision": 0.9412,
+            "rule_f1": 0.9412,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": 1.0
+          },
+          "seconds": 5.453183,
+          "llm_calls": 1,
+          "total_tokens": 5680
+        },
+        {
+          "source_file": "scholarship_8_commonwealth.txt",
+          "complexity": "complex",
+          "status": "failed",
+          "counts": {
+            "gold_rules": 13,
+            "gold_auto": 12,
+            "gold_or": 2,
+            "missed_by_failure": 13
+          },
+          "metrics": {
+            "evidence_grounding": null,
+            "rule_completeness": 0.0,
+            "rule_detection": 0.0,
+            "rule_precision": null,
+            "rule_f1": null,
+            "operator_accuracy": null,
+            "value_accuracy": null,
+            "logic_accuracy": 0.0
+          },
+          "seconds": 1.11514,
+          "llm_calls": 1,
+          "total_tokens": null
+        },
+        {
+          "source_file": "scholarship_9_fulbright_vn.txt",
+          "complexity": "medium",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 11,
+            "gold_auto": 11,
+            "gold_or": 1,
+            "quotes": 14,
+            "quotes_ok": 14,
+            "extracted": 14,
+            "found": 11,
+            "correct": 10,
+            "compared": 11,
+            "operator_ok": 11,
+            "value_ok": 10,
+            "or_ok": 1,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.9091,
+            "rule_detection": 1.0,
+            "rule_precision": 0.7143,
+            "rule_f1": 0.8,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 0.9091,
+            "logic_accuracy": 1.0
+          },
+          "seconds": 3.622588,
+          "llm_calls": 1,
+          "total_tokens": 4588
+        },
+        {
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 9,
+            "gold_auto": 9,
+            "gold_or": 1,
+            "quotes": 6,
+            "quotes_ok": 6,
+            "extracted": 6,
+            "found": 6,
+            "correct": 6,
+            "compared": 6,
+            "operator_ok": 6,
+            "value_ok": 6,
+            "or_ok": 0,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.6667,
+            "rule_detection": 0.6667,
+            "rule_precision": 1.0,
+            "rule_f1": 0.8,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": 0.0
+          },
+          "seconds": 2.465114,
+          "llm_calls": 1,
+          "total_tokens": 3957
+        }
+      ],
+      "error_counts": {
+        "missing_rule": 9,
+        "extra_rule": 7,
+        "document_failed": 3,
+        "wrong_logic": 4,
+        "wrong_value": 1
+      },
+      "python_detectable_errors": 3,
+      "semantic_errors": 21,
+      "errors": [
+        {
+          "source_file": "scholarship_1_nus.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "citizenship",
+          "rule_id": null,
+          "detail": "citizenship"
+        },
+        {
+          "source_file": "scholarship_1_nus.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "r3",
+          "detail": "has_host_country_nationality"
+        },
+        {
+          "source_file": "scholarship_3_sisgp.txt",
+          "type": "document_failed",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "provider=gemini | model=gemini-3.5-flash-lite | InternalServerError | HTTP 503 | Server-side failure; no automatic retry was made. Retry this command later if the service is temporarily unavailable."
+        },
+        {
+          "source_file": "scholarship_4_chalmers.txt",
+          "type": "document_failed",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "provider=gemini | model=gemini-3.5-flash-lite | InternalServerError | HTTP 503 | Server-side failure; no automatic retry was made. Retry this command later if the service is temporarily unavailable."
+        },
+        {
+          "source_file": "scholarship_5_oxford.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "citizenship",
+          "rule_id": null,
+          "detail": "citizenship"
+        },
+        {
+          "source_file": "scholarship_6_turkiye.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "graduating_before_august",
+          "rule_id": null,
+          "detail": "graduates_within_allowed_time"
+        },
+        {
+          "source_file": "scholarship_6_turkiye.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "general_field",
+          "rule_id": null,
+          "detail": "program_field"
+        },
+        {
+          "source_file": "scholarship_6_turkiye.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "health_field",
+          "rule_id": null,
+          "detail": "program_field"
+        },
+        {
+          "source_file": "scholarship_6_turkiye.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "r7",
+          "detail": "scholarship_field_area"
+        },
+        {
+          "source_file": "scholarship_6_turkiye.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "r9",
+          "detail": "scholarship_field_area"
+        },
+        {
+          "source_file": "scholarship_6_turkiye.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: general_field, general_gpa, health_field, health_gpa"
+        },
+        {
+          "source_file": "scholarship_6_turkiye.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: already_graduated, graduating_before_august"
+        },
+        {
+          "source_file": "scholarship_6_turkiye.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR không có trong đáp án: extra:r7, extra:r9, general_gpa, health_gpa"
+        },
+        {
+          "source_file": "scholarship_7_twente.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "country_list",
+          "rule_id": null,
+          "detail": "citizenship"
+        },
+        {
+          "source_file": "scholarship_7_twente.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "rule_class_rank_min",
+          "detail": "class_rank_top_percent"
+        },
+        {
+          "source_file": "scholarship_8_commonwealth.txt",
+          "type": "document_failed",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "provider=gemini | model=gemini-3.5-flash-lite | InternalServerError | HTTP 503 | Server-side failure; no automatic retry was made. Retry this command later if the service is temporarily unavailable."
+        },
+        {
+          "source_file": "scholarship_9_fulbright_vn.txt",
+          "type": "wrong_value",
+          "gold_rule_id": "field_exclusion",
+          "rule_id": "r7",
+          "detail": "đáp án program_field not_in dentistry, medicine, nursing, pharmacy; trích program_field not_in medicine"
+        },
+        {
+          "source_file": "scholarship_9_fulbright_vn.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "r10",
+          "detail": "program_field"
+        },
+        {
+          "source_file": "scholarship_9_fulbright_vn.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "r8",
+          "detail": "program_field"
+        },
+        {
+          "source_file": "scholarship_9_fulbright_vn.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "r9",
+          "detail": "program_field"
+        },
+        {
+          "source_file": "scholarship_x10_eiffel.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "short_award",
+          "rule_id": null,
+          "detail": "award_duration_months"
+        },
+        {
+          "source_file": "scholarship_x10_eiffel.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "long_award",
+          "rule_id": null,
+          "detail": "award_duration_months"
+        },
+        {
+          "source_file": "scholarship_x10_eiffel.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "not_enrolled_in_france",
+          "rule_id": null,
+          "detail": "enrolled_in_host_country"
+        },
+        {
+          "source_file": "scholarship_x10_eiffel.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: long_award, not_enrolled_in_france, short_award"
+        }
+      ],
+      "wrong_pairs": [
+        {
+          "student_id": "S02",
+          "source_file": "scholarship_3_sisgp.txt",
+          "complexity": "medium",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S03",
+          "source_file": "scholarship_3_sisgp.txt",
+          "complexity": "medium",
+          "degree_matched": true,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S04",
+          "source_file": "scholarship_3_sisgp.txt",
+          "complexity": "medium",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S05",
+          "source_file": "scholarship_3_sisgp.txt",
+          "complexity": "medium",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S07",
+          "source_file": "scholarship_3_sisgp.txt",
+          "complexity": "medium",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S09",
+          "source_file": "scholarship_3_sisgp.txt",
+          "complexity": "medium",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S10",
+          "source_file": "scholarship_3_sisgp.txt",
+          "complexity": "medium",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S11",
+          "source_file": "scholarship_3_sisgp.txt",
+          "complexity": "medium",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S12",
+          "source_file": "scholarship_3_sisgp.txt",
+          "complexity": "medium",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S13",
+          "source_file": "scholarship_3_sisgp.txt",
+          "complexity": "medium",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S14",
+          "source_file": "scholarship_3_sisgp.txt",
+          "complexity": "medium",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S23",
+          "source_file": "scholarship_3_sisgp.txt",
+          "complexity": "medium",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S24",
+          "source_file": "scholarship_3_sisgp.txt",
+          "complexity": "medium",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S25",
+          "source_file": "scholarship_3_sisgp.txt",
+          "complexity": "medium",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S26",
+          "source_file": "scholarship_3_sisgp.txt",
+          "complexity": "medium",
+          "degree_matched": true,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S01",
+          "source_file": "scholarship_4_chalmers.txt",
+          "complexity": "simple",
+          "degree_matched": true,
+          "gold": "eligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S02",
+          "source_file": "scholarship_4_chalmers.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S03",
+          "source_file": "scholarship_4_chalmers.txt",
+          "complexity": "simple",
+          "degree_matched": true,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S04",
+          "source_file": "scholarship_4_chalmers.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S05",
+          "source_file": "scholarship_4_chalmers.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S06",
+          "source_file": "scholarship_4_chalmers.txt",
+          "complexity": "simple",
+          "degree_matched": true,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S07",
+          "source_file": "scholarship_4_chalmers.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S09",
+          "source_file": "scholarship_4_chalmers.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S10",
+          "source_file": "scholarship_4_chalmers.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S11",
+          "source_file": "scholarship_4_chalmers.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S12",
+          "source_file": "scholarship_4_chalmers.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S13",
+          "source_file": "scholarship_4_chalmers.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S14",
+          "source_file": "scholarship_4_chalmers.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S23",
+          "source_file": "scholarship_4_chalmers.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S24",
+          "source_file": "scholarship_4_chalmers.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S25",
+          "source_file": "scholarship_4_chalmers.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S02",
+          "source_file": "scholarship_6_turkiye.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "S11",
+          "source_file": "scholarship_6_turkiye.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "eligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S12",
+          "source_file": "scholarship_6_turkiye.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S01",
+          "source_file": "scholarship_8_commonwealth.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S02",
+          "source_file": "scholarship_8_commonwealth.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S04",
+          "source_file": "scholarship_8_commonwealth.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S05",
+          "source_file": "scholarship_8_commonwealth.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S07",
+          "source_file": "scholarship_8_commonwealth.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S09",
+          "source_file": "scholarship_8_commonwealth.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S10",
+          "source_file": "scholarship_8_commonwealth.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S11",
+          "source_file": "scholarship_8_commonwealth.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S12",
+          "source_file": "scholarship_8_commonwealth.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S13",
+          "source_file": "scholarship_8_commonwealth.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S14",
+          "source_file": "scholarship_8_commonwealth.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S16",
+          "source_file": "scholarship_8_commonwealth.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S23",
+          "source_file": "scholarship_8_commonwealth.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S24",
+          "source_file": "scholarship_8_commonwealth.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S25",
+          "source_file": "scholarship_8_commonwealth.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S23",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "ineligible",
+          "predicted": "eligible"
+        }
+      ]
+    },
+    {
+      "run": 3,
+      "overall": {
+        "evidence_grounding": 1.0,
+        "rule_completeness": 0.4316,
+        "rule_detection": 0.4316,
+        "rule_precision": 0.9762,
+        "rule_f1": 0.5986,
+        "operator_accuracy": 1.0,
+        "value_accuracy": 1.0,
+        "logic_accuracy": 0.2857,
+        "eligibility_accuracy": 0.8067,
+        "eligibility_macro_f1": 0.5847,
+        "unknown_recall": 0.9518,
+        "unnecessary_unknown_rate": 0.5278,
+        "false_eligible": 4,
+        "false_ineligible": 0,
+        "pairs": 119,
+        "eligibility_accuracy_all_pairs": 0.6,
+        "failed_documents": 5,
+        "seconds_per_document": 3.773,
+        "llm_calls": 10,
+        "total_tokens": null
+      },
+      "by_complexity": {
+        "simple": {
+          "evidence_grounding": 1.0,
+          "rule_completeness": 0.3636,
+          "rule_detection": 0.3636,
+          "rule_precision": 1.0,
+          "rule_f1": 0.5333,
+          "operator_accuracy": 1.0,
+          "value_accuracy": 1.0,
+          "logic_accuracy": null,
+          "eligibility_accuracy": 0.8261,
+          "eligibility_macro_f1": 0.6358,
+          "unknown_recall": 0.9429,
+          "unnecessary_unknown_rate": 0.5455,
+          "false_eligible": 2,
+          "false_ineligible": 0,
+          "pairs": 46,
+          "eligibility_accuracy_all_pairs": 0.6339,
+          "failed_documents": 2,
+          "seconds_per_document": 4.448,
+          "llm_calls": 4,
+          "total_tokens": null
+        },
+        "medium": {
+          "evidence_grounding": 1.0,
+          "rule_completeness": 0.7826,
+          "rule_detection": 0.7826,
+          "rule_precision": 0.9474,
+          "rule_f1": 0.8572,
+          "operator_accuracy": 1.0,
+          "value_accuracy": 1.0,
+          "logic_accuracy": 1.0,
+          "eligibility_accuracy": 0.9,
+          "eligibility_macro_f1": 0.6238,
+          "unknown_recall": 1.0,
+          "unnecessary_unknown_rate": 0.2308,
+          "false_eligible": 0,
+          "false_ineligible": 0,
+          "pairs": 30,
+          "eligibility_accuracy_all_pairs": 0.9464,
+          "failed_documents": 0,
+          "seconds_per_document": 4.917,
+          "llm_calls": 2,
+          "total_tokens": 8106
+        },
+        "complex": {
+          "evidence_grounding": 1.0,
+          "rule_completeness": 0.3,
+          "rule_detection": 0.3,
+          "rule_precision": 1.0,
+          "rule_f1": 0.4615,
+          "operator_accuracy": 1.0,
+          "value_accuracy": 1.0,
+          "logic_accuracy": 0.1667,
+          "eligibility_accuracy": 0.7209,
+          "eligibility_macro_f1": 0.4095,
+          "unknown_recall": 0.9355,
+          "unnecessary_unknown_rate": 0.8333,
+          "false_eligible": 2,
+          "false_ineligible": 0,
+          "pairs": 43,
+          "eligibility_accuracy_all_pairs": 0.3929,
+          "failed_documents": 3,
+          "seconds_per_document": 2.526,
+          "llm_calls": 4,
+          "total_tokens": null
+        }
+      },
+      "documents": [
+        {
+          "source_file": "scholarship_1_nus.txt",
+          "complexity": "simple",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 5,
+            "gold_auto": 4,
+            "gold_or": 0,
+            "quotes": 8,
+            "quotes_ok": 8,
+            "extracted": 3,
+            "found": 3,
+            "correct": 3,
+            "compared": 3,
+            "operator_ok": 3,
+            "value_ok": 3,
+            "or_ok": 0,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.6,
+            "rule_detection": 0.6,
+            "rule_precision": 1.0,
+            "rule_f1": 0.75,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": null
+          },
+          "seconds": 6.349408,
+          "llm_calls": 1,
+          "total_tokens": 3736
+        },
+        {
+          "source_file": "scholarship_2_kth.txt",
+          "complexity": "simple",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 6,
+            "gold_auto": 6,
+            "gold_or": 0,
+            "quotes": 7,
+            "quotes_ok": 7,
+            "extracted": 5,
+            "found": 5,
+            "correct": 5,
+            "compared": 5,
+            "operator_ok": 5,
+            "value_ok": 5,
+            "or_ok": 0,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.8333,
+            "rule_detection": 0.8333,
+            "rule_precision": 1.0,
+            "rule_f1": 0.9091,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": null
+          },
+          "seconds": 5.781245,
+          "llm_calls": 1,
+          "total_tokens": 3741
+        },
+        {
+          "source_file": "scholarship_3_sisgp.txt",
+          "complexity": "medium",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 12,
+            "gold_auto": 6,
+            "gold_or": 0,
+            "quotes": 8,
+            "quotes_ok": 8,
+            "extracted": 8,
+            "found": 8,
+            "correct": 8,
+            "compared": 5,
+            "operator_ok": 5,
+            "value_ok": 5,
+            "or_ok": 0,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.6667,
+            "rule_detection": 0.6667,
+            "rule_precision": 1.0,
+            "rule_f1": 0.8,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": null
+          },
+          "seconds": 3.424214,
+          "llm_calls": 1,
+          "total_tokens": 3838
+        },
+        {
+          "source_file": "scholarship_4_chalmers.txt",
+          "complexity": "simple",
+          "status": "failed",
+          "counts": {
+            "gold_rules": 4,
+            "gold_auto": 4,
+            "gold_or": 0,
+            "missed_by_failure": 4
+          },
+          "metrics": {
+            "evidence_grounding": null,
+            "rule_completeness": 0.0,
+            "rule_detection": 0.0,
+            "rule_precision": null,
+            "rule_f1": null,
+            "operator_accuracy": null,
+            "value_accuracy": null,
+            "logic_accuracy": null
+          },
+          "seconds": 2.953722,
+          "llm_calls": 1,
+          "total_tokens": null
+        },
+        {
+          "source_file": "scholarship_5_oxford.txt",
+          "complexity": "simple",
+          "status": "failed",
+          "counts": {
+            "gold_rules": 7,
+            "gold_auto": 5,
+            "gold_or": 0,
+            "missed_by_failure": 7
+          },
+          "metrics": {
+            "evidence_grounding": null,
+            "rule_completeness": 0.0,
+            "rule_detection": 0.0,
+            "rule_precision": null,
+            "rule_f1": null,
+            "operator_accuracy": null,
+            "value_accuracy": null,
+            "logic_accuracy": null
+          },
+          "seconds": 2.706925,
+          "llm_calls": 1,
+          "total_tokens": null
+        },
+        {
+          "source_file": "scholarship_6_turkiye.txt",
+          "complexity": "complex",
+          "status": "failed",
+          "counts": {
+            "gold_rules": 11,
+            "gold_auto": 11,
+            "gold_or": 2,
+            "missed_by_failure": 11
+          },
+          "metrics": {
+            "evidence_grounding": null,
+            "rule_completeness": 0.0,
+            "rule_detection": 0.0,
+            "rule_precision": null,
+            "rule_f1": null,
+            "operator_accuracy": null,
+            "value_accuracy": null,
+            "logic_accuracy": 0.0
+          },
+          "seconds": 1.771761,
+          "llm_calls": 1,
+          "total_tokens": null
+        },
+        {
+          "source_file": "scholarship_7_twente.txt",
+          "complexity": "complex",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 17,
+            "gold_auto": 15,
+            "gold_or": 1,
+            "quotes": 18,
+            "quotes_ok": 18,
+            "extracted": 15,
+            "found": 15,
+            "correct": 15,
+            "compared": 15,
+            "operator_ok": 15,
+            "value_ok": 15,
+            "or_ok": 1,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.8824,
+            "rule_detection": 0.8824,
+            "rule_precision": 1.0,
+            "rule_f1": 0.9375,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": 1.0
+          },
+          "seconds": 5.178491,
+          "llm_calls": 1,
+          "total_tokens": 5391
+        },
+        {
+          "source_file": "scholarship_8_commonwealth.txt",
+          "complexity": "complex",
+          "status": "failed",
+          "counts": {
+            "gold_rules": 13,
+            "gold_auto": 12,
+            "gold_or": 2,
+            "missed_by_failure": 13
+          },
+          "metrics": {
+            "evidence_grounding": null,
+            "rule_completeness": 0.0,
+            "rule_detection": 0.0,
+            "rule_precision": null,
+            "rule_f1": null,
+            "operator_accuracy": null,
+            "value_accuracy": null,
+            "logic_accuracy": 0.0
+          },
+          "seconds": 2.107544,
+          "llm_calls": 1,
+          "total_tokens": null
+        },
+        {
+          "source_file": "scholarship_9_fulbright_vn.txt",
+          "complexity": "medium",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 11,
+            "gold_auto": 11,
+            "gold_or": 1,
+            "quotes": 11,
+            "quotes_ok": 11,
+            "extracted": 11,
+            "found": 10,
+            "correct": 10,
+            "compared": 10,
+            "operator_ok": 10,
+            "value_ok": 10,
+            "or_ok": 1,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.9091,
+            "rule_detection": 0.9091,
+            "rule_precision": 0.9091,
+            "rule_f1": 0.9091,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": 1.0
+          },
+          "seconds": 6.410168,
+          "llm_calls": 1,
+          "total_tokens": 4268
+        },
+        {
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "status": "failed",
+          "counts": {
+            "gold_rules": 9,
+            "gold_auto": 9,
+            "gold_or": 1,
+            "missed_by_failure": 9
+          },
+          "metrics": {
+            "evidence_grounding": null,
+            "rule_completeness": 0.0,
+            "rule_detection": 0.0,
+            "rule_precision": null,
+            "rule_f1": null,
+            "operator_accuracy": null,
+            "value_accuracy": null,
+            "logic_accuracy": 0.0
+          },
+          "seconds": 1.045287,
+          "llm_calls": 1,
+          "total_tokens": null
+        }
+      ],
+      "error_counts": {
+        "missing_rule": 9,
+        "document_failed": 5,
+        "wrong_condition_type": 1,
+        "extra_rule": 1
+      },
+      "python_detectable_errors": 5,
+      "semantic_errors": 11,
+      "errors": [
+        {
+          "source_file": "scholarship_1_nus.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "citizenship",
+          "rule_id": null,
+          "detail": "citizenship"
+        },
+        {
+          "source_file": "scholarship_1_nus.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "nus_application",
+          "rule_id": null,
+          "detail": "program_application_submitted"
+        },
+        {
+          "source_file": "scholarship_2_kth.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "eligible_program",
+          "rule_id": null,
+          "detail": "program_in_eligible_list"
+        },
+        {
+          "source_file": "scholarship_3_sisgp.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "duration",
+          "rule_id": null,
+          "detail": "duration_years"
+        },
+        {
+          "source_file": "scholarship_3_sisgp.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "residence_exclusion",
+          "rule_id": null,
+          "detail": "lived_in_host_country"
+        },
+        {
+          "source_file": "scholarship_3_sisgp.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "study_exclusion",
+          "rule_id": null,
+          "detail": "studied_in_host_country"
+        },
+        {
+          "source_file": "scholarship_3_sisgp.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "prior_si_exclusion",
+          "rule_id": null,
+          "detail": "previous_award_of_provider"
+        },
+        {
+          "source_file": "scholarship_4_chalmers.txt",
+          "type": "document_failed",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "provider=gemini | model=gemini-3.5-flash-lite | InternalServerError | HTTP 503 | Server-side failure; no automatic retry was made. Retry this command later if the service is temporarily unavailable."
+        },
+        {
+          "source_file": "scholarship_5_oxford.txt",
+          "type": "document_failed",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "provider=gemini | model=gemini-3.5-flash-lite | InternalServerError | HTTP 503 | Server-side failure; no automatic retry was made. Retry this command later if the service is temporarily unavailable."
+        },
+        {
+          "source_file": "scholarship_6_turkiye.txt",
+          "type": "document_failed",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "provider=gemini | model=gemini-3.5-flash-lite | InternalServerError | HTTP 503 | Server-side failure; no automatic retry was made. Retry this command later if the service is temporarily unavailable."
+        },
+        {
+          "source_file": "scholarship_7_twente.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "country_list",
+          "rule_id": null,
+          "detail": "citizenship"
+        },
+        {
+          "source_file": "scholarship_7_twente.txt",
+          "type": "wrong_condition_type",
+          "gold_rule_id": "class_rank",
+          "rule_id": "r11",
+          "detail": "Điều kiện bắt buộc bị ghi là selection"
+        },
+        {
+          "source_file": "scholarship_8_commonwealth.txt",
+          "type": "document_failed",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "provider=gemini | model=gemini-3.5-flash-lite | InternalServerError | HTTP 503 | Server-side failure; no automatic retry was made. Retry this command later if the service is temporarily unavailable."
+        },
+        {
+          "source_file": "scholarship_9_fulbright_vn.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "field_exclusion",
+          "rule_id": null,
+          "detail": "program_field"
+        },
+        {
+          "source_file": "scholarship_9_fulbright_vn.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "r7",
+          "detail": "excluded_faculty_program"
+        },
+        {
+          "source_file": "scholarship_x10_eiffel.txt",
+          "type": "document_failed",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "provider=gemini | model=gemini-3.5-flash-lite | InternalServerError | HTTP 503 | Server-side failure; no automatic retry was made. Retry this command later if the service is temporarily unavailable."
+        }
+      ],
+      "wrong_pairs": [
+        {
+          "student_id": "S02",
+          "source_file": "scholarship_1_nus.txt",
+          "complexity": "simple",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "S09",
+          "source_file": "scholarship_1_nus.txt",
+          "complexity": "simple",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "S01",
+          "source_file": "scholarship_4_chalmers.txt",
+          "complexity": "simple",
+          "degree_matched": true,
+          "gold": "eligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S02",
+          "source_file": "scholarship_4_chalmers.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S03",
+          "source_file": "scholarship_4_chalmers.txt",
+          "complexity": "simple",
+          "degree_matched": true,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S04",
+          "source_file": "scholarship_4_chalmers.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S05",
+          "source_file": "scholarship_4_chalmers.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S06",
+          "source_file": "scholarship_4_chalmers.txt",
+          "complexity": "simple",
+          "degree_matched": true,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S07",
+          "source_file": "scholarship_4_chalmers.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S09",
+          "source_file": "scholarship_4_chalmers.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S10",
+          "source_file": "scholarship_4_chalmers.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S11",
+          "source_file": "scholarship_4_chalmers.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S12",
+          "source_file": "scholarship_4_chalmers.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S13",
+          "source_file": "scholarship_4_chalmers.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S14",
+          "source_file": "scholarship_4_chalmers.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S23",
+          "source_file": "scholarship_4_chalmers.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S24",
+          "source_file": "scholarship_4_chalmers.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S25",
+          "source_file": "scholarship_4_chalmers.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S01",
+          "source_file": "scholarship_5_oxford.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S02",
+          "source_file": "scholarship_5_oxford.txt",
+          "complexity": "simple",
+          "degree_matched": true,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S03",
+          "source_file": "scholarship_5_oxford.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S04",
+          "source_file": "scholarship_5_oxford.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S06",
+          "source_file": "scholarship_5_oxford.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S07",
+          "source_file": "scholarship_5_oxford.txt",
+          "complexity": "simple",
+          "degree_matched": true,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S08",
+          "source_file": "scholarship_5_oxford.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S10",
+          "source_file": "scholarship_5_oxford.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S12",
+          "source_file": "scholarship_5_oxford.txt",
+          "complexity": "simple",
+          "degree_matched": true,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S15",
+          "source_file": "scholarship_5_oxford.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S16",
+          "source_file": "scholarship_5_oxford.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S17",
+          "source_file": "scholarship_5_oxford.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S18",
+          "source_file": "scholarship_5_oxford.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S19",
+          "source_file": "scholarship_5_oxford.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S20",
+          "source_file": "scholarship_5_oxford.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S21",
+          "source_file": "scholarship_5_oxford.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S22",
+          "source_file": "scholarship_5_oxford.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S23",
+          "source_file": "scholarship_5_oxford.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S24",
+          "source_file": "scholarship_5_oxford.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S25",
+          "source_file": "scholarship_5_oxford.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S26",
+          "source_file": "scholarship_5_oxford.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S27",
+          "source_file": "scholarship_5_oxford.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S28",
+          "source_file": "scholarship_5_oxford.txt",
+          "complexity": "simple",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S01",
+          "source_file": "scholarship_6_turkiye.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S03",
+          "source_file": "scholarship_6_turkiye.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S04",
+          "source_file": "scholarship_6_turkiye.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S06",
+          "source_file": "scholarship_6_turkiye.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S08",
+          "source_file": "scholarship_6_turkiye.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S10",
+          "source_file": "scholarship_6_turkiye.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S11",
+          "source_file": "scholarship_6_turkiye.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "eligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S12",
+          "source_file": "scholarship_6_turkiye.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S14",
+          "source_file": "scholarship_6_turkiye.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S15",
+          "source_file": "scholarship_6_turkiye.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S16",
+          "source_file": "scholarship_6_turkiye.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S17",
+          "source_file": "scholarship_6_turkiye.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S18",
+          "source_file": "scholarship_6_turkiye.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S19",
+          "source_file": "scholarship_6_turkiye.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S20",
+          "source_file": "scholarship_6_turkiye.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S21",
+          "source_file": "scholarship_6_turkiye.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S22",
+          "source_file": "scholarship_6_turkiye.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S23",
+          "source_file": "scholarship_6_turkiye.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S24",
+          "source_file": "scholarship_6_turkiye.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S25",
+          "source_file": "scholarship_6_turkiye.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S26",
+          "source_file": "scholarship_6_turkiye.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S27",
+          "source_file": "scholarship_6_turkiye.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S28",
+          "source_file": "scholarship_6_turkiye.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S01",
+          "source_file": "scholarship_7_twente.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "S22",
+          "source_file": "scholarship_7_twente.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "S01",
+          "source_file": "scholarship_8_commonwealth.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S02",
+          "source_file": "scholarship_8_commonwealth.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S04",
+          "source_file": "scholarship_8_commonwealth.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S05",
+          "source_file": "scholarship_8_commonwealth.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S07",
+          "source_file": "scholarship_8_commonwealth.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S09",
+          "source_file": "scholarship_8_commonwealth.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S10",
+          "source_file": "scholarship_8_commonwealth.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S11",
+          "source_file": "scholarship_8_commonwealth.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S12",
+          "source_file": "scholarship_8_commonwealth.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S13",
+          "source_file": "scholarship_8_commonwealth.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S14",
+          "source_file": "scholarship_8_commonwealth.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S16",
+          "source_file": "scholarship_8_commonwealth.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S23",
+          "source_file": "scholarship_8_commonwealth.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S24",
+          "source_file": "scholarship_8_commonwealth.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S25",
+          "source_file": "scholarship_8_commonwealth.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S03",
+          "source_file": "scholarship_9_fulbright_vn.txt",
+          "complexity": "medium",
+          "degree_matched": true,
+          "gold": "eligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S18",
+          "source_file": "scholarship_9_fulbright_vn.txt",
+          "complexity": "medium",
+          "degree_matched": true,
+          "gold": "eligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S20",
+          "source_file": "scholarship_9_fulbright_vn.txt",
+          "complexity": "medium",
+          "degree_matched": true,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S01",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S02",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S03",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S04",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "eligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S05",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S06",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S07",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S08",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S09",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S10",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "eligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S11",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S12",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S13",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S14",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S15",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S16",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S17",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S18",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S19",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S20",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S21",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S22",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S23",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S24",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S25",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "eligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S26",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S27",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "S28",
+          "source_file": "scholarship_x10_eiffel.txt",
+          "complexity": "complex",
+          "degree_matched": false,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        }
+      ]
+    }
+  ]
+}

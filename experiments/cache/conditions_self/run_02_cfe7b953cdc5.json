@@ -1,0 +1,126 @@
+{
+  "document_title": "Tên: Stipendium Hungaricum – Việt Nam, năm học 2027/2028",
+  "run": 2,
+  "model": "gemini-3.5-flash-lite",
+  "conditions": [
+    {
+      "id": "C1",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Công dân Việt Nam",
+      "applies_when": ""
+    },
+    {
+      "id": "C2",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Nộp hồ sơ qua Bộ Giáo dục và Đào tạo",
+      "applies_when": ""
+    },
+    {
+      "id": "C3",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Mỗi người chỉ được nộp qua một đối tác cử ứng viên",
+      "applies_when": ""
+    },
+    {
+      "id": "C4",
+      "clause_number": 4,
+      "kind": "requirement",
+      "condition": "Không mang quốc tịch Hungary, kể cả người có hai quốc tịch",
+      "applies_when": ""
+    },
+    {
+      "id": "C5",
+      "clause_number": 5,
+      "kind": "requirement",
+      "condition": "Ứng viên phải đủ 18 tuổi tính đến ngày 31/08/2027",
+      "applies_when": ""
+    },
+    {
+      "id": "C6",
+      "clause_number": 6,
+      "kind": "requirement",
+      "condition": "Giới hạn tuổi không áp dụng cho các chương trình múa",
+      "applies_when": "Chương trình múa"
+    },
+    {
+      "id": "C7",
+      "clause_number": 7,
+      "kind": "requirement",
+      "condition": "Ứng viên cử nhân phải tốt nghiệp trung học phổ thông",
+      "applies_when": "Ứng viên cử nhân"
+    },
+    {
+      "id": "C8",
+      "clause_number": 7,
+      "kind": "requirement",
+      "condition": "Ứng viên thạc sĩ phải có bằng cử nhân",
+      "applies_when": "Ứng viên thạc sĩ"
+    },
+    {
+      "id": "C9",
+      "clause_number": 8,
+      "kind": "requirement",
+      "condition": "Người đang học năm cuối vẫn được nộp nếu tốt nghiệp trước khi nhập học",
+      "applies_when": "Người đang học năm cuối"
+    },
+    {
+      "id": "C10",
+      "clause_number": 9,
+      "kind": "requirement",
+      "condition": "Người từng nhận học bổng Stipendium Hungaricum toàn khóa chỉ được nộp cho bậc học cao hơn bậc đã nhận",
+      "applies_when": "Người từng nhận học bổng Stipendium Hungaricum toàn khóa"
+    },
+    {
+      "id": "C11",
+      "clause_number": 10,
+      "kind": "requirement",
+      "condition": "Người đang tự túc học tại Hungary không được nộp, trừ khi nộp cho đúng bậc đang học tại chính trường đang học, đã được trường nhận và có điểm trung bình tích lũy cao hơn mức trung bình của chương trình",
+      "applies_when": "Người đang tự túc học tại Hungary"
+    },
+    {
+      "id": "C12",
+      "clause_number": 11,
+      "kind": "requirement",
+      "condition": "Đạt trình độ ngoại ngữ tối thiểu mà chương trình đã chọn yêu cầu, thường là tiếng Anh",
+      "applies_when": ""
+    },
+    {
+      "id": "C13",
+      "clause_number": 12,
+      "kind": "selection",
+      "condition": "Chọn tối đa hai chương trình theo thứ tự ưu tiên",
+      "applies_when": ""
+    }
+  ],
+  "notes": {
+    "skipped_clauses": [],
+    "unsplit_clauses": [],
+    "never_read": []
+  },
+  "api_calls": [
+    {
+      "attempt": 1,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-22T06:32:13.814106+00:00",
+      "finished_at": "2026-12-22T06:32:24.087423+00:00",
+      "duration_seconds": 10.288732,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "Yhkqa7KXMYav2roP-J-fkA8",
+      "tokens": {
+        "input_tokens": 5774,
+        "output_tokens": 691,
+        "total_tokens": 6465,
+        "cached_input_tokens": 1916,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    }
+  ]
+}

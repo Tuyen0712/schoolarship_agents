@@ -1,0 +1,170 @@
+{
+  "document_title": "Tên: Chevening Scholarships",
+  "run": 2,
+  "model": "gemini-3.5-flash-lite",
+  "conditions": [
+    {
+      "id": "C1",
+      "clause_number": 1,
+      "kind": "requirement",
+      "condition": "Bậc học là Thạc sĩ",
+      "applies_when": ""
+    },
+    {
+      "id": "C2",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Là công dân của một nước hoặc vùng lãnh thổ thuộc diện Chevening",
+      "applies_when": ""
+    },
+    {
+      "id": "C3",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Đã hoàn thành bậc đại học",
+      "applies_when": ""
+    },
+    {
+      "id": "C4",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Có bằng đủ để vào chương trình thạc sĩ tại Anh",
+      "applies_when": ""
+    },
+    {
+      "id": "C5",
+      "clause_number": 4,
+      "kind": "requirement",
+      "condition": "Có ít nhất 2.800 giờ làm việc, tính sau khi tốt nghiệp đại học",
+      "applies_when": ""
+    },
+    {
+      "id": "C6",
+      "clause_number": 5,
+      "kind": "requirement",
+      "condition": "Đăng ký ba khóa học khác nhau tại các đại học Anh",
+      "applies_when": ""
+    },
+    {
+      "id": "C7",
+      "clause_number": 5,
+      "kind": "requirement",
+      "condition": "Nhận được thư mời học không điều kiện từ ít nhất một khóa",
+      "applies_when": ""
+    },
+    {
+      "id": "C8",
+      "clause_number": 6,
+      "kind": "after_award",
+      "condition": "Cam kết trở về nước ít nhất hai năm sau khi kết thúc học bổng",
+      "applies_when": ""
+    },
+    {
+      "id": "C9",
+      "clause_number": 7,
+      "kind": "requirement",
+      "condition": "Không mang quốc tịch Anh, kể cả khi có hai quốc tịch",
+      "applies_when": ""
+    },
+    {
+      "id": "C10",
+      "clause_number": 8,
+      "kind": "requirement",
+      "condition": "Là công dân Lãnh thổ hải ngoại thuộc Anh",
+      "applies_when": "Ngoại lệ cho phép có quốc tịch Anh"
+    },
+    {
+      "id": "C11",
+      "clause_number": 8,
+      "kind": "requirement",
+      "condition": "Là người có tư cách BN(O) nộp đơn từ Hồng Kông",
+      "applies_when": "Ngoại lệ cho phép có quốc tịch Anh"
+    },
+    {
+      "id": "C12",
+      "clause_number": 9,
+      "kind": "requirement",
+      "condition": "Không phải nhân viên của cơ quan chính phủ, Hội đồng Anh hoặc đại học Anh đối tác",
+      "applies_when": ""
+    },
+    {
+      "id": "C13",
+      "clause_number": 9,
+      "kind": "requirement",
+      "condition": "Không phải người thân trực hệ của nhân viên cơ quan chính phủ, Hội đồng Anh hoặc đại học Anh đối tác",
+      "applies_when": ""
+    },
+    {
+      "id": "C14",
+      "clause_number": 10,
+      "kind": "requirement",
+      "condition": "Cựu nhân viên bị loại nếu nghỉ việc trong vòng hai năm trước ngày mở đơn",
+      "applies_when": "Là cựu nhân viên của cơ quan chính phủ, Hội đồng Anh hoặc đại học Anh đối tác"
+    },
+    {
+      "id": "C15",
+      "clause_number": 11,
+      "kind": "requirement",
+      "condition": "Chưa từng học tại Anh bằng học bổng của Chính phủ Anh",
+      "applies_when": ""
+    },
+    {
+      "id": "C16",
+      "clause_number": 11,
+      "kind": "requirement",
+      "condition": "Đã từng nhận Chevening Fellowship và đã hoàn thành chương trình đó từ năm năm trở lên",
+      "applies_when": "Ngoại lệ cho người từng học tại Anh bằng học bổng Chính phủ Anh"
+    }
+  ],
+  "notes": {
+    "skipped_clauses": [],
+    "unsplit_clauses": [
+      2
+    ],
+    "never_read": []
+  },
+  "api_calls": [
+    {
+      "attempt": 1,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-20T09:06:08.189348+00:00",
+      "finished_at": "2026-12-20T09:06:11.046455+00:00",
+      "duration_seconds": 2.857745,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "dpona6T9KYjs2roPg-2B8Ao",
+      "tokens": {
+        "input_tokens": 1137,
+        "output_tokens": 1029,
+        "total_tokens": 2166,
+        "cached_input_tokens": null,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    },
+    {
+      "attempt": 2,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-20T09:06:12.048003+00:00",
+      "finished_at": "2026-12-20T09:06:13.187465+00:00",
+      "duration_seconds": 1.142409,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "epona5D9F7fS1e8PiKaW4Qw",
+      "tokens": {
+        "input_tokens": 854,
+        "output_tokens": 82,
+        "total_tokens": 936,
+        "cached_input_tokens": null,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    }
+  ]
+}

@@ -1,0 +1,1227 @@
+[
+  {
+    "id": "S01",
+    "name": "Nguyễn Minh Anh",
+    "major": "Khoa học dữ liệu / AI",
+    "gpa": 3.85,
+    "ielts": 8,
+    "highlights": "Có 1 bài báo khoa học, thực tập tại công ty công nghệ 1 năm",
+    "current_degree": "Cử nhân",
+    "target_degree": "master",
+    "gpa_scale": 4,
+    "data_origin": "synthetic",
+    "facts": {
+      "citizenship": "Việt Nam",
+      "outside_eu_eea": true,
+      "outside_eu_eea_efta": true,
+      "full_time": true,
+      "duration_years": 2,
+      "tuition_fee_liable": true,
+      "kth_first_choice": true,
+      "kth_program_eligible": true,
+      "application_fee_paid": true,
+      "si_program_eligible": true,
+      "work_experience": true,
+      "work_hours": 3400,
+      "leadership": true,
+      "chalmers_first_year_applied": true,
+      "age": 24,
+      "program_field": "data_science",
+      "twente_program_admitted": true,
+      "twente_itc_program": false,
+      "twente_premaster": false,
+      "ut_graduate": false,
+      "current_ut_student": false,
+      "statutory_fee_eligible": false,
+      "dutch_student_loan_eligible": false,
+      "class_rank_top_percent": 5,
+      "ielts_min_section": 7,
+      "dual_citizenship": false,
+      "resident_in_vietnam": true,
+      "bachelor_completed": true,
+      "post_graduation_work_years": 1,
+      "commonwealth_refugee_status": false,
+      "permanent_residence_country": "Việt Nam"
+    },
+    "applications": {
+      "scholarship_2_kth": {
+        "unclassified_deadline": {
+          "status": "submitted",
+          "submitted_at": "2026-12-10T09:30:00+07:00",
+          "planned_submission_at": null
+        },
+        "supporting_documents": {
+          "status": "planned",
+          "submitted_at": null,
+          "planned_submission_at": "2027-01-20"
+        }
+      },
+      "scholarship_3_sisgp": {
+        "university_application": {
+          "status": "submitted",
+          "submitted_at": "2026-12-12T15:00:00+07:00",
+          "planned_submission_at": null
+        },
+        "scholarship_application": {
+          "status": "planned",
+          "submitted_at": null,
+          "planned_submission_at": "2027-02-10"
+        }
+      },
+      "scholarship_4_chalmers": {
+        "application_deadline": {
+          "status": "not_started",
+          "submitted_at": null,
+          "planned_submission_at": null
+        }
+      },
+      "scholarship_7_twente": {
+        "scholarship_application": {
+          "status": "planned",
+          "submitted_at": null,
+          "planned_submission_at": "2027-03-01"
+        }
+      },
+      "scholarship_x11_demo": {
+        "scholarship_application": {
+          "status": "submitted",
+          "submitted_at": "2026-12-18",
+          "planned_submission_at": null
+        }
+      }
+    }
+  },
+  {
+    "id": "S02",
+    "name": "Trần Đức Huy",
+    "major": "Quản trị kinh doanh",
+    "gpa": 3.2,
+    "ielts": 6.5,
+    "highlights": "Chủ nhiệm CLB tình nguyện, có thành tích hoạt động xã hội tốt",
+    "current_degree": "Trung học phổ thông",
+    "target_degree": "bachelor",
+    "gpa_scale": 4,
+    "data_origin": "synthetic",
+    "facts": {
+      "citizenship": "Việt Nam",
+      "outside_eu_eea": true,
+      "outside_eu_eea_efta": true,
+      "full_time": true,
+      "nus_bachelor_applied": true,
+      "transfer_student": false,
+      "oxford_offer": false,
+      "financial_need": true,
+      "intends_return_home": true,
+      "program_is_medicine": false,
+      "age": 18,
+      "program_field": "business",
+      "lost_turkish_citizenship": false,
+      "previous_level_graduated": false,
+      "graduates_before_august": true,
+      "enrolled_turkish_university_same_level": false
+    },
+    "applications": {
+      "scholarship_1_nus": {
+        "application_deadline": {
+          "status": "planned",
+          "submitted_at": null,
+          "planned_submission_at": "2027-02-01"
+        }
+      },
+      "scholarship_6_turkiye": {
+        "scholarship_application": {
+          "status": "planned",
+          "submitted_at": null,
+          "planned_submission_at": "2027-01-25"
+        }
+      }
+    }
+  },
+  {
+    "id": "S03",
+    "name": "Lê Thị Thảo Nhi",
+    "major": "Kỹ thuật môi trường",
+    "gpa": 3.6,
+    "ielts": 7,
+    "highlights": "Làm việc 2 năm trong dự án phát triển bền vững tại phi chính phủ (NGO)",
+    "current_degree": "Cử nhân",
+    "target_degree": "master",
+    "gpa_scale": 4,
+    "data_origin": "synthetic",
+    "facts": {
+      "citizenship": "Việt Nam",
+      "outside_eu_eea": true,
+      "outside_eu_eea_efta": true,
+      "full_time": true,
+      "duration_years": 2,
+      "tuition_fee_liable": false,
+      "kth_first_choice": true,
+      "kth_program_eligible": true,
+      "application_fee_paid": true,
+      "si_program_eligible": true,
+      "work_experience": true,
+      "work_hours": 3800,
+      "leadership": true,
+      "chalmers_first_year_applied": true,
+      "age": 25,
+      "program_field": "environmental_engineering",
+      "dual_citizenship": false,
+      "resident_in_vietnam": true,
+      "bachelor_completed": true,
+      "post_graduation_work_years": 2
+    },
+    "applications": {
+      "scholarship_2_kth": {
+        "unclassified_deadline": {
+          "status": "planned",
+          "submitted_at": null,
+          "planned_submission_at": "2027-01-08"
+        },
+        "supporting_documents": {
+          "status": "not_started",
+          "submitted_at": null,
+          "planned_submission_at": null
+        }
+      },
+      "scholarship_3_sisgp": {
+        "university_application": {
+          "status": "planned",
+          "submitted_at": null,
+          "planned_submission_at": "2027-01-08"
+        },
+        "scholarship_application": {
+          "status": "not_started",
+          "submitted_at": null,
+          "planned_submission_at": null
+        }
+      },
+      "scholarship_9_fulbright_vn": {
+        "scholarship_application": {
+          "status": "submitted",
+          "submitted_at": "2026-04-10T20:00:00+07:00",
+          "planned_submission_at": null
+        }
+      },
+      "scholarship_x11_demo": {
+        "scholarship_application": {
+          "status": "planned",
+          "submitted_at": null,
+          "planned_submission_at": "2027-03-10"
+        }
+      }
+    }
+  },
+  {
+    "id": "S04",
+    "name": "Phạm Quốc Bảo",
+    "major": "Công nghệ sinh học",
+    "gpa": 3.92,
+    "ielts": 7.5,
+    "highlights": "Trợ giảng đại học, có thư giới thiệu từ giáo sư đầu ngành",
+    "current_degree": "Thạc sĩ",
+    "target_degree": "phd",
+    "gpa_scale": 4,
+    "data_origin": "synthetic",
+    "facts": {
+      "citizenship": "Việt Nam",
+      "full_time": true,
+      "work_experience": true,
+      "work_hours": 4100,
+      "age": 29,
+      "has_french_nationality": false,
+      "eiffel_field": "biology_health",
+      "eiffel_institution_support": true,
+      "eiffel_first_phd_application": true,
+      "eiffel_duration_months": 36,
+      "enrolled_in_france": false
+    },
+    "applications": {
+      "scholarship_x10_eiffel": {
+        "scholarship_application": {
+          "status": "planned",
+          "submitted_at": null,
+          "planned_submission_at": "2027-01-04"
+        }
+      }
+    }
+  },
+  {
+    "id": "S05",
+    "name": "Võ Hoàng Yến",
+    "major": "Thiết kế đồ họa",
+    "gpa": 2.95,
+    "ielts": 6,
+    "highlights": "Portfolio ấn tượng, giải Ba cuộc thi thiết kế cấp thành phố",
+    "current_degree": "Trung học phổ thông",
+    "target_degree": "bachelor",
+    "gpa_scale": 4,
+    "data_origin": "synthetic",
+    "facts": {
+      "citizenship": "Việt Nam",
+      "full_time": false,
+      "nus_bachelor_applied": true,
+      "transfer_student": false,
+      "oxford_offer": true,
+      "financial_need": true,
+      "intends_return_home": true,
+      "program_is_medicine": false,
+      "social_contribution": true,
+      "age": 19,
+      "program_field": "graphic_design"
+    },
+    "applications": {
+      "scholarship_1_nus": {
+        "application_deadline": {
+          "status": "not_started",
+          "submitted_at": null,
+          "planned_submission_at": null
+        }
+      },
+      "scholarship_5_oxford": {
+        "ucas_application": {
+          "status": "submitted",
+          "submitted_at": "2026-10-08T21:15:00+07:00",
+          "planned_submission_at": null
+        },
+        "scholarship_application": {
+          "status": "planned",
+          "submitted_at": null,
+          "planned_submission_at": "2027-01-18"
+        }
+      }
+    }
+  },
+  {
+    "id": "S06",
+    "name": "Đặng Tuấn Kiệt",
+    "major": "Tài chính - Ngân hàng",
+    "gpa": 3.45,
+    "ielts": 6.5,
+    "highlights": "Đang làm chuyên viên phân tích tài chính, chưa có hoạt động cộng đồng",
+    "current_degree": "Cử nhân",
+    "target_degree": "master",
+    "gpa_scale": 4,
+    "data_origin": "synthetic",
+    "facts": {
+      "citizenship": "Pháp",
+      "outside_eu_eea": false,
+      "outside_eu_eea_efta": false,
+      "full_time": true,
+      "duration_years": 1,
+      "tuition_fee_liable": true,
+      "kth_first_choice": false,
+      "kth_program_eligible": true,
+      "application_fee_paid": false,
+      "si_program_eligible": true,
+      "work_experience": true,
+      "work_hours": 2500,
+      "leadership": null,
+      "chalmers_first_year_applied": true,
+      "age": 27,
+      "program_field": "finance",
+      "has_french_nationality": true
+    },
+    "applications": {
+      "scholarship_2_kth": {
+        "unclassified_deadline": {
+          "status": "not_started",
+          "submitted_at": null,
+          "planned_submission_at": null
+        },
+        "supporting_documents": {
+          "status": "not_started",
+          "submitted_at": null,
+          "planned_submission_at": null
+        }
+      },
+      "scholarship_3_sisgp": {
+        "university_application": {
+          "status": "not_started",
+          "submitted_at": null,
+          "planned_submission_at": null
+        },
+        "scholarship_application": {
+          "status": "not_started",
+          "submitted_at": null,
+          "planned_submission_at": null
+        }
+      },
+      "scholarship_4_chalmers": {
+        "application_deadline": {
+          "status": "planned",
+          "submitted_at": null,
+          "planned_submission_at": "2027-01-12"
+        }
+      }
+    }
+  },
+  {
+    "id": "S07",
+    "name": "Bùi Ngọc Linh",
+    "major": "Ngôn ngữ Anh / Giáo dục",
+    "gpa": 3.7,
+    "ielts": 8.5,
+    "highlights": "Điểm tiếng Anh rất cao, từng dạy kèm miễn phí cho trẻ em vùng cao",
+    "current_degree": "Trung học phổ thông",
+    "target_degree": "bachelor",
+    "gpa_scale": 4,
+    "data_origin": "synthetic",
+    "facts": {
+      "citizenship": "Việt Nam",
+      "full_time": true,
+      "nus_bachelor_applied": true,
+      "transfer_student": true,
+      "oxford_offer": true,
+      "financial_need": false,
+      "intends_return_home": true,
+      "program_is_medicine": false,
+      "social_contribution": true,
+      "age": 18,
+      "program_field": "education"
+    },
+    "applications": {
+      "scholarship_5_oxford": {
+        "ucas_application": {
+          "status": "submitted",
+          "submitted_at": "2026-10-12",
+          "planned_submission_at": null
+        },
+        "scholarship_application": {
+          "status": "planned",
+          "submitted_at": "2026-12-15",
+          "planned_submission_at": "2027-01-20"
+        }
+      }
+    }
+  },
+  {
+    "id": "S08",
+    "name": "Hoàng Gia Hưng",
+    "major": "Luật quốc tế",
+    "gpa": 3.55,
+    "ielts": null,
+    "highlights": "Đang ôn thi IELTS (dự kiến thi sau 2 tháng), bảng điểm xuất sắc",
+    "current_degree": "Cử nhân",
+    "target_degree": "master",
+    "gpa_scale": 4,
+    "data_origin": "synthetic",
+    "facts": {
+      "citizenship": "Việt Nam",
+      "outside_eu_eea": true,
+      "outside_eu_eea_efta": true,
+      "full_time": true,
+      "duration_years": 2,
+      "tuition_fee_liable": null,
+      "kth_first_choice": null,
+      "kth_program_eligible": true,
+      "application_fee_paid": null,
+      "si_program_eligible": true,
+      "work_experience": null,
+      "work_hours": null,
+      "chalmers_first_year_applied": null,
+      "age": null,
+      "program_field": "law",
+      "dual_citizenship": false,
+      "resident_in_vietnam": true,
+      "bachelor_completed": null,
+      "post_graduation_work_years": null
+    },
+    "applications": {
+      "scholarship_2_kth": {
+        "unclassified_deadline": {
+          "status": null,
+          "submitted_at": null,
+          "planned_submission_at": null
+        },
+        "supporting_documents": {
+          "status": null,
+          "submitted_at": null,
+          "planned_submission_at": null
+        }
+      },
+      "scholarship_3_sisgp": {
+        "university_application": {
+          "status": null,
+          "submitted_at": null,
+          "planned_submission_at": null
+        },
+        "scholarship_application": {
+          "status": null,
+          "submitted_at": null,
+          "planned_submission_at": null
+        }
+      }
+    }
+  },
+  {
+    "id": "S09",
+    "name": "Ngô Phương Mai",
+    "major": "Truyền thông đa phương tiện",
+    "gpa": 2.7,
+    "ielts": 5.5,
+    "highlights": "Hoàn cảnh gia đình khó khăn, vừa học vừa làm thêm",
+    "current_degree": "Trung học phổ thông",
+    "target_degree": "bachelor",
+    "gpa_scale": 4,
+    "data_origin": "synthetic",
+    "facts": {
+      "citizenship": "Việt Nam",
+      "full_time": true,
+      "nus_bachelor_applied": null,
+      "transfer_student": false,
+      "oxford_offer": true,
+      "financial_need": true,
+      "intends_return_home": true,
+      "program_is_medicine": false,
+      "social_contribution": null,
+      "age": 18,
+      "program_field": "media"
+    },
+    "applications": {
+      "scholarship_1_nus": {
+        "application_deadline": {
+          "status": "not_started",
+          "submitted_at": null,
+          "planned_submission_at": null
+        }
+      },
+      "scholarship_5_oxford": {
+        "ucas_application": {
+          "status": "submitted",
+          "submitted_at": null,
+          "planned_submission_at": null
+        },
+        "scholarship_application": {
+          "status": "not_started",
+          "submitted_at": null,
+          "planned_submission_at": null
+        }
+      }
+    }
+  },
+  {
+    "id": "S10",
+    "name": "Vũ Đình Trọng",
+    "major": "Khoa học máy tính",
+    "gpa": 3.4,
+    "ielts": 7,
+    "highlights": "4 năm kinh nghiệm kỹ sư phần mềm, quay lại học nghiên cứu",
+    "current_degree": "Thạc sĩ",
+    "target_degree": "phd",
+    "gpa_scale": 4,
+    "data_origin": "synthetic",
+    "facts": {
+      "citizenship": "Việt Nam",
+      "full_time": true,
+      "work_experience": true,
+      "work_hours": 6000,
+      "age": 33,
+      "has_french_nationality": false,
+      "eiffel_field": "mathematics_digital",
+      "eiffel_institution_support": true,
+      "eiffel_first_phd_application": true,
+      "eiffel_duration_months": 18,
+      "enrolled_in_france": false
+    },
+    "applications": {
+      "scholarship_x10_eiffel": {
+        "scholarship_application": {
+          "status": "submitted",
+          "submitted_at": "2026-11-31",
+          "planned_submission_at": null
+        }
+      }
+    }
+  },
+  {
+    "id": "S11",
+    "name": "Lý Khánh Vy",
+    "major": "Kinh tế học",
+    "gpa": 70,
+    "ielts": 6,
+    "highlights": "Tốt nghiệp trung học năm 2026, tham gia đội tranh biện",
+    "current_degree": "Trung học phổ thông",
+    "target_degree": "bachelor",
+    "gpa_scale": 100,
+    "data_origin": "synthetic",
+    "facts": {
+      "citizenship": "Việt Nam",
+      "outside_eu_eea": true,
+      "outside_eu_eea_efta": true,
+      "full_time": true,
+      "age": 20,
+      "program_field": "economics",
+      "lost_turkish_citizenship": false,
+      "previous_level_graduated": true,
+      "graduates_before_august": false,
+      "enrolled_turkish_university_same_level": false
+    },
+    "applications": {
+      "scholarship_6_turkiye": {
+        "scholarship_application": {
+          "status": "planned",
+          "submitted_at": null,
+          "planned_submission_at": "2027-01-15"
+        }
+      }
+    }
+  },
+  {
+    "id": "S12",
+    "name": "Siti Rahmawati",
+    "major": "Khoa học tự nhiên",
+    "gpa": 85,
+    "ielts": 6.5,
+    "highlights": "Giải Nhì Olympic Sinh học cấp tỉnh",
+    "current_degree": "Trung học phổ thông",
+    "target_degree": "bachelor",
+    "gpa_scale": 100,
+    "data_origin": "synthetic",
+    "facts": {
+      "citizenship": "Indonesia",
+      "outside_eu_eea": true,
+      "outside_eu_eea_efta": true,
+      "full_time": true,
+      "age": 18,
+      "program_field": "medicine",
+      "program_is_medicine": true,
+      "lost_turkish_citizenship": false,
+      "previous_level_graduated": true,
+      "graduates_before_august": false,
+      "enrolled_turkish_university_same_level": false
+    },
+    "applications": {
+      "scholarship_6_turkiye": {
+        "scholarship_application": {
+          "status": "planned",
+          "submitted_at": null,
+          "planned_submission_at": "2027-01-20"
+        }
+      },
+      "scholarship_1_nus": {
+        "application_deadline": {
+          "status": "not_started",
+          "submitted_at": null,
+          "planned_submission_at": null
+        }
+      }
+    }
+  },
+  {
+    "id": "S13",
+    "name": "Khamla Vongsa",
+    "major": "Kỹ thuật xây dựng",
+    "gpa": 8.2,
+    "ielts": 5.5,
+    "highlights": "Bảng điểm trung học dùng thang 10",
+    "current_degree": "Trung học phổ thông",
+    "target_degree": "bachelor",
+    "gpa_scale": 10,
+    "data_origin": "synthetic",
+    "facts": {
+      "citizenship": "Lào",
+      "outside_eu_eea": true,
+      "outside_eu_eea_efta": true,
+      "full_time": true,
+      "age": 19,
+      "program_field": "civil_engineering",
+      "lost_turkish_citizenship": false,
+      "previous_level_graduated": true,
+      "graduates_before_august": false,
+      "enrolled_turkish_university_same_level": false
+    },
+    "applications": {
+      "scholarship_6_turkiye": {
+        "scholarship_application": {
+          "status": "not_started",
+          "submitted_at": null,
+          "planned_submission_at": null
+        }
+      }
+    }
+  },
+  {
+    "id": "S14",
+    "name": "Elif Demir",
+    "major": "Kiến trúc",
+    "gpa": 88,
+    "ielts": 7,
+    "highlights": "Giải thiết kế dành cho học sinh trung học",
+    "current_degree": "Trung học phổ thông",
+    "target_degree": "bachelor",
+    "gpa_scale": 100,
+    "data_origin": "synthetic",
+    "facts": {
+      "citizenship": "Thổ Nhĩ Kỳ",
+      "outside_eu_eea": true,
+      "outside_eu_eea_efta": true,
+      "full_time": true,
+      "age": 18,
+      "program_field": "architecture",
+      "lost_turkish_citizenship": false,
+      "previous_level_graduated": true,
+      "graduates_before_august": false,
+      "enrolled_turkish_university_same_level": false
+    },
+    "applications": {
+      "scholarship_6_turkiye": {
+        "scholarship_application": {
+          "status": "not_started",
+          "submitted_at": null,
+          "planned_submission_at": null
+        }
+      }
+    }
+  },
+  {
+    "id": "S15",
+    "name": "Ananya Sharma",
+    "major": "Y tế công cộng",
+    "gpa": 68,
+    "ielts": 7,
+    "highlights": "Hai năm làm điều phối viên dự án y tế cộng đồng",
+    "current_degree": "Thạc sĩ",
+    "target_degree": "master",
+    "gpa_scale": 100,
+    "data_origin": "synthetic",
+    "facts": {
+      "citizenship": "Ấn Độ",
+      "outside_eu_eea": true,
+      "outside_eu_eea_efta": true,
+      "full_time": true,
+      "age": 27,
+      "program_field": "public_health",
+      "permanent_residence_country": "Ấn Độ",
+      "uk_degree_class": "lower_second",
+      "relevant_postgraduate_degree": true,
+      "commonwealth_refugee_status": false,
+      "high_income_country_year": false,
+      "financial_need": true,
+      "available_september_2027": true,
+      "csc_course_applied": true,
+      "uk_government_relation": false
+    },
+    "applications": {
+      "scholarship_8_commonwealth": {
+        "scholarship_application": {
+          "status": "submitted",
+          "submitted_at": "2026-12-05T18:00:00+05:30",
+          "planned_submission_at": null
+        }
+      }
+    }
+  },
+  {
+    "id": "S16",
+    "name": "Chinedu Okafor",
+    "major": "Nông nghiệp",
+    "gpa": 2.9,
+    "ielts": 6.5,
+    "highlights": "Quản lý hợp tác xã nông nghiệp",
+    "current_degree": "Cử nhân",
+    "target_degree": "master",
+    "gpa_scale": 5,
+    "data_origin": "synthetic",
+    "facts": {
+      "citizenship": "Nigeria",
+      "outside_eu_eea": true,
+      "outside_eu_eea_efta": true,
+      "full_time": true,
+      "age": 26,
+      "program_field": "agriculture",
+      "permanent_residence_country": "Nigeria",
+      "uk_degree_class": "lower_second",
+      "relevant_postgraduate_degree": false,
+      "commonwealth_refugee_status": false,
+      "high_income_country_year": false,
+      "financial_need": true,
+      "available_september_2027": true,
+      "csc_course_applied": true,
+      "uk_government_relation": false
+    },
+    "applications": {
+      "scholarship_8_commonwealth": {
+        "scholarship_application": {
+          "status": "submitted",
+          "submitted_at": "2026-12-03T10:00:00+01:00",
+          "planned_submission_at": null
+        }
+      }
+    }
+  },
+  {
+    "id": "S17",
+    "name": "Rami Haddad",
+    "major": "Giáo dục",
+    "gpa": 3.4,
+    "ielts": 7,
+    "highlights": "Giáo viên tình nguyện tại trung tâm cộng đồng",
+    "current_degree": "Cử nhân",
+    "target_degree": "master",
+    "gpa_scale": 4,
+    "data_origin": "synthetic",
+    "facts": {
+      "citizenship": "Syria",
+      "outside_eu_eea": true,
+      "outside_eu_eea_efta": true,
+      "full_time": true,
+      "age": 28,
+      "program_field": "education",
+      "permanent_residence_country": "Kenya",
+      "uk_degree_class": "upper_second",
+      "relevant_postgraduate_degree": false,
+      "commonwealth_refugee_status": true,
+      "high_income_country_year": false,
+      "financial_need": true,
+      "available_september_2027": true,
+      "csc_course_applied": true,
+      "uk_government_relation": false
+    },
+    "applications": {
+      "scholarship_8_commonwealth": {
+        "scholarship_application": {
+          "status": "submitted",
+          "submitted_at": "2026-12-01T09:00:00+03:00",
+          "planned_submission_at": null
+        }
+      },
+      "scholarship_x11_demo": {
+        "scholarship_application": {
+          "status": "submitted",
+          "submitted_at": "2026-12-10",
+          "planned_submission_at": null
+        }
+      }
+    }
+  },
+  {
+    "id": "S18",
+    "name": "Đỗ Minh Châu",
+    "major": "Chính sách công",
+    "gpa": 3.3,
+    "ielts": null,
+    "highlights": "Ba năm làm việc tại tổ chức nghiên cứu chính sách",
+    "current_degree": "Cử nhân",
+    "target_degree": "master",
+    "gpa_scale": 4,
+    "data_origin": "synthetic",
+    "facts": {
+      "citizenship": "Việt Nam",
+      "outside_eu_eea": true,
+      "outside_eu_eea_efta": true,
+      "full_time": true,
+      "age": 26,
+      "program_field": "public_policy",
+      "dual_citizenship": false,
+      "resident_in_vietnam": true,
+      "bachelor_completed": true,
+      "post_graduation_work_years": 3,
+      "work_experience": true,
+      "work_hours": 5800,
+      "duolingo": 115
+    },
+    "applications": {
+      "scholarship_9_fulbright_vn": {
+        "scholarship_application": {
+          "status": "submitted",
+          "submitted_at": "2026-04-14",
+          "planned_submission_at": null
+        }
+      },
+      "scholarship_3_sisgp": {
+        "university_application": {
+          "status": "planned",
+          "submitted_at": null,
+          "planned_submission_at": "2027-01-10"
+        },
+        "scholarship_application": {
+          "status": "planned",
+          "submitted_at": null,
+          "planned_submission_at": "2027-02-15"
+        }
+      }
+    }
+  },
+  {
+    "id": "S19",
+    "name": "Trịnh Gia Bảo",
+    "major": "Báo chí",
+    "gpa": 3.1,
+    "ielts": 6,
+    "highlights": "Phóng viên, chưa thi thêm chứng chỉ tiếng Anh nào khác",
+    "current_degree": "Cử nhân",
+    "target_degree": "master",
+    "gpa_scale": 4,
+    "data_origin": "synthetic",
+    "facts": {
+      "citizenship": "Việt Nam",
+      "outside_eu_eea": true,
+      "outside_eu_eea_efta": true,
+      "full_time": true,
+      "age": 27,
+      "program_field": "journalism",
+      "dual_citizenship": false,
+      "resident_in_vietnam": true,
+      "bachelor_completed": true,
+      "post_graduation_work_years": 4,
+      "work_experience": true,
+      "toefl_ibt": null,
+      "toefl_essentials": null,
+      "duolingo": null
+    },
+    "applications": {
+      "scholarship_9_fulbright_vn": {
+        "scholarship_application": {
+          "status": "not_started",
+          "submitted_at": null,
+          "planned_submission_at": null
+        }
+      }
+    }
+  },
+  {
+    "id": "S20",
+    "name": "Mai Thanh Tùng",
+    "major": "Nha khoa",
+    "gpa": 3.6,
+    "ielts": 7,
+    "highlights": "Bác sĩ răng hàm mặt, ba năm hành nghề",
+    "current_degree": "Cử nhân",
+    "target_degree": "master",
+    "gpa_scale": 4,
+    "data_origin": "synthetic",
+    "facts": {
+      "citizenship": "Việt Nam",
+      "outside_eu_eea": true,
+      "outside_eu_eea_efta": true,
+      "full_time": true,
+      "age": 28,
+      "program_field": "dentistry",
+      "dual_citizenship": false,
+      "resident_in_vietnam": true,
+      "bachelor_completed": true,
+      "post_graduation_work_years": 3,
+      "work_experience": true
+    },
+    "applications": {
+      "scholarship_9_fulbright_vn": {
+        "scholarship_application": {
+          "status": "not_started",
+          "submitted_at": null,
+          "planned_submission_at": null
+        }
+      }
+    }
+  },
+  {
+    "id": "S21",
+    "name": "Nattapong Srisuk",
+    "major": "Công nghệ thông tin",
+    "gpa": 3.75,
+    "ielts": 7,
+    "highlights": "Đạt IELTS tổng 7.0 nhưng phần Viết 5.5",
+    "current_degree": "Cử nhân",
+    "target_degree": "master",
+    "gpa_scale": 4,
+    "data_origin": "synthetic",
+    "facts": {
+      "citizenship": "Thái Lan",
+      "outside_eu_eea": true,
+      "outside_eu_eea_efta": true,
+      "full_time": true,
+      "age": 24,
+      "program_field": "computer_science",
+      "twente_program_admitted": true,
+      "twente_itc_program": false,
+      "twente_premaster": false,
+      "ut_graduate": false,
+      "current_ut_student": false,
+      "statutory_fee_eligible": false,
+      "dutch_student_loan_eligible": false,
+      "class_rank_top_percent": 5,
+      "ielts_min_section": 5.5,
+      "toefl_ibt": 95,
+      "toefl_ibt_min_section": 22,
+      "ut_other_certificate_met": false,
+      "ut_english_exempt": false
+    },
+    "applications": {
+      "scholarship_7_twente": {
+        "scholarship_application": {
+          "status": "submitted",
+          "submitted_at": "2026-11-20T14:00:00+07:00",
+          "planned_submission_at": null
+        }
+      },
+      "scholarship_x11_demo": {
+        "scholarship_application": {
+          "status": "submitted",
+          "submitted_at": "2026-12-15",
+          "planned_submission_at": null
+        }
+      }
+    }
+  },
+  {
+    "id": "S22",
+    "name": "Grace Mitchell",
+    "major": "Tâm lý học",
+    "gpa": 3.8,
+    "ielts": null,
+    "highlights": "Học cử nhân bằng tiếng Anh tại New Zealand",
+    "current_degree": "Cử nhân",
+    "target_degree": "master",
+    "gpa_scale": 4,
+    "data_origin": "synthetic",
+    "facts": {
+      "citizenship": "New Zealand",
+      "outside_eu_eea": true,
+      "outside_eu_eea_efta": true,
+      "full_time": true,
+      "age": 23,
+      "program_field": "psychology",
+      "twente_program_admitted": true,
+      "twente_itc_program": false,
+      "twente_premaster": false,
+      "ut_graduate": false,
+      "current_ut_student": false,
+      "statutory_fee_eligible": false,
+      "dutch_student_loan_eligible": false,
+      "class_rank_top_percent": 8,
+      "ut_english_exempt": true
+    },
+    "applications": {
+      "scholarship_7_twente": {
+        "scholarship_application": {
+          "status": "planned",
+          "submitted_at": null,
+          "planned_submission_at": "2027-02-20"
+        }
+      }
+    }
+  },
+  {
+    "id": "S23",
+    "name": "Youssef El Amrani",
+    "major": "Kỹ thuật cơ khí",
+    "gpa": 15.5,
+    "ielts": 6.5,
+    "highlights": "Đang học tại một cơ sở ở Pháp",
+    "current_degree": "Thạc sĩ",
+    "target_degree": "phd",
+    "gpa_scale": 20,
+    "data_origin": "synthetic",
+    "facts": {
+      "citizenship": "Maroc",
+      "outside_eu_eea": true,
+      "outside_eu_eea_efta": true,
+      "full_time": true,
+      "age": 27,
+      "eiffel_field": "engineering_sciences",
+      "eiffel_duration_months": 36,
+      "enrolled_in_france": true,
+      "has_french_nationality": false,
+      "eiffel_institution_support": true,
+      "eiffel_first_phd_application": true
+    },
+    "applications": {
+      "scholarship_x10_eiffel": {
+        "scholarship_application": {
+          "status": "planned",
+          "submitted_at": null,
+          "planned_submission_at": "2027-01-05"
+        }
+      }
+    }
+  },
+  {
+    "id": "S24",
+    "name": "Camille Tremblay",
+    "major": "Luật quốc tế",
+    "gpa": 3.9,
+    "ielts": 8,
+    "highlights": "Khai có thêm quốc tịch Pháp bên cạnh quốc tịch Canada",
+    "current_degree": "Thạc sĩ",
+    "target_degree": "phd",
+    "gpa_scale": 4,
+    "data_origin": "synthetic",
+    "facts": {
+      "citizenship": "Canada",
+      "outside_eu_eea": true,
+      "outside_eu_eea_efta": true,
+      "full_time": true,
+      "age": 30,
+      "dual_citizenship": true,
+      "eiffel_field": "law_political_science",
+      "eiffel_duration_months": 12,
+      "enrolled_in_france": false,
+      "has_french_nationality": true,
+      "eiffel_institution_support": true,
+      "eiffel_first_phd_application": true
+    },
+    "applications": {
+      "scholarship_x10_eiffel": {
+        "scholarship_application": {
+          "status": "not_started",
+          "submitted_at": null,
+          "planned_submission_at": null
+        }
+      }
+    }
+  },
+  {
+    "id": "S25",
+    "name": "Lucas Ferreira",
+    "major": "Sinh thái học",
+    "gpa": 3.5,
+    "ielts": 7,
+    "highlights": "Nghiên cứu sinh đồng hướng dẫn, đang học tại Pháp",
+    "current_degree": "Thạc sĩ",
+    "target_degree": "phd",
+    "gpa_scale": 4,
+    "data_origin": "synthetic",
+    "facts": {
+      "citizenship": "Brazil",
+      "outside_eu_eea": true,
+      "outside_eu_eea_efta": true,
+      "full_time": true,
+      "age": 35,
+      "eiffel_field": "ecological_transition",
+      "eiffel_duration_months": 12,
+      "enrolled_in_france": true,
+      "has_french_nationality": false,
+      "eiffel_institution_support": true,
+      "eiffel_first_phd_application": true
+    },
+    "applications": {
+      "scholarship_x10_eiffel": {
+        "scholarship_application": {
+          "status": "submitted",
+          "submitted_at": "2026-12-18T11:00:00-03:00",
+          "planned_submission_at": null
+        }
+      }
+    }
+  },
+  {
+    "id": "S26",
+    "name": "Jonas Weber",
+    "major": "Quản lý năng lượng",
+    "gpa": 3.4,
+    "ielts": 7.5,
+    "highlights": "Chưa từng đi làm",
+    "current_degree": "Cử nhân",
+    "target_degree": "master",
+    "gpa_scale": 4,
+    "data_origin": "synthetic",
+    "facts": {
+      "citizenship": "Đức",
+      "outside_eu_eea": true,
+      "outside_eu_eea_efta": true,
+      "full_time": true,
+      "duration_years": 2,
+      "age": 23,
+      "tuition_fee_liable": true,
+      "kth_first_choice": true,
+      "kth_program_eligible": true,
+      "application_fee_paid": true,
+      "si_program_eligible": true,
+      "work_experience": false,
+      "work_hours": 4000,
+      "chalmers_first_year_applied": true
+    },
+    "applications": {
+      "scholarship_2_kth": {
+        "unclassified_deadline": {
+          "status": "planned",
+          "submitted_at": null,
+          "planned_submission_at": "2027-01-10"
+        },
+        "supporting_documents": {
+          "status": "planned",
+          "submitted_at": null,
+          "planned_submission_at": "2027-01-25"
+        }
+      },
+      "scholarship_4_chalmers": {
+        "application_deadline": {
+          "status": "planned",
+          "submitted_at": null,
+          "planned_submission_at": "2027-01-10"
+        }
+      }
+    }
+  },
+  {
+    "id": "S27",
+    "name": "Phan Nhật Long",
+    "major": "Kỹ thuật điện",
+    "gpa": 4.3,
+    "ielts": 6.3,
+    "highlights": "Hồ sơ nhập liệu sai nhiều trường",
+    "current_degree": "Cử nhân",
+    "target_degree": "master",
+    "gpa_scale": 4,
+    "data_origin": "synthetic",
+    "facts": {
+      "citizenship": "Việt Nam",
+      "outside_eu_eea": true,
+      "outside_eu_eea_efta": true,
+      "full_time": true,
+      "duration_years": 2,
+      "age": 25,
+      "program_field": "electrical_engineering",
+      "tuition_fee_liable": "có",
+      "kth_first_choice": true,
+      "kth_program_eligible": true,
+      "application_fee_paid": true,
+      "si_program_eligible": true,
+      "work_experience": true,
+      "work_hours": "3000 giờ",
+      "chalmers_first_year_applied": true,
+      "dual_citizenship": false,
+      "resident_in_vietnam": true,
+      "bachelor_completed": true,
+      "post_graduation_work_years": 2
+    },
+    "applications": {
+      "scholarship_2_kth": {
+        "unclassified_deadline": {
+          "status": "planned",
+          "submitted_at": null,
+          "planned_submission_at": "15/01/2027"
+        },
+        "supporting_documents": {
+          "status": "not_started",
+          "submitted_at": null,
+          "planned_submission_at": null
+        }
+      },
+      "scholarship_4_chalmers": {
+        "application_deadline": {
+          "status": "submitted",
+          "submitted_at": "2026-12-15T10:00:00",
+          "planned_submission_at": null
+        }
+      }
+    }
+  },
+  {
+    "id": "S28",
+    "name": "Tạ Hồng Ngọc",
+    "major": null,
+    "gpa": null,
+    "ielts": null,
+    "highlights": "Mới tạo hồ sơ, chưa bổ sung thông tin",
+    "current_degree": "Cử nhân",
+    "target_degree": "master",
+    "gpa_scale": null,
+    "data_origin": "synthetic",
+    "facts": {
+      "citizenship": null,
+      "full_time": null,
+      "tuition_fee_liable": null
+    },
+    "applications": {}
+  }
+]

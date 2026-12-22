@@ -1,0 +1,149 @@
+{
+  "document_title": "Tên: Commonwealth Shared Scholarships",
+  "run": 1,
+  "model": "gemini-3.5-flash-lite",
+  "conditions": [
+    {
+      "id": "C1",
+      "clause_number": 1,
+      "kind": "requirement",
+      "condition": "Bậc học thạc sĩ",
+      "applies_when": ""
+    },
+    {
+      "id": "C2",
+      "clause_number": 1,
+      "kind": "requirement",
+      "condition": "Học toàn thời gian",
+      "applies_when": ""
+    },
+    {
+      "id": "C3",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Là công dân một nước trong danh sách",
+      "applies_when": ""
+    },
+    {
+      "id": "C4",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Hoặc được một nước trong danh sách cấp quy chế tị nạn",
+      "applies_when": ""
+    },
+    {
+      "id": "C5",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Thường trú tại một nước trong danh sách",
+      "applies_when": ""
+    },
+    {
+      "id": "C6",
+      "clause_number": 5,
+      "kind": "requirement",
+      "condition": "Có bằng đại học đầu tiên từ hạng 2:1 trở lên",
+      "applies_when": ""
+    },
+    {
+      "id": "C7",
+      "clause_number": 5,
+      "kind": "requirement",
+      "condition": "Hoặc có bằng đại học hạng 2:2 kèm bằng sau đại học liên quan",
+      "applies_when": ""
+    },
+    {
+      "id": "C8",
+      "clause_number": 6,
+      "kind": "requirement",
+      "condition": "Chưa từng học hoặc làm việc từ một năm học trở lên tại nước thu nhập cao",
+      "applies_when": ""
+    },
+    {
+      "id": "C9",
+      "clause_number": 7,
+      "kind": "requirement",
+      "condition": "Không đủ khả năng tài chính để học tại Anh nếu không có học bổng",
+      "applies_when": ""
+    },
+    {
+      "id": "C10",
+      "clause_number": 8,
+      "kind": "requirement",
+      "condition": "Sẵn sàng bắt đầu học tại Anh khi năm học tháng 09/2027 bắt đầu",
+      "applies_when": ""
+    },
+    {
+      "id": "C11",
+      "clause_number": 9,
+      "kind": "requirement",
+      "condition": "Đồng thời đăng ký khóa học được duyệt tại đại học tham gia",
+      "applies_when": ""
+    },
+    {
+      "id": "C12",
+      "clause_number": 10,
+      "kind": "requirement",
+      "condition": "Không thuộc diện nhân viên, cựu nhân viên và người thân của nhân viên Chính phủ Anh",
+      "applies_when": ""
+    },
+    {
+      "id": "C13",
+      "clause_number": 11,
+      "kind": "requirement",
+      "condition": "Cựu nhân viên có thể nộp sau ba năm nghỉ việc",
+      "applies_when": "Là cựu nhân viên Chính phủ Anh"
+    }
+  ],
+  "notes": {
+    "skipped_clauses": [],
+    "unsplit_clauses": [
+      6
+    ],
+    "never_read": []
+  },
+  "api_calls": [
+    {
+      "attempt": 1,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-21T17:43:43.018802+00:00",
+      "finished_at": "2026-12-21T17:43:44.880303+00:00",
+      "duration_seconds": 1.861511,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "RGUpa9vnBc3N2roPmfS8yA4",
+      "tokens": {
+        "input_tokens": 6398,
+        "output_tokens": 592,
+        "total_tokens": 6990,
+        "cached_input_tokens": null,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    },
+    {
+      "attempt": 2,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-21T17:43:49.884959+00:00",
+      "finished_at": "2026-12-21T17:43:51.760669+00:00",
+      "duration_seconds": 1.875359,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "SmUpa4m1O52g0-kPzJDQyAw",
+      "tokens": {
+        "input_tokens": 6001,
+        "output_tokens": 86,
+        "total_tokens": 6087,
+        "cached_input_tokens": 3192,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    }
+  ]
+}

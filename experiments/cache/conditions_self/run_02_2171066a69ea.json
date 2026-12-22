@@ -1,0 +1,112 @@
+{
+  "document_title": "Tên: ASEAN Undergraduate Scholarship",
+  "run": 2,
+  "model": "gemini-3.5-flash-lite",
+  "conditions": [
+    {
+      "id": "C1",
+      "clause_number": 1,
+      "kind": "requirement",
+      "condition": "Cử nhân",
+      "applies_when": ""
+    },
+    {
+      "id": "C2",
+      "clause_number": 1,
+      "kind": "requirement",
+      "condition": "Toàn thời gian",
+      "applies_when": ""
+    },
+    {
+      "id": "C3",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Công dân các nước ASEAN đủ điều kiện, bao gồm Việt Nam (không gồm Singapore)",
+      "applies_when": ""
+    },
+    {
+      "id": "C4",
+      "clause_number": 3,
+      "kind": "selection",
+      "condition": "Kết quả trung học xuất sắc",
+      "applies_when": ""
+    },
+    {
+      "id": "C5",
+      "clause_number": 3,
+      "kind": "selection",
+      "condition": "Có năng lực lãnh đạo",
+      "applies_when": ""
+    },
+    {
+      "id": "C6",
+      "clause_number": 3,
+      "kind": "selection",
+      "condition": "Hoạt động ngoại khóa",
+      "applies_when": ""
+    },
+    {
+      "id": "C7",
+      "clause_number": 4,
+      "kind": "requirement",
+      "condition": "Phải đăng ký chương trình cử nhân NUS",
+      "applies_when": ""
+    },
+    {
+      "id": "C8",
+      "clause_number": 5,
+      "kind": "requirement",
+      "condition": "Không áp dụng cho sinh viên chuyển trường",
+      "applies_when": ""
+    },
+    {
+      "id": "C9",
+      "clause_number": 6,
+      "kind": "after_award",
+      "condition": "GPA tối thiểu 3,50 hoặc tương đương",
+      "applies_when": "Để gia hạn"
+    },
+    {
+      "id": "C10",
+      "clause_number": 6,
+      "kind": "after_award",
+      "condition": "Hạnh kiểm tốt",
+      "applies_when": "Để gia hạn"
+    },
+    {
+      "id": "C11",
+      "clause_number": 7,
+      "kind": "after_award",
+      "condition": "Nghĩa vụ làm việc 3 năm cho công ty đăng ký tại Singapore",
+      "applies_when": "Nhận MOE Tuition Grant"
+    }
+  ],
+  "notes": {
+    "skipped_clauses": [],
+    "unsplit_clauses": [],
+    "never_read": []
+  },
+  "api_calls": [
+    {
+      "attempt": 1,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-21T17:50:10.056182+00:00",
+      "finished_at": "2026-12-21T17:50:12.230866+00:00",
+      "duration_seconds": 2.17511,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "x2Ypa9n-B6ecosUP9cerkQI",
+      "tokens": {
+        "input_tokens": 4856,
+        "output_tokens": 593,
+        "total_tokens": 5449,
+        "cached_input_tokens": null,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    }
+  ]
+}

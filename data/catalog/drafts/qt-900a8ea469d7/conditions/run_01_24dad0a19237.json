@@ -1,0 +1,63 @@
+{
+  "document_title": "Tên: University of Auckland International Student Excellence Scholarship;",
+  "run": 1,
+  "model": "gemini-3.5-flash-lite",
+  "conditions": [
+    {
+      "id": "C1",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "You are a new international student",
+      "applies_when": ""
+    },
+    {
+      "id": "C2",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "You hold an offer for a master's degree programme",
+      "applies_when": ""
+    },
+    {
+      "id": "C3",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "You have an Admissions GPE of 7.0 or above",
+      "applies_when": ""
+    },
+    {
+      "id": "C4",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "You have supplied all necessary academic transcripts so that your GPE can be calculated",
+      "applies_when": ""
+    }
+  ],
+  "notes": {
+    "skipped_clauses": [],
+    "unsplit_clauses": [],
+    "never_read": []
+  },
+  "api_calls": [
+    {
+      "attempt": 8,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-22T16:09:53.640089+00:00",
+      "finished_at": "2026-12-22T16:09:59.703731+00:00",
+      "duration_seconds": 6.063894,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "xqAqa-yBMZ6k0-kPtuv2wQs",
+      "tokens": {
+        "input_tokens": 778,
+        "output_tokens": 242,
+        "total_tokens": 1020,
+        "cached_input_tokens": null,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    }
+  ]
+}

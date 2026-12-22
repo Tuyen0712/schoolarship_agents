@@ -1,0 +1,105 @@
+{
+  "document_title": "Tên: Erasmus Mundus Joint Master – European Interdisciplinary Master African Studies (EIMAS)",
+  "run": 2,
+  "model": "gemini-3.5-flash-lite",
+  "conditions": [
+    {
+      "id": "C1",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Có bằng cử nhân",
+      "applies_when": ""
+    },
+    {
+      "id": "C2",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Hoặc đang học năm cuối và tốt nghiệp trước khi chương trình thạc sĩ bắt đầu",
+      "applies_when": ""
+    },
+    {
+      "id": "C3",
+      "clause_number": 4,
+      "kind": "selection",
+      "condition": "Bằng cử nhân thuộc khối khoa học xã hội hoặc nhân văn, ví dụ ngôn ngữ và văn hóa châu Phi, lịch sử, khoa học chính trị, xã hội học, địa lý",
+      "applies_when": ""
+    },
+    {
+      "id": "C4",
+      "clause_number": 5,
+      "kind": "selection",
+      "condition": "Người học ngành khác vẫn được xét nếu hồ sơ đủ thuyết phục",
+      "applies_when": "Học ngành khác khối khoa học xã hội hoặc nhân văn"
+    },
+    {
+      "id": "C5",
+      "clause_number": 6,
+      "kind": "requirement",
+      "condition": "Kết quả bậc cử nhân đạt loại rất tốt (B) theo bảng quy đổi điểm của chương trình",
+      "applies_when": ""
+    },
+    {
+      "id": "C6",
+      "clause_number": 7,
+      "kind": "requirement",
+      "condition": "Trình độ C1 chứng minh bằng IELTS 7.0",
+      "applies_when": ""
+    },
+    {
+      "id": "C7",
+      "clause_number": 7,
+      "kind": "requirement",
+      "condition": "Hoặc TOEFL 95",
+      "applies_when": ""
+    },
+    {
+      "id": "C8",
+      "clause_number": 7,
+      "kind": "requirement",
+      "condition": "Hoặc chứng chỉ Cambridge C2 Proficiency",
+      "applies_when": ""
+    },
+    {
+      "id": "C9",
+      "clause_number": 8,
+      "kind": "requirement",
+      "condition": "Người bản ngữ được miễn chứng chỉ tiếng Anh",
+      "applies_when": "Là người bản ngữ"
+    },
+    {
+      "id": "C10",
+      "clause_number": 8,
+      "kind": "requirement",
+      "condition": "Người đến từ hoặc có bằng đại học từ các nước trong danh sách của chương trình được miễn chứng chỉ tiếng Anh",
+      "applies_when": "Đến từ hoặc có bằng đại học từ các nước trong danh sách của chương trình"
+    }
+  ],
+  "notes": {
+    "skipped_clauses": [],
+    "unsplit_clauses": [],
+    "never_read": []
+  },
+  "api_calls": [
+    {
+      "attempt": 1,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-22T06:34:06.555383+00:00",
+      "finished_at": "2026-12-22T06:34:14.700582+00:00",
+      "duration_seconds": 8.160579,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "0xkqa6reL_iT1e8P5tvv4QE",
+      "tokens": {
+        "input_tokens": 4851,
+        "output_tokens": 709,
+        "total_tokens": 5560,
+        "cached_input_tokens": 2626,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    }
+  ]
+}

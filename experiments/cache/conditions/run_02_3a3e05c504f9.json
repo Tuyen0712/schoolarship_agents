@@ -1,0 +1,77 @@
+{
+  "document_title": "Tên: Chalmers IPOET Scholarships",
+  "run": 2,
+  "model": "gemini-3.5-flash-lite",
+  "conditions": [
+    {
+      "id": "C1",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Là công dân ngoài EU/EEA",
+      "applies_when": ""
+    },
+    {
+      "id": "C2",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Phải đóng học phí",
+      "applies_when": ""
+    },
+    {
+      "id": "C3",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Đăng ký năm đầu chương trình thạc sĩ tại Chalmers",
+      "applies_when": ""
+    },
+    {
+      "id": "C4",
+      "clause_number": 4,
+      "kind": "selection",
+      "condition": "Xét thành tích học tập",
+      "applies_when": ""
+    },
+    {
+      "id": "C5",
+      "clause_number": 4,
+      "kind": "selection",
+      "condition": "Xét uy tín trường đã học",
+      "applies_when": ""
+    },
+    {
+      "id": "C6",
+      "clause_number": 4,
+      "kind": "selection",
+      "condition": "Xét thứ tự ưu tiên khi nộp đơn",
+      "applies_when": ""
+    }
+  ],
+  "notes": {
+    "skipped_clauses": [],
+    "unsplit_clauses": [],
+    "never_read": []
+  },
+  "api_calls": [
+    {
+      "attempt": 1,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-20T08:35:48.023725+00:00",
+      "finished_at": "2026-12-20T08:35:51.255910+00:00",
+      "duration_seconds": 3.23206,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "WpMna5StFtPr2roPzrvRqAo",
+      "tokens": {
+        "input_tokens": 755,
+        "output_tokens": 319,
+        "total_tokens": 1074,
+        "cached_input_tokens": null,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    }
+  ]
+}

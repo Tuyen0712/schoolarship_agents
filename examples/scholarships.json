@@ -1,0 +1,674 @@
+[
+  {
+    "name": {
+      "value": "ASEAN Undergraduate Scholarship",
+      "evidence_quote": "Tên: ASEAN Undergraduate Scholarship"
+    },
+    "provider": {
+      "value": "National University of Singapore (NUS)",
+      "evidence_quote": "Đơn vị: National University of Singapore (NUS)"
+    },
+    "country": {
+      "value": "Singapore",
+      "evidence_quote": "Quốc gia: Singapore"
+    },
+    "study_level": {
+      "value": "Cử nhân toàn thời gian",
+      "evidence_quote": "Bậc học: Cử nhân toàn thời gian"
+    },
+    "benefits": {
+      "value": "Miễn 100% học phí đã trợ cấp theo MOE Tuition Grant; hỗ trợ sinh hoạt 5.800 SGD/năm, chỗ ở 3.000 SGD/năm, máy tính 1.750 SGD một lần.",
+      "evidence_quote": "Quyền lợi: Miễn 100% học phí đã trợ cấp theo MOE Tuition Grant; hỗ trợ sinh hoạt 5.800 SGD/năm, chỗ ở 3.000 SGD/năm, máy tính 1.750 SGD một lần."
+    },
+    "eligibility": {
+      "audience": {
+        "value": "Công dân các nước ASEAN đủ điều kiện, bao gồm Việt Nam (không gồm Singapore).",
+        "evidence_quote": "Đối tượng: Công dân các nước ASEAN đủ điều kiện, bao gồm Việt Nam (không gồm Singapore)."
+      },
+      "requirements": {
+        "value": "Kết quả trung học xuất sắc, có năng lực lãnh đạo và hoạt động ngoại khóa. Phải đăng ký chương trình cử nhân NUS; không áp dụng cho sinh viên chuyển trường. Để gia hạn cần GPA tối thiểu 3,50 hoặc tương đương và hạnh kiểm tốt. Nhận MOE Tuition Grant có nghĩa vụ làm việc 3 năm cho công ty đăng ký tại Singapore.",
+        "evidence_quote": "Điều kiện: Kết quả trung học xuất sắc, có năng lực lãnh đạo và hoạt động ngoại khóa. Phải đăng ký chương trình cử nhân NUS; không áp dụng cho sinh viên chuyển trường. Để gia hạn cần GPA tối thiểu 3,50 hoặc tương đương và hạnh kiểm tốt. Nhận MOE Tuition Grant có nghĩa vụ làm việc 3 năm cho công ty đăng ký tại Singapore."
+      },
+      "gpa_requirement": {
+        "value": "Không công bố con số cụ thể.",
+        "evidence_quote": "GPA đầu vào tối thiểu: Không công bố con số cụ thể."
+      },
+      "ielts_requirement": {
+        "value": "Không công bố trong trang tóm tắt.",
+        "evidence_quote": "IELTS tối thiểu: Không công bố trong trang tóm tắt."
+      }
+    },
+    "deadlines": {
+      "value": [
+        {
+          "stage": null,
+          "date_text": "17/02/2027",
+          "time_text": null,
+          "timezone": null,
+          "note": "đối với nhóm hồ sơ quốc tế/IB nêu trong thông báo.",
+          "evidence_quote": "Hạn: 17/02/2027 đối với nhóm hồ sơ quốc tế/IB nêu trong thông báo.",
+          "verification_required": true,
+          "verification_note": "Cần xác minh loại hồ sơ áp dụng cho mốc này."
+        }
+      ],
+      "evidence_quote": "Hạn: 17/02/2027 đối với nhóm hồ sơ quốc tế/IB nêu trong thông báo."
+    },
+    "source_url": {
+      "value": "https://www.scholars4dev.com/asean-undergraduate-scholarships-national-university-of-singapore/",
+      "evidence_quote": "Nguồn: https://www.scholars4dev.com/asean-undergraduate-scholarships-national-university-of-singapore/"
+    }
+  },
+  {
+    "name": {
+      "value": "KTH Scholarship",
+      "evidence_quote": "Tên: KTH Scholarship"
+    },
+    "provider": {
+      "value": "KTH Royal Institute of Technology",
+      "evidence_quote": "Đơn vị: KTH Royal Institute of Technology"
+    },
+    "country": {
+      "value": "Thụy Điển",
+      "evidence_quote": "Quốc gia: Thụy Điển"
+    },
+    "study_level": {
+      "value": "Thạc sĩ",
+      "evidence_quote": "Bậc học: Thạc sĩ"
+    },
+    "benefits": {
+      "value": "Chi trả học phí KTH trong năm thứ nhất và thứ hai nếu kết quả học năm đầu đạt yêu cầu; không bao gồm sinh hoạt phí.",
+      "evidence_quote": "Quyền lợi: Chi trả học phí KTH trong năm thứ nhất và thứ hai nếu kết quả học năm đầu đạt yêu cầu; không bao gồm sinh hoạt phí."
+    },
+    "eligibility": {
+      "audience": {
+        "value": "Người thuộc quốc gia ngoài EU/EEA/EFTA và phải đóng học phí.",
+        "evidence_quote": "Đối tượng: Người thuộc quốc gia ngoài EU/EEA/EFTA và phải đóng học phí."
+      },
+      "requirements": {
+        "value": "Chọn chương trình thạc sĩ KTH đủ điều kiện làm nguyện vọng thứ nhất và nộp phí xét tuyển. Xét thành tích học tập, trường cử nhân, nghiên cứu, kinh nghiệm, giải thưởng, hoạt động và đóng góp cho phát triển bền vững.",
+        "evidence_quote": "Điều kiện: Chọn chương trình thạc sĩ KTH đủ điều kiện làm nguyện vọng thứ nhất và nộp phí xét tuyển. Xét thành tích học tập, trường cử nhân, nghiên cứu, kinh nghiệm, giải thưởng, hoạt động và đóng góp cho phát triển bền vững."
+      },
+      "gpa_requirement": {
+        "value": "Không có ngưỡng cụ thể trong thông báo.",
+        "evidence_quote": "GPA tối thiểu: Không có ngưỡng cụ thể trong thông báo."
+      },
+      "ielts_requirement": {
+        "value": "Không có ngưỡng cụ thể trong thông báo.",
+        "evidence_quote": "IELTS tối thiểu: Không có ngưỡng cụ thể trong thông báo."
+      }
+    },
+    "deadlines": {
+      "value": [
+        {
+          "stage": null,
+          "date_text": "15/01/2027",
+          "time_text": null,
+          "timezone": null,
+          "note": null,
+          "verification_required": true,
+          "verification_note": "Cần xác minh mốc 15/01/2027 là hạn tuyển sinh hay hạn học bổng.",
+          "evidence_quote": "Hạn: 15/01/2027; hồ sơ chứng minh gửi đến hệ thống tuyển sinh trước 01/02/2027."
+        },
+        {
+          "stage": "supporting_documents",
+          "date_text": "01/02/2027",
+          "time_text": null,
+          "timezone": null,
+          "note": "hồ sơ chứng minh gửi đến hệ thống tuyển sinh trước 01/02/2027.",
+          "evidence_quote": "Hạn: 15/01/2027; hồ sơ chứng minh gửi đến hệ thống tuyển sinh trước 01/02/2027.",
+          "verification_required": false
+        }
+      ],
+      "evidence_quote": "Hạn: 15/01/2027; hồ sơ chứng minh gửi đến hệ thống tuyển sinh trước 01/02/2027."
+    },
+    "source_url": {
+      "value": "https://www.scholars4dev.com/kth-tuition-fee-waivers-for-non-eu-students/",
+      "evidence_quote": "Nguồn: https://www.scholars4dev.com/kth-tuition-fee-waivers-for-non-eu-students/"
+    }
+  },
+  {
+    "name": {
+      "value": "Swedish Institute Scholarships for Global Professionals (SISGP)",
+      "evidence_quote": "Tên: Swedish Institute Scholarships for Global Professionals (SISGP)"
+    },
+    "provider": {
+      "value": "Swedish Institute; các đại học Thụy Điển tham gia",
+      "evidence_quote": "Đơn vị: Swedish Institute; các đại học Thụy Điển tham gia"
+    },
+    "country": {
+      "value": "Thụy Điển",
+      "evidence_quote": "Quốc gia: Thụy Điển"
+    },
+    "study_level": {
+      "value": "Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện",
+      "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện"
+    },
+    "benefits": {
+      "value": "Toàn bộ học phí; trợ cấp 12.000 SEK/tháng; hỗ trợ đi lại một lần 15.000 SEK cho người ở ngoài Thụy Điển; bảo hiểm; mạng lưới chuyên gia SI. Không hỗ trợ người thân hay phí đăng ký tuyển sinh.",
+      "evidence_quote": "Quyền lợi: Toàn bộ học phí; trợ cấp 12.000 SEK/tháng; hỗ trợ đi lại một lần 15.000 SEK cho người ở ngoài Thụy Điển; bảo hiểm; mạng lưới chuyên gia SI. Không hỗ trợ người thân hay phí đăng ký tuyển sinh."
+    },
+    "eligibility": {
+      "audience": {
+        "value": "Công dân 34 nước được liệt kê, có Việt Nam.",
+        "evidence_quote": "Đối tượng: Công dân 34 nước được liệt kê, có Việt Nam."
+      },
+      "requirements": {
+        "value": "Đăng ký ngành thạc sĩ đủ điều kiện, thuộc diện đóng học phí; có kinh nghiệm làm việc (đa số quốc gia cần ít nhất 3.000 giờ trước tháng 02/2027) và kinh nghiệm lãnh đạo. Có một số trường hợp loại trừ liên quan đến thời gian sống, học ở Thụy Điển và từng nhận học bổng SI.",
+        "evidence_quote": "Điều kiện: Đăng ký ngành thạc sĩ đủ điều kiện, thuộc diện đóng học phí; có kinh nghiệm làm việc (đa số quốc gia cần ít nhất 3.000 giờ trước tháng 02/2027) và kinh nghiệm lãnh đạo. Có một số trường hợp loại trừ liên quan đến thời gian sống, học ở Thụy Điển và từng nhận học bổng SI."
+      },
+      "gpa_requirement": {
+        "value": "Không công bố ngưỡng chung.",
+        "evidence_quote": "GPA tối thiểu: Không công bố ngưỡng chung."
+      },
+      "ielts_requirement": {
+        "value": "Không công bố ngưỡng chung.",
+        "evidence_quote": "IELTS tối thiểu: Không công bố ngưỡng chung."
+      }
+    },
+    "deadlines": {
+      "value": [
+        {
+          "stage": "university_application",
+          "date_text": "15/01/2027",
+          "time_text": null,
+          "timezone": null,
+          "note": null,
+          "evidence_quote": "Hạn: Hồ sơ thạc sĩ đến 15/01/2027; hồ sơ học bổng SI từ 08/02 đến 24/02/2027 (14:59 CET).",
+          "verification_required": false
+        },
+        {
+          "stage": "scholarship_application",
+          "date_text": "08/02 đến 24/02/2027",
+          "time_text": "14:59",
+          "timezone": "CET",
+          "note": null,
+          "evidence_quote": "Hạn: Hồ sơ thạc sĩ đến 15/01/2027; hồ sơ học bổng SI từ 08/02 đến 24/02/2027 (14:59 CET).",
+          "verification_required": false
+        }
+      ],
+      "evidence_quote": "Hạn: Hồ sơ thạc sĩ đến 15/01/2027; hồ sơ học bổng SI từ 08/02 đến 24/02/2027 (14:59 CET)."
+    },
+    "source_url": {
+      "value": "https://www.scholars4dev.com/sweden-scholarships-for-international-students-from-developing-countries/",
+      "evidence_quote": "Nguồn: https://www.scholars4dev.com/sweden-scholarships-for-international-students-from-developing-countries/"
+    }
+  },
+  {
+    "name": {
+      "value": "Chalmers IPOET Scholarships",
+      "evidence_quote": "Tên: Chalmers IPOET Scholarships"
+    },
+    "provider": {
+      "value": "Chalmers University of Technology",
+      "evidence_quote": "Đơn vị: Chalmers University of Technology"
+    },
+    "country": {
+      "value": "Thụy Điển",
+      "evidence_quote": "Quốc gia: Thụy Điển"
+    },
+    "study_level": {
+      "value": "Thạc sĩ",
+      "evidence_quote": "Bậc học: Thạc sĩ"
+    },
+    "benefits": {
+      "value": "Giảm 75% học phí trong 4 học kỳ; người có kết quả xuất sắc năm đầu có thể được tăng mức giảm lên 85% trong năm thứ hai. Không trả tiền trực tiếp cho người nhận.",
+      "evidence_quote": "Quyền lợi: Giảm 75% học phí trong 4 học kỳ; người có kết quả xuất sắc năm đầu có thể được tăng mức giảm lên 85% trong năm thứ hai. Không trả tiền trực tiếp cho người nhận."
+    },
+    "eligibility": {
+      "audience": {
+        "value": "Công dân ngoài EU/EEA phải đóng học phí.",
+        "evidence_quote": "Đối tượng: Công dân ngoài EU/EEA phải đóng học phí."
+      },
+      "requirements": {
+        "value": "Đăng ký năm đầu chương trình thạc sĩ tại Chalmers. Xét thành tích học tập, uy tín trường đã học và thứ tự ưu tiên khi nộp đơn.",
+        "evidence_quote": "Điều kiện: Đăng ký năm đầu chương trình thạc sĩ tại Chalmers. Xét thành tích học tập, uy tín trường đã học và thứ tự ưu tiên khi nộp đơn."
+      },
+      "gpa_requirement": {
+        "value": "Không công bố ngưỡng cụ thể.",
+        "evidence_quote": "GPA tối thiểu: Không công bố ngưỡng cụ thể."
+      },
+      "ielts_requirement": {
+        "value": "Không công bố ngưỡng cụ thể.",
+        "evidence_quote": "IELTS tối thiểu: Không công bố ngưỡng cụ thể."
+      }
+    },
+    "deadlines": {
+      "value": [
+        {
+          "stage": null,
+          "date_text": "15/01/2027",
+          "time_text": null,
+          "timezone": null,
+          "note": "theo trang tổng hợp; trang cũng có nhãn 'applications currently closed', cần xác minh lại ở trang chính thức.",
+          "application_status": "closed",
+          "verification_required": true,
+          "verification_note": "Cần xác minh trạng thái mở đơn trên trang chính thức.",
+          "evidence_quote": "Hạn: 15/01/2027 theo trang tổng hợp; trang cũng có nhãn 'applications currently closed', cần xác minh lại ở trang chính thức."
+        }
+      ],
+      "evidence_quote": "Hạn: 15/01/2027 theo trang tổng hợp; trang cũng có nhãn 'applications currently closed', cần xác minh lại ở trang chính thức."
+    },
+    "source_url": {
+      "value": "https://www.scholars4dev.com/chalmers-ipoet-scholarships-for-international-students/",
+      "evidence_quote": "Nguồn: https://www.scholars4dev.com/chalmers-ipoet-scholarships-for-international-students/"
+    }
+  },
+  {
+    "name": {
+      "value": "Reach Oxford Scholarships",
+      "evidence_quote": "Tên: Reach Oxford Scholarships"
+    },
+    "provider": {
+      "value": "University of Oxford",
+      "evidence_quote": "Đơn vị: University of Oxford"
+    },
+    "country": {
+      "value": "Vương quốc Anh",
+      "evidence_quote": "Quốc gia: Vương quốc Anh"
+    },
+    "study_level": {
+      "value": "Cử nhân, trừ Y khoa",
+      "evidence_quote": "Bậc học: Cử nhân, trừ Y khoa"
+    },
+    "benefits": {
+      "value": "Học phí, phí college, trợ cấp sinh hoạt và một vé máy bay khứ hồi mỗi năm; thời hạn 3 hoặc 4 năm tùy khóa học.",
+      "evidence_quote": "Quyền lợi: Học phí, phí college, trợ cấp sinh hoạt và một vé máy bay khứ hồi mỗi năm; thời hạn 3 hoặc 4 năm tùy khóa học."
+    },
+    "eligibility": {
+      "audience": {
+        "value": "Ứng viên từ các nước thuộc danh sách nhận hỗ trợ phát triển chính thức DAC/OECD.",
+        "evidence_quote": "Đối tượng: Ứng viên từ các nước thuộc danh sách nhận hỗ trợ phát triển chính thức DAC/OECD."
+      },
+      "requirements": {
+        "value": "Đã nhận thư mời học Oxford, có năng lực học thuật rất cao, cần hỗ trợ tài chính, có đóng góp xã hội và dự định trở về quốc gia cư trú sau tốt nghiệp. Ưu tiên người chưa học bậc đại học.",
+        "evidence_quote": "Điều kiện: Đã nhận thư mời học Oxford, có năng lực học thuật rất cao, cần hỗ trợ tài chính, có đóng góp xã hội và dự định trở về quốc gia cư trú sau tốt nghiệp. Ưu tiên người chưa học bậc đại học."
+      },
+      "gpa_requirement": {
+        "value": "Không nêu con số cụ thể.",
+        "evidence_quote": "GPA tối thiểu: Không nêu con số cụ thể."
+      },
+      "ielts_requirement": {
+        "value": "Không nêu con số cụ thể.",
+        "evidence_quote": "IELTS tối thiểu: Không nêu con số cụ thể."
+      }
+    },
+    "deadlines": {
+      "value": [
+        {
+          "stage": "university_application",
+          "date_text": "15/10/2026",
+          "time_text": null,
+          "timezone": null,
+          "note": null,
+          "evidence_quote": "Hạn: Đăng ký vào Oxford qua UCAS trước 15/10/2026; nộp đơn học bổng trước 12:00 giờ Anh ngày 26/01/2027.",
+          "verification_required": false
+        },
+        {
+          "stage": "scholarship_application",
+          "date_text": "26/01/2027",
+          "time_text": "12:00",
+          "timezone": "giờ Anh",
+          "note": null,
+          "evidence_quote": "Hạn: Đăng ký vào Oxford qua UCAS trước 15/10/2026; nộp đơn học bổng trước 12:00 giờ Anh ngày 26/01/2027.",
+          "verification_required": false
+        }
+      ],
+      "evidence_quote": "Hạn: Đăng ký vào Oxford qua UCAS trước 15/10/2026; nộp đơn học bổng trước 12:00 giờ Anh ngày 26/01/2027."
+    },
+    "source_url": {
+      "value": "https://www.scholars4dev.com/reach-oxford-undergraduate-scholarships-for-developing-country-students/",
+      "evidence_quote": "Nguồn: https://www.scholars4dev.com/reach-oxford-undergraduate-scholarships-for-developing-country-students/"
+    }
+  },
+  {
+    "name": {
+      "value": "Türkiye Scholarships – Undergraduate Programme",
+      "evidence_quote": "Tên: Türkiye Scholarships – Undergraduate Programme"
+    },
+    "provider": {
+      "value": "Presidency for Turks Abroad and Related Communities (YTB)",
+      "evidence_quote": "Đơn vị: Presidency for Turks Abroad and Related Communities (YTB)"
+    },
+    "country": {
+      "value": "Thổ Nhĩ Kỳ",
+      "evidence_quote": "Quốc gia: Thổ Nhĩ Kỳ"
+    },
+    "study_level": {
+      "value": "Cử nhân",
+      "evidence_quote": "Bậc học: Cử nhân"
+    },
+    "benefits": {
+      "value": "Xếp trường và ngành, học phí, trợ cấp 3.500 TL/tháng cho bậc cử nhân, bảo hiểm y tế, chỗ ở, một năm học tiếng Thổ Nhĩ Kỳ, vé máy bay một lần cho lượt đến và lượt về.",
+      "evidence_quote": "Quyền lợi: Xếp trường và ngành, học phí, trợ cấp 3.500 TL/tháng cho bậc cử nhân, bảo hiểm y tế, chỗ ở, một năm học tiếng Thổ Nhĩ Kỳ, vé máy bay một lần cho lượt đến và lượt về."
+    },
+    "eligibility": {
+      "audience": {
+        "value": "Công dân mọi quốc gia, trừ công dân Thổ Nhĩ Kỳ và người đã mất quốc tịch Thổ Nhĩ Kỳ.",
+        "evidence_quote": "Đối tượng: Công dân mọi quốc gia, trừ công dân Thổ Nhĩ Kỳ và người đã mất quốc tịch Thổ Nhĩ Kỳ."
+      },
+      "requirements": {
+        "value": "Dưới 21 tuổi đối với bậc cử nhân. Đã tốt nghiệp bậc học trước, hoặc sẽ tốt nghiệp trước tháng 8 của năm học hiện tại. Không nhận người đang học tại đại học Thổ Nhĩ Kỳ ở cùng bậc học dự tuyển.",
+        "evidence_quote": "Điều kiện: Dưới 21 tuổi đối với bậc cử nhân. Đã tốt nghiệp bậc học trước, hoặc sẽ tốt nghiệp trước tháng 8 của năm học hiện tại. Không nhận người đang học tại đại học Thổ Nhĩ Kỳ ở cùng bậc học dự tuyển."
+      },
+      "gpa_requirement": {
+        "value": "70/100 đối với ngành ngoài nhóm Khoa học Sức khỏe; 90/100 đối với nhóm Khoa học Sức khỏe (Y, Nha, Dược).",
+        "evidence_quote": "GPA đầu vào tối thiểu: 70/100 đối với ngành ngoài nhóm Khoa học Sức khỏe; 90/100 đối với nhóm Khoa học Sức khỏe (Y, Nha, Dược)."
+      },
+      "ielts_requirement": {
+        "value": "Không nêu trong hai trang nguồn đã thu thập.",
+        "evidence_quote": "IELTS tối thiểu: Không nêu trong hai trang nguồn đã thu thập."
+      }
+    },
+    "deadlines": {
+      "value": [
+        {
+          "stage": "scholarship_application",
+          "date_text": "10/01 đến 20/02",
+          "time_text": null,
+          "timezone": null,
+          "note": "trang nguồn không ghi năm cụ thể.",
+          "verification_required": true,
+          "verification_note": "Nguồn ghi đợt hằng năm, không ghi năm; cần xác nhận lịch đợt 2027.",
+          "evidence_quote": "Hạn: nộp đơn học bổng từ 10/01 đến 20/02 hằng năm; trang nguồn không ghi năm cụ thể."
+        }
+      ],
+      "evidence_quote": "Hạn: nộp đơn học bổng từ 10/01 đến 20/02 hằng năm; trang nguồn không ghi năm cụ thể."
+    },
+    "source_url": {
+      "value": "https://turkiyeburslari.gov.tr/scholarshipsprograms",
+      "evidence_quote": "Nguồn: https://turkiyeburslari.gov.tr/scholarshipsprograms"
+    }
+  },
+  {
+    "name": {
+      "value": "University of Twente Scholarship (UTS)",
+      "evidence_quote": "Tên: University of Twente Scholarship (UTS)"
+    },
+    "provider": {
+      "value": "University of Twente",
+      "evidence_quote": "Đơn vị: University of Twente"
+    },
+    "country": {
+      "value": "Hà Lan",
+      "evidence_quote": "Quốc gia: Hà Lan"
+    },
+    "study_level": {
+      "value": "Thạc sĩ",
+      "evidence_quote": "Bậc học: Thạc sĩ"
+    },
+    "benefits": {
+      "value": "Từ 3.000 đến 22.000 EUR cho một năm, hỗ trợ một phần chi phí học tập và sinh hoạt, không trả học phí trực tiếp. Chương trình hai năm có thể được cấp thêm năm thứ hai bằng mức năm đầu nếu cuối quý ba năm đầu đạt điểm trung bình từ 7/10 và ít nhất 50% tín chỉ.",
+      "evidence_quote": "Quyền lợi: Từ 3.000 đến 22.000 EUR cho một năm, hỗ trợ một phần chi phí học tập và sinh hoạt, không trả học phí trực tiếp. Chương trình hai năm có thể được cấp thêm năm thứ hai bằng mức năm đầu nếu cuối quý ba năm đầu đạt điểm trung bình từ 7/10 và ít nhất 50% tín chỉ."
+    },
+    "eligibility": {
+      "audience": {
+        "value": "Công dân ngoài EU/EEA, thuộc các nước được liệt kê trên trang học bổng.",
+        "evidence_quote": "Đối tượng: Công dân ngoài EU/EEA, thuộc các nước được liệt kê trên trang học bổng."
+      },
+      "requirements": {
+        "value": "Đã được nhận (kể cả tạm thời) vào chương trình thạc sĩ UT đủ điều kiện, nhập học tháng 09/2027; loại trừ chương trình của khoa ITC và chương trình dự bị thạc sĩ. Chưa từng tốt nghiệp chương trình nào của UT và không phải sinh viên UT hiện tại. Không thuộc diện học phí luật định và không đủ điều kiện vay sinh viên Hà Lan. Thuộc nhóm 5–10% đứng đầu khóa tốt nghiệp tại trường đã học.",
+        "evidence_quote": "Điều kiện: Đã được nhận (kể cả tạm thời) vào chương trình thạc sĩ UT đủ điều kiện, nhập học tháng 09/2027; loại trừ chương trình của khoa ITC và chương trình dự bị thạc sĩ. Chưa từng tốt nghiệp chương trình nào của UT và không phải sinh viên UT hiện tại. Không thuộc diện học phí luật định và không đủ điều kiện vay sinh viên Hà Lan. Thuộc nhóm 5–10% đứng đầu khóa tốt nghiệp tại trường đã học."
+      },
+      "gpa_requirement": {
+        "value": "Không nêu ngưỡng GPA; nguồn dùng thứ hạng trong khóa.",
+        "evidence_quote": "GPA tối thiểu: Không nêu ngưỡng GPA; nguồn dùng thứ hạng trong khóa."
+      },
+      "ielts_requirement": {
+        "value": "IELTS Academic 6.5 tổng điểm và 6.0 ở từng phần thi; hoặc TOEFL iBT thi trước tháng 01/2026 đạt 100 tổng điểm và 25 ở từng phần thi; hoặc chứng chỉ khác UT chấp nhận và đạt ngưỡng riêng (TOEFL iBT thang mới, Cambridge C1/C2, PTE Academic, LanguageCert Academic); hoặc thuộc diện miễn chính thức của UT.",
+        "evidence_quote": "IELTS tối thiểu: IELTS Academic 6.5 tổng điểm và 6.0 ở từng phần thi; hoặc TOEFL iBT thi trước tháng 01/2026 đạt 100 tổng điểm và 25 ở từng phần thi; hoặc chứng chỉ khác UT chấp nhận và đạt ngưỡng riêng (TOEFL iBT thang mới, Cambridge C1/C2, PTE Academic, LanguageCert Academic); hoặc thuộc diện miễn chính thức của UT."
+      }
+    },
+    "deadlines": {
+      "value": [
+        {
+          "stage": "scholarship_application",
+          "date_text": "15/10/2026 đến 01/04/2027",
+          "time_text": "16:00",
+          "timezone": "CET",
+          "note": null,
+          "verification_required": false,
+          "evidence_quote": "Hạn: nộp đơn học bổng từ 15/10/2026 đến 01/04/2027 (16:00 CET)."
+        }
+      ],
+      "evidence_quote": "Hạn: nộp đơn học bổng từ 15/10/2026 đến 01/04/2027 (16:00 CET)."
+    },
+    "source_url": {
+      "value": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship",
+      "evidence_quote": "Nguồn: https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship"
+    }
+  },
+  {
+    "name": {
+      "value": "Commonwealth Shared Scholarships",
+      "evidence_quote": "Tên: Commonwealth Shared Scholarships"
+    },
+    "provider": {
+      "value": "Commonwealth Scholarship Commission in the UK (CSC); các đại học Anh tham gia",
+      "evidence_quote": "Đơn vị: Commonwealth Scholarship Commission in the UK (CSC); các đại học Anh tham gia"
+    },
+    "country": {
+      "value": "Vương quốc Anh",
+      "evidence_quote": "Quốc gia: Vương quốc Anh"
+    },
+    "study_level": {
+      "value": "Thạc sĩ toàn thời gian",
+      "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian"
+    },
+    "benefits": {
+      "value": "Vé máy bay khứ hồi, toàn bộ học phí, trợ cấp 1.712 GBP/tháng (2.000 GBP/tháng tại khu vực London), hỗ trợ luận văn và đi lại phục vụ học tập khi phù hợp. Thường kéo dài 12 tháng.",
+      "evidence_quote": "Quyền lợi: Vé máy bay khứ hồi, toàn bộ học phí, trợ cấp 1.712 GBP/tháng (2.000 GBP/tháng tại khu vực London), hỗ trợ luận văn và đi lại phục vụ học tập khi phù hợp. Thường kéo dài 12 tháng."
+    },
+    "eligibility": {
+      "audience": {
+        "value": "Công dân một nước trong danh sách, hoặc người được một nước trong danh sách cấp quy chế tị nạn; đồng thời thường trú tại một nước trong danh sách. Danh sách: Bangladesh, Belize, Botswana, Dominica, Eswatini, Fiji, Gabon, Ghana, Grenada, Guyana, Ấn Độ, Jamaica, Kenya, Kiribati, Lesotho, Malawi, Malaysia, Maldives, Mauritius, Montserrat, Mozambique, Namibia, Nauru, Nigeria, Pakistan, Papua New Guinea, Rwanda, Saint Helena, Saint Lucia, Saint Vincent và Grenadines, Samoa, Sierra Leone, Quần đảo Solomon, Nam Phi, Sri Lanka, Tanzania, Gambia, Togo, Tonga, Tuvalu, Uganda, Vanuatu, Zambia.",
+        "evidence_quote": "Đối tượng: Công dân một nước trong danh sách, hoặc người được một nước trong danh sách cấp quy chế tị nạn; đồng thời thường trú tại một nước trong danh sách. Danh sách: Bangladesh, Belize, Botswana, Dominica, Eswatini, Fiji, Gabon, Ghana, Grenada, Guyana, Ấn Độ, Jamaica, Kenya, Kiribati, Lesotho, Malawi, Malaysia, Maldives, Mauritius, Montserrat, Mozambique, Namibia, Nauru, Nigeria, Pakistan, Papua New Guinea, Rwanda, Saint Helena, Saint Lucia, Saint Vincent và Grenadines, Samoa, Sierra Leone, Quần đảo Solomon, Nam Phi, Sri Lanka, Tanzania, Gambia, Togo, Tonga, Tuvalu, Uganda, Vanuatu, Zambia."
+      },
+      "requirements": {
+        "value": "Đến tháng 09/2027 có bằng đại học đầu tiên từ hạng 2:1 trở lên, hoặc hạng 2:2 kèm bằng sau đại học liên quan (thường là thạc sĩ). Chưa từng học hoặc làm việc từ một năm học trở lên tại nước thu nhập cao. Không đủ khả năng tài chính để học tại Anh nếu không có học bổng. Sẵn sàng bắt đầu học tại Anh khi năm học tháng 09/2027 bắt đầu. Phải đồng thời đăng ký khóa học được duyệt tại đại học tham gia. Có quy định loại trừ đối với nhân viên, cựu nhân viên và người thân của nhân viên Chính phủ Anh; cựu nhân viên có thể nộp sau ba năm nghỉ việc.",
+        "evidence_quote": "Điều kiện: Đến tháng 09/2027 có bằng đại học đầu tiên từ hạng 2:1 trở lên, hoặc hạng 2:2 kèm bằng sau đại học liên quan (thường là thạc sĩ). Chưa từng học hoặc làm việc từ một năm học trở lên tại nước thu nhập cao. Không đủ khả năng tài chính để học tại Anh nếu không có học bổng. Sẵn sàng bắt đầu học tại Anh khi năm học tháng 09/2027 bắt đầu. Phải đồng thời đăng ký khóa học được duyệt tại đại học tham gia. Có quy định loại trừ đối với nhân viên, cựu nhân viên và người thân của nhân viên Chính phủ Anh; cựu nhân viên có thể nộp sau ba năm nghỉ việc."
+      },
+      "gpa_requirement": {
+        "value": "Không nêu GPA; nguồn dùng hạng bằng theo hệ Anh.",
+        "evidence_quote": "GPA tối thiểu: Không nêu GPA; nguồn dùng hạng bằng theo hệ Anh."
+      },
+      "ielts_requirement": {
+        "value": "Không nêu ngưỡng chung; theo yêu cầu của từng khóa học.",
+        "evidence_quote": "IELTS tối thiểu: Không nêu ngưỡng chung; theo yêu cầu của từng khóa học."
+      }
+    },
+    "deadlines": {
+      "value": [
+        {
+          "stage": "scholarship_application",
+          "date_text": "10/12/2026",
+          "time_text": "16:00",
+          "timezone": "GMT",
+          "note": null,
+          "application_status": "closed",
+          "verification_required": true,
+          "verification_note": "Cần xác minh trạng thái mở đơn trên trang chính thức.",
+          "evidence_quote": "Hạn: nộp đơn học bổng trước 16:00 GMT ngày 10/12/2026; trang chính thức ghi đợt này đã đóng."
+        }
+      ],
+      "evidence_quote": "Hạn: nộp đơn học bổng trước 16:00 GMT ngày 10/12/2026; trang chính thức ghi đợt này đã đóng."
+    },
+    "source_url": {
+      "value": "https://cscuk.fcdo.gov.uk/commonwealth-shared-scholarships-applications/",
+      "evidence_quote": "Nguồn: https://cscuk.fcdo.gov.uk/commonwealth-shared-scholarships-applications/"
+    }
+  },
+  {
+    "name": {
+      "value": "Fulbright Vietnamese Student Program",
+      "evidence_quote": "Tên: Fulbright Vietnamese Student Program"
+    },
+    "provider": {
+      "value": "Phái đoàn Ngoại giao Hoa Kỳ tại Việt Nam",
+      "evidence_quote": "Đơn vị: Phái đoàn Ngoại giao Hoa Kỳ tại Việt Nam"
+    },
+    "country": {
+      "value": "Hoa Kỳ",
+      "evidence_quote": "Quốc gia: Hoa Kỳ"
+    },
+    "study_level": {
+      "value": "Thạc sĩ",
+      "evidence_quote": "Bậc học: Thạc sĩ"
+    },
+    "benefits": {
+      "value": "Toàn bộ học phí, trợ cấp sinh hoạt hằng tháng, bảo hiểm y tế trong thời gian học và vé máy bay khứ hồi; khoảng 20 suất mỗi năm.",
+      "evidence_quote": "Quyền lợi: Toàn bộ học phí, trợ cấp sinh hoạt hằng tháng, bảo hiểm y tế trong thời gian học và vé máy bay khứ hồi; khoảng 20 suất mỗi năm."
+    },
+    "eligibility": {
+      "audience": {
+        "value": "Công dân Việt Nam, không mang hai quốc tịch và cư trú ở Việt Nam trong suốt quá trình dự tuyển.",
+        "evidence_quote": "Đối tượng: Công dân Việt Nam, không mang hai quốc tịch và cư trú ở Việt Nam trong suốt quá trình dự tuyển."
+      },
+      "requirements": {
+        "value": "Đã tốt nghiệp đại học. Có ít nhất 2 năm kinh nghiệm làm việc sau khi tốt nghiệp đại học, tính đến thời điểm nộp hồ sơ. Hỗ trợ tất cả các ngành, trừ y dược, nha khoa và y tá.",
+        "evidence_quote": "Điều kiện: Đã tốt nghiệp đại học. Có ít nhất 2 năm kinh nghiệm làm việc sau khi tốt nghiệp đại học, tính đến thời điểm nộp hồ sơ. Hỗ trợ tất cả các ngành, trừ y dược, nha khoa và y tá."
+      },
+      "gpa_requirement": {
+        "value": "Không nêu trong thông báo.",
+        "evidence_quote": "GPA tối thiểu: Không nêu trong thông báo."
+      },
+      "ielts_requirement": {
+        "value": "IELTS từ 6.5; hoặc TOEFL iBT từ 80; hoặc TOEFL Essentials từ 8.5; hoặc Duolingo từ 110.",
+        "evidence_quote": "IELTS tối thiểu: IELTS từ 6.5; hoặc TOEFL iBT từ 80; hoặc TOEFL Essentials từ 8.5; hoặc Duolingo từ 110."
+      }
+    },
+    "deadlines": {
+      "value": [
+        {
+          "stage": "scholarship_application",
+          "date_text": "15/04/2026",
+          "time_text": "17:00",
+          "timezone": null,
+          "note": null,
+          "verification_required": false,
+          "evidence_quote": "Hạn: nộp đơn học bổng trước 17:00 ngày 15/04/2026 cho năm học 2027-2028."
+        }
+      ],
+      "evidence_quote": "Hạn: nộp đơn học bổng trước 17:00 ngày 15/04/2026 cho năm học 2027-2028."
+    },
+    "source_url": {
+      "value": "https://hcmus.edu.vn/wp-content/uploads/2026/02/Thong-bao-ve-Chuong-trinh-thac-sy-Fulbright-VNese-1.pdf",
+      "evidence_quote": "Nguồn: https://hcmus.edu.vn/wp-content/uploads/2026/02/Thong-bao-ve-Chuong-trinh-thac-sy-Fulbright-VNese-1.pdf"
+    }
+  },
+  {
+    "name": {
+      "value": "France Excellence Eiffel Scholarship – PhD component",
+      "evidence_quote": "Tên: France Excellence Eiffel Scholarship – PhD component"
+    },
+    "provider": {
+      "value": "Bộ Châu Âu và Ngoại giao Pháp; Campus France quản lý",
+      "evidence_quote": "Đơn vị: Bộ Châu Âu và Ngoại giao Pháp; Campus France quản lý"
+    },
+    "country": {
+      "value": "Pháp",
+      "evidence_quote": "Quốc gia: Pháp"
+    },
+    "study_level": {
+      "value": "Tiến sĩ",
+      "evidence_quote": "Bậc học: Tiến sĩ"
+    },
+    "benefits": {
+      "value": "Trợ cấp 2.000 EUR/tháng, hỗ trợ đi lại quốc tế và nội địa, bảo hiểm, tìm chỗ ở và hoạt động văn hóa. Chương trình không chi trả học phí.",
+      "evidence_quote": "Quyền lợi: Trợ cấp 2.000 EUR/tháng, hỗ trợ đi lại quốc tế và nội địa, bảo hiểm, tìm chỗ ở và hoạt động văn hóa. Chương trình không chi trả học phí."
+    },
+    "eligibility": {
+      "audience": {
+        "value": "Ứng viên quốc tế không mang quốc tịch Pháp; người có hai quốc tịch, trong đó có quốc tịch Pháp, không đủ điều kiện.",
+        "evidence_quote": "Đối tượng: Ứng viên quốc tế không mang quốc tịch Pháp; người có hai quốc tịch, trong đó có quốc tịch Pháp, không đủ điều kiện."
+      },
+      "requirements": {
+        "value": "Không quá 35 tuổi ở bậc tiến sĩ. Thuộc một trong bảy lĩnh vực: Sinh học và Sức khỏe; Chuyển đổi sinh thái; Toán học và Công nghệ số; Khoa học kỹ thuật; Lịch sử, ngôn ngữ và văn minh Pháp; Luật và Khoa học chính trị; Kinh tế và Quản lý. Hồ sơ phải do một cơ sở giáo dục đại học Pháp nộp, ứng viên không tự nộp. Chỉ nhận người nộp lần đầu ở bậc tiến sĩ. Người đang học tại Pháp vẫn được xét ở bậc tiến sĩ, ưu tiên người đang học ở nước ngoài. Suất 12 hoặc 18 tháng mở cho mọi ứng viên; suất 36 tháng chỉ dành cho người chưa học tại Pháp và chưa ghi danh ở cơ sở Pháp.",
+        "evidence_quote": "Điều kiện: Không quá 35 tuổi ở bậc tiến sĩ. Thuộc một trong bảy lĩnh vực: Sinh học và Sức khỏe; Chuyển đổi sinh thái; Toán học và Công nghệ số; Khoa học kỹ thuật; Lịch sử, ngôn ngữ và văn minh Pháp; Luật và Khoa học chính trị; Kinh tế và Quản lý. Hồ sơ phải do một cơ sở giáo dục đại học Pháp nộp, ứng viên không tự nộp. Chỉ nhận người nộp lần đầu ở bậc tiến sĩ. Người đang học tại Pháp vẫn được xét ở bậc tiến sĩ, ưu tiên người đang học ở nước ngoài. Suất 12 hoặc 18 tháng mở cho mọi ứng viên; suất 36 tháng chỉ dành cho người chưa học tại Pháp và chưa ghi danh ở cơ sở Pháp."
+      },
+      "gpa_requirement": {
+        "value": "Không nêu trong các trang nguồn đã thu thập.",
+        "evidence_quote": "GPA tối thiểu: Không nêu trong các trang nguồn đã thu thập."
+      },
+      "ielts_requirement": {
+        "value": "Không nêu trong các trang nguồn đã thu thập.",
+        "evidence_quote": "IELTS tối thiểu: Không nêu trong các trang nguồn đã thu thập."
+      }
+    },
+    "deadlines": {
+      "value": [
+        {
+          "stage": "scholarship_application",
+          "date_text": "06/01/2027",
+          "time_text": null,
+          "timezone": null,
+          "note": "hạn nội bộ của từng trường sớm hơn.",
+          "verification_required": false,
+          "evidence_quote": "Hạn: cơ sở Pháp nộp đơn học bổng cho Campus France đến hết 06/01/2027; hạn nội bộ của từng trường sớm hơn."
+        }
+      ],
+      "evidence_quote": "Hạn: cơ sở Pháp nộp đơn học bổng cho Campus France đến hết 06/01/2027; hạn nội bộ của từng trường sớm hơn."
+    },
+    "source_url": {
+      "value": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
+      "evidence_quote": "Nguồn: https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program"
+    }
+  },
+  {
+    "name": {
+      "value": "Học bổng Giả Lập DEMO",
+      "evidence_quote": "Tên: Học bổng Giả Lập DEMO"
+    },
+    "provider": {
+      "value": "Đơn vị giả lập phục vụ kiểm thử, không có thật",
+      "evidence_quote": "Đơn vị: Đơn vị giả lập phục vụ kiểm thử, không có thật"
+    },
+    "country": {
+      "value": "Việt Nam",
+      "evidence_quote": "Quốc gia: Việt Nam"
+    },
+    "study_level": {
+      "value": "Thạc sĩ toàn thời gian",
+      "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian"
+    },
+    "benefits": {
+      "value": "Quyền lợi giả lập: miễn 50% học phí trong một năm.",
+      "evidence_quote": "Quyền lợi: Quyền lợi giả lập: miễn 50% học phí trong một năm."
+    },
+    "eligibility": {
+      "audience": {
+        "value": "Ứng viên mọi quốc gia.",
+        "evidence_quote": "Đối tượng: Ứng viên mọi quốc gia."
+      },
+      "requirements": {
+        "value": "Hồ sơ phải được nộp chậm nhất ngày 31/03/2027.",
+        "evidence_quote": "Điều kiện: Hồ sơ phải được nộp chậm nhất ngày 31/03/2027."
+      },
+      "gpa_requirement": {
+        "value": "3.0/4.0",
+        "evidence_quote": "GPA đầu vào tối thiểu: 3.0/4.0"
+      },
+      "ielts_requirement": {
+        "value": "6.5",
+        "evidence_quote": "IELTS tối thiểu: 6.5"
+      }
+    },
+    "deadlines": {
+      "value": [
+        {
+          "stage": "scholarship_application",
+          "date_text": "31/03/2027",
+          "time_text": null,
+          "timezone": null,
+          "note": null,
+          "verification_required": false,
+          "evidence_quote": "Hạn: nộp đơn học bổng đến hết ngày 31/03/2027."
+        }
+      ],
+      "evidence_quote": "Hạn: nộp đơn học bổng đến hết ngày 31/03/2027."
+    },
+    "source_url": {
+      "value": "https://example.org/hoc-bong-gia-lap-demo",
+      "evidence_quote": "Nguồn: https://example.org/hoc-bong-gia-lap-demo"
+    }
+  }
+]

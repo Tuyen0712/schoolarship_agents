@@ -1,0 +1,379 @@
+{
+  "id": "commonwealth-shared",
+  "status": "approved",
+  "created_at": "2026-12-20T12:31:37+00:00",
+  "source": {
+    "location": "https://cscuk.fcdo.gov.uk/commonwealth-shared-scholarships-applications/",
+    "retrieved_at": "2026-12-20",
+    "focus": "",
+    "pages": null,
+    "summary": true
+  },
+  "document_sha256": "26443cceab1346003e4b37799dbc6d01d0aaf0ac44ce4b253a692661c1ea31b1",
+  "document": "Tên: Commonwealth Shared Scholarships\nĐơn vị: Commonwealth Scholarship Commission in the UK (CSC); các đại học Anh tham gia\nQuốc gia: Vương quốc Anh\nBậc học: Thạc sĩ toàn thời gian\nQuyền lợi: Vé máy bay khứ hồi, toàn bộ học phí, trợ cấp 1.712 GBP/tháng (2.000 GBP/tháng tại khu vực London), hỗ trợ luận văn và đi lại phục vụ học tập khi phù hợp. Thường kéo dài 12 tháng.\nĐối tượng: Công dân một nước trong danh sách, hoặc người được một nước trong danh sách cấp quy chế tị nạn; đồng thời thường trú tại một nước trong danh sách. Danh sách: Bangladesh, Belize, Botswana, Dominica, Eswatini, Fiji, Gabon, Ghana, Grenada, Guyana, Ấn Độ, Jamaica, Kenya, Kiribati, Lesotho, Malawi, Malaysia, Maldives, Mauritius, Montserrat, Mozambique, Namibia, Nauru, Nigeria, Pakistan, Papua New Guinea, Rwanda, Saint Helena, Saint Lucia, Saint Vincent và Grenadines, Samoa, Sierra Leone, Quần đảo Solomon, Nam Phi, Sri Lanka, Tanzania, Gambia, Togo, Tonga, Tuvalu, Uganda, Vanuatu, Zambia.\nĐiều kiện: Đến tháng 09/2027 có bằng đại học đầu tiên từ hạng 2:1 trở lên, hoặc hạng 2:2 kèm bằng sau đại học liên quan (thường là thạc sĩ). Chưa từng học hoặc làm việc từ một năm học trở lên tại nước thu nhập cao. Không đủ khả năng tài chính để học tại Anh nếu không có học bổng. Sẵn sàng bắt đầu học tại Anh khi năm học tháng 09/2027 bắt đầu. Phải đồng thời đăng ký khóa học được duyệt tại đại học tham gia. Có quy định loại trừ đối với nhân viên, cựu nhân viên và người thân của nhân viên Chính phủ Anh; cựu nhân viên có thể nộp sau ba năm nghỉ việc.\nHạn: nộp đơn học bổng trước 16:00 GMT ngày 10/12/2026; trang chính thức ghi đợt này đã đóng.\nGPA tối thiểu: Không nêu GPA; nguồn dùng hạng bằng theo hệ Anh.\nIELTS tối thiểu: Không nêu ngưỡng chung; theo yêu cầu của từng khóa học.\nNguồn: https://cscuk.fcdo.gov.uk/commonwealth-shared-scholarships-applications/\nThời điểm thu thập: 20/12/2026\n",
+  "used_lines": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "scholarship": null,
+  "scholarship_checks": {
+    "requires_review": false,
+    "fields": []
+  },
+  "critic_used": true,
+  "extraction": {
+    "rules": [
+      {
+        "id": "r1",
+        "description": "Bậc học thạc sĩ",
+        "condition_type": "mandatory",
+        "field": "target_degree",
+        "operator": "equals",
+        "values": [
+          "master"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian"
+      },
+      {
+        "id": "r2",
+        "description": "Học toàn thời gian",
+        "condition_type": "mandatory",
+        "field": "full_time",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian"
+      },
+      {
+        "id": "r3",
+        "description": "Công dân một nước trong danh sách hoặc được cấp quy chế tị nạn",
+        "condition_type": "mandatory",
+        "field": "citizenship",
+        "operator": "in",
+        "values": [
+          "Bangladesh",
+          "Belize",
+          "Botswana",
+          "Dominica",
+          "Eswatini",
+          "Fiji",
+          "Gabon",
+          "Ghana",
+          "Grenada",
+          "Guyana",
+          "Ấn Độ",
+          "Jamaica",
+          "Kenya",
+          "Kiribati",
+          "Lesotho",
+          "Malawi",
+          "Malaysia",
+          "Maldives",
+          "Mauritius",
+          "Montserrat",
+          "Mozambique",
+          "Namibia",
+          "Nauru",
+          "Nigeria",
+          "Pakistan",
+          "Papua New Guinea",
+          "Rwanda",
+          "Saint Helena",
+          "Saint Lucia",
+          "Saint Vincent và Grenadines",
+          "Samoa",
+          "Sierra Leone",
+          "Quần đảo Solomon",
+          "Nam Phi",
+          "Sri Lanka",
+          "Tanzania",
+          "Gambia",
+          "Togo",
+          "Tonga",
+          "Tuvalu",
+          "Uganda",
+          "Vanuatu",
+          "Zambia"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Công dân một nước trong danh sách, hoặc người được một nước trong danh sách cấp quy chế tị nạn"
+      },
+      {
+        "id": "r4",
+        "description": "Được một nước trong danh sách cấp quy chế tị nạn",
+        "condition_type": "mandatory",
+        "field": "refugee_status_granted",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "hoặc người được một nước trong danh sách cấp quy chế tị nạn"
+      },
+      {
+        "id": "r5",
+        "description": "Thường trú tại một nước trong danh sách",
+        "condition_type": "mandatory",
+        "field": "permanent_residence_country",
+        "operator": "in",
+        "values": [
+          "Bangladesh",
+          "Belize",
+          "Botswana",
+          "Dominica",
+          "Eswatini",
+          "Fiji",
+          "Gabon",
+          "Ghana",
+          "Grenada",
+          "Guyana",
+          "Ấn Độ",
+          "Jamaica",
+          "Kenya",
+          "Kiribati",
+          "Lesotho",
+          "Malawi",
+          "Malaysia",
+          "Maldives",
+          "Mauritius",
+          "Montserrat",
+          "Mozambique",
+          "Namibia",
+          "Nauru",
+          "Nigeria",
+          "Pakistan",
+          "Papua New Guinea",
+          "Rwanda",
+          "Saint Helena",
+          "Saint Lucia",
+          "Saint Vincent và Grenadines",
+          "Samoa",
+          "Sierra Leone",
+          "Quần đảo Solomon",
+          "Nam Phi",
+          "Sri Lanka",
+          "Tanzania",
+          "Gambia",
+          "Togo",
+          "Tonga",
+          "Tuvalu",
+          "Uganda",
+          "Vanuatu",
+          "Zambia"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "thường trú tại một nước trong danh sách."
+      },
+      {
+        "id": "r6",
+        "description": "Bằng đại học đầu tiên từ hạng 2:1 trở lên",
+        "condition_type": "mandatory",
+        "field": "uk_degree_class",
+        "operator": "in",
+        "values": [
+          "first",
+          "upper_second"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Đến tháng 09/2027 có bằng đại học đầu tiên từ hạng 2:1 trở lên"
+      },
+      {
+        "id": "r7",
+        "description": "Bằng đại học hạng 2:2",
+        "condition_type": "mandatory",
+        "field": "uk_degree_class",
+        "operator": "equals",
+        "values": [
+          "lower_second"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "hoặc hạng 2:2"
+      },
+      {
+        "id": "r8",
+        "description": "Có bằng sau đại học liên quan",
+        "condition_type": "mandatory",
+        "field": "relevant_postgraduate_degree",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "kèm bằng sau đại học liên quan (thường là thạc sĩ)."
+      },
+      {
+        "id": "r9",
+        "description": "Chưa từng học hoặc làm việc từ một năm học trở lên tại nước thu nhập cao",
+        "condition_type": "mandatory",
+        "field": "high_income_country_year",
+        "operator": "equals",
+        "values": [
+          "false"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Chưa từng học hoặc làm việc từ một năm học trở lên tại nước thu nhập cao."
+      },
+      {
+        "id": "r10",
+        "description": "Không đủ khả năng tài chính để học tại Anh nếu không có học bổng",
+        "condition_type": "mandatory",
+        "field": "financial_need",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Không đủ khả năng tài chính để học tại Anh nếu không có học bổng."
+      },
+      {
+        "id": "r11",
+        "description": "Sẵn sàng bắt đầu học tại Anh khi năm học tháng 09/2027 bắt đầu",
+        "condition_type": "mandatory",
+        "field": "available_at_start",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Sẵn sàng bắt đầu học tại Anh khi năm học tháng 09/2027 bắt đầu."
+      },
+      {
+        "id": "r12",
+        "description": "Đồng thời đăng ký khóa học được duyệt tại đại học tham gia",
+        "condition_type": "mandatory",
+        "field": "program_application_submitted",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Phải đồng thời đăng ký khóa học được duyệt tại đại học tham gia."
+      },
+      {
+        "id": "r13",
+        "description": "Không thuộc diện nhân viên, cựu nhân viên và người thân của nhân viên Chính phủ Anh",
+        "condition_type": "mandatory",
+        "field": "host_government_relation",
+        "operator": "equals",
+        "values": [
+          "false"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Có quy định loại trừ đối với nhân viên, cựu nhân viên và người thân của nhân viên Chính phủ Anh; cựu nhân viên có thể nộp sau ba năm nghỉ việc."
+      },
+      {
+        "id": "r14",
+        "description": "Cựu nhân viên Chính phủ Anh đã nghỉ việc từ ba năm trở lên",
+        "condition_type": "mandatory",
+        "field": "other",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "cựu nhân viên có thể nộp sau ba năm nghỉ việc."
+      }
+    ],
+    "groups": [
+      {
+        "id": "g_citizenship",
+        "operator": "OR",
+        "members": [
+          "r3",
+          "r4"
+        ]
+      },
+      {
+        "id": "g_degree_path",
+        "operator": "OR",
+        "members": [
+          "r6",
+          "g_degree_2_2"
+        ]
+      },
+      {
+        "id": "g_degree_2_2",
+        "operator": "AND",
+        "members": [
+          "r7",
+          "r8"
+        ]
+      },
+      {
+        "id": "g_government_relation",
+        "operator": "OR",
+        "members": [
+          "r13",
+          "r14"
+        ]
+      },
+      {
+        "id": "root_group",
+        "operator": "AND",
+        "members": [
+          "r1",
+          "r2",
+          "g_citizenship",
+          "r5",
+          "g_degree_path",
+          "r9",
+          "r10",
+          "r11",
+          "r12",
+          "g_government_relation"
+        ]
+      }
+    ],
+    "root_group": "root_group"
+  },
+  "outcome": "reused",
+  "conditions": [],
+  "discussion": [],
+  "short_texts": {
+    "r1": "Dự tuyển bậc thạc sĩ",
+    "r3": "Là công dân một nước trong danh sách (không có Việt Nam)",
+    "r5": "Thường trú tại một nước trong danh sách (không có Việt Nam)",
+    "r6": "Có bằng đại học hạng 2:1 trở lên theo hệ Anh",
+    "r7": "Có bằng đại học hạng 2:2 theo hệ Anh",
+    "r8": "Có thêm bằng sau đại học liên quan",
+    "r12": "Đã đăng ký khóa học được duyệt tại đại học tham gia",
+    "r13": "Không phải nhân viên, cựu nhân viên hay người thân của nhân viên Chính phủ Anh",
+    "r14": "Là cựu nhân viên Chính phủ Anh đã nghỉ việc từ ba năm trở lên"
+  },
+  "quote_translations": {},
+  "admin_fields": {
+    "name": "Commonwealth Shared Scholarships",
+    "provider": "Commonwealth Scholarship Commission in the UK (CSC)",
+    "country": "Vương quốc Anh",
+    "deadlines": "10/12/2026",
+    "level": "master",
+    "funding": "full",
+    "funding_value": "Học phí + 1.712 GBP/tháng",
+    "region": "Châu Âu",
+    "code": "CSC",
+    "benefits": "Học phí: được trả toàn bộ; Tiền sinh hoạt: 1.712 GBP/tháng, hoặc 2.000 GBP/tháng nếu học ở khu vực London; Vé máy bay: một lượt đi và một lượt về; Làm luận văn: hỗ trợ một phần chi phí nếu chương trình có luận văn; Đi lại phục vụ việc học: hỗ trợ các chuyến đi trong hoặc ngoài nước Anh; Xét nghiệm lao: hỗ trợ một phần nếu visa yêu cầu, cần giữ hóa đơn; Trợ cấp nuôi con: chỉ cho người một mình nuôi con dưới 16 tuổi sống cùng tại Anh; Hỗ trợ người khuyết tật: có thể được thêm tiền sau khi đánh giá nhu cầu",
+    "remarks": "Danh sách nước đủ điều kiện không có Việt Nam; Đợt này đã đóng đơn ngày 10/12/2026; Không được đi làm thêm nếu CSC chưa đồng ý",
+    "intro": "Học bổng do Chính phủ Anh và các trường đại học Anh cùng chi trả, cho sinh viên các nước Khối Thịnh vượng chung không đủ khả năng tài chính. Dùng để học một chương trình thạc sĩ tại Anh, thường kéo dài 12 tháng.",
+    "not_covered": "Người đi cùng: không trả vé máy bay, trợ cấp nuôi con chỉ bù một phần; Các khoản visa khác: nguồn không ghi được chi trả, hãy hỏi lại",
+    "steps": "Nộp hồ sơ vào một khóa thạc sĩ được duyệt của trường tham gia; Chuẩn bị hộ chiếu, bảng điểm và ít nhất hai thư giới thiệu; Nộp đơn học bổng trên cổng CSC Central, không mất phí; Trường chọn và đề cử ứng viên cho CSC",
+    "terms": "CSC: Ủy ban Học bổng Khối Thịnh vượng chung, đơn vị quản lý học bổng; Khối Thịnh vượng chung: nhóm nước phần lớn từng thuộc Anh, Việt Nam không nằm trong nhóm này",
+    "info_sources": "https://cscuk.fcdo.gov.uk/commonwealth-shared-scholarships-applications/"
+  },
+  "reused_from": "experiments/results/critic_20261220_153121/run_01.json",
+  "corrections": [],
+  "usage": {
+    "llm_calls": 0,
+    "total_tokens": 0
+  }
+}

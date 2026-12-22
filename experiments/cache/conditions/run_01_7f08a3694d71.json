@@ -1,0 +1,105 @@
+{
+  "document_title": "Tên: Erasmus Mundus Joint Master – European Interdisciplinary Master African Studies (EIMAS)",
+  "run": 1,
+  "model": "gemini-3.5-flash-lite",
+  "conditions": [
+    {
+      "id": "C1",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Có bằng cử nhân",
+      "applies_when": ""
+    },
+    {
+      "id": "C2",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Hoặc đang học năm cuối và tốt nghiệp trước khi chương trình thạc sĩ bắt đầu",
+      "applies_when": ""
+    },
+    {
+      "id": "C3",
+      "clause_number": 4,
+      "kind": "selection",
+      "condition": "Bằng cử nhân thuộc khối khoa học xã hội hoặc nhân văn, ví dụ ngôn ngữ và văn hóa châu Phi, lịch sử, khoa học chính trị, xã hội học, địa lý",
+      "applies_when": ""
+    },
+    {
+      "id": "C4",
+      "clause_number": 5,
+      "kind": "selection",
+      "condition": "Người học ngành khác vẫn được xét nếu hồ sơ đủ thuyết phục",
+      "applies_when": ""
+    },
+    {
+      "id": "C5",
+      "clause_number": 6,
+      "kind": "requirement",
+      "condition": "Kết quả bậc cử nhân đạt loại \"rất tốt (B)\" theo bảng quy đổi điểm của chương trình",
+      "applies_when": ""
+    },
+    {
+      "id": "C6",
+      "clause_number": 7,
+      "kind": "requirement",
+      "condition": "Trình độ tiếng Anh C1",
+      "applies_when": ""
+    },
+    {
+      "id": "C7",
+      "clause_number": 7,
+      "kind": "requirement",
+      "condition": "Chứng minh bằng IELTS 7.0, hoặc TOEFL 95, hoặc chứng chỉ Cambridge C2 Proficiency",
+      "applies_when": ""
+    },
+    {
+      "id": "C8",
+      "clause_number": 8,
+      "kind": "requirement",
+      "condition": "Người bản ngữ được miễn yêu cầu tiếng Anh",
+      "applies_when": ""
+    },
+    {
+      "id": "C9",
+      "clause_number": 8,
+      "kind": "requirement",
+      "condition": "Người đến từ hoặc có bằng đại học từ các nước trong danh sách của chương trình được miễn yêu cầu tiếng Anh",
+      "applies_when": ""
+    },
+    {
+      "id": "C10",
+      "clause_number": 9,
+      "kind": "requirement",
+      "condition": "Ngoài các trường hợp được quy định, không có ngoại lệ nào khác về yêu cầu tiếng Anh",
+      "applies_when": ""
+    }
+  ],
+  "notes": {
+    "skipped_clauses": [],
+    "unsplit_clauses": [],
+    "never_read": []
+  },
+  "api_calls": [
+    {
+      "attempt": 1,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-22T06:21:23.471647+00:00",
+      "finished_at": "2026-12-22T06:21:28.541978+00:00",
+      "duration_seconds": 5.082638,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "2BYqa8CEE5PNrfcPgemIuQw",
+      "tokens": {
+        "input_tokens": 1047,
+        "output_tokens": 700,
+        "total_tokens": 1747,
+        "cached_input_tokens": null,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    }
+  ]
+}

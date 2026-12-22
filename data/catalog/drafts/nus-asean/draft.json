@@ -1,0 +1,211 @@
+{
+  "id": "nus-asean",
+  "status": "approved",
+  "created_at": "2026-12-20T12:31:36+00:00",
+  "source": {
+    "location": "https://www.scholars4dev.com/asean-undergraduate-scholarships-national-university-of-singapore/",
+    "retrieved_at": "2026-12-20",
+    "focus": "",
+    "pages": null,
+    "summary": true
+  },
+  "document_sha256": "0e7ba4cab6975ca7a74ec45874e32ccaa544648ca882f7df939e1655f22dc49d",
+  "document": "Tên: ASEAN Undergraduate Scholarship\nĐơn vị: National University of Singapore (NUS)\nQuốc gia: Singapore\nBậc học: Cử nhân toàn thời gian\nQuyền lợi: Miễn 100% học phí đã trợ cấp theo MOE Tuition Grant; hỗ trợ sinh hoạt 5.800 SGD/năm, chỗ ở 3.000 SGD/năm, máy tính 1.750 SGD một lần.\nĐối tượng: Công dân các nước ASEAN đủ điều kiện, bao gồm Việt Nam (không gồm Singapore).\nĐiều kiện: Kết quả trung học xuất sắc, có năng lực lãnh đạo và hoạt động ngoại khóa. Phải đăng ký chương trình cử nhân NUS; không áp dụng cho sinh viên chuyển trường. Để gia hạn cần GPA tối thiểu 3,50 hoặc tương đương và hạnh kiểm tốt. Nhận MOE Tuition Grant có nghĩa vụ làm việc 3 năm cho công ty đăng ký tại Singapore.\nHạn: 17/02/2027 đối với nhóm hồ sơ quốc tế/IB nêu trong thông báo.\nGPA đầu vào tối thiểu: Không công bố con số cụ thể.\nIELTS tối thiểu: Không công bố trong trang tóm tắt.\nNguồn: https://www.scholars4dev.com/asean-undergraduate-scholarships-national-university-of-singapore/\n",
+  "used_lines": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "scholarship": null,
+  "scholarship_checks": {
+    "requires_review": false,
+    "fields": []
+  },
+  "critic_used": true,
+  "extraction": {
+    "rules": [
+      {
+        "id": "rule_target_degree",
+        "description": "Bậc học cử nhân",
+        "condition_type": "mandatory",
+        "field": "target_degree",
+        "operator": "equals",
+        "values": [
+          "bachelor"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Bậc học: Cử nhân toàn thời gian"
+      },
+      {
+        "id": "rule_full_time",
+        "description": "Học toàn thời gian",
+        "condition_type": "mandatory",
+        "field": "full_time",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Bậc học: Cử nhân toàn thời gian"
+      },
+      {
+        "id": "rule_citizenship",
+        "description": "Công dân các nước ASEAN đủ điều kiện, bao gồm Việt Nam (không gồm Singapore)",
+        "condition_type": "mandatory",
+        "field": "citizenship",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "Công dân các nước ASEAN đủ điều kiện, bao gồm Việt Nam (không gồm Singapore)."
+      },
+      {
+        "id": "rule_academic_merit",
+        "description": "Kết quả trung học xuất sắc",
+        "condition_type": "selection",
+        "field": "academic_merit",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Điều kiện: Kết quả trung học xuất sắc, có năng lực lãnh đạo và hoạt động ngoại khóa."
+      },
+      {
+        "id": "rule_leadership",
+        "description": "Có năng lực lãnh đạo",
+        "condition_type": "selection",
+        "field": "leadership",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Điều kiện: Kết quả trung học xuất sắc, có năng lực lãnh đạo và hoạt động ngoại khóa."
+      },
+      {
+        "id": "rule_extracurricular",
+        "description": "Có hoạt động ngoại khóa",
+        "condition_type": "selection",
+        "field": "extracurricular",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Điều kiện: Kết quả trung học xuất sắc, có năng lực lãnh đạo và hoạt động ngoại khóa."
+      },
+      {
+        "id": "rule_program_application_submitted",
+        "description": "Phải đăng ký chương trình cử nhân NUS",
+        "condition_type": "mandatory",
+        "field": "program_application_submitted",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Phải đăng ký chương trình cử nhân NUS"
+      },
+      {
+        "id": "rule_transfer_student",
+        "description": "Không áp dụng cho sinh viên chuyển trường",
+        "condition_type": "mandatory",
+        "field": "transfer_student",
+        "operator": "equals",
+        "values": [
+          "false"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "không áp dụng cho sinh viên chuyển trường."
+      },
+      {
+        "id": "rule_renewal_gpa",
+        "description": "GPA tối thiểu 3,50 hoặc tương đương để gia hạn",
+        "condition_type": "renewal",
+        "field": "gpa",
+        "operator": "minimum",
+        "values": [
+          "3.50"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Để gia hạn cần GPA tối thiểu 3,50 hoặc tương đương và hạnh kiểm tốt."
+      },
+      {
+        "id": "rule_renewal_other",
+        "description": "Hạnh kiểm tốt để gia hạn",
+        "condition_type": "renewal",
+        "field": "other",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "Để gia hạn cần GPA tối thiểu 3,50 hoặc tương đương và hạnh kiểm tốt."
+      },
+      {
+        "id": "rule_obligation_work",
+        "description": "Nghĩa vụ làm việc 3 năm cho công ty đăng ký tại Singapore",
+        "condition_type": "obligation",
+        "field": "other",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "Nhận MOE Tuition Grant có nghĩa vụ làm việc 3 năm cho công ty đăng ký tại Singapore."
+      }
+    ],
+    "groups": [
+      {
+        "id": "root_group",
+        "operator": "AND",
+        "members": [
+          "rule_target_degree",
+          "rule_full_time",
+          "rule_citizenship",
+          "rule_program_application_submitted",
+          "rule_transfer_student"
+        ]
+      }
+    ],
+    "root_group": "root_group"
+  },
+  "outcome": "reused",
+  "conditions": [],
+  "discussion": [],
+  "short_texts": {
+    "rule_target_degree": "Dự tuyển bậc cử nhân",
+    "rule_citizenship": "Là công dân một nước ASEAN đủ điều kiện, có Việt Nam, không gồm Singapore",
+    "rule_program_application_submitted": "Đã đăng ký chương trình cử nhân của NUS",
+    "rule_transfer_student": "Không phải sinh viên chuyển trường"
+  },
+  "quote_translations": {},
+  "admin_fields": {
+    "name": "ASEAN Undergraduate Scholarship",
+    "provider": "National University of Singapore (NUS)",
+    "country": "Singapore",
+    "deadlines": "17/02/2027",
+    "level": "bachelor",
+    "funding": "full",
+    "funding_value": "100% học phí + sinh hoạt phí",
+    "region": "Đông Nam Á",
+    "code": "NUS",
+    "benefits": "Học phí: chính phủ Singapore trợ cấp một phần, học bổng trả hết phần còn lại; Tiền sinh hoạt: 5.800 SGD/năm; Tiền chỗ ở: 3.000 SGD/năm; Mua máy tính: 1.750 SGD, nhận một lần khi nhập học",
+    "remarks": "Bắt buộc nhận MOE Tuition Grant, nên sẽ có nghĩa vụ làm việc 3 năm; Phải giữ GPA từ 3,50 và hạnh kiểm tốt để được nhận tiếp; Bỏ học giữa chừng có thể phải trả lại tiền",
+    "intro": "Học bổng của Đại học Quốc gia Singapore (NUS) cho học sinh giỏi các nước ASEAN, có Việt Nam, vào học đại học toàn thời gian. Kéo dài theo thời gian học chuẩn của ngành.",
+    "not_covered": "Chi phí vượt mức trợ cấp: tiền ăn ở nhiều hơn số trên thì bạn tự trả; Vé máy bay, visa, bảo hiểm: nguồn không nhắc tới, hãy hỏi trường",
+    "steps": "Nộp hồ sơ vào đại học NUS, trường tự xét học bổng nên không cần đơn riêng; Nếu vào danh sách ngắn, bạn được mời phỏng vấn trong khoảng tháng 1 đến tháng 7; Xem kết quả vào giữa tháng 7",
+    "terms": "MOE Tuition Grant: khoản trợ cấp học phí của Bộ Giáo dục Singapore, đổi lại bạn phải làm việc 3 năm cho công ty đăng ký tại Singapore sau khi tốt nghiệp; GPA: điểm trung bình tích lũy",
+    "info_sources": "https://nus.edu.sg/oam/scholarships/scholarships-for-freshmen-international-students/asean-undergraduate-scholarship"
+  },
+  "reused_from": "experiments/results/critic_20261220_153121/run_01.json",
+  "corrections": [],
+  "usage": {
+    "llm_calls": 0,
+    "total_tokens": 0
+  }
+}

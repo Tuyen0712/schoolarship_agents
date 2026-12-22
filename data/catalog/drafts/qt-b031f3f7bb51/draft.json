@@ -1,0 +1,984 @@
+{
+  "id": "qt-b031f3f7bb51",
+  "status": "rejected",
+  "created_at": "2026-12-22T14:48:20+00:00",
+  "source": {
+    "location": "https://www.eimas.eu/en/application/students/index.html",
+    "retrieved_at": "2026-12-22T14:48:20+00:00",
+    "focus": "",
+    "pages": null
+  },
+  "document_sha256": "404d449bdca069eeceb932324251131fc2f6e5791cd97aadcf3c08cbc2c09916",
+  "document": "Bậc học: EUROPEAN INTERDISCIPLINARY MASTER AFRICAN STUDIES; The First Erasmus Mundus Joint Master Degree in African Studies;\nĐiều kiện: A Bachelor degree from a recognised university in the field of social sciences or humanities, e.g. African Languages and Cultures; Cultural Anthropology; Development Studies; Geography; History; Political Science; Public Administration; Study of Religion; Social Anthropology; Sociology; or convincing application of other academic disciplines; 1. Step: Academic performance: 30%; Motivation letter: 30%; Extracurricular performance: 30%; Recommendation letters: 10%; 2. Step: Written application: 60%; Interview performance: 40%; Final Selection; The threshold for applicants is 70%.\nGPA tối thiểu: A very good (B) overall grade for the Bachelor programme (see: https://www.studyineurope.eu/grades);\nYêu cầu ngoại ngữ: A very good command of English (Common European Framework of Reference for Languages (CEFR): C1). All applicants (except native speakers and students coming from or having an (under)graduate degree from one of the listed countries) have to submit an IELTS (7.0), TOEFL (95) or Cambridge (C2 Proficiency) certificate. No exceptions will be made and emails asking for exemptions will not be answered.\nNguồn: https://www.eimas.eu/en/application/students/index.html\n",
+  "used_lines": [
+    3,
+    4,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80
+  ],
+  "scholarship": {
+    "name": {
+      "value": "EUROPEAN INTERDISCIPLINARY MASTER AFRICAN STUDIES",
+      "evidence_quote": "Bậc học: EUROPEAN INTERDISCIPLINARY MASTER AFRICAN STUDIES; The First Erasmus Mundus Joint Master Degree in African Studies;"
+    },
+    "provider": {
+      "value": null,
+      "evidence_quote": null
+    },
+    "country": {
+      "value": null,
+      "evidence_quote": null
+    },
+    "study_level": {
+      "value": "The First Erasmus Mundus Joint Master Degree in African Studies",
+      "evidence_quote": "Bậc học: EUROPEAN INTERDISCIPLINARY MASTER AFRICAN STUDIES; The First Erasmus Mundus Joint Master Degree in African Studies;"
+    },
+    "benefits": {
+      "value": null,
+      "evidence_quote": null
+    },
+    "eligibility": {
+      "audience": {
+        "value": "A Bachelor degree from a recognised university in the field of social sciences or humanities, e.g. African Languages and Cultures; Cultural Anthropology; Development Studies; Geography; History; Political Science; Public Administration; Study of Religion; Social Anthropology; Sociology; or convincing application of other academic disciplines",
+        "evidence_quote": "Điều kiện: A Bachelor degree from a recognised university in the field of social sciences or humanities, e.g. African Languages and Cultures; Cultural Anthropology; Development Studies; Geography; History; Political Science; Public Administration; Study of Religion; Social Anthropology; Sociology; or convincing application of other academic disciplines; 1. Step: Academic performance: 30%; Motivation letter: 30%; Extracurricular performance: 30%; Recommendation letters: 10%; 2. Step: Written application: 60%; Interview performance: 40%; Final Selection; The threshold for applicants is 70%."
+      },
+      "requirements": {
+        "value": "1. Step: Academic performance: 30%; Motivation letter: 30%; Extracurricular performance: 30%; Recommendation letters: 10%; 2. Step: Written application: 60%; Interview performance: 40%; Final Selection; The threshold for applicants is 70%.",
+        "evidence_quote": "Điều kiện: A Bachelor degree from a recognised university in the field of social sciences or humanities, e.g. African Languages and Cultures; Cultural Anthropology; Development Studies; Geography; History; Political Science; Public Administration; Study of Religion; Social Anthropology; Sociology; or convincing application of other academic disciplines; 1. Step: Academic performance: 30%; Motivation letter: 30%; Extracurricular performance: 30%; Recommendation letters: 10%; 2. Step: Written application: 60%; Interview performance: 40%; Final Selection; The threshold for applicants is 70%."
+      },
+      "gpa_requirement": {
+        "value": "A very good (B) overall grade for the Bachelor programme (see: https://www.studyineurope.eu/grades)",
+        "evidence_quote": "GPA tối thiểu: A very good (B) overall grade for the Bachelor programme (see: https://www.studyineurope.eu/grades);"
+      },
+      "ielts_requirement": {
+        "value": "A very good command of English (Common European Framework of Reference for Languages (CEFR): C1). All applicants (except native speakers and students coming from or having an (under)graduate degree from one of the listed countries) have to submit an IELTS (7.0), TOEFL (95) or Cambridge (C2 Proficiency) certificate. No exceptions will be made and emails asking for exemptions will not be answered.",
+        "evidence_quote": "Yêu cầu ngoại ngữ: A very good command of English (Common European Framework of Reference for Languages (CEFR): C1). All applicants (except native speakers and students coming from or having an (under)graduate degree from one of the listed countries) have to submit an IELTS (7.0), TOEFL (95) or Cambridge (C2 Proficiency) certificate. No exceptions will be made and emails asking for exemptions will not be answered."
+      }
+    },
+    "deadlines": {
+      "value": null,
+      "evidence_quote": null
+    },
+    "source_url": {
+      "value": "https://www.eimas.eu/en/application/students/index.html",
+      "evidence_quote": "Nguồn: https://www.eimas.eu/en/application/students/index.html"
+    }
+  },
+  "scholarship_checks": {
+    "requires_review": true,
+    "fields": [
+      {
+        "field": "name",
+        "status": "semantic_unverified",
+        "reason": "Quote có thật nhưng Python chưa chứng minh diễn đạt lại giữ đúng nghĩa.",
+        "severity": "review",
+        "requires_review": true
+      },
+      {
+        "field": "provider",
+        "status": "missing",
+        "reason": "Nguồn chưa cung cấp giá trị.",
+        "severity": "review",
+        "requires_review": true
+      },
+      {
+        "field": "country",
+        "status": "missing",
+        "reason": "Nguồn chưa cung cấp giá trị.",
+        "severity": "review",
+        "requires_review": true
+      },
+      {
+        "field": "study_level",
+        "status": "semantic_unverified",
+        "reason": "Quote có thật nhưng Python chưa chứng minh diễn đạt lại giữ đúng nghĩa.",
+        "severity": "review",
+        "requires_review": true
+      },
+      {
+        "field": "benefits",
+        "status": "missing",
+        "reason": "Nguồn chưa cung cấp giá trị.",
+        "severity": "review",
+        "requires_review": true
+      },
+      {
+        "field": "eligibility.audience",
+        "status": "semantic_unverified",
+        "reason": "Quote có thật nhưng Python chưa chứng minh diễn đạt lại giữ đúng nghĩa.",
+        "severity": "review",
+        "requires_review": true
+      },
+      {
+        "field": "eligibility.requirements",
+        "status": "semantic_unverified",
+        "reason": "Quote có thật nhưng Python chưa chứng minh diễn đạt lại giữ đúng nghĩa.",
+        "severity": "review",
+        "requires_review": true
+      },
+      {
+        "field": "eligibility.gpa_requirement",
+        "status": "semantic_unverified",
+        "reason": "Quote có thật nhưng Python chưa chứng minh diễn đạt lại giữ đúng nghĩa.",
+        "severity": "review",
+        "requires_review": true
+      },
+      {
+        "field": "deadlines",
+        "status": "missing",
+        "reason": "Quote cấp cha; từng mốc được kiểm tra riêng bên dưới.",
+        "severity": "review",
+        "requires_review": true
+      }
+    ]
+  },
+  "critic_used": true,
+  "extraction": {
+    "rules": [
+      {
+        "id": "rule_degree",
+        "description": "Bậc học Thạc sĩ",
+        "condition_type": "mandatory",
+        "field": "target_degree",
+        "operator": "equals",
+        "values": [
+          "master"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "EUROPEAN INTERDISCIPLINARY MASTER AFRICAN STUDIES; The First Erasmus Mundus Joint Master Degree in African Studies"
+      },
+      {
+        "id": "rule_bachelor",
+        "description": "Đã tốt nghiệp đại học",
+        "condition_type": "mandatory",
+        "field": "bachelor_completed",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "A Bachelor degree from a recognised university in the field of social sciences or humanities"
+      },
+      {
+        "id": "rule_bachelor_field",
+        "description": "Bằng cử nhân thuộc lĩnh vực khoa học xã hội hoặc nhân văn hoặc ngành khác phù hợp",
+        "condition_type": "mandatory",
+        "field": "other",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "A Bachelor degree from a recognised university in the field of social sciences or humanities, e.g. African Languages and Cultures; Cultural Anthropology; Development Studies; Geography; History; Political Science; Public Administration; Study of Religion; Social Anthropology; Sociology; or convincing application of other academic disciplines"
+      },
+      {
+        "id": "rule_gpa",
+        "description": "GPA tối thiểu đạt mức B",
+        "condition_type": "mandatory",
+        "field": "gpa",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "A very good (B) overall grade for the Bachelor programme"
+      },
+      {
+        "id": "rule_english_cefr",
+        "description": "Trình độ tiếng Anh đạt mức C1 theo CEFR",
+        "condition_type": "mandatory",
+        "field": "other",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "A very good command of English (Common European Framework of Reference for Languages (CEFR): C1)."
+      },
+      {
+        "id": "rule_english_req",
+        "description": "Yêu cầu tiếng Anh qua IELTS hoặc TOEFL hoặc Cambridge hoặc được miễn",
+        "condition_type": "mandatory",
+        "field": "other",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "All applicants (except native speakers and students coming from or having an (under)graduate degree from one of the listed countries) have to submit an IELTS (7.0), TOEFL (95) or Cambridge (C2 Proficiency) certificate."
+      },
+      {
+        "id": "rule_sel_1",
+        "description": "Academic performance: 30%",
+        "condition_type": "selection",
+        "field": "other",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "Academic performance: 30%"
+      },
+      {
+        "id": "rule_sel_2",
+        "description": "Motivation letter: 30%",
+        "condition_type": "selection",
+        "field": "other",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "Motivation letter: 30%"
+      },
+      {
+        "id": "rule_sel_3",
+        "description": "Extracurricular performance: 30%",
+        "condition_type": "selection",
+        "field": "other",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "Extracurricular performance: 30%"
+      },
+      {
+        "id": "rule_sel_4",
+        "description": "Recommendation letters: 10%",
+        "condition_type": "selection",
+        "field": "other",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "Recommendation letters: 10%"
+      },
+      {
+        "id": "rule_sel_5",
+        "description": "Written application: 60%",
+        "condition_type": "selection",
+        "field": "other",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "Written application: 60%"
+      },
+      {
+        "id": "rule_sel_6",
+        "description": "Interview performance: 40%",
+        "condition_type": "selection",
+        "field": "other",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "Interview performance: 40%"
+      },
+      {
+        "id": "rule_sel_7",
+        "description": "The threshold for applicants is 70%",
+        "condition_type": "selection",
+        "field": "other",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "The threshold for applicants is 70%."
+      }
+    ],
+    "groups": [
+      {
+        "id": "root_group",
+        "operator": "AND",
+        "members": [
+          "rule_degree",
+          "rule_bachelor",
+          "rule_bachelor_field",
+          "rule_gpa",
+          "rule_english_cefr",
+          "rule_english_req"
+        ]
+      }
+    ],
+    "root_group": "root_group"
+  },
+  "outcome": "max_rounds",
+  "conditions": [
+    {
+      "id": "C1",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Có bằng cử nhân từ một trường đại học được công nhận thuộc lĩnh vực khoa học xã hội hoặc nhân văn",
+      "applies_when": ""
+    },
+    {
+      "id": "C2",
+      "clause_number": 4,
+      "kind": "requirement",
+      "condition": "Có bằng cử nhân ngành Ngôn ngữ và Văn hóa Châu Phi",
+      "applies_when": ""
+    },
+    {
+      "id": "C3",
+      "clause_number": 5,
+      "kind": "requirement",
+      "condition": "Có bằng cử nhân ngành Nhân học Văn hóa",
+      "applies_when": ""
+    },
+    {
+      "id": "C4",
+      "clause_number": 6,
+      "kind": "requirement",
+      "condition": "Có bằng cử nhân ngành Nghiên cứu Phát triển",
+      "applies_when": ""
+    },
+    {
+      "id": "C5",
+      "clause_number": 7,
+      "kind": "requirement",
+      "condition": "Có bằng cử nhân ngành Địa lý",
+      "applies_when": ""
+    },
+    {
+      "id": "C6",
+      "clause_number": 8,
+      "kind": "requirement",
+      "condition": "Có bằng cử nhân ngành Lịch sử",
+      "applies_when": ""
+    },
+    {
+      "id": "C7",
+      "clause_number": 9,
+      "kind": "requirement",
+      "condition": "Có bằng cử nhân ngành Khoa học Chính trị",
+      "applies_when": ""
+    },
+    {
+      "id": "C8",
+      "clause_number": 10,
+      "kind": "requirement",
+      "condition": "Có bằng cử nhân ngành Quản trị Công",
+      "applies_when": ""
+    },
+    {
+      "id": "C9",
+      "clause_number": 11,
+      "kind": "requirement",
+      "condition": "Có bằng cử nhân ngành Nghiên cứu Tôn giáo",
+      "applies_when": ""
+    },
+    {
+      "id": "C10",
+      "clause_number": 12,
+      "kind": "requirement",
+      "condition": "Có bằng cử nhân ngành Nhân học Xã hội",
+      "applies_when": ""
+    },
+    {
+      "id": "C11",
+      "clause_number": 13,
+      "kind": "requirement",
+      "condition": "Có bằng cử nhân ngành Xã hội học",
+      "applies_when": ""
+    },
+    {
+      "id": "C12",
+      "clause_number": 14,
+      "kind": "requirement",
+      "condition": "Có hồ sơ thuyết phục từ các ngành học khác",
+      "applies_when": ""
+    },
+    {
+      "id": "C13",
+      "clause_number": 16,
+      "kind": "selection",
+      "condition": "Thành tích học tập chiếm 30% ở bước 1",
+      "applies_when": "Ở bước 1"
+    },
+    {
+      "id": "C14",
+      "clause_number": 17,
+      "kind": "selection",
+      "condition": "Thư động lực chiếm 30% ở bước 1",
+      "applies_when": "Ở bước 1"
+    },
+    {
+      "id": "C15",
+      "clause_number": 18,
+      "kind": "selection",
+      "condition": "Thành tích ngoại khóa chiếm 30% ở bước 1",
+      "applies_when": "Ở bước 1"
+    },
+    {
+      "id": "C16",
+      "clause_number": 19,
+      "kind": "selection",
+      "condition": "Thư giới thiệu chiếm 10% ở bước 1",
+      "applies_when": "Ở bước 1"
+    },
+    {
+      "id": "C17",
+      "clause_number": 21,
+      "kind": "selection",
+      "condition": "Hồ sơ viết chiếm 60% ở bước 2",
+      "applies_when": "Ở bước 2"
+    },
+    {
+      "id": "C18",
+      "clause_number": 22,
+      "kind": "selection",
+      "condition": "Kết quả phỏng vấn chiếm 40% ở bước 2",
+      "applies_when": "Ở bước 2"
+    },
+    {
+      "id": "C19",
+      "clause_number": 24,
+      "kind": "requirement",
+      "condition": "Ngưỡng điểm xét tuyển đối với ứng viên là 70%",
+      "applies_when": ""
+    },
+    {
+      "id": "C20",
+      "clause_number": 25,
+      "kind": "requirement",
+      "condition": "Đạt điểm tổng kết chương trình cử nhân ở mức rất tốt (B)",
+      "applies_when": ""
+    },
+    {
+      "id": "C21",
+      "clause_number": 26,
+      "kind": "requirement",
+      "condition": "Có trình độ tiếng Anh rất tốt đạt mức C1 theo Khung tham chiếu ngôn ngữ chung Châu Âu (CEFR)",
+      "applies_when": ""
+    },
+    {
+      "id": "C22",
+      "clause_number": 27,
+      "kind": "requirement",
+      "condition": "Nộp chứng chỉ IELTS 7.0",
+      "applies_when": "Áp dụng cho ứng viên không phải người bản xứ và không đến từ hoặc chưa có bằng tốt nghiệp/đại học từ các quốc gia trong danh sách"
+    },
+    {
+      "id": "C23",
+      "clause_number": 27,
+      "kind": "requirement",
+      "condition": "Nộp chứng chỉ TOEFL 95",
+      "applies_when": "Áp dụng cho ứng viên không phải người bản xứ và không đến từ hoặc chưa có bằng tốt nghiệp/đại học từ các quốc gia trong danh sách"
+    },
+    {
+      "id": "C24",
+      "clause_number": 27,
+      "kind": "requirement",
+      "condition": "Nộp chứng chỉ Cambridge C2 Proficiency",
+      "applies_when": "Áp dụng cho ứng viên không phải người bản xứ và không đến từ hoặc chưa có bằng tốt nghiệp/đại học từ các quốc gia trong danh sách"
+    }
+  ],
+  "discussion": [
+    {
+      "id": "F1",
+      "round": 1,
+      "source": "python",
+      "type": "invalid_tree",
+      "rule_ids": [],
+      "evidence_quote": "",
+      "detail": "Cây điều kiện hỏng: nhóm tham chiếu id không tồn tại: rule_bacherlor",
+      "suggestion": "",
+      "status": "resolved",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "accepted",
+          "reason": "Đã sửa lỗi chính tả trong ID của luật bachelor trong nhóm root_group thành rule_bachelor.",
+          "applied": true
+        }
+      ],
+      "reviews": [],
+      "stage": "python"
+    },
+    {
+      "id": "F2",
+      "round": 1,
+      "source": "python",
+      "type": "uncovered_clause",
+      "rule_ids": [],
+      "evidence_quote": "",
+      "detail": "African Languages and Cultures;",
+      "suggestion": "",
+      "status": "answered",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "accepted",
+          "reason": "Đã bổ sung luật quy định chuyên ngành Bachelor.",
+          "applied": true
+        }
+      ],
+      "reviews": [],
+      "stage": "python"
+    },
+    {
+      "id": "F3",
+      "round": 1,
+      "source": "python",
+      "type": "uncovered_clause",
+      "rule_ids": [],
+      "evidence_quote": "",
+      "detail": "Cultural Anthropology;",
+      "suggestion": "",
+      "status": "answered",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "accepted",
+          "reason": "Đã bổ sung luật quy định chuyên ngành Bachelor.",
+          "applied": true
+        }
+      ],
+      "reviews": [],
+      "stage": "python"
+    },
+    {
+      "id": "F4",
+      "round": 1,
+      "source": "python",
+      "type": "uncovered_clause",
+      "rule_ids": [],
+      "evidence_quote": "",
+      "detail": "Development Studies;",
+      "suggestion": "",
+      "status": "answered",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "accepted",
+          "reason": "Đã bổ sung luật quy định chuyên ngành Bachelor.",
+          "applied": true
+        }
+      ],
+      "reviews": [],
+      "stage": "python"
+    },
+    {
+      "id": "F5",
+      "round": 1,
+      "source": "python",
+      "type": "uncovered_clause",
+      "rule_ids": [],
+      "evidence_quote": "",
+      "detail": "Geography;",
+      "suggestion": "",
+      "status": "answered",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "accepted",
+          "reason": "Đã bổ sung luật quy định chuyên ngành Bachelor.",
+          "applied": true
+        }
+      ],
+      "reviews": [],
+      "stage": "python"
+    },
+    {
+      "id": "F6",
+      "round": 1,
+      "source": "python",
+      "type": "uncovered_clause",
+      "rule_ids": [],
+      "evidence_quote": "",
+      "detail": "History;",
+      "suggestion": "",
+      "status": "answered",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "accepted",
+          "reason": "Đã bổ sung luật quy định chuyên ngành Bachelor.",
+          "applied": true
+        }
+      ],
+      "reviews": [],
+      "stage": "python"
+    },
+    {
+      "id": "F7",
+      "round": 1,
+      "source": "python",
+      "type": "uncovered_clause",
+      "rule_ids": [],
+      "evidence_quote": "",
+      "detail": "Political Science;",
+      "suggestion": "",
+      "status": "answered",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "accepted",
+          "reason": "Đã bổ sung luật quy định chuyên ngành Bachelor.",
+          "applied": true
+        }
+      ],
+      "reviews": [],
+      "stage": "python"
+    },
+    {
+      "id": "F8",
+      "round": 1,
+      "source": "python",
+      "type": "uncovered_clause",
+      "rule_ids": [],
+      "evidence_quote": "",
+      "detail": "Public Administration;",
+      "suggestion": "",
+      "status": "answered",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "accepted",
+          "reason": "Đã bổ sung luật quy định chuyên ngành Bachelor.",
+          "applied": true
+        }
+      ],
+      "reviews": [],
+      "stage": "python"
+    },
+    {
+      "id": "F9",
+      "round": 1,
+      "source": "python",
+      "type": "uncovered_clause",
+      "rule_ids": [],
+      "evidence_quote": "",
+      "detail": "Study of Religion;",
+      "suggestion": "",
+      "status": "answered",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "accepted",
+          "reason": "Đã bổ sung luật quy định chuyên ngành Bachelor.",
+          "applied": true
+        }
+      ],
+      "reviews": [],
+      "stage": "python"
+    },
+    {
+      "id": "F10",
+      "round": 1,
+      "source": "python",
+      "type": "uncovered_clause",
+      "rule_ids": [],
+      "evidence_quote": "",
+      "detail": "Social Anthropology;",
+      "suggestion": "",
+      "status": "answered",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "accepted",
+          "reason": "Đã bổ sung luật quy định chuyên ngành Bachelor.",
+          "applied": true
+        }
+      ],
+      "reviews": [],
+      "stage": "python"
+    },
+    {
+      "id": "F11",
+      "round": 1,
+      "source": "python",
+      "type": "uncovered_clause",
+      "rule_ids": [],
+      "evidence_quote": "",
+      "detail": "Sociology;",
+      "suggestion": "",
+      "status": "answered",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "accepted",
+          "reason": "Đã bổ sung luật quy định chuyên ngành Bachelor.",
+          "applied": true
+        }
+      ],
+      "reviews": [],
+      "stage": "python"
+    },
+    {
+      "id": "F12",
+      "round": 1,
+      "source": "python",
+      "type": "uncovered_clause",
+      "rule_ids": [],
+      "evidence_quote": "",
+      "detail": "or convincing application of other academic disciplines;",
+      "suggestion": "",
+      "status": "answered",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "accepted",
+          "reason": "Đã bổ sung luật về convincing application of other academic disciplines.",
+          "applied": true
+        }
+      ],
+      "reviews": [],
+      "stage": "python"
+    },
+    {
+      "id": "F13",
+      "round": 1,
+      "source": "python",
+      "type": "uncovered_clause",
+      "rule_ids": [],
+      "evidence_quote": "",
+      "detail": "1.",
+      "suggestion": "",
+      "status": "answered",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "rejected",
+          "reason": "Đây là bước tuyển chọn (Step 1), không phải điều kiện mandatory.",
+          "applied": true
+        }
+      ],
+      "reviews": [],
+      "stage": "python"
+    },
+    {
+      "id": "F14",
+      "round": 1,
+      "source": "python",
+      "type": "uncovered_clause",
+      "rule_ids": [],
+      "evidence_quote": "",
+      "detail": "2.",
+      "suggestion": "",
+      "status": "answered",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "rejected",
+          "reason": "Đây là bước tuyển chọn (Step 2), không phải điều kiện mandatory.",
+          "applied": true
+        }
+      ],
+      "reviews": [],
+      "stage": "python"
+    },
+    {
+      "id": "F15",
+      "round": 1,
+      "source": "python",
+      "type": "uncovered_clause",
+      "rule_ids": [],
+      "evidence_quote": "",
+      "detail": "Final Selection;",
+      "suggestion": "",
+      "status": "answered",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "rejected",
+          "reason": "Đây là thông tin về Final Selection, đã được bao phủ bởi các tiêu chí selection.",
+          "applied": true
+        }
+      ],
+      "reviews": [],
+      "stage": "python"
+    },
+    {
+      "id": "F16",
+      "round": 1,
+      "source": "python",
+      "type": "uncovered_clause",
+      "rule_ids": [],
+      "evidence_quote": "",
+      "detail": "A very good (B) overall grade for the Bachelor programme (see: https://www.studyineurope.eu/grades);",
+      "suggestion": "",
+      "status": "answered",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "accepted",
+          "reason": "Đã thêm luật quy định GPA tối thiểu.",
+          "applied": true
+        }
+      ],
+      "reviews": [],
+      "stage": "python"
+    },
+    {
+      "id": "F17",
+      "round": 1,
+      "source": "python",
+      "type": "uncovered_clause",
+      "rule_ids": [],
+      "evidence_quote": "",
+      "detail": "A very good command of English (Common European Framework of Reference for Languages (CEFR): C1).",
+      "suggestion": "",
+      "status": "answered",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "rejected",
+          "reason": "Yêu cầu CEFR C1 được thể hiện qua các chứng chỉ cụ thể IELTS/TOEFL.",
+          "applied": true
+        }
+      ],
+      "reviews": [],
+      "stage": "python"
+    },
+    {
+      "id": "F18",
+      "round": 1,
+      "source": "python",
+      "type": "uncovered_clause",
+      "rule_ids": [],
+      "evidence_quote": "",
+      "detail": "All applicants (except native speakers and students coming from or having an (under)graduate degree from one of the listed countries) have to submit an IELTS (7.0), TOEFL (95) or Cambridge (C2 Proficiency) certificate.",
+      "suggestion": "",
+      "status": "answered",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "accepted",
+          "reason": "Đã bổ sung luật về ngoại lệ chứng chỉ tiếng Anh cho native speakers và sinh viên từ các nước được liệt kê / có bằng cấp.",
+          "applied": true
+        }
+      ],
+      "reviews": [],
+      "stage": "python"
+    },
+    {
+      "id": "F19",
+      "round": 1,
+      "source": "python",
+      "type": "uncovered_clause",
+      "rule_ids": [],
+      "evidence_quote": "",
+      "detail": "No exceptions will be made and emails asking for exemptions will not be answered.",
+      "suggestion": "",
+      "status": "answered",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "rejected",
+          "reason": "Đây là thông tin hành chính, không tạo luật tự động.",
+          "applied": true
+        }
+      ],
+      "reviews": [],
+      "stage": "python"
+    },
+    {
+      "id": "F1",
+      "round": 1,
+      "source": "audit",
+      "type": "one_rule_for_several_conditions",
+      "rule_ids": [
+        "rule_english_req"
+      ],
+      "evidence_quote": "All applicants (except native speakers and students coming from or having an (under)graduate degree from one of the listed countries) have to submit an IELTS (7.0), TOEFL (95) or Cambridge (C2 Proficiency) certificate.",
+      "detail": "Một luật đang được dùng cho 3 điều kiện: Nộp chứng chỉ IELTS 7.0 (áp dụng khi: Áp dụng cho ứng viên không phải người bản xứ và không đến từ hoặc chưa có bằng tốt nghiệp/đại học từ các quốc gia trong danh sách); Nộp chứng chỉ TOEFL 95 (áp dụng khi: Áp dụng cho ứng viên không phải người bản xứ và không đến từ hoặc chưa có bằng tốt nghiệp/đại học từ các quốc gia trong danh sách); Nộp chứng chỉ Cambridge C2 Proficiency (áp dụng khi: Áp dụng cho ứng viên không phải người bản xứ và không đến từ hoặc chưa có bằng tốt nghiệp/đại học từ các quốc gia trong danh sách)",
+      "suggestion": "",
+      "status": "withdrawn",
+      "replies": [
+        {
+          "round": 1,
+          "decision": "rejected",
+          "reason": "Luật 'rule_english_req' đại diện cho yêu cầu chung là phải nộp một trong các chứng chỉ tiếng Anh (IELTS, TOEFL hoặc Cambridge), không phải ba điều kiện độc lập bắt buộc nộp cả ba.",
+          "applied": false,
+          "evidence_quote": "All applicants (except native speakers and students coming from or having an (under)graduate degree from one of the listed countries) have to submit an IELTS (7.0), TOEFL (95) or Cambridge (C2 Proficiency) certificate.",
+          "grounded": true
+        }
+      ],
+      "reviews": [
+        {
+          "round": 2,
+          "verdict": "withdrawn",
+          "explanation": "Lý do từ chối của Extractor là chính xác. Tài liệu quy định ứng viên phải nộp một trong các chứng chỉ (IELTS, TOEFL hoặc Cambridge), không phải bắt buộc nộp đồng thời cả ba, do đó việc dùng một luật dạng manual chung là phù hợp."
+        }
+      ],
+      "stage": "critic"
+    },
+    {
+      "id": "F2",
+      "round": 2,
+      "source": "critic",
+      "type": "missing_condition",
+      "rule_ids": [],
+      "evidence_quote": "A very good command of English (Common European Framework of Reference for Languages (CEFR): C1).",
+      "detail": "Tài liệu yêu cầu trình độ tiếng Anh đạt mức C1 theo khung CEFR, nhưng bộ luật hiện tại chưa có luật nào kiểm tra điều kiện này mà chỉ có luật về chứng chỉ cụ thể.",
+      "suggestion": "Thêm luật kiểm tra trình độ tiếng Anh CEFR cấp độ C1.",
+      "status": "accepted_unverified",
+      "replies": [
+        {
+          "round": 2,
+          "decision": "accepted",
+          "reason": "Đã thêm luật kiểm tra trình độ tiếng Anh CEFR ở mức C1 theo đúng yêu cầu trong tài liệu.",
+          "applied": true,
+          "evidence_quote": "A very good command of English (Common European Framework of Reference for Languages (CEFR): C1).",
+          "grounded": true
+        }
+      ],
+      "reviews": [],
+      "stage": "critic"
+    }
+  ],
+  "short_texts": {
+    "rule_degree": "Chương trình thạc sĩ liên ngành châu Âu",
+    "rule_bachelor": "Có bằng cử nhân từ trường đại học được công nhận",
+    "rule_bachelor_field": "Cử nhân khoa học xã hội, nhân văn hoặc ngành phù hợp",
+    "rule_gpa": "GPA bậc đại học đạt loại khá giỏi mức B",
+    "rule_english_cefr": "Trình độ tiếng Anh đạt mức C1 theo CEFR",
+    "rule_english_req": "Nộp chứng chỉ IELTS, TOEFL, Cambridge hoặc được miễn",
+    "rule_sel_1": "Học tập chiếm 30%",
+    "rule_sel_2": "Thư động lực chiếm 30%",
+    "rule_sel_3": "Hoạt động ngoại khóa chiếm 30%",
+    "rule_sel_4": "Thư giới thiệu chiếm 10%",
+    "rule_sel_5": "Hồ sơ viết chiếm 60%",
+    "rule_sel_6": "Phỏng vấn chiếm 40%",
+    "rule_sel_7": "Điểm ngưỡng xét tuyển là 70%"
+  },
+  "quote_translations": {
+    "rule_degree": "EUROPEAN INTERDISCIPLINARY MASTER AFRICAN STUDIES; The First Erasmus Mundus Joint Master Degree in African Studies",
+    "rule_bachelor": "A Bachelor degree from a recognised university in the field of social sciences or humanities",
+    "rule_bachelor_field": "A Bachelor degree from a recognised university in the field of social sciences or humanities, e.g. African Languages and Cultures; Cultural Anthropology; Development Studies; Geography; History; Political Science; Public Administration; Study of Religion; Social Anthropology; Sociology; or convincing application of other academic disciplines",
+    "rule_gpa": "A very good (B) overall grade for the Bachelor programme",
+    "rule_english_cefr": "A very good command of English (Common European Framework of Reference for Languages (CEFR): C1).",
+    "rule_english_req": "All applicants (except native speakers and students coming from or having an (under)graduate degree from one of the listed countries) have to submit an IELTS (7.0), TOEFL (95) or Cambridge (C2 Proficiency) certificate.",
+    "rule_sel_1": "Academic performance: 30%",
+    "rule_sel_2": "Motivation letter: 30%",
+    "rule_sel_3": "Extracurricular performance: 30%",
+    "rule_sel_4": "Recommendation letters: 10%",
+    "rule_sel_5": "Written application: 60%",
+    "rule_sel_6": "Interview performance: 40%",
+    "rule_sel_7": "The threshold for applicants is 70%."
+  },
+  "usage": {
+    "llm_calls": 13,
+    "total_tokens": null
+  },
+  "trust": {
+    "level": "check",
+    "signals": [
+      {
+        "kind": "check",
+        "text": "Chưa biết eimas.eu thuộc về ai",
+        "quote": ""
+      }
+    ]
+  },
+  "submitted": false,
+  "reject_reason": "nguồn không chính thức"
+}

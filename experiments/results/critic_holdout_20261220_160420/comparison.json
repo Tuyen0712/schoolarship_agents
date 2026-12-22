@@ -1,0 +1,1130 @@
+{
+  "folders": [
+    "single_agent_holdout_20261220_155805",
+    "python_feedback_holdout_20261220_160040",
+    "critic_holdout_20261220_160420"
+  ],
+  "overall": {
+    "single_agent": {
+      "evidence_grounding": {
+        "mean": 0.995,
+        "stdev": 0.0086,
+        "min": 0.9851,
+        "max": 1.0,
+        "n": 3
+      },
+      "rule_completeness": {
+        "mean": 0.6792,
+        "stdev": 0.0382,
+        "min": 0.6375,
+        "max": 0.7125,
+        "n": 3
+      },
+      "rule_detection": {
+        "mean": 0.7375,
+        "stdev": 0.0217,
+        "min": 0.725,
+        "max": 0.7625,
+        "n": 3
+      },
+      "rule_precision": {
+        "mean": 0.8667,
+        "stdev": 0.027,
+        "min": 0.8361,
+        "max": 0.8871,
+        "n": 3
+      },
+      "rule_f1": {
+        "mean": 0.7614,
+        "stdev": 0.0334,
+        "min": 0.7234,
+        "max": 0.7862,
+        "n": 3
+      },
+      "operator_accuracy": {
+        "mean": 0.9175,
+        "stdev": 0.0368,
+        "min": 0.875,
+        "max": 0.9388,
+        "n": 3
+      },
+      "value_accuracy": {
+        "mean": 0.9175,
+        "stdev": 0.0368,
+        "min": 0.875,
+        "max": 0.9388,
+        "n": 3
+      },
+      "logic_accuracy": {
+        "mean": 0.2889,
+        "stdev": 0.0385,
+        "min": 0.2667,
+        "max": 0.3333,
+        "n": 3
+      },
+      "eligibility_accuracy": {
+        "mean": 0.8333,
+        "stdev": 0.0827,
+        "min": 0.7396,
+        "max": 0.8958,
+        "n": 3
+      },
+      "eligibility_macro_f1": {
+        "mean": 0.7315,
+        "stdev": 0.1797,
+        "min": 0.525,
+        "max": 0.8526,
+        "n": 3
+      },
+      "unknown_recall": {
+        "mean": 0.8138,
+        "stdev": 0.1105,
+        "min": 0.6883,
+        "max": 0.8961,
+        "n": 3
+      },
+      "unnecessary_unknown_rate": {
+        "mean": 0.0877,
+        "stdev": 0.0304,
+        "min": 0.0526,
+        "max": 0.1053,
+        "n": 3
+      },
+      "false_eligible": {
+        "mean": 4.6667,
+        "stdev": 8.0829,
+        "min": 0,
+        "max": 14,
+        "n": 3
+      },
+      "false_ineligible": {
+        "mean": 9.6667,
+        "stdev": 1.5275,
+        "min": 8,
+        "max": 11,
+        "n": 3
+      },
+      "pairs": {
+        "mean": 96,
+        "stdev": 0.0,
+        "min": 96,
+        "max": 96,
+        "n": 3
+      },
+      "eligibility_accuracy_all_pairs": {
+        "mean": 0.8933,
+        "stdev": 0.0529,
+        "min": 0.8333,
+        "max": 0.9333,
+        "n": 3
+      },
+      "failed_documents": {
+        "mean": 0,
+        "stdev": 0.0,
+        "min": 0,
+        "max": 0,
+        "n": 3
+      },
+      "seconds_per_document": {
+        "mean": 4.2177,
+        "stdev": 0.5498,
+        "min": 3.647,
+        "max": 4.744,
+        "n": 3
+      },
+      "llm_calls": {
+        "mean": 5,
+        "stdev": 0.0,
+        "min": 5,
+        "max": 5,
+        "n": 3
+      },
+      "total_tokens": {
+        "mean": 23933.3333,
+        "stdev": 498.5954,
+        "min": 23488,
+        "max": 24472,
+        "n": 3
+      },
+      "server_retries": {
+        "mean": 0,
+        "stdev": 0.0,
+        "min": 0,
+        "max": 0,
+        "n": 3
+      }
+    },
+    "python_feedback": {
+      "evidence_grounding": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "rule_completeness": {
+        "mean": 0.7958,
+        "stdev": 0.0191,
+        "min": 0.775,
+        "max": 0.8125,
+        "n": 3
+      },
+      "rule_detection": {
+        "mean": 0.8083,
+        "stdev": 0.0315,
+        "min": 0.775,
+        "max": 0.8375,
+        "n": 3
+      },
+      "rule_precision": {
+        "mean": 0.9145,
+        "stdev": 0.0215,
+        "min": 0.9014,
+        "max": 0.9394,
+        "n": 3
+      },
+      "rule_f1": {
+        "mean": 0.8508,
+        "stdev": 0.004,
+        "min": 0.8477,
+        "max": 0.8553,
+        "n": 3
+      },
+      "operator_accuracy": {
+        "mean": 0.9796,
+        "stdev": 0.0353,
+        "min": 0.9388,
+        "max": 1.0,
+        "n": 3
+      },
+      "value_accuracy": {
+        "mean": 0.9796,
+        "stdev": 0.0353,
+        "min": 0.9388,
+        "max": 1.0,
+        "n": 3
+      },
+      "logic_accuracy": {
+        "mean": 0.4667,
+        "stdev": 0.1764,
+        "min": 0.2667,
+        "max": 0.6,
+        "n": 3
+      },
+      "eligibility_accuracy": {
+        "mean": 0.9132,
+        "stdev": 0.0434,
+        "min": 0.8646,
+        "max": 0.9479,
+        "n": 3
+      },
+      "eligibility_macro_f1": {
+        "mean": 0.8772,
+        "stdev": 0.0536,
+        "min": 0.8169,
+        "max": 0.9196,
+        "n": 3
+      },
+      "unknown_recall": {
+        "mean": 0.9134,
+        "stdev": 0.0525,
+        "min": 0.8571,
+        "max": 0.961,
+        "n": 3
+      },
+      "unnecessary_unknown_rate": {
+        "mean": 0.0877,
+        "stdev": 0.0304,
+        "min": 0.0526,
+        "max": 0.1053,
+        "n": 3
+      },
+      "false_eligible": {
+        "mean": 0,
+        "stdev": 0.0,
+        "min": 0,
+        "max": 0,
+        "n": 3
+      },
+      "false_ineligible": {
+        "mean": 6.6667,
+        "stdev": 4.0415,
+        "min": 3,
+        "max": 11,
+        "n": 3
+      },
+      "pairs": {
+        "mean": 96,
+        "stdev": 0.0,
+        "min": 96,
+        "max": 96,
+        "n": 3
+      },
+      "eligibility_accuracy_all_pairs": {
+        "mean": 0.9444,
+        "stdev": 0.0278,
+        "min": 0.9133,
+        "max": 0.9667,
+        "n": 3
+      },
+      "failed_documents": {
+        "mean": 0,
+        "stdev": 0.0,
+        "min": 0,
+        "max": 0,
+        "n": 3
+      },
+      "seconds_per_document": {
+        "mean": 8.6217,
+        "stdev": 0.75,
+        "min": 7.905,
+        "max": 9.401,
+        "n": 3
+      },
+      "llm_calls": {
+        "mean": 10,
+        "stdev": 0.0,
+        "min": 10,
+        "max": 10,
+        "n": 3
+      },
+      "total_tokens": {
+        "mean": 58892,
+        "stdev": 563.4714,
+        "min": 58242,
+        "max": 59242,
+        "n": 3
+      },
+      "server_retries": {
+        "mean": 0,
+        "stdev": 0.0,
+        "min": 0,
+        "max": 0,
+        "n": 3
+      }
+    },
+    "critic": {
+      "evidence_grounding": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "rule_completeness": {
+        "mean": 0.8708,
+        "stdev": 0.0361,
+        "min": 0.85,
+        "max": 0.9125,
+        "n": 3
+      },
+      "rule_detection": {
+        "mean": 0.875,
+        "stdev": 0.0331,
+        "min": 0.85,
+        "max": 0.9125,
+        "n": 3
+      },
+      "rule_precision": {
+        "mean": 0.8744,
+        "stdev": 0.0044,
+        "min": 0.8718,
+        "max": 0.8795,
+        "n": 3
+      },
+      "rule_f1": {
+        "mean": 0.8724,
+        "stdev": 0.0201,
+        "min": 0.8608,
+        "max": 0.8957,
+        "n": 3
+      },
+      "operator_accuracy": {
+        "mean": 0.9931,
+        "stdev": 0.012,
+        "min": 0.9792,
+        "max": 1.0,
+        "n": 3
+      },
+      "value_accuracy": {
+        "mean": 0.9931,
+        "stdev": 0.012,
+        "min": 0.9792,
+        "max": 1.0,
+        "n": 3
+      },
+      "logic_accuracy": {
+        "mean": 0.6222,
+        "stdev": 0.1388,
+        "min": 0.4667,
+        "max": 0.7333,
+        "n": 3
+      },
+      "eligibility_accuracy": {
+        "mean": 0.9479,
+        "stdev": 0.0209,
+        "min": 0.9271,
+        "max": 0.9688,
+        "n": 3
+      },
+      "eligibility_macro_f1": {
+        "mean": 0.9196,
+        "stdev": 0.0322,
+        "min": 0.8874,
+        "max": 0.9517,
+        "n": 3
+      },
+      "unknown_recall": {
+        "mean": 0.961,
+        "stdev": 0.013,
+        "min": 0.9481,
+        "max": 0.974,
+        "n": 3
+      },
+      "unnecessary_unknown_rate": {
+        "mean": 0.1053,
+        "stdev": 0.0527,
+        "min": 0.0526,
+        "max": 0.1579,
+        "n": 3
+      },
+      "false_eligible": {
+        "mean": 0,
+        "stdev": 0.0,
+        "min": 0,
+        "max": 0,
+        "n": 3
+      },
+      "false_ineligible": {
+        "mean": 3,
+        "stdev": 1.0,
+        "min": 2,
+        "max": 4,
+        "n": 3
+      },
+      "pairs": {
+        "mean": 96,
+        "stdev": 0.0,
+        "min": 96,
+        "max": 96,
+        "n": 3
+      },
+      "eligibility_accuracy_all_pairs": {
+        "mean": 0.9667,
+        "stdev": 0.0134,
+        "min": 0.9533,
+        "max": 0.98,
+        "n": 3
+      },
+      "failed_documents": {
+        "mean": 0,
+        "stdev": 0.0,
+        "min": 0,
+        "max": 0,
+        "n": 3
+      },
+      "seconds_per_document": {
+        "mean": 24.1863,
+        "stdev": 1.8966,
+        "min": 22.129,
+        "max": 25.865,
+        "n": 3
+      },
+      "llm_calls": {
+        "mean": 34.6667,
+        "stdev": 0.5774,
+        "min": 34,
+        "max": 35,
+        "n": 3
+      },
+      "total_tokens": {
+        "mean": 184870.3333,
+        "stdev": 6757.3184,
+        "min": 177072,
+        "max": 188995,
+        "n": 3
+      },
+      "server_retries": {
+        "mean": 0,
+        "stdev": 0.0,
+        "min": 0,
+        "max": 0,
+        "n": 3
+      }
+    }
+  },
+  "steps": [
+    {
+      "errors_fixed": 46,
+      "errors_introduced": 5,
+      "pairs_fixed": 23,
+      "pairs_broken": 0,
+      "fixed": [
+        [
+          1,
+          "h1_chevening.txt",
+          "gold",
+          "citizenship"
+        ],
+        [
+          1,
+          "h2_australia_awards_vn.txt",
+          "gold",
+          "gpa_private"
+        ],
+        [
+          1,
+          "h2_australia_awards_vn.txt",
+          "gold",
+          "gpa_public"
+        ],
+        [
+          1,
+          "h2_australia_awards_vn.txt",
+          "invented_scale",
+          "Tài liệu không nêu thang điểm 10"
+        ],
+        [
+          1,
+          "h2_australia_awards_vn.txt",
+          "invented_scale",
+          "Tài liệu không nêu thang điểm 10"
+        ],
+        [
+          1,
+          "h4_mext_research.txt",
+          "gold",
+          "age_exception"
+        ],
+        [
+          1,
+          "h4_mext_research.txt",
+          "gold",
+          "bachelor"
+        ],
+        [
+          1,
+          "h4_mext_research.txt",
+          "gold",
+          "finish_before_exception"
+        ],
+        [
+          1,
+          "h4_mext_research.txt",
+          "gold",
+          "not_enrolled_in_japan"
+        ],
+        [
+          1,
+          "h4_mext_research.txt",
+          "gold",
+          "sixteen_years"
+        ],
+        [
+          1,
+          "h4_mext_research.txt",
+          "gold",
+          "three_years_exception"
+        ],
+        [
+          1,
+          "h4_mext_research.txt",
+          "wrong_logic",
+          "Nhóm OR thiếu hoặc khác cấu trúc: age_exception, under_35"
+        ],
+        [
+          1,
+          "h4_mext_research.txt",
+          "wrong_logic",
+          "Nhóm OR thiếu hoặc khác cấu trúc: bachelor, sixteen_years"
+        ],
+        [
+          1,
+          "h4_mext_research.txt",
+          "wrong_logic",
+          "Nhóm OR thiếu hoặc khác cấu trúc: finish_before_exception, not_enrolled_in_japan"
+        ],
+        [
+          1,
+          "h4_mext_research.txt",
+          "wrong_logic",
+          "Nhóm OR thiếu hoặc khác cấu trúc: no_previous_mext, three_years_exception"
+        ],
+        [
+          1,
+          "h5_nzua_vietnam.txt",
+          "gold",
+          "grade_12"
+        ],
+        [
+          1,
+          "h5_nzua_vietnam.txt",
+          "invented_scale",
+          "Tài liệu không nêu thang điểm 10"
+        ],
+        [
+          2,
+          "h1_chevening.txt",
+          "gold",
+          "citizenship"
+        ],
+        [
+          2,
+          "h2_australia_awards_vn.txt",
+          "gold",
+          "gpa_private"
+        ],
+        [
+          2,
+          "h2_australia_awards_vn.txt",
+          "gold",
+          "gpa_public"
+        ],
+        [
+          2,
+          "h2_australia_awards_vn.txt",
+          "invented_scale",
+          "Tài liệu không nêu thang điểm 10"
+        ],
+        [
+          2,
+          "h2_australia_awards_vn.txt",
+          "invented_scale",
+          "Tài liệu không nêu thang điểm 10"
+        ],
+        [
+          2,
+          "h2_australia_awards_vn.txt",
+          "ungrounded_quote",
+          "Người làm trong khu vực tư nhân hoặc tổ chức phi chính phủ Việt Nam: GPA from 7.0"
+        ],
+        [
+          2,
+          "h5_nzua_vietnam.txt",
+          "gold",
+          "grade_12"
+        ],
+        [
+          2,
+          "h5_nzua_vietnam.txt",
+          "invalid_rule",
+          "other minimum ['32']"
+        ],
+        [
+          2,
+          "h5_nzua_vietnam.txt",
+          "invented_scale",
+          "Tài liệu không nêu thang điểm 10"
+        ],
+        [
+          3,
+          "h1_chevening.txt",
+          "gold",
+          "citizenship"
+        ],
+        [
+          3,
+          "h2_australia_awards_vn.txt",
+          "gold",
+          "gpa_private"
+        ],
+        [
+          3,
+          "h2_australia_awards_vn.txt",
+          "gold",
+          "gpa_public"
+        ],
+        [
+          3,
+          "h2_australia_awards_vn.txt",
+          "invented_scale",
+          "Tài liệu không nêu thang điểm 10"
+        ],
+        [
+          3,
+          "h2_australia_awards_vn.txt",
+          "invented_scale",
+          "Tài liệu không nêu thang điểm 10"
+        ],
+        [
+          3,
+          "h3_gks_graduate.txt",
+          "gold",
+          "parents_not_korean"
+        ],
+        [
+          3,
+          "h4_mext_research.txt",
+          "gold",
+          "age_exception"
+        ],
+        [
+          3,
+          "h4_mext_research.txt",
+          "gold",
+          "finish_before_exception"
+        ],
+        [
+          3,
+          "h4_mext_research.txt",
+          "gold",
+          "not_enrolled_in_japan"
+        ],
+        [
+          3,
+          "h4_mext_research.txt",
+          "gold",
+          "not_military"
+        ],
+        [
+          3,
+          "h4_mext_research.txt",
+          "gold",
+          "renounce_exception"
+        ],
+        [
+          3,
+          "h4_mext_research.txt",
+          "gold",
+          "sixteen_years"
+        ],
+        [
+          3,
+          "h4_mext_research.txt",
+          "gold",
+          "three_years_exception"
+        ],
+        [
+          3,
+          "h4_mext_research.txt",
+          "wrong_logic",
+          "Nhóm OR thiếu hoặc khác cấu trúc: age_exception, under_35"
+        ],
+        [
+          3,
+          "h4_mext_research.txt",
+          "wrong_logic",
+          "Nhóm OR thiếu hoặc khác cấu trúc: finish_before_exception, not_enrolled_in_japan"
+        ],
+        [
+          3,
+          "h4_mext_research.txt",
+          "wrong_logic",
+          "Nhóm OR thiếu hoặc khác cấu trúc: no_previous_mext, three_years_exception"
+        ],
+        [
+          3,
+          "h4_mext_research.txt",
+          "wrong_logic",
+          "Nhóm OR thiếu hoặc khác cấu trúc: not_japanese, renounce_exception"
+        ],
+        [
+          3,
+          "h5_nzua_vietnam.txt",
+          "gold",
+          "grade_12"
+        ],
+        [
+          3,
+          "h5_nzua_vietnam.txt",
+          "invalid_rule",
+          "other minimum ['32']"
+        ],
+        [
+          3,
+          "h5_nzua_vietnam.txt",
+          "invented_scale",
+          "Tài liệu không nêu thang điểm 10"
+        ]
+      ],
+      "introduced": [
+        [
+          1,
+          "h1_chevening.txt",
+          "extra_rule",
+          "other"
+        ],
+        [
+          1,
+          "h4_mext_research.txt",
+          "extra_rule",
+          "lost_host_country_citizenship"
+        ],
+        [
+          1,
+          "h4_mext_research.txt",
+          "extra_rule",
+          "resident_in_home_country"
+        ],
+        [
+          3,
+          "h4_mext_research.txt",
+          "extra_rule",
+          "other"
+        ],
+        [
+          3,
+          "h4_mext_research.txt",
+          "wrong_logic",
+          "Nhóm OR không có trong đáp án: extra, sixteen_years"
+        ]
+      ]
+    },
+    {
+      "errors_fixed": 32,
+      "errors_introduced": 23,
+      "pairs_fixed": 11,
+      "pairs_broken": 1,
+      "fixed": [
+        [
+          1,
+          "h1_chevening.txt",
+          "gold",
+          "bno_hong_kong"
+        ],
+        [
+          1,
+          "h1_chevening.txt",
+          "gold",
+          "fellowship_exception"
+        ],
+        [
+          1,
+          "h1_chevening.txt",
+          "gold",
+          "overseas_territory"
+        ],
+        [
+          1,
+          "h1_chevening.txt",
+          "gold",
+          "three_courses"
+        ],
+        [
+          1,
+          "h1_chevening.txt",
+          "wrong_logic",
+          "Nhóm OR thiếu hoặc khác cấu trúc: bno_hong_kong, not_british, overseas_territory"
+        ],
+        [
+          1,
+          "h1_chevening.txt",
+          "wrong_logic",
+          "Nhóm OR thiếu hoặc khác cấu trúc: fellowship_exception, no_previous_award"
+        ],
+        [
+          1,
+          "h2_australia_awards_vn.txt",
+          "gold",
+          "not_permanent_resident"
+        ],
+        [
+          1,
+          "h2_australia_awards_vn.txt",
+          "gold",
+          "previous_award_exception"
+        ],
+        [
+          1,
+          "h2_australia_awards_vn.txt",
+          "wrong_logic",
+          "Nhóm OR thiếu hoặc khác cấu trúc: no_previous_award, previous_award_exception"
+        ],
+        [
+          1,
+          "h3_gks_graduate.txt",
+          "gold",
+          "parents_not_korean"
+        ],
+        [
+          1,
+          "h4_mext_research.txt",
+          "extra_rule",
+          "home_government_employee"
+        ],
+        [
+          1,
+          "h4_mext_research.txt",
+          "extra_rule",
+          "resident_in_home_country"
+        ],
+        [
+          1,
+          "h4_mext_research.txt",
+          "gold",
+          "not_military"
+        ],
+        [
+          2,
+          "h2_australia_awards_vn.txt",
+          "gold",
+          "not_permanent_resident"
+        ],
+        [
+          2,
+          "h2_australia_awards_vn.txt",
+          "wrong_logic",
+          "Nhóm OR không có trong đáp án: gpa_private, gpa_public, ielts, ielts_section, toefl, toefl_section"
+        ],
+        [
+          2,
+          "h3_gks_graduate.txt",
+          "gold",
+          "parents_not_korean"
+        ],
+        [
+          2,
+          "h4_mext_research.txt",
+          "extra_rule",
+          "home_government_employee"
+        ],
+        [
+          2,
+          "h4_mext_research.txt",
+          "gold",
+          "age_exception"
+        ],
+        [
+          2,
+          "h4_mext_research.txt",
+          "gold",
+          "finish_before_exception"
+        ],
+        [
+          2,
+          "h4_mext_research.txt",
+          "gold",
+          "not_military"
+        ],
+        [
+          2,
+          "h4_mext_research.txt",
+          "gold",
+          "renounce_exception"
+        ],
+        [
+          2,
+          "h4_mext_research.txt",
+          "gold",
+          "sixteen_years"
+        ],
+        [
+          2,
+          "h4_mext_research.txt",
+          "gold",
+          "three_years_exception"
+        ],
+        [
+          2,
+          "h4_mext_research.txt",
+          "wrong_logic",
+          "Nhóm OR thiếu hoặc khác cấu trúc: age_exception, under_35"
+        ],
+        [
+          2,
+          "h4_mext_research.txt",
+          "wrong_logic",
+          "Nhóm OR thiếu hoặc khác cấu trúc: finish_before_exception, not_enrolled_in_japan"
+        ],
+        [
+          2,
+          "h4_mext_research.txt",
+          "wrong_logic",
+          "Nhóm OR thiếu hoặc khác cấu trúc: no_previous_mext, three_years_exception"
+        ],
+        [
+          3,
+          "h1_chevening.txt",
+          "gold",
+          "bno_hong_kong"
+        ],
+        [
+          3,
+          "h1_chevening.txt",
+          "gold",
+          "fellowship_exception"
+        ],
+        [
+          3,
+          "h1_chevening.txt",
+          "gold",
+          "not_british"
+        ],
+        [
+          3,
+          "h1_chevening.txt",
+          "gold",
+          "overseas_territory"
+        ],
+        [
+          3,
+          "h1_chevening.txt",
+          "wrong_logic",
+          "Nhóm OR thiếu hoặc khác cấu trúc: bno_hong_kong, not_british, overseas_territory"
+        ],
+        [
+          3,
+          "h1_chevening.txt",
+          "wrong_logic",
+          "Nhóm OR thiếu hoặc khác cấu trúc: fellowship_exception, no_previous_award"
+        ]
+      ],
+      "introduced": [
+        [
+          1,
+          "h1_chevening.txt",
+          "extra_rule",
+          "host_government_relation"
+        ],
+        [
+          1,
+          "h1_chevening.txt",
+          "extra_rule",
+          "other"
+        ],
+        [
+          1,
+          "h2_australia_awards_vn.txt",
+          "extra_rule",
+          "english_exemption"
+        ],
+        [
+          1,
+          "h2_australia_awards_vn.txt",
+          "wrong_logic",
+          "Nhóm OR không có trong đáp án: extra, gpa_private, gpa_public, ielts, ielts_section, private_or_ngo, public_sector, toefl, toefl_section"
+        ],
+        [
+          1,
+          "h2_australia_awards_vn.txt",
+          "wrong_logic",
+          "Nhóm OR thiếu hoặc khác cấu trúc: gpa_private, gpa_public, ielts, ielts_section, private_or_ngo, public_sector, toefl, toefl_section"
+        ],
+        [
+          1,
+          "h4_mext_research.txt",
+          "extra_rule",
+          "other"
+        ],
+        [
+          1,
+          "h4_mext_research.txt",
+          "extra_rule",
+          "other"
+        ],
+        [
+          2,
+          "h1_chevening.txt",
+          "extra_rule",
+          "other"
+        ],
+        [
+          2,
+          "h1_chevening.txt",
+          "extra_rule",
+          "other"
+        ],
+        [
+          2,
+          "h1_chevening.txt",
+          "extra_rule",
+          "other"
+        ],
+        [
+          2,
+          "h1_chevening.txt",
+          "extra_rule",
+          "other"
+        ],
+        [
+          2,
+          "h1_chevening.txt",
+          "gold",
+          "no_government_relation"
+        ],
+        [
+          2,
+          "h2_australia_awards_vn.txt",
+          "extra_rule",
+          "english_exemption"
+        ],
+        [
+          2,
+          "h2_australia_awards_vn.txt",
+          "extra_rule",
+          "other"
+        ],
+        [
+          2,
+          "h2_australia_awards_vn.txt",
+          "wrong_logic",
+          "Nhóm OR không có trong đáp án: extra, gpa_private, gpa_public, ielts, ielts_section, toefl, toefl_section"
+        ],
+        [
+          2,
+          "h4_mext_research.txt",
+          "extra_rule",
+          "other"
+        ],
+        [
+          2,
+          "h4_mext_research.txt",
+          "gold",
+          "bachelor"
+        ],
+        [
+          2,
+          "h4_mext_research.txt",
+          "wrong_logic",
+          "Nhóm OR không có trong đáp án: extra, sixteen_years"
+        ],
+        [
+          3,
+          "h1_chevening.txt",
+          "extra_rule",
+          "other"
+        ],
+        [
+          3,
+          "h1_chevening.txt",
+          "extra_rule",
+          "other"
+        ],
+        [
+          3,
+          "h1_chevening.txt",
+          "extra_rule",
+          "other"
+        ],
+        [
+          3,
+          "h1_chevening.txt",
+          "extra_rule",
+          "other"
+        ],
+        [
+          3,
+          "h1_chevening.txt",
+          "extra_rule",
+          "other"
+        ]
+      ]
+    }
+  ],
+  "cascades": [
+    null,
+    {
+      "Lỗi lan truyền: lỗi mới nhưng Critic vẫn duyệt": 7,
+      "Lỗi lan truyền: điều kiện còn thiếu dù góp ý đúng chỗ đã bị rút lại": 4,
+      "Lỗi lan truyền: cặp xét sai ở học bổng Critic đã duyệt": 8,
+      "Hời hợt: câu Critic bỏ qua khi đọc lần đầu": 0,
+      "Hời hợt: câu có 'hoặc' phải đọc lại": 58,
+      "Hời hợt: điều kiện Critic quên đối chiếu": 0,
+      "Hời hợt: Extractor không trả lời": 0,
+      "Hời hợt: từ chối không có trích dẫn thật": 0,
+      "Hời hợt: nói đã sửa nhưng bộ luật không đổi": 0,
+      "Python không cho Critic đóng góp ý": 2,
+      "Luật bị đổi ngoài góp ý": 5
+    }
+  ]
+}

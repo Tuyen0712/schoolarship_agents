@@ -1,0 +1,165 @@
+{
+  "document_title": "Tên: University of Twente Scholarship (UTS)",
+  "run": 2,
+  "model": "gemini-3.5-flash-lite",
+  "conditions": [
+    {
+      "id": "C1",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Là công dân ngoài EU/EEA",
+      "applies_when": ""
+    },
+    {
+      "id": "C2",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Thuộc các nước được liệt kê trên trang học bổng",
+      "applies_when": ""
+    },
+    {
+      "id": "C3",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Đã được nhận (kể cả tạm thời) vào chương trình thạc sĩ UT đủ điều kiện",
+      "applies_when": ""
+    },
+    {
+      "id": "C4",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Nhập học tháng 09/2027",
+      "applies_when": ""
+    },
+    {
+      "id": "C5",
+      "clause_number": 4,
+      "kind": "requirement",
+      "condition": "Không thuộc chương trình của khoa ITC",
+      "applies_when": ""
+    },
+    {
+      "id": "C6",
+      "clause_number": 4,
+      "kind": "requirement",
+      "condition": "Không thuộc chương trình dự bị thạc sĩ",
+      "applies_when": ""
+    },
+    {
+      "id": "C7",
+      "clause_number": 5,
+      "kind": "requirement",
+      "condition": "Chưa từng tốt nghiệp chương trình nào của UT",
+      "applies_when": ""
+    },
+    {
+      "id": "C8",
+      "clause_number": 5,
+      "kind": "requirement",
+      "condition": "Không phải sinh viên UT hiện tại",
+      "applies_when": ""
+    },
+    {
+      "id": "C9",
+      "clause_number": 6,
+      "kind": "requirement",
+      "condition": "Không thuộc diện học phí luật định",
+      "applies_when": ""
+    },
+    {
+      "id": "C10",
+      "clause_number": 6,
+      "kind": "requirement",
+      "condition": "Không đủ điều kiện vay sinh viên Hà Lan",
+      "applies_when": ""
+    },
+    {
+      "id": "C11",
+      "clause_number": 7,
+      "kind": "requirement",
+      "condition": "Thuộc nhóm 5–10% đứng đầu khóa tốt nghiệp tại trường đã học",
+      "applies_when": ""
+    },
+    {
+      "id": "C12",
+      "clause_number": 9,
+      "kind": "requirement",
+      "condition": "Đạt IELTS Academic 6.5 tổng điểm và 6.0 ở từng phần thi",
+      "applies_when": "Nộp chứng chỉ IELTS"
+    },
+    {
+      "id": "C13",
+      "clause_number": 10,
+      "kind": "requirement",
+      "condition": "TOEFL iBT thi trước tháng 01/2026 đạt 100 tổng điểm và 25 ở từng phần thi",
+      "applies_when": ""
+    },
+    {
+      "id": "C14",
+      "clause_number": 11,
+      "kind": "requirement",
+      "condition": "Đạt chứng chỉ khác UT chấp nhận và đạt ngưỡng riêng",
+      "applies_when": ""
+    },
+    {
+      "id": "C15",
+      "clause_number": 12,
+      "kind": "requirement",
+      "condition": "Thuộc diện miễn chính thức của UT",
+      "applies_when": ""
+    }
+  ],
+  "notes": {
+    "skipped_clauses": [],
+    "unsplit_clauses": [
+      10,
+      11,
+      12
+    ],
+    "never_read": []
+  },
+  "api_calls": [
+    {
+      "attempt": 1,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-20T08:36:36.980415+00:00",
+      "finished_at": "2026-12-20T08:36:40.845177+00:00",
+      "duration_seconds": 3.864602,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "i5Mna7SBFaWr9tMPoumh8AI",
+      "tokens": {
+        "input_tokens": 1303,
+        "output_tokens": 990,
+        "total_tokens": 2293,
+        "cached_input_tokens": null,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    },
+    {
+      "attempt": 2,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-20T08:36:41.845933+00:00",
+      "finished_at": "2026-12-20T08:36:44.545753+00:00",
+      "duration_seconds": 2.700546,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "kJMna9uhDuuA2roPrdCGyAY",
+      "tokens": {
+        "input_tokens": 1096,
+        "output_tokens": 232,
+        "total_tokens": 1328,
+        "cached_input_tokens": null,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    }
+  ]
+}

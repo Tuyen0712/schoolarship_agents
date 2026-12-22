@@ -1,0 +1,17 @@
+{
+  "mode": "critic",
+  "upstream": "D:\\thanhtuyen\\agents\\experiments\\results\\python_feedback_holdout2_20261222_131636",
+  "max_rounds": 2,
+  "dataset": "holdout2",
+  "configuration": "critic",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "sources": [
+    "h6_stipendium_hungaricum.txt",
+    "h7_adb_japan_scholarship.txt",
+    "h8_erasmus_mundus_eimas.txt"
+  ],
+  "runs": 3,
+  "prompt_sha256": "3fba534e314ee4b21a785570ed5062d8a70b23c6b5ddb38ee84ac2d5b9629367",
+  "extractor_sha256": "cd5676f5f9c890cd905c6f9ef30f3dff8516e9e2fd3ac3cffcb49ef88454fcbe"
+}

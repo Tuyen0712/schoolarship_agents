@@ -1,0 +1,12 @@
+Tên: Học bổng Giả Lập DEMO
+Đơn vị: Đơn vị giả lập phục vụ kiểm thử, không có thật
+Quốc gia: Việt Nam
+Bậc học: Thạc sĩ toàn thời gian
+Quyền lợi: Quyền lợi giả lập: miễn 50% học phí trong một năm.
+Đối tượng: Ứng viên mọi quốc gia.
+Điều kiện: Hồ sơ phải được nộp chậm nhất ngày 31/03/2027.
+Hạn: nộp đơn học bổng đến hết ngày 31/03/2027.
+GPA đầu vào tối thiểu: 3.0/4.0
+IELTS tối thiểu: 6.5
+Nguồn: https://example.org/hoc-bong-gia-lap-demo
+Ghi chú nguồn: Tài liệu tự soạn ngày 20/12/2026 để kiểm thử nhánh eligible; các dòng trên là toàn bộ điều kiện.

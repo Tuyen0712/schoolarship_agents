@@ -1,0 +1,191 @@
+{
+  "document_title": "Tên: ADB–Japan Scholarship Program (ADB–JSP)",
+  "run": 1,
+  "model": "gemini-3.5-flash-lite",
+  "conditions": [
+    {
+      "id": "C1",
+      "clause_number": 1,
+      "kind": "requirement",
+      "condition": "Bậc học là Thạc sĩ",
+      "applies_when": ""
+    },
+    {
+      "id": "C2",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Là công dân một nước thành viên vay vốn của ADB",
+      "applies_when": ""
+    },
+    {
+      "id": "C3",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Thuộc diện nhận học bổng ODA của Nhật Bản theo danh sách trên trang của ADB",
+      "applies_when": ""
+    },
+    {
+      "id": "C4",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Không mang thêm quốc tịch của bất kỳ nước phát triển nào",
+      "applies_when": ""
+    },
+    {
+      "id": "C5",
+      "clause_number": 4,
+      "kind": "requirement",
+      "condition": "Đã được nhận vào một chương trình thạc sĩ được phê duyệt tại một cơ sở đào tạo được chỉ định",
+      "applies_when": ""
+    },
+    {
+      "id": "C6",
+      "clause_number": 5,
+      "kind": "requirement",
+      "condition": "Có bằng cử nhân hoặc tương đương",
+      "applies_when": ""
+    },
+    {
+      "id": "C7",
+      "clause_number": 5,
+      "kind": "requirement",
+      "condition": "Có kết quả học tập xuất sắc",
+      "applies_when": ""
+    },
+    {
+      "id": "C8",
+      "clause_number": 6,
+      "kind": "requirement",
+      "condition": "Có ít nhất hai năm kinh nghiệm làm việc chuyên môn toàn thời gian sau khi tốt nghiệp đại học tính đến thời điểm nộp đơn",
+      "applies_when": ""
+    },
+    {
+      "id": "C9",
+      "clause_number": 7,
+      "kind": "requirement",
+      "condition": "Sử dụng thành thạo tiếng Anh nói và viết",
+      "applies_when": ""
+    },
+    {
+      "id": "C10",
+      "clause_number": 8,
+      "kind": "requirement",
+      "condition": "Không quá 35 tuổi khi nộp đơn",
+      "applies_when": ""
+    },
+    {
+      "id": "C11",
+      "clause_number": 9,
+      "kind": "requirement",
+      "condition": "Giới hạn độ tuổi được miễn trong trường hợp đặc biệt có xác nhận của Chính phủ Nhật Bản",
+      "applies_when": "Ứng viên trên 35 tuổi"
+    },
+    {
+      "id": "C12",
+      "clause_number": 10,
+      "kind": "requirement",
+      "condition": "Có sức khỏe tốt",
+      "applies_when": ""
+    },
+    {
+      "id": "C13",
+      "clause_number": 11,
+      "kind": "after_award",
+      "condition": "Cam kết trở về và làm việc tại nước mình ít nhất hai năm sau khi học xong",
+      "applies_when": ""
+    },
+    {
+      "id": "C14",
+      "clause_number": 12,
+      "kind": "requirement",
+      "condition": "Không đang sống ở một nước khác ngoài nước mình",
+      "applies_when": ""
+    },
+    {
+      "id": "C15",
+      "clause_number": 12,
+      "kind": "requirement",
+      "condition": "Không đang làm việc ở một nước khác ngoài nước mình",
+      "applies_when": ""
+    },
+    {
+      "id": "C16",
+      "clause_number": 13,
+      "kind": "requirement",
+      "condition": "Không đang theo học một chương trình sau đại học",
+      "applies_when": ""
+    },
+    {
+      "id": "C17",
+      "clause_number": 14,
+      "kind": "requirement",
+      "condition": "Giám đốc điều hành, ban lãnh đạo, nhân viên và chuyên gia tư vấn của ADB không được nộp",
+      "applies_when": ""
+    },
+    {
+      "id": "C18",
+      "clause_number": 14,
+      "kind": "requirement",
+      "condition": "Người thân của Giám đốc điều hành, ban lãnh đạo, nhân viên và chuyên gia tư vấn của ADB không được nộp",
+      "applies_when": ""
+    },
+    {
+      "id": "C19",
+      "clause_number": 15,
+      "kind": "requirement",
+      "condition": "Nhân viên của các cơ sở đào tạo được chỉ định trong chương trình không được nộp",
+      "applies_when": ""
+    }
+  ],
+  "notes": {
+    "skipped_clauses": [],
+    "unsplit_clauses": [
+      12
+    ],
+    "never_read": []
+  },
+  "api_calls": [
+    {
+      "attempt": 1,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-22T06:20:45.281052+00:00",
+      "finished_at": "2026-12-22T06:20:48.099648+00:00",
+      "duration_seconds": 2.818651,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "shYqa-XrDsWG2roPspqDkAE",
+      "tokens": {
+        "input_tokens": 1285,
+        "output_tokens": 1188,
+        "total_tokens": 2473,
+        "cached_input_tokens": null,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    },
+    {
+      "attempt": 2,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-22T06:20:49.100948+00:00",
+      "finished_at": "2026-12-22T06:20:51.767079+00:00",
+      "duration_seconds": 2.680202,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "tRYqa_bwOby40-kPut616Ak",
+      "tokens": {
+        "input_tokens": 913,
+        "output_tokens": 112,
+        "total_tokens": 1025,
+        "cached_input_tokens": null,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    }
+  ]
+}

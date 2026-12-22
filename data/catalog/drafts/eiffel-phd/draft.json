@@ -1,0 +1,264 @@
+{
+  "id": "eiffel-phd",
+  "status": "approved",
+  "created_at": "2026-12-20T12:31:37+00:00",
+  "source": {
+    "location": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
+    "retrieved_at": "2026-12-20",
+    "focus": "",
+    "pages": null,
+    "summary": true
+  },
+  "document_sha256": "efc52d19347c3f6d39b71c4c53dddd09f89eebd71bef4580a853fbe11bda1474",
+  "document": "Tên: France Excellence Eiffel Scholarship – PhD component\nĐơn vị: Bộ Châu Âu và Ngoại giao Pháp; Campus France quản lý\nQuốc gia: Pháp\nBậc học: Tiến sĩ\nQuyền lợi: Trợ cấp 2.000 EUR/tháng, hỗ trợ đi lại quốc tế và nội địa, bảo hiểm, tìm chỗ ở và hoạt động văn hóa. Chương trình không chi trả học phí.\nĐối tượng: Ứng viên quốc tế không mang quốc tịch Pháp; người có hai quốc tịch, trong đó có quốc tịch Pháp, không đủ điều kiện.\nĐiều kiện: Không quá 35 tuổi ở bậc tiến sĩ. Thuộc một trong bảy lĩnh vực: Sinh học và Sức khỏe; Chuyển đổi sinh thái; Toán học và Công nghệ số; Khoa học kỹ thuật; Lịch sử, ngôn ngữ và văn minh Pháp; Luật và Khoa học chính trị; Kinh tế và Quản lý. Hồ sơ phải do một cơ sở giáo dục đại học Pháp nộp, ứng viên không tự nộp. Chương trình tiến sĩ phải là bằng kép hoặc đồng hướng dẫn luận án với một cơ sở đối tác ở nước ngoài. Chỉ nhận người nộp lần đầu ở bậc tiến sĩ. Người đang học tại Pháp vẫn được xét ở bậc tiến sĩ, ưu tiên người đang học ở nước ngoài. Suất 12 hoặc 18 tháng mở cho mọi ứng viên; suất 36 tháng chỉ dành cho người chưa học tại Pháp và chưa ghi danh ở cơ sở Pháp.\nHạn: cơ sở Pháp nộp đơn học bổng cho Campus France đến hết 06/01/2027; hạn nội bộ của từng trường sớm hơn.\nGPA tối thiểu: Không nêu trong các trang nguồn đã thu thập.\nIELTS tối thiểu: Không nêu trong các trang nguồn đã thu thập.\nNguồn: https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program\nNguồn bổ sung: https://www.campusfrance.org/system/files/medias/documents/2026-10/reglementation_bourse_eiffel_2027_EN.pdf (thời lượng, lĩnh vực); https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/eiffel-scholarship-programme (quốc tịch, lần nộp, người đang ở Pháp; trang này ghi mốc sinh sau 31/03/1991)\nThời điểm thu thập: 20/12/2026\n",
+  "used_lines": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "scholarship": null,
+  "scholarship_checks": {
+    "requires_review": false,
+    "fields": []
+  },
+  "critic_used": true,
+  "extraction": {
+    "rules": [
+      {
+        "id": "rule_target_degree",
+        "description": "Bậc học tiến sĩ",
+        "condition_type": "mandatory",
+        "field": "target_degree",
+        "operator": "equals",
+        "values": [
+          "phd"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Bậc học: Tiến sĩ"
+      },
+      {
+        "id": "rule_has_host_country_nationality",
+        "description": "Không mang quốc tịch Pháp",
+        "condition_type": "mandatory",
+        "field": "has_host_country_nationality",
+        "operator": "equals",
+        "values": [
+          "false"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Đối tượng: Ứng viên quốc tế không mang quốc tịch Pháp; người có hai quốc tịch, trong đó có quốc tịch Pháp, không đủ điều kiện."
+      },
+      {
+        "id": "rule_age",
+        "description": "Không quá 35 tuổi ở bậc tiến sĩ",
+        "condition_type": "mandatory",
+        "field": "age",
+        "operator": "maximum",
+        "values": [
+          "35"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Không quá 35 tuổi ở bậc tiến sĩ."
+      },
+      {
+        "id": "rule_scholarship_field_area",
+        "description": "Thuộc một trong bảy lĩnh vực được quy định",
+        "condition_type": "mandatory",
+        "field": "scholarship_field_area",
+        "operator": "in",
+        "values": [
+          "biology_health",
+          "ecological_transition",
+          "mathematics_digital",
+          "engineering_sciences",
+          "french_history_language_civilization",
+          "law_political_science",
+          "economics_management"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Thuộc một trong bảy lĩnh vực: Sinh học và Sức khỏe; Chuyển đổi sinh thái; Toán học và Công nghệ số; Khoa học kỹ thuật; Lịch sử, ngôn ngữ và văn minh Pháp; Luật và Khoa học chính trị; Kinh tế và Quản lý."
+      },
+      {
+        "id": "rule_host_institution_nomination",
+        "description": "Hồ sơ phải do cơ sở giáo dục đại học Pháp nộp",
+        "condition_type": "mandatory",
+        "field": "host_institution_nomination",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Hồ sơ phải do một cơ sở giáo dục đại học Pháp nộp, ứng viên không tự nộp."
+      },
+      {
+        "id": "rule_first_application_to_scheme",
+        "description": "Chỉ nhận người nộp lần đầu ở bậc tiến sĩ",
+        "condition_type": "mandatory",
+        "field": "first_application_to_scheme",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Chỉ nhận người nộp lần đầu ở bậc tiến sĩ."
+      },
+      {
+        "id": "rule_joint_or_dual_doctorate",
+        "description": "Tiến sĩ theo bằng kép hoặc đồng hướng dẫn với cơ sở nước ngoài",
+        "condition_type": "mandatory",
+        "field": "program_in_eligible_list",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "Chương trình tiến sĩ phải là bằng kép hoặc đồng hướng dẫn luận án với một cơ sở đối tác ở nước ngoài."
+      },
+      {
+        "id": "rule_preference_studying_abroad",
+        "description": "Ưu tiên người đang học ở nước ngoài",
+        "condition_type": "preference",
+        "field": "resident_in_home_country",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "Người đang học tại Pháp vẫn được xét ở bậc tiến sĩ, ưu tiên người đang học ở nước ngoài."
+      },
+      {
+        "id": "rule_36_months_duration_flag",
+        "description": "Suất học bổng là 36 tháng",
+        "condition_type": "mandatory",
+        "field": "award_duration_months",
+        "operator": "equals",
+        "values": [
+          "36"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "suất 36 tháng chỉ dành cho người chưa học tại Pháp và chưa ghi danh ở cơ sở Pháp."
+      },
+      {
+        "id": "rule_36_months_not_studied_in_france",
+        "description": "Suất 36 tháng dành cho người chưa học tại Pháp",
+        "condition_type": "mandatory",
+        "field": "studied_in_host_country",
+        "operator": "equals",
+        "values": [
+          "false"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "suất 36 tháng chỉ dành cho người chưa học tại Pháp và chưa ghi danh ở cơ sở Pháp."
+      },
+      {
+        "id": "rule_36_months_not_enrolled_in_host_country",
+        "description": "Suất 36 tháng dành cho người chưa ghi danh ở cơ sở Pháp",
+        "condition_type": "mandatory",
+        "field": "enrolled_in_host_country",
+        "operator": "equals",
+        "values": [
+          "false"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "suất 36 tháng chỉ dành cho người chưa học tại Pháp và chưa ghi danh ở cơ sở Pháp."
+      },
+      {
+        "id": "rule_12_18_months",
+        "description": "Suất 12 hoặc 18 tháng",
+        "condition_type": "mandatory",
+        "field": "award_duration_months",
+        "operator": "in",
+        "values": [
+          "12",
+          "18"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Suất 12 hoặc 18 tháng mở cho mọi ứng viên"
+      }
+    ],
+    "groups": [
+      {
+        "id": "group_36_months_condition",
+        "operator": "AND",
+        "members": [
+          "rule_36_months_duration_flag",
+          "rule_36_months_not_studied_in_france",
+          "rule_36_months_not_enrolled_in_host_country"
+        ]
+      },
+      {
+        "id": "group_duration_options",
+        "operator": "OR",
+        "members": [
+          "rule_12_18_months",
+          "group_36_months_condition"
+        ]
+      },
+      {
+        "id": "root_group",
+        "operator": "AND",
+        "members": [
+          "rule_target_degree",
+          "rule_has_host_country_nationality",
+          "rule_age",
+          "rule_scholarship_field_area",
+          "rule_host_institution_nomination",
+          "rule_first_application_to_scheme",
+          "rule_joint_or_dual_doctorate",
+          "group_duration_options"
+        ]
+      }
+    ],
+    "root_group": "root_group"
+  },
+  "outcome": "reused",
+  "conditions": [],
+  "discussion": [],
+  "short_texts": {
+    "rule_target_degree": "Dự tuyển bậc tiến sĩ",
+    "rule_has_host_country_nationality": "Không mang quốc tịch Pháp, kể cả khi có hai quốc tịch",
+    "rule_scholarship_field_area": "Dự tuyển một trong bảy lĩnh vực được quy định",
+    "rule_host_institution_nomination": "Hồ sơ do một cơ sở giáo dục đại học Pháp nộp, không tự nộp",
+    "rule_first_application_to_scheme": "Nộp học bổng Eiffel bậc tiến sĩ lần đầu",
+    "rule_36_months_duration_flag": "Đăng ký suất 36 tháng",
+    "rule_36_months_not_studied_in_france": "Chưa học tại Pháp (với suất 36 tháng)",
+    "rule_36_months_not_enrolled_in_host_country": "Chưa ghi danh ở cơ sở Pháp (với suất 36 tháng)",
+    "rule_12_18_months": "Đăng ký suất 12 hoặc 18 tháng",
+    "rule_joint_or_dual_doctorate": "Học theo bằng kép hoặc đồng hướng dẫn với trường đối tác ở nước ngoài, hoặc trường Pháp xác nhận bạn không cần điều kiện này"
+  },
+  "quote_translations": {},
+  "admin_fields": {
+    "name": "France Excellence Eiffel Scholarship – PhD component",
+    "provider": "Bộ Châu Âu và Ngoại giao Pháp; Campus France",
+    "country": "Pháp",
+    "deadlines": "06/01/2027",
+    "level": "phd",
+    "funding": "partial",
+    "funding_value": "2.000 EUR/tháng",
+    "region": "Châu Âu",
+    "code": "EIFF",
+    "benefits": "Tiền sinh hoạt: 2.000 EUR/tháng; Vé máy bay: gửi hóa đơn để được hoàn tiền vé hạng rẻ nhất, có mức trần; Đi lại trong nước Pháp: hoàn tiền tàu hoặc xe buýt từ sân bay đến nơi học và lượt về; Bảo hiểm y tế: có bảo hiểm tạm trong lúc chờ bảo hiểm quốc gia Pháp, kèm gói bổ sung miễn phí; Chỗ ở: được giới thiệu ký túc xá hoặc nhà thuê, bạn có thể tự tìm nếu muốn; Hoạt động văn hóa: các chuyến đi cuối tuần, buổi biểu diễn và triển lãm",
+    "remarks": "Hạn 06/01/2027 là hạn của trường Pháp, hạn trường đặt cho bạn sẽ sớm hơn; Quy định 2027 viết chưa rõ suất 36 tháng có cần bằng kép hoặc đồng hướng dẫn hay không, hãy hỏi trường",
+    "intro": "Học bổng của Bộ Châu Âu và Ngoại giao Pháp cho sinh viên quốc tế học tiến sĩ tại Pháp, thời hạn 12, 18 hoặc 36 tháng.",
+    "not_covered": "Học phí: học bổng không trả, nhưng có trường hợp được miễn ở trường công nên hãy hỏi trường; Tiền thuê nhà: học bổng giúp tìm chỗ ở, nguồn không ghi có trả tiền thuê",
+    "steps": "Liên hệ phòng quan hệ quốc tế của trường Pháp bạn muốn học, hỏi quy trình và hạn riêng của trường; Gửi hồ sơ cho trường theo hạn đó; Nếu đồng ý, trường nộp đơn học bổng cho Campus France thay bạn, vì bạn không tự nộp được",
+    "terms": "Campus France: cơ quan của Pháp quản lý học bổng này; Bằng kép: học chương trình của hai trường và nhận bằng của cả hai; Đồng hướng dẫn: luận án do hai trường ở hai nước cùng hướng dẫn",
+    "info_sources": "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program; https://www.campusfrance.org/system/files/medias/documents/2026-10/reglementation_bourse_eiffel_2027_EN.pdf"
+  },
+  "reused_from": "experiments/results/critic_20261220_153121/run_01.json",
+  "corrections": [
+    "Thêm phương án suất 12 hoặc 18 tháng; trước đó mọi ứng viên bị buộc theo suất 36 tháng",
+    "Ưu tiên người đang học ở nước ngoài không còn nằm trong cây điều kiện bắt buộc",
+    "Thêm điều kiện bằng kép hoặc đồng hướng dẫn theo quy định 2027, mục I.3"
+  ],
+  "usage": {
+    "llm_calls": 0,
+    "total_tokens": 0
+  }
+}

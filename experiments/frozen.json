@@ -1,0 +1,21 @@
+{
+  "field_catalog.json": "c1814f6644f883df0f790eaf3a52d775e0d668413fb4240d073998ab14ff217c",
+  "rule_schema.py": "6226b18575e592a19da77044af932418fcf6c755b8a7ef137ad655ea09d99570",
+  "rule_extractor.py": "1401e1dde1d1b3733f2b4923407cc63cd48e7e11459d9d3c490ec234b1a09339",
+  "python_checks.py": "4853588afdaf06cd84a9777b9818373c790390e30b3e3ea627ec0a5184d0a404",
+  "refine.py": "afce721bb92bed0c88927abb323415aff702e1ad2cd59dd9fcd89ec29132ccea",
+  "llm_retry.py": "5c2bf3bcf828712cb74326712ce65621876536acb12fc04c61784c6f34494228",
+  "evaluate.py": "39630bd03287d98837c4deab2a26aeb443b9af56e1c34c257d43126596b279f2",
+  "compare.py": "fbcb4090685ba7988fc6374308d36ff5fa3cf9336e48a1f1719edbfb305ebfb6",
+  "prompts/critique_rules.md": "3d4adf1af7e1b13d0d7d69fe2b392c9967df673b79642525070c261bafde9dd9",
+  "prompts/extract_rules.md": "c983a0d91150141773d7788816bb8839dfe27d39910bfce7c53b46064d7fde0b",
+  "prompts/read_conditions.md": "78b443539afd2d86f37149f9754cf1d8ce851d5b123b98818a21697c7674c84f",
+  "prompts/revise_rules.md": "9668e35694049cfb3ba6fc7f7e2f544f80ecaf28c7d928d3191d10ef9beee83b",
+  "prompts/revise_with_critic.md": "f69c5ca1c07ff949bbb003739c93b8c39dbbf652700cd6fdffe97aaadc33b367",
+  "holdout/answers.json": "03e14b76a57965d066d4fec4388ff0fb2f4da9c4579e6f6e846df64054ebbb94",
+  "holdout/sources/h1_chevening.txt": "9b86a94a4e2b668338043339499a5ee15ed2ea352a0ae5a0df1f0ed143c99261",
+  "holdout/sources/h2_australia_awards_vn.txt": "d45d2f0dccec71858022bfc6a9eae7572f5dec8c51326741d0e3bb9d6582b015",
+  "holdout/sources/h3_gks_graduate.txt": "741082fe0bbc75445fd803213158afb807a09c39223494132a694c1f0cd64aa2",
+  "holdout/sources/h4_mext_research.txt": "e0f0aedda506539dcc305796021f38bf40bf3f85dfce300f04f3f197f292b535",
+  "holdout/sources/h5_nzua_vietnam.txt": "8e40725621a14b3b5e30b1b8f10d31db5862509b25bbfb56a99b6d2df9ab0d97"
+}

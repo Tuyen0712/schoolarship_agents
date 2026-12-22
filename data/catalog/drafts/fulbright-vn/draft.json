@@ -1,0 +1,234 @@
+{
+  "id": "fulbright-vn",
+  "status": "approved",
+  "created_at": "2026-12-20T12:31:37+00:00",
+  "source": {
+    "location": "https://hcmus.edu.vn/wp-content/uploads/2026/02/Thong-bao-ve-Chuong-trinh-thac-sy-Fulbright-VNese-1.pdf",
+    "retrieved_at": "2026-12-20",
+    "focus": "",
+    "pages": null,
+    "summary": true
+  },
+  "document_sha256": "c73abe66e550fcd177d75c99369723334bdac396aebb3e6c391dd2bcf55c66e9",
+  "document": "Tên: Fulbright Vietnamese Student Program\nĐơn vị: Phái đoàn Ngoại giao Hoa Kỳ tại Việt Nam\nQuốc gia: Hoa Kỳ\nBậc học: Thạc sĩ\nQuyền lợi: Toàn bộ học phí, trợ cấp sinh hoạt hằng tháng, bảo hiểm y tế trong thời gian học và vé máy bay khứ hồi; khoảng 20 suất mỗi năm.\nĐối tượng: Công dân Việt Nam, không mang hai quốc tịch và cư trú ở Việt Nam trong suốt quá trình dự tuyển.\nĐiều kiện: Đã tốt nghiệp đại học. Có ít nhất 2 năm kinh nghiệm làm việc sau khi tốt nghiệp đại học, tính đến thời điểm nộp hồ sơ. Hỗ trợ tất cả các ngành, trừ y dược, nha khoa và y tá.\nHạn: nộp đơn học bổng trước 17:00 ngày 15/04/2026 cho năm học 2027-2028.\nGPA tối thiểu: Không nêu trong thông báo.\nIELTS tối thiểu: IELTS từ 6.5; hoặc TOEFL iBT từ 80; hoặc TOEFL Essentials từ 8.5; hoặc Duolingo từ 110.\nNguồn: https://hcmus.edu.vn/wp-content/uploads/2026/02/Thong-bao-ve-Chuong-trinh-thac-sy-Fulbright-VNese-1.pdf\nGhi chú nguồn: Thông báo của Phái đoàn Ngoại giao Hoa Kỳ, bản PDF do Trường ĐH Khoa học Tự nhiên, ĐHQG-HCM đăng lại. Trang gốc https://vn.usembassy.gov/vi/hoc-bong-thac-syfulbright/ không truy cập được lúc thu thập.\nThời điểm thu thập: 20/12/2026\n",
+  "used_lines": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "scholarship": null,
+  "scholarship_checks": {
+    "requires_review": false,
+    "fields": []
+  },
+  "critic_used": true,
+  "extraction": {
+    "rules": [
+      {
+        "id": "rule_target_degree",
+        "description": "Bậc học Thạc sĩ",
+        "condition_type": "mandatory",
+        "field": "target_degree",
+        "operator": "equals",
+        "values": [
+          "master"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Bậc học: Thạc sĩ"
+      },
+      {
+        "id": "rule_citizenship",
+        "description": "Công dân Việt Nam",
+        "condition_type": "mandatory",
+        "field": "citizenship",
+        "operator": "in",
+        "values": [
+          "Việt Nam"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Công dân Việt Nam"
+      },
+      {
+        "id": "rule_dual_citizenship",
+        "description": "Không mang hai quốc tịch",
+        "condition_type": "mandatory",
+        "field": "dual_citizenship",
+        "operator": "equals",
+        "values": [
+          "false"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "không mang hai quốc tịch"
+      },
+      {
+        "id": "rule_resident",
+        "description": "Cư trú ở Việt Nam trong suốt quá trình dự tuyển",
+        "condition_type": "mandatory",
+        "field": "resident_in_home_country",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "cư trú ở Việt Nam trong suốt quá trình dự tuyển."
+      },
+      {
+        "id": "rule_bachelor_completed",
+        "description": "Đã tốt nghiệp đại học",
+        "condition_type": "mandatory",
+        "field": "bachelor_completed",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Đã tốt nghiệp đại học."
+      },
+      {
+        "id": "rule_work_experience",
+        "description": "Có ít nhất 2 năm kinh nghiệm làm việc sau khi tốt nghiệp đại học",
+        "condition_type": "mandatory",
+        "field": "post_graduation_work_years",
+        "operator": "minimum",
+        "values": [
+          "2"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Có ít nhất 2 năm kinh nghiệm làm việc sau khi tốt nghiệp đại học, tính đến thời điểm nộp hồ sơ."
+      },
+      {
+        "id": "rule_program_field_exclusion",
+        "description": "Trừ y, dược, nha khoa và y tá",
+        "condition_type": "mandatory",
+        "field": "program_field",
+        "operator": "not_in",
+        "values": [
+          "medicine",
+          "pharmacy",
+          "dentistry",
+          "nursing"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "trừ y dược, nha khoa và y tá."
+      },
+      {
+        "id": "rule_ielts",
+        "description": "IELTS từ 6.5",
+        "condition_type": "mandatory",
+        "field": "ielts",
+        "operator": "minimum",
+        "values": [
+          "6.5"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "IELTS từ 6.5"
+      },
+      {
+        "id": "rule_toefl_ibt",
+        "description": "TOEFL iBT từ 80",
+        "condition_type": "mandatory",
+        "field": "toefl_ibt",
+        "operator": "minimum",
+        "values": [
+          "80"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "TOEFL iBT từ 80"
+      },
+      {
+        "id": "rule_toefl_essentials",
+        "description": "TOEFL Essentials từ 8.5",
+        "condition_type": "mandatory",
+        "field": "toefl_essentials",
+        "operator": "minimum",
+        "values": [
+          "8.5"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "TOEFL Essentials từ 8.5"
+      },
+      {
+        "id": "rule_duolingo",
+        "description": "Duolingo từ 110",
+        "condition_type": "mandatory",
+        "field": "duolingo",
+        "operator": "minimum",
+        "values": [
+          "110"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Duolingo từ 110"
+      }
+    ],
+    "groups": [
+      {
+        "id": "group_english",
+        "operator": "OR",
+        "members": [
+          "rule_ielts",
+          "rule_toefl_ibt",
+          "rule_toefl_essentials",
+          "rule_duolingo"
+        ]
+      },
+      {
+        "id": "root_group",
+        "operator": "AND",
+        "members": [
+          "rule_target_degree",
+          "rule_citizenship",
+          "rule_dual_citizenship",
+          "rule_resident",
+          "rule_bachelor_completed",
+          "rule_work_experience",
+          "rule_program_field_exclusion",
+          "group_english"
+        ]
+      }
+    ],
+    "root_group": "root_group"
+  },
+  "outcome": "reused",
+  "conditions": [],
+  "discussion": [],
+  "short_texts": {
+    "rule_target_degree": "Dự tuyển bậc thạc sĩ",
+    "rule_citizenship": "Là công dân Việt Nam",
+    "rule_program_field_exclusion": "Không dự tuyển ngành y, dược, nha khoa, y tá"
+  },
+  "quote_translations": {},
+  "admin_fields": {
+    "name": "Fulbright Vietnamese Student Program",
+    "provider": "Phái đoàn Ngoại giao Hoa Kỳ tại Việt Nam",
+    "country": "Hoa Kỳ",
+    "deadlines": "15/04/2026",
+    "level": "master",
+    "funding": "full",
+    "funding_value": "Học phí + sinh hoạt phí",
+    "region": "Bắc Mỹ",
+    "code": "FULB",
+    "benefits": "Học phí: được trả toàn bộ; Tiền sinh hoạt: trợ cấp hằng tháng, nguồn không ghi số tiền; Bảo hiểm y tế: có trong suốt thời gian học; Vé máy bay: một lượt đi và một lượt về giữa Việt Nam và Hoa Kỳ",
+    "remarks": "Hạn 15/04/2026 là của năm học 2027-2028 và đã qua, hãy theo dõi đợt sau; Không nhận ngành y dược, nha khoa và điều dưỡng",
+    "intro": "Học bổng thạc sĩ tại Hoa Kỳ dành cho công dân Việt Nam đã đi làm ít nhất 2 năm sau đại học. Mỗi năm có khoảng 20 suất toàn phần.",
+    "not_covered": "Các khoản khác: nguồn không nói về visa, sách vở hay người đi cùng, hãy hỏi điều phối viên chương trình",
+    "steps": "Chuẩn bị hai bài luận, ba thư giới thiệu, bằng và bảng điểm, chứng chỉ tiếng Anh, CV; Nộp hồ sơ trực tuyến trên cổng của IIE, không nhận qua email hay fax",
+    "terms": "IIE: tổ chức vận hành cổng nhận hồ sơ Fulbright; Học bổng toàn phần: trả cả học phí lẫn sinh hoạt phí",
+    "info_sources": "https://hcmus.edu.vn/wp-content/uploads/2026/02/Thong-bao-ve-Chuong-trinh-thac-sy-Fulbright-VNese-1.pdf"
+  },
+  "reused_from": "experiments/results/critic_20261220_153121/run_03.json",
+  "corrections": [],
+  "usage": {
+    "llm_calls": 0,
+    "total_tokens": 0
+  }
+}

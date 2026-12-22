@@ -1,0 +1,259 @@
+{
+  "document_title": "Tên: 1. The Stipendium Hungaricum Scholarship Programme ................. 4; 1. The Stipendium Hungaricum Scholarship Programme;",
+  "run": 1,
+  "model": "gemini-3.5-flash-lite",
+  "conditions": [
+    {
+      "id": "C1",
+      "clause_number": 7,
+      "kind": "requirement",
+      "condition": "Applicants must apply from an eligible Sending Partner for full time programmes",
+      "applies_when": "For full time programmes"
+    },
+    {
+      "id": "C2",
+      "clause_number": 29,
+      "kind": "requirement",
+      "condition": "Applicants must apply from an eligible Sending Partner for partial (exchange) study programmes and postgraduate specialist training courses",
+      "applies_when": "For partial (exchange) study programmes and postgraduate specialist training courses"
+    },
+    {
+      "id": "C3",
+      "clause_number": 52,
+      "kind": "requirement",
+      "condition": "Applicants must not be Hungarian citizens (including dual citizens)",
+      "applies_when": ""
+    },
+    {
+      "id": "C4",
+      "clause_number": 52,
+      "kind": "requirement",
+      "condition": "Applicants must not be stateless persons",
+      "applies_when": ""
+    },
+    {
+      "id": "C5",
+      "clause_number": 52,
+      "kind": "requirement",
+      "condition": "Applicants must not be refugees",
+      "applies_when": ""
+    },
+    {
+      "id": "C6",
+      "clause_number": 52,
+      "kind": "requirement",
+      "condition": "Applicants must not be protected individuals",
+      "applies_when": ""
+    },
+    {
+      "id": "C7",
+      "clause_number": 52,
+      "kind": "requirement",
+      "condition": "Applicants must not be asylum-seekers",
+      "applies_when": ""
+    },
+    {
+      "id": "C8",
+      "clause_number": 52,
+      "kind": "requirement",
+      "condition": "Applicants must not be admitted individuals",
+      "applies_when": ""
+    },
+    {
+      "id": "C9",
+      "clause_number": 52,
+      "kind": "requirement",
+      "condition": "Applicants must not be persons who have a long-term residence status",
+      "applies_when": ""
+    },
+    {
+      "id": "C10",
+      "clause_number": 52,
+      "kind": "requirement",
+      "condition": "Applicants must not be persons who do not fall within the scope of Section 39 (1) a) of the Higher Education Act",
+      "applies_when": ""
+    },
+    {
+      "id": "C11",
+      "clause_number": 54,
+      "kind": "after_award",
+      "condition": "Scholarship holders must not obtain Hungarian citizenship or refugee status during their studies in Hungary",
+      "applies_when": "During studies in Hungary"
+    },
+    {
+      "id": "C12",
+      "clause_number": 55,
+      "kind": "after_award",
+      "condition": "Scholarship holders who obtain Hungarian citizenship or refugee status during their studies automatically lose their scholarship status",
+      "applies_when": "During studies in Hungary"
+    },
+    {
+      "id": "C13",
+      "clause_number": 56,
+      "kind": "requirement",
+      "condition": "Applicants must have citizenship matching the sending country/territory",
+      "applies_when": ""
+    },
+    {
+      "id": "C14",
+      "clause_number": 59,
+      "kind": "requirement",
+      "condition": "Applicants must not be born after 31 August 2009",
+      "applies_when": "Except applicants applying for Dance study programmes"
+    },
+    {
+      "id": "C15",
+      "clause_number": 60,
+      "kind": "requirement",
+      "condition": "Applicants must not apply for a doctoral programme within the SH programme in the same application round",
+      "applies_when": ""
+    },
+    {
+      "id": "C16",
+      "clause_number": 61,
+      "kind": "requirement",
+      "condition": "Applicants who are registered self-financed / fee-paying students of a Hungarian higher education institution at the time of the application deadline must not apply for a study level below their self-financed studies",
+      "applies_when": "Registered self-financed / fee-paying students of a Hungarian higher education institution at the time of application deadline"
+    },
+    {
+      "id": "C17",
+      "clause_number": 64,
+      "kind": "requirement",
+      "condition": "Applicants who are registered self-financed / fee-paying students of a Hungarian higher education institution at the time of the application deadline must not apply for the same level as their self-financed studies at a different higher education institution",
+      "applies_when": "Registered self-financed / fee-paying students of a Hungarian higher education institution at the time of application deadline"
+    },
+    {
+      "id": "C18",
+      "clause_number": 66,
+      "kind": "requirement",
+      "condition": "Former Stipendium Hungaricum Scholarship Holders awarded for full degree studies must not re-apply for full degree or partial (exchange) studies in the same cycle or lower level of education",
+      "applies_when": "Former Stipendium Hungaricum Scholarship Holders awarded for full degree studies"
+    },
+    {
+      "id": "C19",
+      "clause_number": 67,
+      "kind": "requirement",
+      "condition": "Former Stipendium Hungaricum Scholarship Holders awarded for full degree studies must not re-apply for full degree or partial studies in the same cycle or lower level of education",
+      "applies_when": "Former Stipendium Hungaricum Scholarship Holders awarded for full degree studies"
+    },
+    {
+      "id": "C20",
+      "clause_number": 69,
+      "kind": "requirement",
+      "condition": "Applicants must not re-apply for the programme for any cycles while they still have a scholarship status at the time of application unless they withdraw their former scholarship before the application deadline",
+      "applies_when": "Former Stipendium Hungaricum Scholarship Holders holding active scholarship status"
+    },
+    {
+      "id": "C21",
+      "clause_number": 70,
+      "kind": "requirement",
+      "condition": "Applicants must receive their degree until 31 August 2027",
+      "applies_when": "Former Stipendium Hungaricum Scholarship Holders holding active scholarship status"
+    },
+    {
+      "id": "C22",
+      "clause_number": 71,
+      "kind": "requirement",
+      "condition": "Applicants must not have postponed the start date of their scholarship studies and failed to withdraw their scholarship before the current application deadline",
+      "applies_when": "Former Stipendium Hungaricum Scholarship Holders"
+    },
+    {
+      "id": "C23",
+      "clause_number": 72,
+      "kind": "requirement",
+      "condition": "Former Stipendium Hungaricum Scholarship Holders awarded for partial (exchange) studies must not re-apply for partial (exchange) studies in the same cycle or lower level of education",
+      "applies_when": "Former Stipendium Hungaricum Scholarship Holders awarded for partial (exchange) studies"
+    },
+    {
+      "id": "C24",
+      "clause_number": 73,
+      "kind": "requirement",
+      "condition": "Former Stipendium Hungaricum Scholarship Holders awarded for partial studies must not re-apply for partial studies in the same cycle or lower level",
+      "applies_when": "Former Stipendium Hungaricum Scholarship Holders awarded for partial studies"
+    },
+    {
+      "id": "C25",
+      "clause_number": 76,
+      "kind": "requirement",
+      "condition": "Former Stipendium Hungaricum Scholarship Holders awarded in the 2024/25, 2025/26 or 2026/27 application round who accepted the scholarship but did not travel to Hungary, did not start their studies, and did not notify Tempus Public Foundation by 15 October must not re-apply",
+      "applies_when": "Awarded in 2024/25, 2025/26 or 2026/27 and failed to travel/notify"
+    },
+    {
+      "id": "C26",
+      "clause_number": 80,
+      "kind": "requirement",
+      "condition": "Applicants who postponed their scholarship awarded in the 2024/25 or 2025/26 application round but did not travel, start studies, or notify Tempus Public Foundation by 15 October must not re-apply",
+      "applies_when": "Postponed scholarship awarded in 2024/25 or 2025/26 and failed to travel/notify"
+    },
+    {
+      "id": "C27",
+      "clause_number": 82,
+      "kind": "requirement",
+      "condition": "Re-application for full degree scholarship studies in the same education cycle is only possible if the former Stipendium Hungaricum Scholarship Holder was previously awarded the scholarship for partial (exchange) studies",
+      "applies_when": "Re-applying for full degree scholarship studies in the same education cycle"
+    },
+    {
+      "id": "C28",
+      "clause_number": 83,
+      "kind": "after_award",
+      "condition": "The length of the full degree scholarship shall be reduced by the length of the previous partial (exchange) studies",
+      "applies_when": "Former partial scholarship holder re-applying for full degree in the same cycle"
+    },
+    {
+      "id": "C29",
+      "clause_number": 84,
+      "kind": "requirement",
+      "condition": "Registered self-financed / fee-paying students of a Hungarian higher education institution applying for the same study level must fulfill specific eligibility criteria",
+      "applies_when": "Registered self-financed / fee-paying students of a Hungarian higher education institution applying for the same study level"
+    },
+    {
+      "id": "C30",
+      "clause_number": 85,
+      "kind": "requirement",
+      "condition": "Applicants must apply to their Hungarian host universities where they are studying at the time of application",
+      "applies_when": "Registered self-financed / fee-paying students applying for the same study level"
+    },
+    {
+      "id": "C31",
+      "clause_number": 85,
+      "kind": "requirement",
+      "condition": "Applicants must be accepted by their host university",
+      "applies_when": "Registered self-financed / fee-paying students applying for the same study level"
+    },
+    {
+      "id": "C32",
+      "clause_number": 86,
+      "kind": "requirement",
+      "condition": "Applicants' cumulative, corrected sum average must be higher than the students' average performance in the particular study programme",
+      "applies_when": "Registered self-financed / fee-paying students applying for the same study level"
+    }
+  ],
+  "notes": {
+    "skipped_clauses": [],
+    "unsplit_clauses": [],
+    "never_read": []
+  },
+  "api_calls": [
+    {
+      "attempt": 7,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-22T14:27:22.172000+00:00",
+      "finished_at": "2026-12-22T14:27:50.863900+00:00",
+      "duration_seconds": 28.692283,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "v4gqa6P1FpTKrfcPmcL7gA4",
+      "tokens": {
+        "input_tokens": 6607,
+        "output_tokens": 4642,
+        "total_tokens": 11249,
+        "cached_input_tokens": null,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    }
+  ]
+}

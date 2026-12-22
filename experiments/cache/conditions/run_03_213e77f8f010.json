@@ -1,0 +1,98 @@
+{
+  "document_title": "Tên: Swedish Institute Scholarships for Global Professionals (SISGP)",
+  "run": 3,
+  "model": "gemini-3.5-flash-lite",
+  "conditions": [
+    {
+      "id": "C1",
+      "clause_number": 1,
+      "kind": "requirement",
+      "condition": "Bậc học là Thạc sĩ toàn thời gian 1-2 năm",
+      "applies_when": ""
+    },
+    {
+      "id": "C2",
+      "clause_number": 1,
+      "kind": "requirement",
+      "condition": "Thuộc danh mục đủ điều kiện",
+      "applies_when": ""
+    },
+    {
+      "id": "C3",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Là công dân của 34 nước được liệt kê (có Việt Nam)",
+      "applies_when": ""
+    },
+    {
+      "id": "C4",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Đăng ký ngành thạc sĩ đủ điều kiện",
+      "applies_when": ""
+    },
+    {
+      "id": "C5",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Thuộc diện đóng học phí",
+      "applies_when": ""
+    },
+    {
+      "id": "C6",
+      "clause_number": 4,
+      "kind": "requirement",
+      "condition": "Có kinh nghiệm làm việc (đa số quốc gia cần ít nhất 3.000 giờ trước tháng 02/2027)",
+      "applies_when": ""
+    },
+    {
+      "id": "C7",
+      "clause_number": 4,
+      "kind": "requirement",
+      "condition": "Có kinh nghiệm lãnh đạo",
+      "applies_when": ""
+    },
+    {
+      "id": "C8",
+      "clause_number": 5,
+      "kind": "requirement",
+      "condition": "Không thuộc trường hợp loại trừ liên quan đến thời gian sống, học ở Thụy Điển",
+      "applies_when": ""
+    },
+    {
+      "id": "C9",
+      "clause_number": 5,
+      "kind": "requirement",
+      "condition": "Không thuộc trường hợp loại trừ từng nhận học bổng SI",
+      "applies_when": ""
+    }
+  ],
+  "notes": {
+    "skipped_clauses": [],
+    "unsplit_clauses": [],
+    "never_read": []
+  },
+  "api_calls": [
+    {
+      "attempt": 1,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-20T08:38:51.554709+00:00",
+      "finished_at": "2026-12-20T08:38:53.444071+00:00",
+      "duration_seconds": 1.889346,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "EZQna5vAN-Sx2roPwamY8AU",
+      "tokens": {
+        "input_tokens": 941,
+        "output_tokens": 495,
+        "total_tokens": 1436,
+        "cached_input_tokens": null,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "id": "reach-oxford",
+  "status": "approved",
+  "created_at": "2026-12-20T12:31:37+00:00",
+  "source": {
+    "location": "https://www.scholars4dev.com/reach-oxford-undergraduate-scholarships-for-developing-country-students/",
+    "retrieved_at": "2026-12-20",
+    "focus": "",
+    "pages": null,
+    "summary": true
+  },
+  "document_sha256": "980071dc8bacceebe38ef621b6f6a9a5e926bef45eb6ce9a6d6a991a7efd59f2",
+  "document": "Tên: Reach Oxford Scholarships\nĐơn vị: University of Oxford\nQuốc gia: Vương quốc Anh\nBậc học: Cử nhân, trừ Y khoa\nQuyền lợi: Học phí, phí college, trợ cấp sinh hoạt và một vé máy bay khứ hồi mỗi năm; thời hạn 3 hoặc 4 năm tùy khóa học.\nĐối tượng: Ứng viên từ các nước thuộc danh sách nhận hỗ trợ phát triển chính thức DAC/OECD.\nĐiều kiện: Đã nhận thư mời học Oxford, có năng lực học thuật rất cao, cần hỗ trợ tài chính, có đóng góp xã hội và dự định trở về quốc gia cư trú sau tốt nghiệp. Ưu tiên người chưa học bậc đại học.\nHạn: Đăng ký vào Oxford qua UCAS trước 15/10/2026; nộp đơn học bổng trước 12:00 giờ Anh ngày 26/01/2027.\nGPA tối thiểu: Không nêu con số cụ thể.\nIELTS tối thiểu: Không nêu con số cụ thể.\nNguồn: https://www.scholars4dev.com/reach-oxford-undergraduate-scholarships-for-developing-country-students/\n",
+  "used_lines": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "scholarship": null,
+  "scholarship_checks": {
+    "requires_review": false,
+    "fields": []
+  },
+  "critic_used": true,
+  "extraction": {
+    "rules": [
+      {
+        "id": "rule_target_degree",
+        "description": "Bậc học cử nhân",
+        "condition_type": "mandatory",
+        "field": "target_degree",
+        "operator": "equals",
+        "values": [
+          "bachelor"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Bậc học: Cử nhân, trừ Y khoa"
+      },
+      {
+        "id": "rule_program_field",
+        "description": "Trừ ngành y khoa",
+        "condition_type": "mandatory",
+        "field": "program_field",
+        "operator": "not_in",
+        "values": [
+          "medicine"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Bậc học: Cử nhân, trừ Y khoa"
+      },
+      {
+        "id": "rule_citizenship",
+        "description": "Ứng viên từ các nước thuộc danh sách nhận hỗ trợ phát triển chính thức DAC/OECD",
+        "condition_type": "mandatory",
+        "field": "citizenship",
+        "operator": "manual",
+        "values": [],
+        "gpa_scale": null,
+        "evidence_quote": "Đối tượng: Ứng viên từ các nước thuộc danh sách nhận hỗ trợ phát triển chính thức DAC/OECD."
+      },
+      {
+        "id": "rule_admission_offer",
+        "description": "Đã nhận thư mời học Oxford",
+        "condition_type": "mandatory",
+        "field": "admission_offer",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Đã nhận thư mời học Oxford"
+      },
+      {
+        "id": "rule_academic_merit",
+        "description": "Có năng lực học thuật rất cao",
+        "condition_type": "mandatory",
+        "field": "academic_merit",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "có năng lực học thuật rất cao"
+      },
+      {
+        "id": "rule_financial_need",
+        "description": "Cần hỗ trợ tài chính",
+        "condition_type": "mandatory",
+        "field": "financial_need",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "cần hỗ trợ tài chính"
+      },
+      {
+        "id": "rule_social_contribution",
+        "description": "Có đóng góp xã hội",
+        "condition_type": "mandatory",
+        "field": "social_contribution",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "có đóng góp xã hội"
+      },
+      {
+        "id": "rule_intends_return_home",
+        "description": "Dự định trở về quốc gia cư trú sau tốt nghiệp",
+        "condition_type": "mandatory",
+        "field": "intends_return_home",
+        "operator": "equals",
+        "values": [
+          "true"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "dự định trở về quốc gia cư trú sau tốt nghiệp."
+      },
+      {
+        "id": "rule_previous_university_study",
+        "description": "Ưu tiên người chưa học bậc đại học",
+        "condition_type": "preference",
+        "field": "previous_university_study",
+        "operator": "equals",
+        "values": [
+          "false"
+        ],
+        "gpa_scale": null,
+        "evidence_quote": "Ưu tiên người chưa học bậc đại học."
+      }
+    ],
+    "groups": [
+      {
+        "id": "root_group",
+        "operator": "AND",
+        "members": [
+          "rule_target_degree",
+          "rule_program_field",
+          "rule_citizenship",
+          "rule_admission_offer",
+          "rule_academic_merit",
+          "rule_financial_need",
+          "rule_social_contribution",
+          "rule_intends_return_home"
+        ]
+      }
+    ],
+    "root_group": "root_group"
+  },
+  "outcome": "reused",
+  "conditions": [],
+  "discussion": [],
+  "short_texts": {
+    "rule_target_degree": "Dự tuyển bậc cử nhân",
+    "rule_program_field": "Không dự tuyển ngành Y khoa",
+    "rule_citizenship": "Đến từ nước thuộc danh sách nhận hỗ trợ phát triển DAC/OECD",
+    "rule_financial_need": "Cần hỗ trợ tài chính để theo học",
+    "rule_intends_return_home": "Dự định trở về nước cư trú sau tốt nghiệp"
+  },
+  "quote_translations": {},
+  "admin_fields": {
+    "name": "Reach Oxford Scholarships",
+    "provider": "University of Oxford",
+    "country": "Vương quốc Anh",
+    "deadlines": "26/01/2027",
+    "level": "bachelor",
+    "funding": "full",
+    "funding_value": "Học phí + sinh hoạt phí",
+    "region": "Châu Âu",
+    "code": "OXF",
+    "benefits": "Học phí: được trả toàn bộ; Tiền sinh hoạt: có trợ cấp, nguồn không ghi số tiền; Vé máy bay: một vé khứ hồi mỗi năm",
+    "remarks": "Hạn UCAS 15/10/2026 đã qua, ai chưa đăng ký Oxford thì phải chờ năm sau; Không áp dụng cho ngành Y",
+    "intro": "Học bổng của Đại học Oxford cho sinh viên giỏi từ các nước đang phát triển không đủ điều kiện tài chính học đại học. Kéo dài 3 hoặc 4 năm tùy khóa học, mỗi năm chỉ có khoảng 2 đến 3 suất.",
+    "not_covered": "Visa, bảo hiểm và người đi cùng: nguồn không nhắc tới, hãy hỏi trường",
+    "steps": "Đăng ký vào Oxford qua UCAS trước 15/10/2026; Nhận thư mời học, vì trường không xét học bổng khi chưa có thư này; Nộp đơn học bổng trong tháng 1, trước 12:00 trưa giờ Anh ngày 26/01/2027; Xem kết quả vào cuối tháng 5/2027",
+    "terms": "UCAS: cổng nộp hồ sơ đại học chung của Anh; DAC/OECD: danh sách các nước đang phát triển được nhận viện trợ, dùng để xác định nước đủ điều kiện",
+    "info_sources": "https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/oxford-bursaries-and-scholarships/reach-oxford"
+  },
+  "reused_from": "experiments/results/critic_20261220_153121/run_01.json",
+  "corrections": [],
+  "usage": {
+    "llm_calls": 0,
+    "total_tokens": 0
+  },
+  "milestones": [
+    {
+      "date": "15/10/2026",
+      "title": "Đăng ký vào Oxford qua UCAS"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "document_title": "Tên: Commonwealth Shared Scholarships",
+  "run": 1,
+  "model": "gemini-3.5-flash-lite",
+  "conditions": [
+    {
+      "id": "C1",
+      "clause_number": 1,
+      "kind": "requirement",
+      "condition": "Bậc học là Thạc sĩ toàn thời gian",
+      "applies_when": ""
+    },
+    {
+      "id": "C2",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Là công dân một nước trong danh sách quy định",
+      "applies_when": ""
+    },
+    {
+      "id": "C3",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Hoặc là người được một nước trong danh sách cấp quy chế tị nạn",
+      "applies_when": ""
+    },
+    {
+      "id": "C4",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Thường trú tại một nước trong danh sách quy định",
+      "applies_when": ""
+    },
+    {
+      "id": "C5",
+      "clause_number": 5,
+      "kind": "requirement",
+      "condition": "Đến tháng 09/2027 có bằng đại học đầu tiên từ hạng 2:1 trở lên",
+      "applies_when": ""
+    },
+    {
+      "id": "C6",
+      "clause_number": 5,
+      "kind": "requirement",
+      "condition": "Hoặc có bằng đại học hạng 2:2 kèm bằng sau đại học liên quan",
+      "applies_when": ""
+    },
+    {
+      "id": "C7",
+      "clause_number": 6,
+      "kind": "requirement",
+      "condition": "Chưa từng học từ một năm học trở lên tại nước thu nhập cao",
+      "applies_when": ""
+    },
+    {
+      "id": "C8",
+      "clause_number": 6,
+      "kind": "requirement",
+      "condition": "Chưa từng làm việc từ một năm học trở lên tại nước thu nhập cao",
+      "applies_when": ""
+    },
+    {
+      "id": "C9",
+      "clause_number": 7,
+      "kind": "requirement",
+      "condition": "Không đủ khả năng tài chính để học tại Anh nếu không có học bổng",
+      "applies_when": ""
+    },
+    {
+      "id": "C10",
+      "clause_number": 8,
+      "kind": "requirement",
+      "condition": "Sẵn sàng bắt đầu học tại Anh khi năm học tháng 09/2027 bắt đầu",
+      "applies_when": ""
+    },
+    {
+      "id": "C11",
+      "clause_number": 9,
+      "kind": "requirement",
+      "condition": "Phải đồng thời đăng ký khóa học được duyệt tại đại học tham gia",
+      "applies_when": ""
+    },
+    {
+      "id": "C12",
+      "clause_number": 10,
+      "kind": "requirement",
+      "condition": "Không được là nhân viên, cựu nhân viên và người thân của nhân viên Chính phủ Anh",
+      "applies_when": ""
+    },
+    {
+      "id": "C13",
+      "clause_number": 11,
+      "kind": "requirement",
+      "condition": "Cựu nhân viên Chính phủ Anh có thể nộp đơn sau ba năm nghỉ việc",
+      "applies_when": "Là cựu nhân viên Chính phủ Anh"
+    },
+    {
+      "id": "C14",
+      "clause_number": 13,
+      "kind": "requirement",
+      "condition": "Đạt yêu cầu tiếng Anh của từng khóa học",
+      "applies_when": ""
+    }
+  ],
+  "notes": {
+    "skipped_clauses": [],
+    "unsplit_clauses": [
+      6
+    ],
+    "never_read": []
+  },
+  "api_calls": [
+    {
+      "attempt": 1,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-20T08:33:53.642164+00:00",
+      "finished_at": "2026-12-20T08:33:57.009407+00:00",
+      "duration_seconds": 3.367384,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "55Ina_-kO9zM2roP9rXJyQ0",
+      "tokens": {
+        "input_tokens": 1451,
+        "output_tokens": 946,
+        "total_tokens": 2397,
+        "cached_input_tokens": null,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    },
+    {
+      "attempt": 2,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-20T08:33:58.010382+00:00",
+      "finished_at": "2026-12-20T08:34:00.439850+00:00",
+      "duration_seconds": 2.429588,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "7JIna-C6FeCk0-kP87aNwA0",
+      "tokens": {
+        "input_tokens": 1054,
+        "output_tokens": 121,
+        "total_tokens": 1175,
+        "cached_input_tokens": null,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    }
+  ]
+}

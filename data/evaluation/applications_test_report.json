@@ -1,0 +1,19 @@
+{
+  "scope": "B1 regression plus application dates, readable checklist actions and shared policy tasks",
+  "command": ".\\.venv\\Scripts\\python.exe -m unittest discover -s tests -p 'test_b1_*.py'",
+  "execution": "local_offline",
+  "tests_run": 67,
+  "new_application_tests": 12,
+  "failures": 0,
+  "errors": 0,
+  "duration_seconds": 0.252,
+  "offline_assessment_contracts_checked": 50,
+  "shared_coverage_tasks_for_five_scholarships": 5,
+  "llm_requests": 0,
+  "baseline_output_regenerated": false,
+  "limitations": [
+    "Targeted B1 tests, not the entire historical suite.",
+    "Local examples and synthetic profiles do not establish real-world eligibility accuracy.",
+    "No database task completion workflow or live LLM/API execution."
+  ]
+}

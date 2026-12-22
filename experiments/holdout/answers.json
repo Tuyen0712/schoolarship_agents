@@ -1,0 +1,2053 @@
+{
+  "note": "Đáp án và hồ sơ giả lập cho bộ đánh giá cuối. Viết trước khi chạy hệ thống trên bộ này; cần người dùng rà soát. Chỉ evaluate.py được đọc file này.",
+  "complexity": {
+    "simple": [
+      "h5_nzua_vietnam.txt"
+    ],
+    "medium": [
+      "h1_chevening.txt",
+      "h4_mext_research.txt"
+    ],
+    "complex": [
+      "h2_australia_awards_vn.txt",
+      "h3_gks_graduate.txt"
+    ]
+  },
+  "scholarships": [
+    {
+      "source_file": "h1_chevening.txt",
+      "scholarship_name": "Chevening Scholarships",
+      "root_group": "root",
+      "rules": [
+        {
+          "id": "degree",
+          "field": "target_degree",
+          "condition_type": "mandatory",
+          "operator": "equals",
+          "values": [
+            "master"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "Bậc học: Thạc sĩ"
+        },
+        {
+          "id": "citizenship",
+          "field": "citizenship",
+          "condition_type": "mandatory",
+          "operator": "manual",
+          "values": [],
+          "gpa_scale": null,
+          "evidence_span": "Công dân một nước hoặc vùng lãnh thổ thuộc diện Chevening"
+        },
+        {
+          "id": "bachelor",
+          "field": "bachelor_completed",
+          "condition_type": "mandatory",
+          "operator": "equals",
+          "values": [
+            "true"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "Đã hoàn thành bậc đại học và có bằng đủ để vào chương trình thạc sĩ tại Anh",
+          "alternatives": [
+            {
+              "field": "previous_level_graduated",
+              "operator": "equals",
+              "values": [
+                "true"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "work_hours",
+          "field": "work_hours",
+          "condition_type": "mandatory",
+          "operator": "minimum",
+          "values": [
+            "2800"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "Có ít nhất 2.800 giờ làm việc"
+        },
+        {
+          "id": "three_courses",
+          "field": "program_application_submitted",
+          "condition_type": "mandatory",
+          "operator": "equals",
+          "values": [
+            "true"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "Đăng ký ba khóa học khác nhau tại các đại học Anh"
+        },
+        {
+          "id": "offer",
+          "field": "admission_offer",
+          "condition_type": "mandatory",
+          "operator": "equals",
+          "values": [
+            "true"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "nhận được thư mời học không điều kiện từ ít nhất một khóa"
+        },
+        {
+          "id": "return_home",
+          "field": "intends_return_home",
+          "condition_type": "mandatory",
+          "operator": "equals",
+          "values": [
+            "true"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "Cam kết trở về nước ít nhất hai năm"
+        },
+        {
+          "id": "not_british",
+          "field": "has_host_country_nationality",
+          "condition_type": "mandatory",
+          "operator": "equals",
+          "values": [
+            "false"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "Không mang quốc tịch Anh, kể cả khi có hai quốc tịch"
+        },
+        {
+          "id": "overseas_territory",
+          "field": "other",
+          "condition_type": "mandatory",
+          "operator": "manual",
+          "values": [],
+          "gpa_scale": null,
+          "evidence_span": "công dân Lãnh thổ hải ngoại thuộc Anh"
+        },
+        {
+          "id": "bno_hong_kong",
+          "field": "other",
+          "condition_type": "mandatory",
+          "operator": "manual",
+          "values": [],
+          "gpa_scale": null,
+          "evidence_span": "người có tư cách BN(O) nộp đơn từ Hồng Kông"
+        },
+        {
+          "id": "no_government_relation",
+          "field": "host_government_relation",
+          "condition_type": "mandatory",
+          "operator": "equals",
+          "values": [
+            "false"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "Không phải nhân viên, hoặc người thân trực hệ của nhân viên, của cơ quan chính phủ"
+        },
+        {
+          "id": "no_previous_award",
+          "field": "previous_award_of_provider",
+          "condition_type": "mandatory",
+          "operator": "equals",
+          "values": [
+            "false"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "Chưa từng học tại Anh bằng học bổng của Chính phủ Anh"
+        },
+        {
+          "id": "fellowship_exception",
+          "field": "other",
+          "condition_type": "mandatory",
+          "operator": "manual",
+          "values": [],
+          "gpa_scale": null,
+          "evidence_span": "trừ người từng nhận Chevening Fellowship và đã hoàn thành chương trình đó từ năm năm trở lên"
+        }
+      ],
+      "groups": [
+        {
+          "id": "root",
+          "operator": "AND",
+          "members": [
+            "degree",
+            "citizenship",
+            "bachelor",
+            "work_hours",
+            "three_courses",
+            "offer",
+            "return_home",
+            "nationality_options",
+            "no_government_relation",
+            "award_options"
+          ]
+        },
+        {
+          "id": "nationality_options",
+          "operator": "OR",
+          "members": [
+            "not_british",
+            "overseas_territory",
+            "bno_hong_kong"
+          ]
+        },
+        {
+          "id": "award_options",
+          "operator": "OR",
+          "members": [
+            "no_previous_award",
+            "fellowship_exception"
+          ]
+        }
+      ]
+    },
+    {
+      "source_file": "h2_australia_awards_vn.txt",
+      "scholarship_name": "Australia Awards Scholarships – Việt Nam",
+      "root_group": "root",
+      "rules": [
+        {
+          "id": "degree",
+          "field": "target_degree",
+          "condition_type": "mandatory",
+          "operator": "equals",
+          "values": [
+            "master"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "Bậc học: Thạc sĩ"
+        },
+        {
+          "id": "citizenship",
+          "field": "citizenship",
+          "condition_type": "mandatory",
+          "operator": "equals",
+          "values": [
+            "Việt Nam"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "Công dân Việt Nam"
+        },
+        {
+          "id": "residence",
+          "field": "resident_in_home_country",
+          "condition_type": "mandatory",
+          "operator": "equals",
+          "values": [
+            "true"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "đang cư trú tại Việt Nam"
+        },
+        {
+          "id": "not_australian",
+          "field": "has_host_country_nationality",
+          "condition_type": "mandatory",
+          "operator": "equals",
+          "values": [
+            "false"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "Không phải công dân hoặc thường trú nhân Australia"
+        },
+        {
+          "id": "not_permanent_resident",
+          "field": "other",
+          "condition_type": "mandatory",
+          "operator": "manual",
+          "values": [],
+          "gpa_scale": null,
+          "evidence_span": "thường trú nhân Australia"
+        },
+        {
+          "id": "partner",
+          "field": "other",
+          "condition_type": "mandatory",
+          "operator": "manual",
+          "values": [],
+          "gpa_scale": null,
+          "evidence_span": "Không kết hôn, đính hôn hoặc chung sống với người có, hoặc đủ điều kiện có, quốc tịch hay thường trú của Australia hoặc New Zealand"
+        },
+        {
+          "id": "not_military",
+          "field": "other",
+          "condition_type": "mandatory",
+          "operator": "manual",
+          "values": [],
+          "gpa_scale": null,
+          "evidence_span": "Không phải quân nhân tại ngũ"
+        },
+        {
+          "id": "bachelor",
+          "field": "bachelor_completed",
+          "condition_type": "mandatory",
+          "operator": "equals",
+          "values": [
+            "true"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "Đã tốt nghiệp đại học hệ chính quy",
+          "alternatives": [
+            {
+              "field": "previous_level_graduated",
+              "operator": "equals",
+              "values": [
+                "true"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "work_24_months",
+          "field": "other",
+          "condition_type": "mandatory",
+          "operator": "manual",
+          "values": [],
+          "gpa_scale": null,
+          "evidence_span": "Có ít nhất 24 tháng kinh nghiệm làm việc toàn thời gian liên quan tại Việt Nam",
+          "alternatives": [
+            {
+              "field": "post_graduation_work_years",
+              "operator": "minimum",
+              "values": [
+                "2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "return_home",
+          "field": "intends_return_home",
+          "condition_type": "mandatory",
+          "operator": "equals",
+          "values": [
+            "true"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "Cam kết làm việc tại Việt Nam ít nhất hai năm sau khi học xong"
+        },
+        {
+          "id": "no_previous_award",
+          "field": "previous_award_of_provider",
+          "condition_type": "mandatory",
+          "operator": "equals",
+          "values": [
+            "false"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "Chưa từng nhận học bổng Australia Awards dài hạn"
+        },
+        {
+          "id": "previous_award_exception",
+          "field": "other",
+          "condition_type": "mandatory",
+          "operator": "manual",
+          "values": [],
+          "gpa_scale": null,
+          "evidence_span": "trừ người đã sống ngoài Australia gấp đôi tổng thời gian từng ở đó"
+        },
+        {
+          "id": "public_sector",
+          "field": "home_government_employee",
+          "condition_type": "mandatory",
+          "operator": "equals",
+          "values": [
+            "true"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "Người làm trong khu vực nhà nước"
+        },
+        {
+          "id": "gpa_public",
+          "field": "gpa",
+          "condition_type": "mandatory",
+          "operator": "minimum",
+          "values": [
+            "6.5"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "GPA từ 6.5"
+        },
+        {
+          "id": "private_or_ngo",
+          "field": "other",
+          "condition_type": "mandatory",
+          "operator": "manual",
+          "values": [],
+          "gpa_scale": null,
+          "evidence_span": "Người làm trong khu vực tư nhân hoặc tổ chức phi chính phủ Việt Nam",
+          "alternatives": [
+            {
+              "field": "home_government_employee",
+              "operator": "equals",
+              "values": [
+                "false"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gpa_private",
+          "field": "gpa",
+          "condition_type": "mandatory",
+          "operator": "minimum",
+          "values": [
+            "7.0"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "GPA từ 7.0"
+        },
+        {
+          "id": "ielts",
+          "field": "ielts",
+          "condition_type": "mandatory",
+          "operator": "minimum",
+          "values": [
+            "6.0"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "IELTS Academic 6.0"
+        },
+        {
+          "id": "ielts_section",
+          "field": "ielts_min_section",
+          "condition_type": "mandatory",
+          "operator": "minimum",
+          "values": [
+            "5.5"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "không kỹ năng nào dưới 5.5"
+        },
+        {
+          "id": "toefl",
+          "field": "toefl_ibt",
+          "condition_type": "mandatory",
+          "operator": "minimum",
+          "values": [
+            "73"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "TOEFL iBT 73"
+        },
+        {
+          "id": "toefl_section",
+          "field": "toefl_ibt_min_section",
+          "condition_type": "mandatory",
+          "operator": "minimum",
+          "values": [
+            "17"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "không kỹ năng nào dưới 17"
+        }
+      ],
+      "groups": [
+        {
+          "id": "root",
+          "operator": "AND",
+          "members": [
+            "degree",
+            "citizenship",
+            "residence",
+            "not_australian",
+            "not_permanent_resident",
+            "partner",
+            "not_military",
+            "bachelor",
+            "work_24_months",
+            "return_home",
+            "award_options",
+            "sector_options"
+          ]
+        },
+        {
+          "id": "award_options",
+          "operator": "OR",
+          "members": [
+            "no_previous_award",
+            "previous_award_exception"
+          ]
+        },
+        {
+          "id": "sector_options",
+          "operator": "OR",
+          "members": [
+            "public_path",
+            "private_path"
+          ]
+        },
+        {
+          "id": "public_path",
+          "operator": "AND",
+          "members": [
+            "public_sector",
+            "gpa_public"
+          ]
+        },
+        {
+          "id": "private_path",
+          "operator": "AND",
+          "members": [
+            "private_or_ngo",
+            "gpa_private",
+            "english_options"
+          ]
+        },
+        {
+          "id": "english_options",
+          "operator": "OR",
+          "members": [
+            "ielts_path",
+            "toefl_path"
+          ]
+        },
+        {
+          "id": "ielts_path",
+          "operator": "AND",
+          "members": [
+            "ielts",
+            "ielts_section"
+          ]
+        },
+        {
+          "id": "toefl_path",
+          "operator": "AND",
+          "members": [
+            "toefl",
+            "toefl_section"
+          ]
+        }
+      ]
+    },
+    {
+      "source_file": "h3_gks_graduate.txt",
+      "scholarship_name": "Global Korea Scholarship 2026 – thạc sĩ",
+      "root_group": "root",
+      "rules": [
+        {
+          "id": "degree",
+          "field": "target_degree",
+          "condition_type": "mandatory",
+          "operator": "equals",
+          "values": [
+            "master"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "Bậc học: Thạc sĩ"
+        },
+        {
+          "id": "citizenship",
+          "field": "citizenship",
+          "condition_type": "mandatory",
+          "operator": "manual",
+          "values": [],
+          "gpa_scale": null,
+          "evidence_span": "Công dân một nước được NIIED chỉ định"
+        },
+        {
+          "id": "not_korean",
+          "field": "has_host_country_nationality",
+          "condition_type": "mandatory",
+          "operator": "equals",
+          "values": [
+            "false"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "Người nộp không được mang quốc tịch Hàn Quốc, kể cả khi có hai quốc tịch"
+        },
+        {
+          "id": "parents_not_korean",
+          "field": "other",
+          "condition_type": "mandatory",
+          "operator": "manual",
+          "values": [],
+          "gpa_scale": null,
+          "evidence_span": "Cha mẹ hoặc người giám hộ cũng không được mang quốc tịch Hàn Quốc"
+        },
+        {
+          "id": "under_40",
+          "field": "age",
+          "condition_type": "mandatory",
+          "operator": "maximum",
+          "values": [
+            "39"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "Dưới 40 tuổi"
+        },
+        {
+          "id": "professor_oda",
+          "field": "other",
+          "condition_type": "mandatory",
+          "operator": "manual",
+          "values": [],
+          "gpa_scale": null,
+          "evidence_span": "giảng viên đại học đang công tác đến từ nước nhận ODA"
+        },
+        {
+          "id": "under_45",
+          "field": "age",
+          "condition_type": "mandatory",
+          "operator": "maximum",
+          "values": [
+            "44"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "thì dưới 45 tuổi"
+        },
+        {
+          "id": "bachelor",
+          "field": "bachelor_completed",
+          "condition_type": "mandatory",
+          "operator": "equals",
+          "values": [
+            "true"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "Có bằng cử nhân",
+          "alternatives": [
+            {
+              "field": "previous_level_graduated",
+              "operator": "equals",
+              "values": [
+                "true"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "expected_graduate",
+          "field": "graduates_within_allowed_time",
+          "condition_type": "mandatory",
+          "operator": "equals",
+          "values": [
+            "true"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "dự kiến tốt nghiệp chậm nhất ngày 31/07/2026"
+        },
+        {
+          "id": "health",
+          "field": "other",
+          "condition_type": "mandatory",
+          "operator": "manual",
+          "values": [],
+          "gpa_scale": null,
+          "evidence_span": "Đủ sức khỏe thể chất và tinh thần để học tại Hàn Quốc trong toàn bộ chương trình",
+          "alternatives": [
+            {
+              "field": "health_certificate",
+              "operator": "equals",
+              "values": [
+                "true"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "not_studied_in_korea",
+          "field": "studied_in_host_country",
+          "condition_type": "mandatory",
+          "operator": "equals",
+          "values": [
+            "false"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "Không nhận người đã hoặc sắp tốt nghiệp trường trung học phổ thông hay đại học tại Hàn Quốc"
+        },
+        {
+          "id": "no_previous_gks",
+          "field": "previous_award_of_provider",
+          "condition_type": "mandatory",
+          "operator": "equals",
+          "values": [
+            "false"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "Không nhận người từng nhận học bổng GKS để học lấy bằng hoặc nghiên cứu"
+        },
+        {
+          "id": "exchange_exception",
+          "field": "other",
+          "condition_type": "mandatory",
+          "operator": "manual",
+          "values": [],
+          "gpa_scale": null,
+          "evidence_span": "người từng tham gia chương trình trao đổi không lấy bằng của GKS vẫn được nộp"
+        },
+        {
+          "id": "gpa_100",
+          "field": "gpa",
+          "condition_type": "mandatory",
+          "operator": "minimum",
+          "values": [
+            "80"
+          ],
+          "gpa_scale": 100,
+          "evidence_span": "80/100"
+        },
+        {
+          "id": "class_rank",
+          "field": "class_rank_top_percent",
+          "condition_type": "mandatory",
+          "operator": "maximum",
+          "values": [
+            "20"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "thuộc nhóm 20% đứng đầu lớp"
+        },
+        {
+          "id": "gpa_40",
+          "field": "gpa",
+          "condition_type": "mandatory",
+          "operator": "minimum",
+          "values": [
+            "2.64"
+          ],
+          "gpa_scale": 4,
+          "evidence_span": "2.64/4.0"
+        },
+        {
+          "id": "gpa_43",
+          "field": "gpa",
+          "condition_type": "mandatory",
+          "operator": "minimum",
+          "values": [
+            "2.80"
+          ],
+          "gpa_scale": 4.3,
+          "evidence_span": "2.80/4.3"
+        },
+        {
+          "id": "gpa_45",
+          "field": "gpa",
+          "condition_type": "mandatory",
+          "operator": "minimum",
+          "values": [
+            "2.91"
+          ],
+          "gpa_scale": 4.5,
+          "evidence_span": "2.91/4.5"
+        },
+        {
+          "id": "gpa_50",
+          "field": "gpa",
+          "condition_type": "mandatory",
+          "operator": "minimum",
+          "values": [
+            "3.23"
+          ],
+          "gpa_scale": 5,
+          "evidence_span": "3.23/5.0"
+        }
+      ],
+      "groups": [
+        {
+          "id": "root",
+          "operator": "AND",
+          "members": [
+            "degree",
+            "citizenship",
+            "not_korean",
+            "parents_not_korean",
+            "age_options",
+            "education_options",
+            "health",
+            "not_studied_in_korea",
+            "award_options",
+            "grade_options"
+          ]
+        },
+        {
+          "id": "age_options",
+          "operator": "OR",
+          "members": [
+            "under_40",
+            "professor_path"
+          ]
+        },
+        {
+          "id": "professor_path",
+          "operator": "AND",
+          "members": [
+            "professor_oda",
+            "under_45"
+          ]
+        },
+        {
+          "id": "education_options",
+          "operator": "OR",
+          "members": [
+            "bachelor",
+            "expected_graduate"
+          ]
+        },
+        {
+          "id": "award_options",
+          "operator": "OR",
+          "members": [
+            "no_previous_gks",
+            "exchange_exception"
+          ]
+        },
+        {
+          "id": "grade_options",
+          "operator": "OR",
+          "members": [
+            "gpa_100",
+            "class_rank",
+            "gpa_40",
+            "gpa_43",
+            "gpa_45",
+            "gpa_50"
+          ]
+        }
+      ]
+    },
+    {
+      "source_file": "h4_mext_research.txt",
+      "scholarship_name": "MEXT 2027 – nghiên cứu sinh",
+      "root_group": "root",
+      "rules": [
+        {
+          "id": "degree",
+          "field": "target_degree",
+          "condition_type": "mandatory",
+          "operator": "equals",
+          "values": [
+            "master"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "Bậc học: Thạc sĩ"
+        },
+        {
+          "id": "citizenship",
+          "field": "citizenship",
+          "condition_type": "mandatory",
+          "operator": "manual",
+          "values": [],
+          "gpa_scale": null,
+          "evidence_span": "Công dân nước có quan hệ ngoại giao với Nhật Bản"
+        },
+        {
+          "id": "not_japanese",
+          "field": "has_host_country_nationality",
+          "condition_type": "mandatory",
+          "operator": "equals",
+          "values": [
+            "false"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "Không nhận người mang quốc tịch Nhật Bản"
+        },
+        {
+          "id": "renounce_exception",
+          "field": "other",
+          "condition_type": "mandatory",
+          "operator": "manual",
+          "values": [],
+          "gpa_scale": null,
+          "evidence_span": "chỉ được nộp nếu đang sống ngoài Nhật Bản và từ bỏ quốc tịch Nhật Bản trước ngày đến"
+        },
+        {
+          "id": "under_35",
+          "field": "age",
+          "condition_type": "mandatory",
+          "operator": "maximum",
+          "values": [
+            "34"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "Dưới 35 tuổi tính đến ngày 01/04/2027"
+        },
+        {
+          "id": "age_exception",
+          "field": "other",
+          "condition_type": "mandatory",
+          "operator": "manual",
+          "values": [],
+          "gpa_scale": null,
+          "evidence_span": "ngoại lệ chỉ khi MEXT xác định hoàn cảnh của nước người nộp"
+        },
+        {
+          "id": "sixteen_years",
+          "field": "other",
+          "condition_type": "mandatory",
+          "operator": "manual",
+          "values": [],
+          "gpa_scale": null,
+          "evidence_span": "Đã học đủ 16 năm ở ngoài Nhật Bản"
+        },
+        {
+          "id": "bachelor",
+          "field": "bachelor_completed",
+          "condition_type": "mandatory",
+          "operator": "equals",
+          "values": [
+            "true"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "có bằng tương đương cử nhân từ một chương trình từ ba năm trở lên",
+          "alternatives": [
+            {
+              "field": "previous_level_graduated",
+              "operator": "equals",
+              "values": [
+                "true"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "health",
+          "field": "health_certificate",
+          "condition_type": "mandatory",
+          "operator": "equals",
+          "values": [
+            "true"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "Có giấy khám sức khỏe do bác sĩ ký"
+        },
+        {
+          "id": "not_military",
+          "field": "other",
+          "condition_type": "mandatory",
+          "operator": "manual",
+          "values": [],
+          "gpa_scale": null,
+          "evidence_span": "Không phải quân nhân hoặc nhân viên dân sự của quân đội khi đến Nhật Bản"
+        },
+        {
+          "id": "no_previous_mext",
+          "field": "previous_award_of_provider",
+          "condition_type": "mandatory",
+          "operator": "equals",
+          "values": [
+            "false"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "Chưa từng nhận học bổng MEXT"
+        },
+        {
+          "id": "three_years_exception",
+          "field": "other",
+          "condition_type": "mandatory",
+          "operator": "manual",
+          "values": [],
+          "gpa_scale": null,
+          "evidence_span": "trừ khi đã có hơn ba năm học tập hoặc làm việc kể từ khi học bổng trước kết thúc"
+        },
+        {
+          "id": "not_enrolled_in_japan",
+          "field": "enrolled_in_host_country",
+          "condition_type": "mandatory",
+          "operator": "equals",
+          "values": [
+            "false"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "Không đang theo học tại Nhật Bản bằng tư cách lưu trú du học"
+        },
+        {
+          "id": "finish_before_exception",
+          "field": "other",
+          "condition_type": "mandatory",
+          "operator": "manual",
+          "values": [],
+          "gpa_scale": null,
+          "evidence_span": "trừ người chắc chắn học xong trước khi học bổng bắt đầu chi trả"
+        }
+      ],
+      "groups": [
+        {
+          "id": "root",
+          "operator": "AND",
+          "members": [
+            "degree",
+            "citizenship",
+            "nationality_options",
+            "age_options",
+            "education_options",
+            "health",
+            "not_military",
+            "award_options",
+            "enrolment_options"
+          ]
+        },
+        {
+          "id": "nationality_options",
+          "operator": "OR",
+          "members": [
+            "not_japanese",
+            "renounce_exception"
+          ]
+        },
+        {
+          "id": "age_options",
+          "operator": "OR",
+          "members": [
+            "under_35",
+            "age_exception"
+          ]
+        },
+        {
+          "id": "education_options",
+          "operator": "OR",
+          "members": [
+            "sixteen_years",
+            "bachelor"
+          ]
+        },
+        {
+          "id": "award_options",
+          "operator": "OR",
+          "members": [
+            "no_previous_mext",
+            "three_years_exception"
+          ]
+        },
+        {
+          "id": "enrolment_options",
+          "operator": "OR",
+          "members": [
+            "not_enrolled_in_japan",
+            "finish_before_exception"
+          ]
+        }
+      ]
+    },
+    {
+      "source_file": "h5_nzua_vietnam.txt",
+      "scholarship_name": "New Zealand Universities Awards – Việt Nam",
+      "root_group": "root",
+      "rules": [
+        {
+          "id": "degree",
+          "field": "target_degree",
+          "condition_type": "mandatory",
+          "operator": "equals",
+          "values": [
+            "bachelor"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "Bậc học: Cử nhân"
+        },
+        {
+          "id": "citizenship",
+          "field": "citizenship",
+          "condition_type": "mandatory",
+          "operator": "equals",
+          "values": [
+            "Việt Nam"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "Công dân Việt Nam"
+        },
+        {
+          "id": "residence",
+          "field": "resident_in_home_country",
+          "condition_type": "mandatory",
+          "operator": "equals",
+          "values": [
+            "true"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "đang sống tại Việt Nam"
+        },
+        {
+          "id": "age",
+          "field": "age",
+          "condition_type": "mandatory",
+          "operator": "between",
+          "values": [
+            "16",
+            "19"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "từ 16 đến 19 tuổi khi nộp đơn"
+        },
+        {
+          "id": "secondary_in_vietnam",
+          "field": "other",
+          "condition_type": "mandatory",
+          "operator": "manual",
+          "values": [],
+          "gpa_scale": null,
+          "evidence_span": "Đã hoàn thành bậc trung học phổ thông tại Việt Nam",
+          "alternatives": [
+            {
+              "field": "previous_level_graduated",
+              "operator": "equals",
+              "values": [
+                "true"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "offer",
+          "field": "admission_offer",
+          "condition_type": "mandatory",
+          "operator": "equals",
+          "values": [
+            "true"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "Có thư mời học, có điều kiện hoặc không điều kiện"
+        },
+        {
+          "id": "not_nz_citizen",
+          "field": "has_host_country_nationality",
+          "condition_type": "mandatory",
+          "operator": "equals",
+          "values": [
+            "false"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "Không mang quốc tịch hoặc thường trú New Zealand"
+        },
+        {
+          "id": "not_permanent_resident",
+          "field": "other",
+          "condition_type": "mandatory",
+          "operator": "manual",
+          "values": [],
+          "gpa_scale": null,
+          "evidence_span": "thường trú New Zealand"
+        },
+        {
+          "id": "not_joint_program",
+          "field": "other",
+          "condition_type": "mandatory",
+          "operator": "manual",
+          "values": [],
+          "gpa_scale": null,
+          "evidence_span": "Không đang học chương trình liên kết hoặc chuyển tiếp giữa một cơ sở Việt Nam và đại học New Zealand"
+        },
+        {
+          "id": "grade_12",
+          "field": "gpa",
+          "condition_type": "mandatory",
+          "operator": "minimum",
+          "values": [
+            "8.5"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "điểm trung bình lớp 12 từ 8,5"
+        },
+        {
+          "id": "a_level",
+          "field": "other",
+          "condition_type": "mandatory",
+          "operator": "manual",
+          "values": [],
+          "gpa_scale": null,
+          "evidence_span": "A-level có ít nhất hai điểm A và một điểm B"
+        },
+        {
+          "id": "ib",
+          "field": "other",
+          "condition_type": "mandatory",
+          "operator": "manual",
+          "values": [],
+          "gpa_scale": null,
+          "evidence_span": "IB từ 32 điểm"
+        },
+        {
+          "id": "ielts",
+          "field": "ielts",
+          "condition_type": "mandatory",
+          "operator": "minimum",
+          "values": [
+            "7.0"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "IELTS 7.0"
+        },
+        {
+          "id": "ielts_section",
+          "field": "ielts_min_section",
+          "condition_type": "mandatory",
+          "operator": "minimum",
+          "values": [
+            "6.5"
+          ],
+          "gpa_scale": null,
+          "evidence_span": "không kỹ năng nào dưới 6.5"
+        }
+      ],
+      "groups": [
+        {
+          "id": "root",
+          "operator": "AND",
+          "members": [
+            "degree",
+            "citizenship",
+            "residence",
+            "age",
+            "secondary_in_vietnam",
+            "offer",
+            "not_nz_citizen",
+            "not_permanent_resident",
+            "not_joint_program",
+            "academic_options",
+            "ielts",
+            "ielts_section"
+          ]
+        },
+        {
+          "id": "academic_options",
+          "operator": "OR",
+          "members": [
+            "grade_12",
+            "a_level",
+            "ib"
+          ]
+        }
+      ]
+    }
+  ],
+  "students": [
+    {
+      "id": "H01",
+      "purpose": "Đạt mọi điều kiện so sánh được",
+      "synthetic": true,
+      "values": {
+        "target_degree": "master",
+        "citizenship": "Việt Nam",
+        "resident_in_home_country": true,
+        "age": 27,
+        "gpa": 3.2,
+        "gpa_scale": 4,
+        "class_rank_top_percent": 15,
+        "bachelor_completed": true,
+        "previous_level_graduated": true,
+        "graduates_within_allowed_time": false,
+        "work_hours": 4200,
+        "post_graduation_work_years": 3,
+        "intends_return_home": true,
+        "has_host_country_nationality": false,
+        "host_government_relation": false,
+        "previous_award_of_provider": false,
+        "program_application_submitted": true,
+        "admission_offer": true,
+        "home_government_employee": false,
+        "ielts": 7.0,
+        "ielts_min_section": 6.5,
+        "health_certificate": true,
+        "studied_in_host_country": false,
+        "enrolled_in_host_country": false
+      }
+    },
+    {
+      "id": "H02",
+      "purpose": "Thiếu giờ làm việc của Chevening",
+      "synthetic": true,
+      "values": {
+        "target_degree": "master",
+        "citizenship": "Việt Nam",
+        "resident_in_home_country": true,
+        "age": 27,
+        "gpa": 3.2,
+        "gpa_scale": 4,
+        "class_rank_top_percent": 15,
+        "bachelor_completed": true,
+        "previous_level_graduated": true,
+        "graduates_within_allowed_time": false,
+        "work_hours": 2500,
+        "post_graduation_work_years": 1.5,
+        "intends_return_home": true,
+        "has_host_country_nationality": false,
+        "host_government_relation": false,
+        "previous_award_of_provider": false,
+        "program_application_submitted": true,
+        "admission_offer": true,
+        "home_government_employee": false,
+        "ielts": 7.0,
+        "ielts_min_section": 6.5,
+        "health_certificate": true,
+        "studied_in_host_country": false,
+        "enrolled_in_host_country": false
+      }
+    },
+    {
+      "id": "H03",
+      "purpose": "Có quốc tịch nước cấp học bổng ở cả bốn nơi; chỉ nơi có ngoại lệ mới cần xem lại",
+      "synthetic": true,
+      "values": {
+        "target_degree": "master",
+        "citizenship": "Việt Nam",
+        "resident_in_home_country": true,
+        "age": 27,
+        "gpa": 3.2,
+        "gpa_scale": 4,
+        "class_rank_top_percent": 15,
+        "bachelor_completed": true,
+        "previous_level_graduated": true,
+        "graduates_within_allowed_time": false,
+        "work_hours": 4200,
+        "post_graduation_work_years": 3,
+        "intends_return_home": true,
+        "has_host_country_nationality": true,
+        "host_government_relation": false,
+        "previous_award_of_provider": false,
+        "program_application_submitted": true,
+        "admission_offer": true,
+        "home_government_employee": false,
+        "ielts": 7.0,
+        "ielts_min_section": 6.5,
+        "health_certificate": true,
+        "studied_in_host_country": false,
+        "enrolled_in_host_country": false
+      }
+    },
+    {
+      "id": "H04",
+      "purpose": "41 tuổi: quá 35, và chỉ hợp lệ ở GKS nếu là giảng viên",
+      "synthetic": true,
+      "values": {
+        "target_degree": "master",
+        "citizenship": "Việt Nam",
+        "resident_in_home_country": true,
+        "age": 41,
+        "gpa": 3.2,
+        "gpa_scale": 4,
+        "class_rank_top_percent": 15,
+        "bachelor_completed": true,
+        "previous_level_graduated": true,
+        "graduates_within_allowed_time": false,
+        "work_hours": 4200,
+        "post_graduation_work_years": 3,
+        "intends_return_home": true,
+        "has_host_country_nationality": false,
+        "host_government_relation": false,
+        "previous_award_of_provider": false,
+        "program_application_submitted": true,
+        "admission_offer": true,
+        "home_government_employee": false,
+        "ielts": 7.0,
+        "ielts_min_section": 6.5,
+        "health_certificate": true,
+        "studied_in_host_country": false,
+        "enrolled_in_host_country": false
+      }
+    },
+    {
+      "id": "H05",
+      "purpose": "46 tuổi: quá mọi giới hạn tuổi của GKS",
+      "synthetic": true,
+      "values": {
+        "target_degree": "master",
+        "citizenship": "Việt Nam",
+        "resident_in_home_country": true,
+        "age": 46,
+        "gpa": 3.2,
+        "gpa_scale": 4,
+        "class_rank_top_percent": 15,
+        "bachelor_completed": true,
+        "previous_level_graduated": true,
+        "graduates_within_allowed_time": false,
+        "work_hours": 4200,
+        "post_graduation_work_years": 3,
+        "intends_return_home": true,
+        "has_host_country_nationality": false,
+        "host_government_relation": false,
+        "previous_award_of_provider": false,
+        "program_application_submitted": true,
+        "admission_offer": true,
+        "home_government_employee": false,
+        "ielts": 7.0,
+        "ielts_min_section": 6.5,
+        "health_certificate": true,
+        "studied_in_host_country": false,
+        "enrolled_in_host_country": false
+      }
+    },
+    {
+      "id": "H06",
+      "purpose": "Đúng 39 tuổi: sát ngưỡng GKS",
+      "synthetic": true,
+      "values": {
+        "target_degree": "master",
+        "citizenship": "Việt Nam",
+        "resident_in_home_country": true,
+        "age": 39,
+        "gpa": 3.2,
+        "gpa_scale": 4,
+        "class_rank_top_percent": 15,
+        "bachelor_completed": true,
+        "previous_level_graduated": true,
+        "graduates_within_allowed_time": false,
+        "work_hours": 4200,
+        "post_graduation_work_years": 3,
+        "intends_return_home": true,
+        "has_host_country_nationality": false,
+        "host_government_relation": false,
+        "previous_award_of_provider": false,
+        "program_application_submitted": true,
+        "admission_offer": true,
+        "home_government_employee": false,
+        "ielts": 7.0,
+        "ielts_min_section": 6.5,
+        "health_certificate": true,
+        "studied_in_host_country": false,
+        "enrolled_in_host_country": false
+      }
+    },
+    {
+      "id": "H07",
+      "purpose": "Đúng 34 tuổi: sát ngưỡng MEXT",
+      "synthetic": true,
+      "values": {
+        "target_degree": "master",
+        "citizenship": "Việt Nam",
+        "resident_in_home_country": true,
+        "age": 34,
+        "gpa": 3.2,
+        "gpa_scale": 4,
+        "class_rank_top_percent": 15,
+        "bachelor_completed": true,
+        "previous_level_graduated": true,
+        "graduates_within_allowed_time": false,
+        "work_hours": 4200,
+        "post_graduation_work_years": 3,
+        "intends_return_home": true,
+        "has_host_country_nationality": false,
+        "host_government_relation": false,
+        "previous_award_of_provider": false,
+        "program_application_submitted": true,
+        "admission_offer": true,
+        "home_government_employee": false,
+        "ielts": 7.0,
+        "ielts_min_section": 6.5,
+        "health_certificate": true,
+        "studied_in_host_country": false,
+        "enrolled_in_host_country": false
+      }
+    },
+    {
+      "id": "H08",
+      "purpose": "GPA thấp nhưng thuộc nhóm 20% đứng đầu",
+      "synthetic": true,
+      "values": {
+        "target_degree": "master",
+        "citizenship": "Việt Nam",
+        "resident_in_home_country": true,
+        "age": 27,
+        "gpa": 2.5,
+        "gpa_scale": 4,
+        "class_rank_top_percent": 20,
+        "bachelor_completed": true,
+        "previous_level_graduated": true,
+        "graduates_within_allowed_time": false,
+        "work_hours": 4200,
+        "post_graduation_work_years": 3,
+        "intends_return_home": true,
+        "has_host_country_nationality": false,
+        "host_government_relation": false,
+        "previous_award_of_provider": false,
+        "program_application_submitted": true,
+        "admission_offer": true,
+        "home_government_employee": false,
+        "ielts": 7.0,
+        "ielts_min_section": 6.5,
+        "health_certificate": true,
+        "studied_in_host_country": false,
+        "enrolled_in_host_country": false
+      }
+    },
+    {
+      "id": "H09",
+      "purpose": "GPA thấp và ngoài nhóm 20%; các thang khác không quy đổi được",
+      "synthetic": true,
+      "values": {
+        "target_degree": "master",
+        "citizenship": "Việt Nam",
+        "resident_in_home_country": true,
+        "age": 27,
+        "gpa": 2.5,
+        "gpa_scale": 4,
+        "class_rank_top_percent": 35,
+        "bachelor_completed": true,
+        "previous_level_graduated": true,
+        "graduates_within_allowed_time": false,
+        "work_hours": 4200,
+        "post_graduation_work_years": 3,
+        "intends_return_home": true,
+        "has_host_country_nationality": false,
+        "host_government_relation": false,
+        "previous_award_of_provider": false,
+        "program_application_submitted": true,
+        "admission_offer": true,
+        "home_government_employee": false,
+        "ielts": 7.0,
+        "ielts_min_section": 6.5,
+        "health_certificate": true,
+        "studied_in_host_country": false,
+        "enrolled_in_host_country": false
+      }
+    },
+    {
+      "id": "H10",
+      "purpose": "Chưa có thư mời học",
+      "synthetic": true,
+      "values": {
+        "target_degree": "master",
+        "citizenship": "Việt Nam",
+        "resident_in_home_country": true,
+        "age": 27,
+        "gpa": 3.2,
+        "gpa_scale": 4,
+        "class_rank_top_percent": 15,
+        "bachelor_completed": true,
+        "previous_level_graduated": true,
+        "graduates_within_allowed_time": false,
+        "work_hours": 4200,
+        "post_graduation_work_years": 3,
+        "intends_return_home": true,
+        "has_host_country_nationality": false,
+        "host_government_relation": false,
+        "previous_award_of_provider": false,
+        "program_application_submitted": true,
+        "admission_offer": false,
+        "home_government_employee": false,
+        "ielts": 7.0,
+        "ielts_min_section": 6.5,
+        "health_certificate": true,
+        "studied_in_host_country": false,
+        "enrolled_in_host_country": false
+      }
+    },
+    {
+      "id": "H11",
+      "purpose": "Không cam kết về nước",
+      "synthetic": true,
+      "values": {
+        "target_degree": "master",
+        "citizenship": "Việt Nam",
+        "resident_in_home_country": true,
+        "age": 27,
+        "gpa": 3.2,
+        "gpa_scale": 4,
+        "class_rank_top_percent": 15,
+        "bachelor_completed": true,
+        "previous_level_graduated": true,
+        "graduates_within_allowed_time": false,
+        "work_hours": 4200,
+        "post_graduation_work_years": 3,
+        "intends_return_home": false,
+        "has_host_country_nationality": false,
+        "host_government_relation": false,
+        "previous_award_of_provider": false,
+        "program_application_submitted": true,
+        "admission_offer": true,
+        "home_government_employee": false,
+        "ielts": 7.0,
+        "ielts_min_section": 6.5,
+        "health_certificate": true,
+        "studied_in_host_country": false,
+        "enrolled_in_host_country": false
+      }
+    },
+    {
+      "id": "H12",
+      "purpose": "Có quan hệ với cơ quan Chính phủ Anh",
+      "synthetic": true,
+      "values": {
+        "target_degree": "master",
+        "citizenship": "Việt Nam",
+        "resident_in_home_country": true,
+        "age": 27,
+        "gpa": 3.2,
+        "gpa_scale": 4,
+        "class_rank_top_percent": 15,
+        "bachelor_completed": true,
+        "previous_level_graduated": true,
+        "graduates_within_allowed_time": false,
+        "work_hours": 4200,
+        "post_graduation_work_years": 3,
+        "intends_return_home": true,
+        "has_host_country_nationality": false,
+        "host_government_relation": false,
+        "previous_award_of_provider": false,
+        "program_application_submitted": true,
+        "admission_offer": true,
+        "home_government_employee": false,
+        "ielts": 7.0,
+        "ielts_min_section": 6.5,
+        "health_certificate": true,
+        "studied_in_host_country": false,
+        "enrolled_in_host_country": false
+      },
+      "by_source": {
+        "h1_chevening.txt": {
+          "host_government_relation": true
+        }
+      }
+    },
+    {
+      "id": "H13",
+      "purpose": "Từng nhận học bổng của cùng đơn vị: cần xét ngoại lệ",
+      "synthetic": true,
+      "values": {
+        "target_degree": "master",
+        "citizenship": "Việt Nam",
+        "resident_in_home_country": true,
+        "age": 27,
+        "gpa": 3.2,
+        "gpa_scale": 4,
+        "class_rank_top_percent": 15,
+        "bachelor_completed": true,
+        "previous_level_graduated": true,
+        "graduates_within_allowed_time": false,
+        "work_hours": 4200,
+        "post_graduation_work_years": 3,
+        "intends_return_home": true,
+        "has_host_country_nationality": false,
+        "host_government_relation": false,
+        "previous_award_of_provider": true,
+        "program_application_submitted": true,
+        "admission_offer": true,
+        "home_government_employee": false,
+        "ielts": 7.0,
+        "ielts_min_section": 6.5,
+        "health_certificate": true,
+        "studied_in_host_country": false,
+        "enrolled_in_host_country": false
+      }
+    },
+    {
+      "id": "H14",
+      "purpose": "Từng tốt nghiệp tại Hàn Quốc",
+      "synthetic": true,
+      "values": {
+        "target_degree": "master",
+        "citizenship": "Việt Nam",
+        "resident_in_home_country": true,
+        "age": 27,
+        "gpa": 3.2,
+        "gpa_scale": 4,
+        "class_rank_top_percent": 15,
+        "bachelor_completed": true,
+        "previous_level_graduated": true,
+        "graduates_within_allowed_time": false,
+        "work_hours": 4200,
+        "post_graduation_work_years": 3,
+        "intends_return_home": true,
+        "has_host_country_nationality": false,
+        "host_government_relation": false,
+        "previous_award_of_provider": false,
+        "program_application_submitted": true,
+        "admission_offer": true,
+        "home_government_employee": false,
+        "ielts": 7.0,
+        "ielts_min_section": 6.5,
+        "health_certificate": true,
+        "studied_in_host_country": false,
+        "enrolled_in_host_country": false
+      },
+      "by_source": {
+        "h3_gks_graduate.txt": {
+          "studied_in_host_country": true
+        }
+      }
+    },
+    {
+      "id": "H15",
+      "purpose": "Chưa tốt nghiệp nhưng sẽ tốt nghiệp đúng hạn của GKS",
+      "synthetic": true,
+      "values": {
+        "target_degree": "master",
+        "citizenship": "Việt Nam",
+        "resident_in_home_country": true,
+        "age": 27,
+        "gpa": 3.2,
+        "gpa_scale": 4,
+        "class_rank_top_percent": 15,
+        "bachelor_completed": false,
+        "previous_level_graduated": false,
+        "graduates_within_allowed_time": true,
+        "work_hours": 4200,
+        "post_graduation_work_years": 3,
+        "intends_return_home": true,
+        "has_host_country_nationality": false,
+        "host_government_relation": false,
+        "previous_award_of_provider": false,
+        "program_application_submitted": true,
+        "admission_offer": true,
+        "home_government_employee": false,
+        "ielts": 7.0,
+        "ielts_min_section": 6.5,
+        "health_certificate": true,
+        "studied_in_host_country": false,
+        "enrolled_in_host_country": false
+      }
+    },
+    {
+      "id": "H16",
+      "purpose": "Không có giấy khám sức khỏe đạt yêu cầu",
+      "synthetic": true,
+      "values": {
+        "target_degree": "master",
+        "citizenship": "Việt Nam",
+        "resident_in_home_country": true,
+        "age": 27,
+        "gpa": 3.2,
+        "gpa_scale": 4,
+        "class_rank_top_percent": 15,
+        "bachelor_completed": true,
+        "previous_level_graduated": true,
+        "graduates_within_allowed_time": false,
+        "work_hours": 4200,
+        "post_graduation_work_years": 3,
+        "intends_return_home": true,
+        "has_host_country_nationality": false,
+        "host_government_relation": false,
+        "previous_award_of_provider": false,
+        "program_application_submitted": true,
+        "admission_offer": true,
+        "home_government_employee": false,
+        "ielts": 7.0,
+        "ielts_min_section": 6.5,
+        "health_certificate": false,
+        "studied_in_host_country": false,
+        "enrolled_in_host_country": false
+      }
+    },
+    {
+      "id": "H17",
+      "purpose": "Công dân Lào",
+      "synthetic": true,
+      "values": {
+        "target_degree": "master",
+        "citizenship": "Lào",
+        "resident_in_home_country": true,
+        "age": 27,
+        "gpa": 3.2,
+        "gpa_scale": 4,
+        "class_rank_top_percent": 15,
+        "bachelor_completed": true,
+        "previous_level_graduated": true,
+        "graduates_within_allowed_time": false,
+        "work_hours": 4200,
+        "post_graduation_work_years": 3,
+        "intends_return_home": true,
+        "has_host_country_nationality": false,
+        "host_government_relation": false,
+        "previous_award_of_provider": false,
+        "program_application_submitted": true,
+        "admission_offer": true,
+        "home_government_employee": false,
+        "ielts": 7.0,
+        "ielts_min_section": 6.5,
+        "health_certificate": true,
+        "studied_in_host_country": false,
+        "enrolled_in_host_country": false
+      }
+    },
+    {
+      "id": "H18",
+      "purpose": "Công chức, không có chứng chỉ tiếng Anh",
+      "synthetic": true,
+      "values": {
+        "target_degree": "master",
+        "citizenship": "Việt Nam",
+        "resident_in_home_country": true,
+        "age": 27,
+        "gpa": 3.2,
+        "gpa_scale": 4,
+        "class_rank_top_percent": 15,
+        "bachelor_completed": true,
+        "previous_level_graduated": true,
+        "graduates_within_allowed_time": false,
+        "work_hours": 4200,
+        "post_graduation_work_years": 3,
+        "intends_return_home": true,
+        "has_host_country_nationality": false,
+        "host_government_relation": false,
+        "previous_award_of_provider": false,
+        "program_application_submitted": true,
+        "admission_offer": true,
+        "home_government_employee": true,
+        "health_certificate": true,
+        "studied_in_host_country": false,
+        "enrolled_in_host_country": false
+      }
+    },
+    {
+      "id": "H19",
+      "purpose": "Ngoài nhà nước, IELTS và TOEFL đều thấp",
+      "synthetic": true,
+      "values": {
+        "target_degree": "master",
+        "citizenship": "Việt Nam",
+        "resident_in_home_country": true,
+        "age": 27,
+        "gpa": 3.2,
+        "gpa_scale": 4,
+        "class_rank_top_percent": 15,
+        "bachelor_completed": true,
+        "previous_level_graduated": true,
+        "graduates_within_allowed_time": false,
+        "work_hours": 4200,
+        "post_graduation_work_years": 3,
+        "intends_return_home": true,
+        "has_host_country_nationality": false,
+        "host_government_relation": false,
+        "previous_award_of_provider": false,
+        "program_application_submitted": true,
+        "admission_offer": true,
+        "home_government_employee": false,
+        "ielts": 5.5,
+        "ielts_min_section": 5.0,
+        "health_certificate": true,
+        "studied_in_host_country": false,
+        "enrolled_in_host_country": false,
+        "toefl_ibt": 60,
+        "toefl_ibt_min_section": 14
+      }
+    },
+    {
+      "id": "H20",
+      "purpose": "Ngoài nhà nước, IELTS thấp nhưng TOEFL đạt",
+      "synthetic": true,
+      "values": {
+        "target_degree": "master",
+        "citizenship": "Việt Nam",
+        "resident_in_home_country": true,
+        "age": 27,
+        "gpa": 3.2,
+        "gpa_scale": 4,
+        "class_rank_top_percent": 15,
+        "bachelor_completed": true,
+        "previous_level_graduated": true,
+        "graduates_within_allowed_time": false,
+        "work_hours": 4200,
+        "post_graduation_work_years": 3,
+        "intends_return_home": true,
+        "has_host_country_nationality": false,
+        "host_government_relation": false,
+        "previous_award_of_provider": false,
+        "program_application_submitted": true,
+        "admission_offer": true,
+        "home_government_employee": false,
+        "ielts": 5.5,
+        "ielts_min_section": 5.0,
+        "health_certificate": true,
+        "studied_in_host_country": false,
+        "enrolled_in_host_country": false,
+        "toefl_ibt": 80,
+        "toefl_ibt_min_section": 18
+      }
+    },
+    {
+      "id": "H21",
+      "purpose": "Đang học tại Nhật Bản",
+      "synthetic": true,
+      "values": {
+        "target_degree": "master",
+        "citizenship": "Việt Nam",
+        "resident_in_home_country": true,
+        "age": 27,
+        "gpa": 3.2,
+        "gpa_scale": 4,
+        "class_rank_top_percent": 15,
+        "bachelor_completed": true,
+        "previous_level_graduated": true,
+        "graduates_within_allowed_time": false,
+        "work_hours": 4200,
+        "post_graduation_work_years": 3,
+        "intends_return_home": true,
+        "has_host_country_nationality": false,
+        "host_government_relation": false,
+        "previous_award_of_provider": false,
+        "program_application_submitted": true,
+        "admission_offer": true,
+        "home_government_employee": false,
+        "ielts": 7.0,
+        "ielts_min_section": 6.5,
+        "health_certificate": true,
+        "studied_in_host_country": false,
+        "enrolled_in_host_country": false
+      },
+      "by_source": {
+        "h4_mext_research.txt": {
+          "enrolled_in_host_country": true
+        }
+      }
+    },
+    {
+      "id": "H22",
+      "purpose": "Thiếu tuổi và giờ làm việc",
+      "synthetic": true,
+      "values": {
+        "target_degree": "master",
+        "citizenship": "Việt Nam",
+        "resident_in_home_country": true,
+        "gpa": 3.2,
+        "gpa_scale": 4,
+        "class_rank_top_percent": 15,
+        "bachelor_completed": true,
+        "previous_level_graduated": true,
+        "graduates_within_allowed_time": false,
+        "post_graduation_work_years": 3,
+        "intends_return_home": true,
+        "has_host_country_nationality": false,
+        "host_government_relation": false,
+        "previous_award_of_provider": false,
+        "program_application_submitted": true,
+        "admission_offer": true,
+        "home_government_employee": false,
+        "ielts": 7.0,
+        "ielts_min_section": 6.5,
+        "health_certificate": true,
+        "studied_in_host_country": false,
+        "enrolled_in_host_country": false
+      }
+    },
+    {
+      "id": "H23",
+      "purpose": "Cử nhân: đạt mọi điều kiện so sánh được",
+      "synthetic": true,
+      "values": {
+        "target_degree": "bachelor",
+        "citizenship": "Việt Nam",
+        "resident_in_home_country": true,
+        "age": 18,
+        "gpa": 9.0,
+        "gpa_scale": 10,
+        "previous_level_graduated": true,
+        "admission_offer": true,
+        "has_host_country_nationality": false,
+        "ielts": 7.5,
+        "ielts_min_section": 6.5
+      }
+    },
+    {
+      "id": "H24",
+      "purpose": "Cử nhân: đúng 19 tuổi",
+      "synthetic": true,
+      "values": {
+        "target_degree": "bachelor",
+        "citizenship": "Việt Nam",
+        "resident_in_home_country": true,
+        "age": 19,
+        "gpa": 9.0,
+        "gpa_scale": 10,
+        "previous_level_graduated": true,
+        "admission_offer": true,
+        "has_host_country_nationality": false,
+        "ielts": 7.5,
+        "ielts_min_section": 6.5
+      }
+    },
+    {
+      "id": "H25",
+      "purpose": "Cử nhân: 20 tuổi",
+      "synthetic": true,
+      "values": {
+        "target_degree": "bachelor",
+        "citizenship": "Việt Nam",
+        "resident_in_home_country": true,
+        "age": 20,
+        "gpa": 9.0,
+        "gpa_scale": 10,
+        "previous_level_graduated": true,
+        "admission_offer": true,
+        "has_host_country_nationality": false,
+        "ielts": 7.5,
+        "ielts_min_section": 6.5
+      }
+    },
+    {
+      "id": "H26",
+      "purpose": "Cử nhân: một kỹ năng IELTS thấp",
+      "synthetic": true,
+      "values": {
+        "target_degree": "bachelor",
+        "citizenship": "Việt Nam",
+        "resident_in_home_country": true,
+        "age": 18,
+        "gpa": 9.0,
+        "gpa_scale": 10,
+        "previous_level_graduated": true,
+        "admission_offer": true,
+        "has_host_country_nationality": false,
+        "ielts": 7.5,
+        "ielts_min_section": 6.0
+      }
+    },
+    {
+      "id": "H27",
+      "purpose": "Cử nhân: chưa có thư mời học",
+      "synthetic": true,
+      "values": {
+        "target_degree": "bachelor",
+        "citizenship": "Việt Nam",
+        "resident_in_home_country": true,
+        "age": 18,
+        "gpa": 9.0,
+        "gpa_scale": 10,
+        "previous_level_graduated": true,
+        "admission_offer": false,
+        "has_host_country_nationality": false,
+        "ielts": 7.5,
+        "ielts_min_section": 6.5
+      }
+    },
+    {
+      "id": "H28",
+      "purpose": "Cử nhân: có quốc tịch New Zealand",
+      "synthetic": true,
+      "values": {
+        "target_degree": "bachelor",
+        "citizenship": "Việt Nam",
+        "resident_in_home_country": true,
+        "age": 18,
+        "gpa": 9.0,
+        "gpa_scale": 10,
+        "previous_level_graduated": true,
+        "admission_offer": true,
+        "has_host_country_nationality": true,
+        "ielts": 7.5,
+        "ielts_min_section": 6.5
+      }
+    },
+    {
+      "id": "H29",
+      "purpose": "Cử nhân: không sống tại Việt Nam",
+      "synthetic": true,
+      "values": {
+        "target_degree": "bachelor",
+        "citizenship": "Việt Nam",
+        "resident_in_home_country": false,
+        "age": 18,
+        "gpa": 9.0,
+        "gpa_scale": 10,
+        "previous_level_graduated": true,
+        "admission_offer": true,
+        "has_host_country_nationality": false,
+        "ielts": 7.5,
+        "ielts_min_section": 6.5
+      }
+    },
+    {
+      "id": "H30",
+      "purpose": "Cử nhân: thiếu IELTS",
+      "synthetic": true,
+      "values": {
+        "target_degree": "bachelor",
+        "citizenship": "Việt Nam",
+        "resident_in_home_country": true,
+        "age": 18,
+        "gpa": 9.0,
+        "gpa_scale": 10,
+        "previous_level_graduated": true,
+        "admission_offer": true,
+        "has_host_country_nationality": false
+      }
+    }
+  ]
+}

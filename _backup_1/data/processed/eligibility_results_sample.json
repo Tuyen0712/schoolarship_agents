@@ -1,0 +1,4123 @@
+{
+  "inputs": {
+    "students": "D:\\thanhtuyen\\agents\\dataset\\student_profile\\students_mock_data.json",
+    "scholarships": "examples\\scholarships.json",
+    "policies": "D:\\thanhtuyen\\agents\\data\\rules\\scholarship_rules.json"
+  },
+  "assumptions": [
+    "degree là bậc học muốn ứng tuyển",
+    "Không suy ra quốc tịch từ tên",
+    "Không suy ra số giờ làm việc từ highlights",
+    "Không tự đặt ngưỡng GPA/IELTS"
+  ],
+  "summary": {
+    "students": 10,
+    "scholarships": 5,
+    "comparisons": 50,
+    "eligible": 0,
+    "ineligible": 30,
+    "needs_review": 20
+  },
+  "results": [
+    {
+      "student_id": "S01",
+      "student_name": "Nguyễn Minh Anh",
+      "scholarship_name": "ASEAN Undergraduate Scholarship",
+      "source_file": "scholarship_1_nus.txt",
+      "status": "ineligible",
+      "reason": "Không đáp ứng ít nhất một điều kiện bắt buộc có bằng chứng.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "fail",
+          "student_field": "degree",
+          "student_value": "Thạc sĩ",
+          "expected": "bachelor",
+          "evidence_quote": "Bậc học: Cử nhân toàn thời gian",
+          "reason": "Không đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Công dân các nước ASEAN đủ điều kiện, bao gồm Việt Nam (không gồm Singapore).",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Kết quả trung học xuất sắc, có năng lực lãnh đạo và hoạt động ngoại khóa. Phải đăng ký chương trình cử nhân NUS; không áp dụng cho sinh viên chuyển trường. Để gia hạn cần GPA tối thiểu 3,50 hoặc tương đương và hạnh kiểm tốt. Nhận MOE Tuition Grant có nghĩa vụ làm việc 3 năm cho công ty đăng ký tại Singapore.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.85,
+          "expected": null,
+          "evidence_quote": "GPA đầu vào tối thiểu: Không công bố con số cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 8.0,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không công bố trong trang tóm tắt.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: 17/02/2027 đối với nhóm hồ sơ quốc tế/IB nêu trong thông báo.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Khoa học dữ liệu / AI",
+          "expected": null,
+          "evidence_quote": "Bậc học: Cử nhân toàn thời gian",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": null
+    },
+    {
+      "student_id": "S02",
+      "student_name": "Trần Đức Huy",
+      "scholarship_name": "ASEAN Undergraduate Scholarship",
+      "source_file": "scholarship_1_nus.txt",
+      "status": "needs_review",
+      "reason": "Chưa đủ thông tin hoặc chưa bao phủ đầy đủ điều kiện để kết luận đủ điều kiện.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "pass",
+          "student_field": "degree",
+          "student_value": "Đại học",
+          "expected": "bachelor",
+          "evidence_quote": "Bậc học: Cử nhân toàn thời gian",
+          "reason": "Đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Công dân các nước ASEAN đủ điều kiện, bao gồm Việt Nam (không gồm Singapore).",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Kết quả trung học xuất sắc, có năng lực lãnh đạo và hoạt động ngoại khóa. Phải đăng ký chương trình cử nhân NUS; không áp dụng cho sinh viên chuyển trường. Để gia hạn cần GPA tối thiểu 3,50 hoặc tương đương và hạnh kiểm tốt. Nhận MOE Tuition Grant có nghĩa vụ làm việc 3 năm cho công ty đăng ký tại Singapore.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.2,
+          "expected": null,
+          "evidence_quote": "GPA đầu vào tối thiểu: Không công bố con số cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 6.5,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không công bố trong trang tóm tắt.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: 17/02/2027 đối với nhóm hồ sơ quốc tế/IB nêu trong thông báo.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Quản trị kinh doanh",
+          "expected": null,
+          "evidence_quote": "Bậc học: Cử nhân toàn thời gian",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": "manual_review"
+    },
+    {
+      "student_id": "S03",
+      "student_name": "Lê Thị Thảo Nhi",
+      "scholarship_name": "ASEAN Undergraduate Scholarship",
+      "source_file": "scholarship_1_nus.txt",
+      "status": "ineligible",
+      "reason": "Không đáp ứng ít nhất một điều kiện bắt buộc có bằng chứng.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "fail",
+          "student_field": "degree",
+          "student_value": "Thạc sĩ",
+          "expected": "bachelor",
+          "evidence_quote": "Bậc học: Cử nhân toàn thời gian",
+          "reason": "Không đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Công dân các nước ASEAN đủ điều kiện, bao gồm Việt Nam (không gồm Singapore).",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Kết quả trung học xuất sắc, có năng lực lãnh đạo và hoạt động ngoại khóa. Phải đăng ký chương trình cử nhân NUS; không áp dụng cho sinh viên chuyển trường. Để gia hạn cần GPA tối thiểu 3,50 hoặc tương đương và hạnh kiểm tốt. Nhận MOE Tuition Grant có nghĩa vụ làm việc 3 năm cho công ty đăng ký tại Singapore.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.6,
+          "expected": null,
+          "evidence_quote": "GPA đầu vào tối thiểu: Không công bố con số cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 7.0,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không công bố trong trang tóm tắt.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: 17/02/2027 đối với nhóm hồ sơ quốc tế/IB nêu trong thông báo.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Kỹ thuật môi trường",
+          "expected": null,
+          "evidence_quote": "Bậc học: Cử nhân toàn thời gian",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": null
+    },
+    {
+      "student_id": "S04",
+      "student_name": "Phạm Quốc Bảo",
+      "scholarship_name": "ASEAN Undergraduate Scholarship",
+      "source_file": "scholarship_1_nus.txt",
+      "status": "ineligible",
+      "reason": "Không đáp ứng ít nhất một điều kiện bắt buộc có bằng chứng.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "fail",
+          "student_field": "degree",
+          "student_value": "Tiến sĩ",
+          "expected": "bachelor",
+          "evidence_quote": "Bậc học: Cử nhân toàn thời gian",
+          "reason": "Không đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Công dân các nước ASEAN đủ điều kiện, bao gồm Việt Nam (không gồm Singapore).",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Kết quả trung học xuất sắc, có năng lực lãnh đạo và hoạt động ngoại khóa. Phải đăng ký chương trình cử nhân NUS; không áp dụng cho sinh viên chuyển trường. Để gia hạn cần GPA tối thiểu 3,50 hoặc tương đương và hạnh kiểm tốt. Nhận MOE Tuition Grant có nghĩa vụ làm việc 3 năm cho công ty đăng ký tại Singapore.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.92,
+          "expected": null,
+          "evidence_quote": "GPA đầu vào tối thiểu: Không công bố con số cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 7.5,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không công bố trong trang tóm tắt.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: 17/02/2027 đối với nhóm hồ sơ quốc tế/IB nêu trong thông báo.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Công nghệ sinh học",
+          "expected": null,
+          "evidence_quote": "Bậc học: Cử nhân toàn thời gian",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": null
+    },
+    {
+      "student_id": "S05",
+      "student_name": "Võ Hoàng Yến",
+      "scholarship_name": "ASEAN Undergraduate Scholarship",
+      "source_file": "scholarship_1_nus.txt",
+      "status": "needs_review",
+      "reason": "Chưa đủ thông tin hoặc chưa bao phủ đầy đủ điều kiện để kết luận đủ điều kiện.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "pass",
+          "student_field": "degree",
+          "student_value": "Đại học",
+          "expected": "bachelor",
+          "evidence_quote": "Bậc học: Cử nhân toàn thời gian",
+          "reason": "Đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Công dân các nước ASEAN đủ điều kiện, bao gồm Việt Nam (không gồm Singapore).",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Kết quả trung học xuất sắc, có năng lực lãnh đạo và hoạt động ngoại khóa. Phải đăng ký chương trình cử nhân NUS; không áp dụng cho sinh viên chuyển trường. Để gia hạn cần GPA tối thiểu 3,50 hoặc tương đương và hạnh kiểm tốt. Nhận MOE Tuition Grant có nghĩa vụ làm việc 3 năm cho công ty đăng ký tại Singapore.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 2.95,
+          "expected": null,
+          "evidence_quote": "GPA đầu vào tối thiểu: Không công bố con số cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 6.0,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không công bố trong trang tóm tắt.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: 17/02/2027 đối với nhóm hồ sơ quốc tế/IB nêu trong thông báo.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Thiết kế đồ họa",
+          "expected": null,
+          "evidence_quote": "Bậc học: Cử nhân toàn thời gian",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": "manual_review"
+    },
+    {
+      "student_id": "S06",
+      "student_name": "Đặng Tuấn Kiệt",
+      "scholarship_name": "ASEAN Undergraduate Scholarship",
+      "source_file": "scholarship_1_nus.txt",
+      "status": "ineligible",
+      "reason": "Không đáp ứng ít nhất một điều kiện bắt buộc có bằng chứng.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "fail",
+          "student_field": "degree",
+          "student_value": "Thạc sĩ",
+          "expected": "bachelor",
+          "evidence_quote": "Bậc học: Cử nhân toàn thời gian",
+          "reason": "Không đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Công dân các nước ASEAN đủ điều kiện, bao gồm Việt Nam (không gồm Singapore).",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Kết quả trung học xuất sắc, có năng lực lãnh đạo và hoạt động ngoại khóa. Phải đăng ký chương trình cử nhân NUS; không áp dụng cho sinh viên chuyển trường. Để gia hạn cần GPA tối thiểu 3,50 hoặc tương đương và hạnh kiểm tốt. Nhận MOE Tuition Grant có nghĩa vụ làm việc 3 năm cho công ty đăng ký tại Singapore.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.45,
+          "expected": null,
+          "evidence_quote": "GPA đầu vào tối thiểu: Không công bố con số cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 6.5,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không công bố trong trang tóm tắt.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: 17/02/2027 đối với nhóm hồ sơ quốc tế/IB nêu trong thông báo.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Tài chính - Ngân hàng",
+          "expected": null,
+          "evidence_quote": "Bậc học: Cử nhân toàn thời gian",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": null
+    },
+    {
+      "student_id": "S07",
+      "student_name": "Bùi Ngọc Linh",
+      "scholarship_name": "ASEAN Undergraduate Scholarship",
+      "source_file": "scholarship_1_nus.txt",
+      "status": "needs_review",
+      "reason": "Chưa đủ thông tin hoặc chưa bao phủ đầy đủ điều kiện để kết luận đủ điều kiện.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "pass",
+          "student_field": "degree",
+          "student_value": "Đại học",
+          "expected": "bachelor",
+          "evidence_quote": "Bậc học: Cử nhân toàn thời gian",
+          "reason": "Đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Công dân các nước ASEAN đủ điều kiện, bao gồm Việt Nam (không gồm Singapore).",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Kết quả trung học xuất sắc, có năng lực lãnh đạo và hoạt động ngoại khóa. Phải đăng ký chương trình cử nhân NUS; không áp dụng cho sinh viên chuyển trường. Để gia hạn cần GPA tối thiểu 3,50 hoặc tương đương và hạnh kiểm tốt. Nhận MOE Tuition Grant có nghĩa vụ làm việc 3 năm cho công ty đăng ký tại Singapore.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.7,
+          "expected": null,
+          "evidence_quote": "GPA đầu vào tối thiểu: Không công bố con số cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 8.5,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không công bố trong trang tóm tắt.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: 17/02/2027 đối với nhóm hồ sơ quốc tế/IB nêu trong thông báo.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Ngôn ngữ Anh / Giáo dục",
+          "expected": null,
+          "evidence_quote": "Bậc học: Cử nhân toàn thời gian",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": "manual_review"
+    },
+    {
+      "student_id": "S08",
+      "student_name": "Hoàng Gia Hưng",
+      "scholarship_name": "ASEAN Undergraduate Scholarship",
+      "source_file": "scholarship_1_nus.txt",
+      "status": "ineligible",
+      "reason": "Không đáp ứng ít nhất một điều kiện bắt buộc có bằng chứng.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "fail",
+          "student_field": "degree",
+          "student_value": "Thạc sĩ",
+          "expected": "bachelor",
+          "evidence_quote": "Bậc học: Cử nhân toàn thời gian",
+          "reason": "Không đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Công dân các nước ASEAN đủ điều kiện, bao gồm Việt Nam (không gồm Singapore).",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Kết quả trung học xuất sắc, có năng lực lãnh đạo và hoạt động ngoại khóa. Phải đăng ký chương trình cử nhân NUS; không áp dụng cho sinh viên chuyển trường. Để gia hạn cần GPA tối thiểu 3,50 hoặc tương đương và hạnh kiểm tốt. Nhận MOE Tuition Grant có nghĩa vụ làm việc 3 năm cho công ty đăng ký tại Singapore.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.55,
+          "expected": null,
+          "evidence_quote": "GPA đầu vào tối thiểu: Không công bố con số cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không công bố trong trang tóm tắt.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: 17/02/2027 đối với nhóm hồ sơ quốc tế/IB nêu trong thông báo.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Luật quốc tế",
+          "expected": null,
+          "evidence_quote": "Bậc học: Cử nhân toàn thời gian",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": null
+    },
+    {
+      "student_id": "S09",
+      "student_name": "Ngô Phương Mai",
+      "scholarship_name": "ASEAN Undergraduate Scholarship",
+      "source_file": "scholarship_1_nus.txt",
+      "status": "needs_review",
+      "reason": "Chưa đủ thông tin hoặc chưa bao phủ đầy đủ điều kiện để kết luận đủ điều kiện.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "pass",
+          "student_field": "degree",
+          "student_value": "Đại học",
+          "expected": "bachelor",
+          "evidence_quote": "Bậc học: Cử nhân toàn thời gian",
+          "reason": "Đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Công dân các nước ASEAN đủ điều kiện, bao gồm Việt Nam (không gồm Singapore).",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Kết quả trung học xuất sắc, có năng lực lãnh đạo và hoạt động ngoại khóa. Phải đăng ký chương trình cử nhân NUS; không áp dụng cho sinh viên chuyển trường. Để gia hạn cần GPA tối thiểu 3,50 hoặc tương đương và hạnh kiểm tốt. Nhận MOE Tuition Grant có nghĩa vụ làm việc 3 năm cho công ty đăng ký tại Singapore.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 2.7,
+          "expected": null,
+          "evidence_quote": "GPA đầu vào tối thiểu: Không công bố con số cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 5.5,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không công bố trong trang tóm tắt.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: 17/02/2027 đối với nhóm hồ sơ quốc tế/IB nêu trong thông báo.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Truyền thông đa phương tiện",
+          "expected": null,
+          "evidence_quote": "Bậc học: Cử nhân toàn thời gian",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": "manual_review"
+    },
+    {
+      "student_id": "S10",
+      "student_name": "Vũ Đình Trọng",
+      "scholarship_name": "ASEAN Undergraduate Scholarship",
+      "source_file": "scholarship_1_nus.txt",
+      "status": "ineligible",
+      "reason": "Không đáp ứng ít nhất một điều kiện bắt buộc có bằng chứng.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "fail",
+          "student_field": "degree",
+          "student_value": "Tiến sĩ",
+          "expected": "bachelor",
+          "evidence_quote": "Bậc học: Cử nhân toàn thời gian",
+          "reason": "Không đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Công dân các nước ASEAN đủ điều kiện, bao gồm Việt Nam (không gồm Singapore).",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Kết quả trung học xuất sắc, có năng lực lãnh đạo và hoạt động ngoại khóa. Phải đăng ký chương trình cử nhân NUS; không áp dụng cho sinh viên chuyển trường. Để gia hạn cần GPA tối thiểu 3,50 hoặc tương đương và hạnh kiểm tốt. Nhận MOE Tuition Grant có nghĩa vụ làm việc 3 năm cho công ty đăng ký tại Singapore.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.4,
+          "expected": null,
+          "evidence_quote": "GPA đầu vào tối thiểu: Không công bố con số cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 7.0,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không công bố trong trang tóm tắt.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: 17/02/2027 đối với nhóm hồ sơ quốc tế/IB nêu trong thông báo.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Khoa học máy tính",
+          "expected": null,
+          "evidence_quote": "Bậc học: Cử nhân toàn thời gian",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": null
+    },
+    {
+      "student_id": "S01",
+      "student_name": "Nguyễn Minh Anh",
+      "scholarship_name": "KTH Scholarship",
+      "source_file": "scholarship_2_kth.txt",
+      "status": "needs_review",
+      "reason": "Chưa đủ thông tin hoặc chưa bao phủ đầy đủ điều kiện để kết luận đủ điều kiện.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "pass",
+          "student_field": "degree",
+          "student_value": "Thạc sĩ",
+          "expected": "master",
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Người thuộc quốc gia ngoài EU/EEA/EFTA và phải đóng học phí.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Chọn chương trình thạc sĩ KTH đủ điều kiện làm nguyện vọng thứ nhất và nộp phí xét tuyển. Xét thành tích học tập, trường cử nhân, nghiên cứu, kinh nghiệm, giải thưởng, hoạt động và đóng góp cho phát triển bền vững.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.85,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không có ngưỡng cụ thể trong thông báo.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 8.0,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không có ngưỡng cụ thể trong thông báo.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: 15/01/2027; hồ sơ chứng minh gửi đến hệ thống tuyển sinh trước 01/02/2027.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Khoa học dữ liệu / AI",
+          "expected": null,
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": "manual_review"
+    },
+    {
+      "student_id": "S02",
+      "student_name": "Trần Đức Huy",
+      "scholarship_name": "KTH Scholarship",
+      "source_file": "scholarship_2_kth.txt",
+      "status": "ineligible",
+      "reason": "Không đáp ứng ít nhất một điều kiện bắt buộc có bằng chứng.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "fail",
+          "student_field": "degree",
+          "student_value": "Đại học",
+          "expected": "master",
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Không đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Người thuộc quốc gia ngoài EU/EEA/EFTA và phải đóng học phí.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Chọn chương trình thạc sĩ KTH đủ điều kiện làm nguyện vọng thứ nhất và nộp phí xét tuyển. Xét thành tích học tập, trường cử nhân, nghiên cứu, kinh nghiệm, giải thưởng, hoạt động và đóng góp cho phát triển bền vững.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.2,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không có ngưỡng cụ thể trong thông báo.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 6.5,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không có ngưỡng cụ thể trong thông báo.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: 15/01/2027; hồ sơ chứng minh gửi đến hệ thống tuyển sinh trước 01/02/2027.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Quản trị kinh doanh",
+          "expected": null,
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": null
+    },
+    {
+      "student_id": "S03",
+      "student_name": "Lê Thị Thảo Nhi",
+      "scholarship_name": "KTH Scholarship",
+      "source_file": "scholarship_2_kth.txt",
+      "status": "needs_review",
+      "reason": "Chưa đủ thông tin hoặc chưa bao phủ đầy đủ điều kiện để kết luận đủ điều kiện.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "pass",
+          "student_field": "degree",
+          "student_value": "Thạc sĩ",
+          "expected": "master",
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Người thuộc quốc gia ngoài EU/EEA/EFTA và phải đóng học phí.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Chọn chương trình thạc sĩ KTH đủ điều kiện làm nguyện vọng thứ nhất và nộp phí xét tuyển. Xét thành tích học tập, trường cử nhân, nghiên cứu, kinh nghiệm, giải thưởng, hoạt động và đóng góp cho phát triển bền vững.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.6,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không có ngưỡng cụ thể trong thông báo.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 7.0,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không có ngưỡng cụ thể trong thông báo.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: 15/01/2027; hồ sơ chứng minh gửi đến hệ thống tuyển sinh trước 01/02/2027.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Kỹ thuật môi trường",
+          "expected": null,
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": "manual_review"
+    },
+    {
+      "student_id": "S04",
+      "student_name": "Phạm Quốc Bảo",
+      "scholarship_name": "KTH Scholarship",
+      "source_file": "scholarship_2_kth.txt",
+      "status": "ineligible",
+      "reason": "Không đáp ứng ít nhất một điều kiện bắt buộc có bằng chứng.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "fail",
+          "student_field": "degree",
+          "student_value": "Tiến sĩ",
+          "expected": "master",
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Không đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Người thuộc quốc gia ngoài EU/EEA/EFTA và phải đóng học phí.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Chọn chương trình thạc sĩ KTH đủ điều kiện làm nguyện vọng thứ nhất và nộp phí xét tuyển. Xét thành tích học tập, trường cử nhân, nghiên cứu, kinh nghiệm, giải thưởng, hoạt động và đóng góp cho phát triển bền vững.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.92,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không có ngưỡng cụ thể trong thông báo.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 7.5,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không có ngưỡng cụ thể trong thông báo.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: 15/01/2027; hồ sơ chứng minh gửi đến hệ thống tuyển sinh trước 01/02/2027.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Công nghệ sinh học",
+          "expected": null,
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": null
+    },
+    {
+      "student_id": "S05",
+      "student_name": "Võ Hoàng Yến",
+      "scholarship_name": "KTH Scholarship",
+      "source_file": "scholarship_2_kth.txt",
+      "status": "ineligible",
+      "reason": "Không đáp ứng ít nhất một điều kiện bắt buộc có bằng chứng.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "fail",
+          "student_field": "degree",
+          "student_value": "Đại học",
+          "expected": "master",
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Không đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Người thuộc quốc gia ngoài EU/EEA/EFTA và phải đóng học phí.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Chọn chương trình thạc sĩ KTH đủ điều kiện làm nguyện vọng thứ nhất và nộp phí xét tuyển. Xét thành tích học tập, trường cử nhân, nghiên cứu, kinh nghiệm, giải thưởng, hoạt động và đóng góp cho phát triển bền vững.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 2.95,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không có ngưỡng cụ thể trong thông báo.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 6.0,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không có ngưỡng cụ thể trong thông báo.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: 15/01/2027; hồ sơ chứng minh gửi đến hệ thống tuyển sinh trước 01/02/2027.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Thiết kế đồ họa",
+          "expected": null,
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": null
+    },
+    {
+      "student_id": "S06",
+      "student_name": "Đặng Tuấn Kiệt",
+      "scholarship_name": "KTH Scholarship",
+      "source_file": "scholarship_2_kth.txt",
+      "status": "needs_review",
+      "reason": "Chưa đủ thông tin hoặc chưa bao phủ đầy đủ điều kiện để kết luận đủ điều kiện.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "pass",
+          "student_field": "degree",
+          "student_value": "Thạc sĩ",
+          "expected": "master",
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Người thuộc quốc gia ngoài EU/EEA/EFTA và phải đóng học phí.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Chọn chương trình thạc sĩ KTH đủ điều kiện làm nguyện vọng thứ nhất và nộp phí xét tuyển. Xét thành tích học tập, trường cử nhân, nghiên cứu, kinh nghiệm, giải thưởng, hoạt động và đóng góp cho phát triển bền vững.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.45,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không có ngưỡng cụ thể trong thông báo.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 6.5,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không có ngưỡng cụ thể trong thông báo.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: 15/01/2027; hồ sơ chứng minh gửi đến hệ thống tuyển sinh trước 01/02/2027.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Tài chính - Ngân hàng",
+          "expected": null,
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": "manual_review"
+    },
+    {
+      "student_id": "S07",
+      "student_name": "Bùi Ngọc Linh",
+      "scholarship_name": "KTH Scholarship",
+      "source_file": "scholarship_2_kth.txt",
+      "status": "ineligible",
+      "reason": "Không đáp ứng ít nhất một điều kiện bắt buộc có bằng chứng.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "fail",
+          "student_field": "degree",
+          "student_value": "Đại học",
+          "expected": "master",
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Không đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Người thuộc quốc gia ngoài EU/EEA/EFTA và phải đóng học phí.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Chọn chương trình thạc sĩ KTH đủ điều kiện làm nguyện vọng thứ nhất và nộp phí xét tuyển. Xét thành tích học tập, trường cử nhân, nghiên cứu, kinh nghiệm, giải thưởng, hoạt động và đóng góp cho phát triển bền vững.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.7,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không có ngưỡng cụ thể trong thông báo.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 8.5,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không có ngưỡng cụ thể trong thông báo.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: 15/01/2027; hồ sơ chứng minh gửi đến hệ thống tuyển sinh trước 01/02/2027.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Ngôn ngữ Anh / Giáo dục",
+          "expected": null,
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": null
+    },
+    {
+      "student_id": "S08",
+      "student_name": "Hoàng Gia Hưng",
+      "scholarship_name": "KTH Scholarship",
+      "source_file": "scholarship_2_kth.txt",
+      "status": "needs_review",
+      "reason": "Chưa đủ thông tin hoặc chưa bao phủ đầy đủ điều kiện để kết luận đủ điều kiện.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "pass",
+          "student_field": "degree",
+          "student_value": "Thạc sĩ",
+          "expected": "master",
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Người thuộc quốc gia ngoài EU/EEA/EFTA và phải đóng học phí.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Chọn chương trình thạc sĩ KTH đủ điều kiện làm nguyện vọng thứ nhất và nộp phí xét tuyển. Xét thành tích học tập, trường cử nhân, nghiên cứu, kinh nghiệm, giải thưởng, hoạt động và đóng góp cho phát triển bền vững.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.55,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không có ngưỡng cụ thể trong thông báo.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không có ngưỡng cụ thể trong thông báo.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: 15/01/2027; hồ sơ chứng minh gửi đến hệ thống tuyển sinh trước 01/02/2027.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Luật quốc tế",
+          "expected": null,
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": "manual_review"
+    },
+    {
+      "student_id": "S09",
+      "student_name": "Ngô Phương Mai",
+      "scholarship_name": "KTH Scholarship",
+      "source_file": "scholarship_2_kth.txt",
+      "status": "ineligible",
+      "reason": "Không đáp ứng ít nhất một điều kiện bắt buộc có bằng chứng.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "fail",
+          "student_field": "degree",
+          "student_value": "Đại học",
+          "expected": "master",
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Không đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Người thuộc quốc gia ngoài EU/EEA/EFTA và phải đóng học phí.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Chọn chương trình thạc sĩ KTH đủ điều kiện làm nguyện vọng thứ nhất và nộp phí xét tuyển. Xét thành tích học tập, trường cử nhân, nghiên cứu, kinh nghiệm, giải thưởng, hoạt động và đóng góp cho phát triển bền vững.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 2.7,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không có ngưỡng cụ thể trong thông báo.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 5.5,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không có ngưỡng cụ thể trong thông báo.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: 15/01/2027; hồ sơ chứng minh gửi đến hệ thống tuyển sinh trước 01/02/2027.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Truyền thông đa phương tiện",
+          "expected": null,
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": null
+    },
+    {
+      "student_id": "S10",
+      "student_name": "Vũ Đình Trọng",
+      "scholarship_name": "KTH Scholarship",
+      "source_file": "scholarship_2_kth.txt",
+      "status": "ineligible",
+      "reason": "Không đáp ứng ít nhất một điều kiện bắt buộc có bằng chứng.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "fail",
+          "student_field": "degree",
+          "student_value": "Tiến sĩ",
+          "expected": "master",
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Không đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Người thuộc quốc gia ngoài EU/EEA/EFTA và phải đóng học phí.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Chọn chương trình thạc sĩ KTH đủ điều kiện làm nguyện vọng thứ nhất và nộp phí xét tuyển. Xét thành tích học tập, trường cử nhân, nghiên cứu, kinh nghiệm, giải thưởng, hoạt động và đóng góp cho phát triển bền vững.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.4,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không có ngưỡng cụ thể trong thông báo.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 7.0,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không có ngưỡng cụ thể trong thông báo.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: 15/01/2027; hồ sơ chứng minh gửi đến hệ thống tuyển sinh trước 01/02/2027.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Khoa học máy tính",
+          "expected": null,
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": null
+    },
+    {
+      "student_id": "S01",
+      "student_name": "Nguyễn Minh Anh",
+      "scholarship_name": "Swedish Institute Scholarships for Global Professionals (SISGP)",
+      "source_file": "scholarship_3_sisgp.txt",
+      "status": "needs_review",
+      "reason": "Chưa đủ thông tin hoặc chưa bao phủ đầy đủ điều kiện để kết luận đủ điều kiện.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "pass",
+          "student_field": "degree",
+          "student_value": "Thạc sĩ",
+          "expected": "master",
+          "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện",
+          "reason": "Đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Công dân 34 nước được liệt kê, có Việt Nam.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Đăng ký ngành thạc sĩ đủ điều kiện, thuộc diện đóng học phí; có kinh nghiệm làm việc (đa số quốc gia cần ít nhất 3.000 giờ trước tháng 02/2027) và kinh nghiệm lãnh đạo. Có một số trường hợp loại trừ liên quan đến thời gian sống, học ở Thụy Điển và từng nhận học bổng SI.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.85,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không công bố ngưỡng chung.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 8.0,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không công bố ngưỡng chung.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: Hồ sơ thạc sĩ đến 15/01/2027; hồ sơ học bổng SI từ 08/02 đến 24/02/2027 (14:59 CET).",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Khoa học dữ liệu / AI",
+          "expected": null,
+          "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": "manual_review"
+    },
+    {
+      "student_id": "S02",
+      "student_name": "Trần Đức Huy",
+      "scholarship_name": "Swedish Institute Scholarships for Global Professionals (SISGP)",
+      "source_file": "scholarship_3_sisgp.txt",
+      "status": "ineligible",
+      "reason": "Không đáp ứng ít nhất một điều kiện bắt buộc có bằng chứng.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "fail",
+          "student_field": "degree",
+          "student_value": "Đại học",
+          "expected": "master",
+          "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện",
+          "reason": "Không đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Công dân 34 nước được liệt kê, có Việt Nam.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Đăng ký ngành thạc sĩ đủ điều kiện, thuộc diện đóng học phí; có kinh nghiệm làm việc (đa số quốc gia cần ít nhất 3.000 giờ trước tháng 02/2027) và kinh nghiệm lãnh đạo. Có một số trường hợp loại trừ liên quan đến thời gian sống, học ở Thụy Điển và từng nhận học bổng SI.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.2,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không công bố ngưỡng chung.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 6.5,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không công bố ngưỡng chung.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: Hồ sơ thạc sĩ đến 15/01/2027; hồ sơ học bổng SI từ 08/02 đến 24/02/2027 (14:59 CET).",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Quản trị kinh doanh",
+          "expected": null,
+          "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": null
+    },
+    {
+      "student_id": "S03",
+      "student_name": "Lê Thị Thảo Nhi",
+      "scholarship_name": "Swedish Institute Scholarships for Global Professionals (SISGP)",
+      "source_file": "scholarship_3_sisgp.txt",
+      "status": "needs_review",
+      "reason": "Chưa đủ thông tin hoặc chưa bao phủ đầy đủ điều kiện để kết luận đủ điều kiện.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "pass",
+          "student_field": "degree",
+          "student_value": "Thạc sĩ",
+          "expected": "master",
+          "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện",
+          "reason": "Đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Công dân 34 nước được liệt kê, có Việt Nam.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Đăng ký ngành thạc sĩ đủ điều kiện, thuộc diện đóng học phí; có kinh nghiệm làm việc (đa số quốc gia cần ít nhất 3.000 giờ trước tháng 02/2027) và kinh nghiệm lãnh đạo. Có một số trường hợp loại trừ liên quan đến thời gian sống, học ở Thụy Điển và từng nhận học bổng SI.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.6,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không công bố ngưỡng chung.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 7.0,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không công bố ngưỡng chung.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: Hồ sơ thạc sĩ đến 15/01/2027; hồ sơ học bổng SI từ 08/02 đến 24/02/2027 (14:59 CET).",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Kỹ thuật môi trường",
+          "expected": null,
+          "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": "manual_review"
+    },
+    {
+      "student_id": "S04",
+      "student_name": "Phạm Quốc Bảo",
+      "scholarship_name": "Swedish Institute Scholarships for Global Professionals (SISGP)",
+      "source_file": "scholarship_3_sisgp.txt",
+      "status": "ineligible",
+      "reason": "Không đáp ứng ít nhất một điều kiện bắt buộc có bằng chứng.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "fail",
+          "student_field": "degree",
+          "student_value": "Tiến sĩ",
+          "expected": "master",
+          "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện",
+          "reason": "Không đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Công dân 34 nước được liệt kê, có Việt Nam.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Đăng ký ngành thạc sĩ đủ điều kiện, thuộc diện đóng học phí; có kinh nghiệm làm việc (đa số quốc gia cần ít nhất 3.000 giờ trước tháng 02/2027) và kinh nghiệm lãnh đạo. Có một số trường hợp loại trừ liên quan đến thời gian sống, học ở Thụy Điển và từng nhận học bổng SI.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.92,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không công bố ngưỡng chung.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 7.5,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không công bố ngưỡng chung.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: Hồ sơ thạc sĩ đến 15/01/2027; hồ sơ học bổng SI từ 08/02 đến 24/02/2027 (14:59 CET).",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Công nghệ sinh học",
+          "expected": null,
+          "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": null
+    },
+    {
+      "student_id": "S05",
+      "student_name": "Võ Hoàng Yến",
+      "scholarship_name": "Swedish Institute Scholarships for Global Professionals (SISGP)",
+      "source_file": "scholarship_3_sisgp.txt",
+      "status": "ineligible",
+      "reason": "Không đáp ứng ít nhất một điều kiện bắt buộc có bằng chứng.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "fail",
+          "student_field": "degree",
+          "student_value": "Đại học",
+          "expected": "master",
+          "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện",
+          "reason": "Không đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Công dân 34 nước được liệt kê, có Việt Nam.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Đăng ký ngành thạc sĩ đủ điều kiện, thuộc diện đóng học phí; có kinh nghiệm làm việc (đa số quốc gia cần ít nhất 3.000 giờ trước tháng 02/2027) và kinh nghiệm lãnh đạo. Có một số trường hợp loại trừ liên quan đến thời gian sống, học ở Thụy Điển và từng nhận học bổng SI.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 2.95,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không công bố ngưỡng chung.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 6.0,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không công bố ngưỡng chung.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: Hồ sơ thạc sĩ đến 15/01/2027; hồ sơ học bổng SI từ 08/02 đến 24/02/2027 (14:59 CET).",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Thiết kế đồ họa",
+          "expected": null,
+          "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": null
+    },
+    {
+      "student_id": "S06",
+      "student_name": "Đặng Tuấn Kiệt",
+      "scholarship_name": "Swedish Institute Scholarships for Global Professionals (SISGP)",
+      "source_file": "scholarship_3_sisgp.txt",
+      "status": "needs_review",
+      "reason": "Chưa đủ thông tin hoặc chưa bao phủ đầy đủ điều kiện để kết luận đủ điều kiện.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "pass",
+          "student_field": "degree",
+          "student_value": "Thạc sĩ",
+          "expected": "master",
+          "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện",
+          "reason": "Đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Công dân 34 nước được liệt kê, có Việt Nam.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Đăng ký ngành thạc sĩ đủ điều kiện, thuộc diện đóng học phí; có kinh nghiệm làm việc (đa số quốc gia cần ít nhất 3.000 giờ trước tháng 02/2027) và kinh nghiệm lãnh đạo. Có một số trường hợp loại trừ liên quan đến thời gian sống, học ở Thụy Điển và từng nhận học bổng SI.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.45,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không công bố ngưỡng chung.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 6.5,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không công bố ngưỡng chung.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: Hồ sơ thạc sĩ đến 15/01/2027; hồ sơ học bổng SI từ 08/02 đến 24/02/2027 (14:59 CET).",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Tài chính - Ngân hàng",
+          "expected": null,
+          "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": "manual_review"
+    },
+    {
+      "student_id": "S07",
+      "student_name": "Bùi Ngọc Linh",
+      "scholarship_name": "Swedish Institute Scholarships for Global Professionals (SISGP)",
+      "source_file": "scholarship_3_sisgp.txt",
+      "status": "ineligible",
+      "reason": "Không đáp ứng ít nhất một điều kiện bắt buộc có bằng chứng.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "fail",
+          "student_field": "degree",
+          "student_value": "Đại học",
+          "expected": "master",
+          "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện",
+          "reason": "Không đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Công dân 34 nước được liệt kê, có Việt Nam.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Đăng ký ngành thạc sĩ đủ điều kiện, thuộc diện đóng học phí; có kinh nghiệm làm việc (đa số quốc gia cần ít nhất 3.000 giờ trước tháng 02/2027) và kinh nghiệm lãnh đạo. Có một số trường hợp loại trừ liên quan đến thời gian sống, học ở Thụy Điển và từng nhận học bổng SI.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.7,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không công bố ngưỡng chung.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 8.5,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không công bố ngưỡng chung.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: Hồ sơ thạc sĩ đến 15/01/2027; hồ sơ học bổng SI từ 08/02 đến 24/02/2027 (14:59 CET).",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Ngôn ngữ Anh / Giáo dục",
+          "expected": null,
+          "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": null
+    },
+    {
+      "student_id": "S08",
+      "student_name": "Hoàng Gia Hưng",
+      "scholarship_name": "Swedish Institute Scholarships for Global Professionals (SISGP)",
+      "source_file": "scholarship_3_sisgp.txt",
+      "status": "needs_review",
+      "reason": "Chưa đủ thông tin hoặc chưa bao phủ đầy đủ điều kiện để kết luận đủ điều kiện.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "pass",
+          "student_field": "degree",
+          "student_value": "Thạc sĩ",
+          "expected": "master",
+          "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện",
+          "reason": "Đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Công dân 34 nước được liệt kê, có Việt Nam.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Đăng ký ngành thạc sĩ đủ điều kiện, thuộc diện đóng học phí; có kinh nghiệm làm việc (đa số quốc gia cần ít nhất 3.000 giờ trước tháng 02/2027) và kinh nghiệm lãnh đạo. Có một số trường hợp loại trừ liên quan đến thời gian sống, học ở Thụy Điển và từng nhận học bổng SI.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.55,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không công bố ngưỡng chung.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không công bố ngưỡng chung.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: Hồ sơ thạc sĩ đến 15/01/2027; hồ sơ học bổng SI từ 08/02 đến 24/02/2027 (14:59 CET).",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Luật quốc tế",
+          "expected": null,
+          "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": "manual_review"
+    },
+    {
+      "student_id": "S09",
+      "student_name": "Ngô Phương Mai",
+      "scholarship_name": "Swedish Institute Scholarships for Global Professionals (SISGP)",
+      "source_file": "scholarship_3_sisgp.txt",
+      "status": "ineligible",
+      "reason": "Không đáp ứng ít nhất một điều kiện bắt buộc có bằng chứng.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "fail",
+          "student_field": "degree",
+          "student_value": "Đại học",
+          "expected": "master",
+          "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện",
+          "reason": "Không đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Công dân 34 nước được liệt kê, có Việt Nam.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Đăng ký ngành thạc sĩ đủ điều kiện, thuộc diện đóng học phí; có kinh nghiệm làm việc (đa số quốc gia cần ít nhất 3.000 giờ trước tháng 02/2027) và kinh nghiệm lãnh đạo. Có một số trường hợp loại trừ liên quan đến thời gian sống, học ở Thụy Điển và từng nhận học bổng SI.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 2.7,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không công bố ngưỡng chung.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 5.5,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không công bố ngưỡng chung.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: Hồ sơ thạc sĩ đến 15/01/2027; hồ sơ học bổng SI từ 08/02 đến 24/02/2027 (14:59 CET).",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Truyền thông đa phương tiện",
+          "expected": null,
+          "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": null
+    },
+    {
+      "student_id": "S10",
+      "student_name": "Vũ Đình Trọng",
+      "scholarship_name": "Swedish Institute Scholarships for Global Professionals (SISGP)",
+      "source_file": "scholarship_3_sisgp.txt",
+      "status": "ineligible",
+      "reason": "Không đáp ứng ít nhất một điều kiện bắt buộc có bằng chứng.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "fail",
+          "student_field": "degree",
+          "student_value": "Tiến sĩ",
+          "expected": "master",
+          "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện",
+          "reason": "Không đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Công dân 34 nước được liệt kê, có Việt Nam.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Đăng ký ngành thạc sĩ đủ điều kiện, thuộc diện đóng học phí; có kinh nghiệm làm việc (đa số quốc gia cần ít nhất 3.000 giờ trước tháng 02/2027) và kinh nghiệm lãnh đạo. Có một số trường hợp loại trừ liên quan đến thời gian sống, học ở Thụy Điển và từng nhận học bổng SI.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.4,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không công bố ngưỡng chung.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 7.0,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không công bố ngưỡng chung.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: Hồ sơ thạc sĩ đến 15/01/2027; hồ sơ học bổng SI từ 08/02 đến 24/02/2027 (14:59 CET).",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Khoa học máy tính",
+          "expected": null,
+          "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": null
+    },
+    {
+      "student_id": "S01",
+      "student_name": "Nguyễn Minh Anh",
+      "scholarship_name": "Chalmers IPOET Scholarships",
+      "source_file": "scholarship_4_chalmers.txt",
+      "status": "needs_review",
+      "reason": "Chưa đủ thông tin hoặc chưa bao phủ đầy đủ điều kiện để kết luận đủ điều kiện.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "pass",
+          "student_field": "degree",
+          "student_value": "Thạc sĩ",
+          "expected": "master",
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Công dân ngoài EU/EEA phải đóng học phí.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Đăng ký năm đầu chương trình thạc sĩ tại Chalmers. Xét thành tích học tập, uy tín trường đã học và thứ tự ưu tiên khi nộp đơn.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.85,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không công bố ngưỡng cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 8.0,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không công bố ngưỡng cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: 15/01/2027 theo trang tổng hợp; trang cũng có nhãn 'applications currently closed', cần xác minh lại ở trang chính thức.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Khoa học dữ liệu / AI",
+          "expected": null,
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": "manual_review"
+    },
+    {
+      "student_id": "S02",
+      "student_name": "Trần Đức Huy",
+      "scholarship_name": "Chalmers IPOET Scholarships",
+      "source_file": "scholarship_4_chalmers.txt",
+      "status": "ineligible",
+      "reason": "Không đáp ứng ít nhất một điều kiện bắt buộc có bằng chứng.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "fail",
+          "student_field": "degree",
+          "student_value": "Đại học",
+          "expected": "master",
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Không đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Công dân ngoài EU/EEA phải đóng học phí.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Đăng ký năm đầu chương trình thạc sĩ tại Chalmers. Xét thành tích học tập, uy tín trường đã học và thứ tự ưu tiên khi nộp đơn.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.2,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không công bố ngưỡng cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 6.5,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không công bố ngưỡng cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: 15/01/2027 theo trang tổng hợp; trang cũng có nhãn 'applications currently closed', cần xác minh lại ở trang chính thức.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Quản trị kinh doanh",
+          "expected": null,
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": null
+    },
+    {
+      "student_id": "S03",
+      "student_name": "Lê Thị Thảo Nhi",
+      "scholarship_name": "Chalmers IPOET Scholarships",
+      "source_file": "scholarship_4_chalmers.txt",
+      "status": "needs_review",
+      "reason": "Chưa đủ thông tin hoặc chưa bao phủ đầy đủ điều kiện để kết luận đủ điều kiện.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "pass",
+          "student_field": "degree",
+          "student_value": "Thạc sĩ",
+          "expected": "master",
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Công dân ngoài EU/EEA phải đóng học phí.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Đăng ký năm đầu chương trình thạc sĩ tại Chalmers. Xét thành tích học tập, uy tín trường đã học và thứ tự ưu tiên khi nộp đơn.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.6,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không công bố ngưỡng cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 7.0,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không công bố ngưỡng cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: 15/01/2027 theo trang tổng hợp; trang cũng có nhãn 'applications currently closed', cần xác minh lại ở trang chính thức.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Kỹ thuật môi trường",
+          "expected": null,
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": "manual_review"
+    },
+    {
+      "student_id": "S04",
+      "student_name": "Phạm Quốc Bảo",
+      "scholarship_name": "Chalmers IPOET Scholarships",
+      "source_file": "scholarship_4_chalmers.txt",
+      "status": "ineligible",
+      "reason": "Không đáp ứng ít nhất một điều kiện bắt buộc có bằng chứng.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "fail",
+          "student_field": "degree",
+          "student_value": "Tiến sĩ",
+          "expected": "master",
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Không đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Công dân ngoài EU/EEA phải đóng học phí.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Đăng ký năm đầu chương trình thạc sĩ tại Chalmers. Xét thành tích học tập, uy tín trường đã học và thứ tự ưu tiên khi nộp đơn.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.92,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không công bố ngưỡng cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 7.5,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không công bố ngưỡng cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: 15/01/2027 theo trang tổng hợp; trang cũng có nhãn 'applications currently closed', cần xác minh lại ở trang chính thức.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Công nghệ sinh học",
+          "expected": null,
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": null
+    },
+    {
+      "student_id": "S05",
+      "student_name": "Võ Hoàng Yến",
+      "scholarship_name": "Chalmers IPOET Scholarships",
+      "source_file": "scholarship_4_chalmers.txt",
+      "status": "ineligible",
+      "reason": "Không đáp ứng ít nhất một điều kiện bắt buộc có bằng chứng.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "fail",
+          "student_field": "degree",
+          "student_value": "Đại học",
+          "expected": "master",
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Không đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Công dân ngoài EU/EEA phải đóng học phí.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Đăng ký năm đầu chương trình thạc sĩ tại Chalmers. Xét thành tích học tập, uy tín trường đã học và thứ tự ưu tiên khi nộp đơn.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 2.95,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không công bố ngưỡng cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 6.0,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không công bố ngưỡng cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: 15/01/2027 theo trang tổng hợp; trang cũng có nhãn 'applications currently closed', cần xác minh lại ở trang chính thức.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Thiết kế đồ họa",
+          "expected": null,
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": null
+    },
+    {
+      "student_id": "S06",
+      "student_name": "Đặng Tuấn Kiệt",
+      "scholarship_name": "Chalmers IPOET Scholarships",
+      "source_file": "scholarship_4_chalmers.txt",
+      "status": "needs_review",
+      "reason": "Chưa đủ thông tin hoặc chưa bao phủ đầy đủ điều kiện để kết luận đủ điều kiện.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "pass",
+          "student_field": "degree",
+          "student_value": "Thạc sĩ",
+          "expected": "master",
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Công dân ngoài EU/EEA phải đóng học phí.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Đăng ký năm đầu chương trình thạc sĩ tại Chalmers. Xét thành tích học tập, uy tín trường đã học và thứ tự ưu tiên khi nộp đơn.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.45,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không công bố ngưỡng cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 6.5,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không công bố ngưỡng cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: 15/01/2027 theo trang tổng hợp; trang cũng có nhãn 'applications currently closed', cần xác minh lại ở trang chính thức.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Tài chính - Ngân hàng",
+          "expected": null,
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": "manual_review"
+    },
+    {
+      "student_id": "S07",
+      "student_name": "Bùi Ngọc Linh",
+      "scholarship_name": "Chalmers IPOET Scholarships",
+      "source_file": "scholarship_4_chalmers.txt",
+      "status": "ineligible",
+      "reason": "Không đáp ứng ít nhất một điều kiện bắt buộc có bằng chứng.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "fail",
+          "student_field": "degree",
+          "student_value": "Đại học",
+          "expected": "master",
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Không đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Công dân ngoài EU/EEA phải đóng học phí.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Đăng ký năm đầu chương trình thạc sĩ tại Chalmers. Xét thành tích học tập, uy tín trường đã học và thứ tự ưu tiên khi nộp đơn.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.7,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không công bố ngưỡng cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 8.5,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không công bố ngưỡng cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: 15/01/2027 theo trang tổng hợp; trang cũng có nhãn 'applications currently closed', cần xác minh lại ở trang chính thức.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Ngôn ngữ Anh / Giáo dục",
+          "expected": null,
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": null
+    },
+    {
+      "student_id": "S08",
+      "student_name": "Hoàng Gia Hưng",
+      "scholarship_name": "Chalmers IPOET Scholarships",
+      "source_file": "scholarship_4_chalmers.txt",
+      "status": "needs_review",
+      "reason": "Chưa đủ thông tin hoặc chưa bao phủ đầy đủ điều kiện để kết luận đủ điều kiện.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "pass",
+          "student_field": "degree",
+          "student_value": "Thạc sĩ",
+          "expected": "master",
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Công dân ngoài EU/EEA phải đóng học phí.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Đăng ký năm đầu chương trình thạc sĩ tại Chalmers. Xét thành tích học tập, uy tín trường đã học và thứ tự ưu tiên khi nộp đơn.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.55,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không công bố ngưỡng cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không công bố ngưỡng cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: 15/01/2027 theo trang tổng hợp; trang cũng có nhãn 'applications currently closed', cần xác minh lại ở trang chính thức.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Luật quốc tế",
+          "expected": null,
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": "manual_review"
+    },
+    {
+      "student_id": "S09",
+      "student_name": "Ngô Phương Mai",
+      "scholarship_name": "Chalmers IPOET Scholarships",
+      "source_file": "scholarship_4_chalmers.txt",
+      "status": "ineligible",
+      "reason": "Không đáp ứng ít nhất một điều kiện bắt buộc có bằng chứng.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "fail",
+          "student_field": "degree",
+          "student_value": "Đại học",
+          "expected": "master",
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Không đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Công dân ngoài EU/EEA phải đóng học phí.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Đăng ký năm đầu chương trình thạc sĩ tại Chalmers. Xét thành tích học tập, uy tín trường đã học và thứ tự ưu tiên khi nộp đơn.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 2.7,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không công bố ngưỡng cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 5.5,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không công bố ngưỡng cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: 15/01/2027 theo trang tổng hợp; trang cũng có nhãn 'applications currently closed', cần xác minh lại ở trang chính thức.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Truyền thông đa phương tiện",
+          "expected": null,
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": null
+    },
+    {
+      "student_id": "S10",
+      "student_name": "Vũ Đình Trọng",
+      "scholarship_name": "Chalmers IPOET Scholarships",
+      "source_file": "scholarship_4_chalmers.txt",
+      "status": "ineligible",
+      "reason": "Không đáp ứng ít nhất một điều kiện bắt buộc có bằng chứng.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "fail",
+          "student_field": "degree",
+          "student_value": "Tiến sĩ",
+          "expected": "master",
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Không đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Công dân ngoài EU/EEA phải đóng học phí.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Đăng ký năm đầu chương trình thạc sĩ tại Chalmers. Xét thành tích học tập, uy tín trường đã học và thứ tự ưu tiên khi nộp đơn.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.4,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không công bố ngưỡng cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 7.0,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không công bố ngưỡng cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: 15/01/2027 theo trang tổng hợp; trang cũng có nhãn 'applications currently closed', cần xác minh lại ở trang chính thức.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Khoa học máy tính",
+          "expected": null,
+          "evidence_quote": "Bậc học: Thạc sĩ",
+          "reason": "Cần đối chiếu ngành, hình thức học và chương trình đủ điều kiện; không suy ra từ tên ngành."
+        }
+      ],
+      "coverage_complete": false,
+      "action": null
+    },
+    {
+      "student_id": "S01",
+      "student_name": "Nguyễn Minh Anh",
+      "scholarship_name": "Reach Oxford Scholarships",
+      "source_file": "scholarship_5_oxford.txt",
+      "status": "ineligible",
+      "reason": "Không đáp ứng ít nhất một điều kiện bắt buộc có bằng chứng.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "fail",
+          "student_field": "degree",
+          "student_value": "Thạc sĩ",
+          "expected": "bachelor",
+          "evidence_quote": "Bậc học: Cử nhân, trừ Y khoa",
+          "reason": "Không đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Ứng viên từ các nước thuộc danh sách nhận hỗ trợ phát triển chính thức DAC/OECD.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Đã nhận thư mời học Oxford, có năng lực học thuật rất cao, cần hỗ trợ tài chính, có đóng góp xã hội và dự định trở về quốc gia cư trú sau tốt nghiệp. Ưu tiên người chưa học bậc đại học.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.85,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không nêu con số cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 8.0,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không nêu con số cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: Đăng ký vào Oxford qua UCAS trước 15/10/2026; nộp đơn học bổng trước 12:00 giờ Anh ngày 26/01/2027.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Khoa học dữ liệu / AI",
+          "expected": null,
+          "evidence_quote": "Bậc học: Cử nhân, trừ Y khoa",
+          "reason": "Cần đối chiếu danh mục ngành, hình thức và ngoại lệ. Oxford không áp dụng cho Y khoa; chưa có bộ ánh xạ ngành đầy đủ."
+        }
+      ],
+      "coverage_complete": false,
+      "action": null
+    },
+    {
+      "student_id": "S02",
+      "student_name": "Trần Đức Huy",
+      "scholarship_name": "Reach Oxford Scholarships",
+      "source_file": "scholarship_5_oxford.txt",
+      "status": "needs_review",
+      "reason": "Chưa đủ thông tin hoặc chưa bao phủ đầy đủ điều kiện để kết luận đủ điều kiện.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "pass",
+          "student_field": "degree",
+          "student_value": "Đại học",
+          "expected": "bachelor",
+          "evidence_quote": "Bậc học: Cử nhân, trừ Y khoa",
+          "reason": "Đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Ứng viên từ các nước thuộc danh sách nhận hỗ trợ phát triển chính thức DAC/OECD.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Đã nhận thư mời học Oxford, có năng lực học thuật rất cao, cần hỗ trợ tài chính, có đóng góp xã hội và dự định trở về quốc gia cư trú sau tốt nghiệp. Ưu tiên người chưa học bậc đại học.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.2,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không nêu con số cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 6.5,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không nêu con số cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: Đăng ký vào Oxford qua UCAS trước 15/10/2026; nộp đơn học bổng trước 12:00 giờ Anh ngày 26/01/2027.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Quản trị kinh doanh",
+          "expected": null,
+          "evidence_quote": "Bậc học: Cử nhân, trừ Y khoa",
+          "reason": "Cần đối chiếu danh mục ngành, hình thức và ngoại lệ. Oxford không áp dụng cho Y khoa; chưa có bộ ánh xạ ngành đầy đủ."
+        }
+      ],
+      "coverage_complete": false,
+      "action": "manual_review"
+    },
+    {
+      "student_id": "S03",
+      "student_name": "Lê Thị Thảo Nhi",
+      "scholarship_name": "Reach Oxford Scholarships",
+      "source_file": "scholarship_5_oxford.txt",
+      "status": "ineligible",
+      "reason": "Không đáp ứng ít nhất một điều kiện bắt buộc có bằng chứng.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "fail",
+          "student_field": "degree",
+          "student_value": "Thạc sĩ",
+          "expected": "bachelor",
+          "evidence_quote": "Bậc học: Cử nhân, trừ Y khoa",
+          "reason": "Không đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Ứng viên từ các nước thuộc danh sách nhận hỗ trợ phát triển chính thức DAC/OECD.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Đã nhận thư mời học Oxford, có năng lực học thuật rất cao, cần hỗ trợ tài chính, có đóng góp xã hội và dự định trở về quốc gia cư trú sau tốt nghiệp. Ưu tiên người chưa học bậc đại học.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.6,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không nêu con số cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 7.0,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không nêu con số cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: Đăng ký vào Oxford qua UCAS trước 15/10/2026; nộp đơn học bổng trước 12:00 giờ Anh ngày 26/01/2027.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Kỹ thuật môi trường",
+          "expected": null,
+          "evidence_quote": "Bậc học: Cử nhân, trừ Y khoa",
+          "reason": "Cần đối chiếu danh mục ngành, hình thức và ngoại lệ. Oxford không áp dụng cho Y khoa; chưa có bộ ánh xạ ngành đầy đủ."
+        }
+      ],
+      "coverage_complete": false,
+      "action": null
+    },
+    {
+      "student_id": "S04",
+      "student_name": "Phạm Quốc Bảo",
+      "scholarship_name": "Reach Oxford Scholarships",
+      "source_file": "scholarship_5_oxford.txt",
+      "status": "ineligible",
+      "reason": "Không đáp ứng ít nhất một điều kiện bắt buộc có bằng chứng.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "fail",
+          "student_field": "degree",
+          "student_value": "Tiến sĩ",
+          "expected": "bachelor",
+          "evidence_quote": "Bậc học: Cử nhân, trừ Y khoa",
+          "reason": "Không đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Ứng viên từ các nước thuộc danh sách nhận hỗ trợ phát triển chính thức DAC/OECD.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Đã nhận thư mời học Oxford, có năng lực học thuật rất cao, cần hỗ trợ tài chính, có đóng góp xã hội và dự định trở về quốc gia cư trú sau tốt nghiệp. Ưu tiên người chưa học bậc đại học.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.92,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không nêu con số cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 7.5,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không nêu con số cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: Đăng ký vào Oxford qua UCAS trước 15/10/2026; nộp đơn học bổng trước 12:00 giờ Anh ngày 26/01/2027.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Công nghệ sinh học",
+          "expected": null,
+          "evidence_quote": "Bậc học: Cử nhân, trừ Y khoa",
+          "reason": "Cần đối chiếu danh mục ngành, hình thức và ngoại lệ. Oxford không áp dụng cho Y khoa; chưa có bộ ánh xạ ngành đầy đủ."
+        }
+      ],
+      "coverage_complete": false,
+      "action": null
+    },
+    {
+      "student_id": "S05",
+      "student_name": "Võ Hoàng Yến",
+      "scholarship_name": "Reach Oxford Scholarships",
+      "source_file": "scholarship_5_oxford.txt",
+      "status": "needs_review",
+      "reason": "Chưa đủ thông tin hoặc chưa bao phủ đầy đủ điều kiện để kết luận đủ điều kiện.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "pass",
+          "student_field": "degree",
+          "student_value": "Đại học",
+          "expected": "bachelor",
+          "evidence_quote": "Bậc học: Cử nhân, trừ Y khoa",
+          "reason": "Đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Ứng viên từ các nước thuộc danh sách nhận hỗ trợ phát triển chính thức DAC/OECD.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Đã nhận thư mời học Oxford, có năng lực học thuật rất cao, cần hỗ trợ tài chính, có đóng góp xã hội và dự định trở về quốc gia cư trú sau tốt nghiệp. Ưu tiên người chưa học bậc đại học.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 2.95,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không nêu con số cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 6.0,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không nêu con số cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: Đăng ký vào Oxford qua UCAS trước 15/10/2026; nộp đơn học bổng trước 12:00 giờ Anh ngày 26/01/2027.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Thiết kế đồ họa",
+          "expected": null,
+          "evidence_quote": "Bậc học: Cử nhân, trừ Y khoa",
+          "reason": "Cần đối chiếu danh mục ngành, hình thức và ngoại lệ. Oxford không áp dụng cho Y khoa; chưa có bộ ánh xạ ngành đầy đủ."
+        }
+      ],
+      "coverage_complete": false,
+      "action": "manual_review"
+    },
+    {
+      "student_id": "S06",
+      "student_name": "Đặng Tuấn Kiệt",
+      "scholarship_name": "Reach Oxford Scholarships",
+      "source_file": "scholarship_5_oxford.txt",
+      "status": "ineligible",
+      "reason": "Không đáp ứng ít nhất một điều kiện bắt buộc có bằng chứng.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "fail",
+          "student_field": "degree",
+          "student_value": "Thạc sĩ",
+          "expected": "bachelor",
+          "evidence_quote": "Bậc học: Cử nhân, trừ Y khoa",
+          "reason": "Không đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Ứng viên từ các nước thuộc danh sách nhận hỗ trợ phát triển chính thức DAC/OECD.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Đã nhận thư mời học Oxford, có năng lực học thuật rất cao, cần hỗ trợ tài chính, có đóng góp xã hội và dự định trở về quốc gia cư trú sau tốt nghiệp. Ưu tiên người chưa học bậc đại học.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.45,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không nêu con số cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 6.5,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không nêu con số cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: Đăng ký vào Oxford qua UCAS trước 15/10/2026; nộp đơn học bổng trước 12:00 giờ Anh ngày 26/01/2027.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Tài chính - Ngân hàng",
+          "expected": null,
+          "evidence_quote": "Bậc học: Cử nhân, trừ Y khoa",
+          "reason": "Cần đối chiếu danh mục ngành, hình thức và ngoại lệ. Oxford không áp dụng cho Y khoa; chưa có bộ ánh xạ ngành đầy đủ."
+        }
+      ],
+      "coverage_complete": false,
+      "action": null
+    },
+    {
+      "student_id": "S07",
+      "student_name": "Bùi Ngọc Linh",
+      "scholarship_name": "Reach Oxford Scholarships",
+      "source_file": "scholarship_5_oxford.txt",
+      "status": "needs_review",
+      "reason": "Chưa đủ thông tin hoặc chưa bao phủ đầy đủ điều kiện để kết luận đủ điều kiện.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "pass",
+          "student_field": "degree",
+          "student_value": "Đại học",
+          "expected": "bachelor",
+          "evidence_quote": "Bậc học: Cử nhân, trừ Y khoa",
+          "reason": "Đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Ứng viên từ các nước thuộc danh sách nhận hỗ trợ phát triển chính thức DAC/OECD.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Đã nhận thư mời học Oxford, có năng lực học thuật rất cao, cần hỗ trợ tài chính, có đóng góp xã hội và dự định trở về quốc gia cư trú sau tốt nghiệp. Ưu tiên người chưa học bậc đại học.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.7,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không nêu con số cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 8.5,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không nêu con số cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: Đăng ký vào Oxford qua UCAS trước 15/10/2026; nộp đơn học bổng trước 12:00 giờ Anh ngày 26/01/2027.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Ngôn ngữ Anh / Giáo dục",
+          "expected": null,
+          "evidence_quote": "Bậc học: Cử nhân, trừ Y khoa",
+          "reason": "Cần đối chiếu danh mục ngành, hình thức và ngoại lệ. Oxford không áp dụng cho Y khoa; chưa có bộ ánh xạ ngành đầy đủ."
+        }
+      ],
+      "coverage_complete": false,
+      "action": "manual_review"
+    },
+    {
+      "student_id": "S08",
+      "student_name": "Hoàng Gia Hưng",
+      "scholarship_name": "Reach Oxford Scholarships",
+      "source_file": "scholarship_5_oxford.txt",
+      "status": "ineligible",
+      "reason": "Không đáp ứng ít nhất một điều kiện bắt buộc có bằng chứng.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "fail",
+          "student_field": "degree",
+          "student_value": "Thạc sĩ",
+          "expected": "bachelor",
+          "evidence_quote": "Bậc học: Cử nhân, trừ Y khoa",
+          "reason": "Không đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Ứng viên từ các nước thuộc danh sách nhận hỗ trợ phát triển chính thức DAC/OECD.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Đã nhận thư mời học Oxford, có năng lực học thuật rất cao, cần hỗ trợ tài chính, có đóng góp xã hội và dự định trở về quốc gia cư trú sau tốt nghiệp. Ưu tiên người chưa học bậc đại học.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.55,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không nêu con số cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không nêu con số cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: Đăng ký vào Oxford qua UCAS trước 15/10/2026; nộp đơn học bổng trước 12:00 giờ Anh ngày 26/01/2027.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Luật quốc tế",
+          "expected": null,
+          "evidence_quote": "Bậc học: Cử nhân, trừ Y khoa",
+          "reason": "Cần đối chiếu danh mục ngành, hình thức và ngoại lệ. Oxford không áp dụng cho Y khoa; chưa có bộ ánh xạ ngành đầy đủ."
+        }
+      ],
+      "coverage_complete": false,
+      "action": null
+    },
+    {
+      "student_id": "S09",
+      "student_name": "Ngô Phương Mai",
+      "scholarship_name": "Reach Oxford Scholarships",
+      "source_file": "scholarship_5_oxford.txt",
+      "status": "needs_review",
+      "reason": "Chưa đủ thông tin hoặc chưa bao phủ đầy đủ điều kiện để kết luận đủ điều kiện.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "pass",
+          "student_field": "degree",
+          "student_value": "Đại học",
+          "expected": "bachelor",
+          "evidence_quote": "Bậc học: Cử nhân, trừ Y khoa",
+          "reason": "Đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Ứng viên từ các nước thuộc danh sách nhận hỗ trợ phát triển chính thức DAC/OECD.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Đã nhận thư mời học Oxford, có năng lực học thuật rất cao, cần hỗ trợ tài chính, có đóng góp xã hội và dự định trở về quốc gia cư trú sau tốt nghiệp. Ưu tiên người chưa học bậc đại học.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 2.7,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không nêu con số cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 5.5,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không nêu con số cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: Đăng ký vào Oxford qua UCAS trước 15/10/2026; nộp đơn học bổng trước 12:00 giờ Anh ngày 26/01/2027.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Truyền thông đa phương tiện",
+          "expected": null,
+          "evidence_quote": "Bậc học: Cử nhân, trừ Y khoa",
+          "reason": "Cần đối chiếu danh mục ngành, hình thức và ngoại lệ. Oxford không áp dụng cho Y khoa; chưa có bộ ánh xạ ngành đầy đủ."
+        }
+      ],
+      "coverage_complete": false,
+      "action": "manual_review"
+    },
+    {
+      "student_id": "S10",
+      "student_name": "Vũ Đình Trọng",
+      "scholarship_name": "Reach Oxford Scholarships",
+      "source_file": "scholarship_5_oxford.txt",
+      "status": "ineligible",
+      "reason": "Không đáp ứng ít nhất một điều kiện bắt buộc có bằng chứng.",
+      "checks": [
+        {
+          "rule_id": "degree",
+          "label": "Bậc học ứng tuyển",
+          "status": "fail",
+          "student_field": "degree",
+          "student_value": "Tiến sĩ",
+          "expected": "bachelor",
+          "evidence_quote": "Bậc học: Cử nhân, trừ Y khoa",
+          "reason": "Không đáp ứng quy tắc đã cấu hình."
+        },
+        {
+          "rule_id": "audience",
+          "label": "Quốc tịch và đối tượng",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Đối tượng: Ứng viên từ các nước thuộc danh sách nhận hỗ trợ phát triển chính thức DAC/OECD.",
+          "reason": "Hồ sơ chưa có quốc tịch và tình trạng đóng học phí; không suy ra từ họ tên."
+        },
+        {
+          "rule_id": "requirements",
+          "label": "Điều kiện ứng tuyển và tuyển chọn",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Điều kiện: Đã nhận thư mời học Oxford, có năng lực học thuật rất cao, cần hỗ trợ tài chính, có đóng góp xã hội và dự định trở về quốc gia cư trú sau tốt nghiệp. Ưu tiên người chưa học bậc đại học.",
+          "reason": "Cần kiểm tra hồ sơ ứng tuyển, kinh nghiệm và các điều kiện định tính; highlights không đủ xác nhận. GPA gia hạn không phải GPA đầu vào."
+        },
+        {
+          "rule_id": "gpa",
+          "label": "GPA đầu vào",
+          "status": "unknown",
+          "student_field": "gpa",
+          "student_value": 3.4,
+          "expected": null,
+          "evidence_quote": "GPA tối thiểu: Không nêu con số cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng GPA đầu vào; hồ sơ chưa khai báo thang GPA. Không tự đặt ngưỡng hoặc quy đổi."
+        },
+        {
+          "rule_id": "ielts",
+          "label": "IELTS",
+          "status": "unknown",
+          "student_field": "ielts",
+          "student_value": 7.0,
+          "expected": null,
+          "evidence_quote": "IELTS tối thiểu: Không nêu con số cụ thể.",
+          "reason": "Nguồn không công bố ngưỡng IELTS. Điểm bị thiếu không tự động có nghĩa là không đủ điều kiện."
+        },
+        {
+          "rule_id": "deadlines",
+          "label": "Mốc nộp hồ sơ",
+          "status": "unknown",
+          "student_field": null,
+          "student_value": null,
+          "expected": null,
+          "evidence_quote": "Hạn: Đăng ký vào Oxford qua UCAS trước 15/10/2026; nộp đơn học bổng trước 12:00 giờ Anh ngày 26/01/2027.",
+          "reason": "Cần kiểm tra ngày nộp thực tế và phạm vi từng mốc; không coi ngày đã qua là bằng chứng sinh viên chưa nộp."
+        },
+        {
+          "rule_id": "study_scope",
+          "label": "Ngành học, hình thức và phạm vi chương trình",
+          "status": "unknown",
+          "student_field": "major",
+          "student_value": "Khoa học máy tính",
+          "expected": null,
+          "evidence_quote": "Bậc học: Cử nhân, trừ Y khoa",
+          "reason": "Cần đối chiếu danh mục ngành, hình thức và ngoại lệ. Oxford không áp dụng cho Y khoa; chưa có bộ ánh xạ ngành đầy đủ."
+        }
+      ],
+      "coverage_complete": false,
+      "action": null
+    }
+  ]
+}

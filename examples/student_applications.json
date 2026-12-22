@@ -1,0 +1,40 @@
+{
+  "id": "DEMO_APPLICATIONS",
+  "name": "Hồ sơ minh họa lịch nộp",
+  "data_origin": "synthetic",
+  "current_degree": "Cử nhân",
+  "target_degree": "master",
+  "applications": {
+    "scholarship_2_kth": {
+      "unclassified_deadline": {
+        "status": "planned",
+        "submitted_at": null,
+        "planned_submission_at": "2027-01-10"
+      },
+      "supporting_documents": {
+        "status": "not_started",
+        "submitted_at": null,
+        "planned_submission_at": null
+      }
+    },
+    "scholarship_3_sisgp": {
+      "university_application": {
+        "status": "submitted",
+        "submitted_at": "2026-12-19T10:00:00+07:00",
+        "planned_submission_at": null
+      },
+      "scholarship_application": {
+        "status": "planned",
+        "submitted_at": null,
+        "planned_submission_at": "2027-02-10"
+      }
+    },
+    "scholarship_4_chalmers": {
+      "application_deadline": {
+        "status": "not_started",
+        "submitted_at": null,
+        "planned_submission_at": null
+      }
+    }
+  }
+}

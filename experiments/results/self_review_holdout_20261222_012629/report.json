@@ -1,0 +1,2541 @@
+{
+  "dataset": "holdout",
+  "configuration": "self_review",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "decision_scope": "document-only, deadlines excluded",
+  "oracle_status": "hand_written_rules_require_independent_review",
+  "complete": true,
+  "excluded": [],
+  "overall": {
+    "evidence_grounding": {
+      "mean": 1.0,
+      "stdev": 0.0,
+      "min": 1.0,
+      "max": 1.0,
+      "n": 3
+    },
+    "rule_completeness": {
+      "mean": 0.8375,
+      "stdev": 0.0331,
+      "min": 0.8,
+      "max": 0.8625,
+      "n": 3
+    },
+    "rule_detection": {
+      "mean": 0.85,
+      "stdev": 0.0125,
+      "min": 0.8375,
+      "max": 0.8625,
+      "n": 3
+    },
+    "rule_precision": {
+      "mean": 0.8972,
+      "stdev": 0.009,
+      "min": 0.8889,
+      "max": 0.9067,
+      "n": 3
+    },
+    "rule_f1": {
+      "mean": 0.8662,
+      "stdev": 0.0209,
+      "min": 0.8421,
+      "max": 0.879,
+      "n": 3
+    },
+    "operator_accuracy": {
+      "mean": 0.9796,
+      "stdev": 0.0353,
+      "min": 0.9388,
+      "max": 1.0,
+      "n": 3
+    },
+    "value_accuracy": {
+      "mean": 0.9796,
+      "stdev": 0.0353,
+      "min": 0.9388,
+      "max": 1.0,
+      "n": 3
+    },
+    "logic_accuracy": {
+      "mean": 0.6,
+      "stdev": 0.0667,
+      "min": 0.5333,
+      "max": 0.6667,
+      "n": 3
+    },
+    "eligibility_accuracy": {
+      "mean": 0.934,
+      "stdev": 0.012,
+      "min": 0.9271,
+      "max": 0.9479,
+      "n": 3
+    },
+    "eligibility_macro_f1": {
+      "mean": 0.9007,
+      "stdev": 0.0168,
+      "min": 0.8874,
+      "max": 0.9196,
+      "n": 3
+    },
+    "unknown_recall": {
+      "mean": 0.9437,
+      "stdev": 0.0198,
+      "min": 0.9221,
+      "max": 0.961,
+      "n": 3
+    },
+    "unnecessary_unknown_rate": {
+      "mean": 0.1053,
+      "stdev": 0.0527,
+      "min": 0.0526,
+      "max": 0.1579,
+      "n": 3
+    },
+    "false_eligible": {
+      "mean": 0,
+      "stdev": 0.0,
+      "min": 0,
+      "max": 0,
+      "n": 3
+    },
+    "false_ineligible": {
+      "mean": 4.3333,
+      "stdev": 1.5275,
+      "min": 3,
+      "max": 6,
+      "n": 3
+    },
+    "pairs": {
+      "mean": 96,
+      "stdev": 0.0,
+      "min": 96,
+      "max": 96,
+      "n": 3
+    },
+    "eligibility_accuracy_all_pairs": {
+      "mean": 0.9578,
+      "stdev": 0.0077,
+      "min": 0.9533,
+      "max": 0.9667,
+      "n": 3
+    },
+    "failed_documents": {
+      "mean": 0,
+      "stdev": 0.0,
+      "min": 0,
+      "max": 0,
+      "n": 3
+    },
+    "seconds_per_document": {
+      "mean": 26.2773,
+      "stdev": 3.8607,
+      "min": 23.124,
+      "max": 30.583,
+      "n": 3
+    },
+    "llm_calls": {
+      "mean": 32.6667,
+      "stdev": 2.0817,
+      "min": 31,
+      "max": 35,
+      "n": 3
+    },
+    "total_tokens": {
+      "mean": 250213,
+      "stdev": 19171.4903,
+      "min": 236343,
+      "max": 272090,
+      "n": 3
+    },
+    "server_retries": {
+      "mean": 15,
+      "stdev": 2.6458,
+      "min": 12,
+      "max": 17,
+      "n": 3
+    }
+  },
+  "by_complexity": {
+    "simple": {
+      "evidence_grounding": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "rule_completeness": {
+        "mean": 0.9286,
+        "stdev": 0.0,
+        "min": 0.9286,
+        "max": 0.9286,
+        "n": 3
+      },
+      "rule_detection": {
+        "mean": 0.9286,
+        "stdev": 0.0,
+        "min": 0.9286,
+        "max": 0.9286,
+        "n": 3
+      },
+      "rule_precision": {
+        "mean": 0.9286,
+        "stdev": 0.0,
+        "min": 0.9286,
+        "max": 0.9286,
+        "n": 3
+      },
+      "rule_f1": {
+        "mean": 0.9286,
+        "stdev": 0.0,
+        "min": 0.9286,
+        "max": 0.9286,
+        "n": 3
+      },
+      "operator_accuracy": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "value_accuracy": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "logic_accuracy": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "eligibility_accuracy": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "eligibility_macro_f1": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "unknown_recall": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "unnecessary_unknown_rate": {
+        "mean": 0.0,
+        "stdev": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 3
+      },
+      "false_eligible": {
+        "mean": 0,
+        "stdev": 0.0,
+        "min": 0,
+        "max": 0,
+        "n": 3
+      },
+      "false_ineligible": {
+        "mean": 0,
+        "stdev": 0.0,
+        "min": 0,
+        "max": 0,
+        "n": 3
+      },
+      "pairs": {
+        "mean": 8,
+        "stdev": 0.0,
+        "min": 8,
+        "max": 8,
+        "n": 3
+      },
+      "eligibility_accuracy_all_pairs": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "failed_documents": {
+        "mean": 0,
+        "stdev": 0.0,
+        "min": 0,
+        "max": 0,
+        "n": 3
+      },
+      "seconds_per_document": {
+        "mean": 14.6133,
+        "stdev": 1.267,
+        "min": 13.427,
+        "max": 15.948,
+        "n": 3
+      },
+      "llm_calls": {
+        "mean": 5,
+        "stdev": 0.0,
+        "min": 5,
+        "max": 5,
+        "n": 3
+      },
+      "total_tokens": {
+        "mean": 33153,
+        "stdev": 411.1399,
+        "min": 32893,
+        "max": 33627,
+        "n": 3
+      },
+      "server_retries": {
+        "mean": 0.6667,
+        "stdev": 1.1547,
+        "min": 0,
+        "max": 2,
+        "n": 3
+      }
+    },
+    "medium": {
+      "evidence_grounding": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "rule_completeness": {
+        "mean": 0.8148,
+        "stdev": 0.1111,
+        "min": 0.7037,
+        "max": 0.9259,
+        "n": 3
+      },
+      "rule_detection": {
+        "mean": 0.8518,
+        "stdev": 0.0641,
+        "min": 0.8148,
+        "max": 0.9259,
+        "n": 3
+      },
+      "rule_precision": {
+        "mean": 0.8148,
+        "stdev": 0.0282,
+        "min": 0.7917,
+        "max": 0.8462,
+        "n": 3
+      },
+      "rule_f1": {
+        "mean": 0.8125,
+        "stdev": 0.0605,
+        "min": 0.7451,
+        "max": 0.8621,
+        "n": 3
+      },
+      "operator_accuracy": {
+        "mean": 0.9286,
+        "stdev": 0.1237,
+        "min": 0.7857,
+        "max": 1.0,
+        "n": 3
+      },
+      "value_accuracy": {
+        "mean": 0.9286,
+        "stdev": 0.1237,
+        "min": 0.7857,
+        "max": 1.0,
+        "n": 3
+      },
+      "logic_accuracy": {
+        "mean": 0.6666,
+        "stdev": 0.1649,
+        "min": 0.5714,
+        "max": 0.8571,
+        "n": 3
+      },
+      "eligibility_accuracy": {
+        "mean": 0.947,
+        "stdev": 0.0347,
+        "min": 0.9091,
+        "max": 0.9773,
+        "n": 3
+      },
+      "eligibility_macro_f1": {
+        "mean": 0.8996,
+        "stdev": 0.0506,
+        "min": 0.8472,
+        "max": 0.9481,
+        "n": 3
+      },
+      "unknown_recall": {
+        "mean": 0.9561,
+        "stdev": 0.0548,
+        "min": 0.8947,
+        "max": 1.0,
+        "n": 3
+      },
+      "unnecessary_unknown_rate": {
+        "mean": 0.1111,
+        "stdev": 0.0962,
+        "min": 0.0,
+        "max": 0.1667,
+        "n": 3
+      },
+      "false_eligible": {
+        "mean": 0,
+        "stdev": 0.0,
+        "min": 0,
+        "max": 0,
+        "n": 3
+      },
+      "false_ineligible": {
+        "mean": 1.6667,
+        "stdev": 2.0817,
+        "min": 0,
+        "max": 4,
+        "n": 3
+      },
+      "pairs": {
+        "mean": 44,
+        "stdev": 0.0,
+        "min": 44,
+        "max": 44,
+        "n": 3
+      },
+      "eligibility_accuracy_all_pairs": {
+        "mean": 0.9611,
+        "stdev": 0.0255,
+        "min": 0.9333,
+        "max": 0.9833,
+        "n": 3
+      },
+      "failed_documents": {
+        "mean": 0,
+        "stdev": 0.0,
+        "min": 0,
+        "max": 0,
+        "n": 3
+      },
+      "seconds_per_document": {
+        "mean": 25.3803,
+        "stdev": 9.3898,
+        "min": 19.792,
+        "max": 36.221,
+        "n": 3
+      },
+      "llm_calls": {
+        "mean": 13,
+        "stdev": 1.7321,
+        "min": 12,
+        "max": 15,
+        "n": 3
+      },
+      "total_tokens": {
+        "mean": 94575.3333,
+        "stdev": 17106.5623,
+        "min": 84504,
+        "max": 114327,
+        "n": 3
+      },
+      "server_retries": {
+        "mean": 4.6667,
+        "stdev": 2.8868,
+        "min": 3,
+        "max": 8,
+        "n": 3
+      }
+    },
+    "complex": {
+      "evidence_grounding": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "rule_completeness": {
+        "mean": 0.8205,
+        "stdev": 0.0257,
+        "min": 0.7949,
+        "max": 0.8462,
+        "n": 3
+      },
+      "rule_detection": {
+        "mean": 0.8205,
+        "stdev": 0.0257,
+        "min": 0.7949,
+        "max": 0.8462,
+        "n": 3
+      },
+      "rule_precision": {
+        "mean": 0.951,
+        "stdev": 0.0155,
+        "min": 0.9412,
+        "max": 0.9688,
+        "n": 3
+      },
+      "rule_f1": {
+        "mean": 0.8806,
+        "stdev": 0.0099,
+        "min": 0.8733,
+        "max": 0.8919,
+        "n": 3
+      },
+      "operator_accuracy": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "value_accuracy": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "logic_accuracy": {
+        "mean": 0.4762,
+        "stdev": 0.2182,
+        "min": 0.2857,
+        "max": 0.7143,
+        "n": 3
+      },
+      "eligibility_accuracy": {
+        "mean": 0.9091,
+        "stdev": 0.0227,
+        "min": 0.8864,
+        "max": 0.9318,
+        "n": 3
+      },
+      "eligibility_macro_f1": {
+        "mean": 0.8562,
+        "stdev": 0.0366,
+        "min": 0.8177,
+        "max": 0.8906,
+        "n": 3
+      },
+      "unknown_recall": {
+        "mean": 0.9259,
+        "stdev": 0.016,
+        "min": 0.9167,
+        "max": 0.9444,
+        "n": 3
+      },
+      "unnecessary_unknown_rate": {
+        "mean": 0.1667,
+        "stdev": 0.0722,
+        "min": 0.125,
+        "max": 0.25,
+        "n": 3
+      },
+      "false_eligible": {
+        "mean": 0,
+        "stdev": 0.0,
+        "min": 0,
+        "max": 0,
+        "n": 3
+      },
+      "false_ineligible": {
+        "mean": 2.6667,
+        "stdev": 0.5774,
+        "min": 2,
+        "max": 3,
+        "n": 3
+      },
+      "pairs": {
+        "mean": 44,
+        "stdev": 0.0,
+        "min": 44,
+        "max": 44,
+        "n": 3
+      },
+      "eligibility_accuracy_all_pairs": {
+        "mean": 0.9333,
+        "stdev": 0.0167,
+        "min": 0.9167,
+        "max": 0.95,
+        "n": 3
+      },
+      "failed_documents": {
+        "mean": 0,
+        "stdev": 0.0,
+        "min": 0,
+        "max": 0,
+        "n": 3
+      },
+      "seconds_per_document": {
+        "mean": 33.0073,
+        "stdev": 1.7035,
+        "min": 31.305,
+        "max": 34.712,
+        "n": 3
+      },
+      "llm_calls": {
+        "mean": 14.6667,
+        "stdev": 0.5774,
+        "min": 14,
+        "max": 15,
+        "n": 3
+      },
+      "total_tokens": {
+        "mean": 122484.6667,
+        "stdev": 3107.6128,
+        "min": 118900,
+        "max": 124418,
+        "n": 3
+      },
+      "server_retries": {
+        "mean": 9.6667,
+        "stdev": 3.7859,
+        "min": 7,
+        "max": 14,
+        "n": 3
+      }
+    }
+  },
+  "by_document": [
+    {
+      "source_file": "h1_chevening.txt",
+      "complexity": "medium",
+      "extractions": 3,
+      "counts": {
+        "gold_rules": 39,
+        "gold_auto": 27,
+        "gold_or": 6,
+        "quotes": 37,
+        "quotes_ok": 37,
+        "extracted": 37,
+        "found": 31,
+        "correct": 28,
+        "compared": 25,
+        "operator_ok": 22,
+        "value_ok": 22,
+        "or_ok": 2
+      },
+      "metrics": {
+        "evidence_grounding": 1.0,
+        "rule_completeness": 0.7179,
+        "rule_detection": 0.7949,
+        "rule_precision": 0.7568,
+        "rule_f1": 0.7368,
+        "operator_accuracy": 0.88,
+        "value_accuracy": 0.88,
+        "logic_accuracy": 0.3333
+      }
+    },
+    {
+      "source_file": "h2_australia_awards_vn.txt",
+      "complexity": "complex",
+      "extractions": 3,
+      "counts": {
+        "gold_rules": 60,
+        "gold_auto": 42,
+        "gold_or": 9,
+        "quotes": 52,
+        "quotes_ok": 52,
+        "extracted": 50,
+        "found": 45,
+        "correct": 45,
+        "compared": 39,
+        "operator_ok": 39,
+        "value_ok": 39,
+        "or_ok": 4,
+        "or_extra": 2
+      },
+      "metrics": {
+        "evidence_grounding": 1.0,
+        "rule_completeness": 0.75,
+        "rule_detection": 0.75,
+        "rule_precision": 0.9,
+        "rule_f1": 0.8182,
+        "operator_accuracy": 1.0,
+        "value_accuracy": 1.0,
+        "logic_accuracy": 0.4444
+      }
+    },
+    {
+      "source_file": "h3_gks_graduate.txt",
+      "complexity": "complex",
+      "extractions": 3,
+      "counts": {
+        "gold_rules": 57,
+        "gold_auto": 42,
+        "gold_or": 12,
+        "quotes": 51,
+        "quotes_ok": 51,
+        "extracted": 51,
+        "found": 51,
+        "correct": 51,
+        "compared": 39,
+        "operator_ok": 39,
+        "value_ok": 39,
+        "or_ok": 6,
+        "or_extra": 1
+      },
+      "metrics": {
+        "evidence_grounding": 1.0,
+        "rule_completeness": 0.8947,
+        "rule_detection": 0.8947,
+        "rule_precision": 1.0,
+        "rule_f1": 0.9444,
+        "operator_accuracy": 1.0,
+        "value_accuracy": 1.0,
+        "logic_accuracy": 0.5
+      }
+    },
+    {
+      "source_file": "h4_mext_research.txt",
+      "complexity": "medium",
+      "extractions": 3,
+      "counts": {
+        "gold_rules": 42,
+        "gold_auto": 21,
+        "gold_or": 15,
+        "quotes": 44,
+        "quotes_ok": 44,
+        "extracted": 44,
+        "found": 38,
+        "correct": 38,
+        "compared": 20,
+        "operator_ok": 20,
+        "value_ok": 20,
+        "or_ok": 12,
+        "or_extra": 2
+      },
+      "metrics": {
+        "evidence_grounding": 1.0,
+        "rule_completeness": 0.9048,
+        "rule_detection": 0.9048,
+        "rule_precision": 0.8636,
+        "rule_f1": 0.8837,
+        "operator_accuracy": 1.0,
+        "value_accuracy": 1.0,
+        "logic_accuracy": 0.8
+      }
+    },
+    {
+      "source_file": "h5_nzua_vietnam.txt",
+      "complexity": "simple",
+      "extractions": 3,
+      "counts": {
+        "gold_rules": 42,
+        "gold_auto": 27,
+        "gold_or": 3,
+        "quotes": 43,
+        "quotes_ok": 43,
+        "extracted": 42,
+        "found": 39,
+        "correct": 39,
+        "compared": 27,
+        "operator_ok": 27,
+        "value_ok": 27,
+        "or_ok": 3
+      },
+      "metrics": {
+        "evidence_grounding": 1.0,
+        "rule_completeness": 0.9286,
+        "rule_detection": 0.9286,
+        "rule_precision": 0.9286,
+        "rule_f1": 0.9286,
+        "operator_accuracy": 1.0,
+        "value_accuracy": 1.0,
+        "logic_accuracy": 1.0
+      }
+    }
+  ],
+  "error_counts": {
+    "missing_rule": 34,
+    "extra_rule": 20,
+    "wrong_logic": 23,
+    "wrong_condition_type": 2,
+    "wrong_operator": 3
+  },
+  "python_detectable_errors": 3,
+  "semantic_errors": 79,
+  "runs": [
+    {
+      "run": 1,
+      "overall": {
+        "evidence_grounding": 1.0,
+        "rule_completeness": 0.85,
+        "rule_detection": 0.85,
+        "rule_precision": 0.9067,
+        "rule_f1": 0.8774,
+        "operator_accuracy": 1.0,
+        "value_accuracy": 1.0,
+        "logic_accuracy": 0.6667,
+        "eligibility_accuracy": 0.9271,
+        "eligibility_macro_f1": 0.8951,
+        "unknown_recall": 0.9221,
+        "unnecessary_unknown_rate": 0.0526,
+        "false_eligible": 0,
+        "false_ineligible": 6,
+        "pairs": 96,
+        "eligibility_accuracy_all_pairs": 0.9533,
+        "failed_documents": 0,
+        "seconds_per_document": 25.125,
+        "llm_calls": 31,
+        "total_tokens": 236343,
+        "server_retries": 17
+      },
+      "by_complexity": {
+        "simple": {
+          "evidence_grounding": 1.0,
+          "rule_completeness": 0.9286,
+          "rule_detection": 0.9286,
+          "rule_precision": 0.9286,
+          "rule_f1": 0.9286,
+          "operator_accuracy": 1.0,
+          "value_accuracy": 1.0,
+          "logic_accuracy": 1.0,
+          "eligibility_accuracy": 1.0,
+          "eligibility_macro_f1": 1.0,
+          "unknown_recall": 1.0,
+          "unnecessary_unknown_rate": 0.0,
+          "false_eligible": 0,
+          "false_ineligible": 0,
+          "pairs": 8,
+          "eligibility_accuracy_all_pairs": 1.0,
+          "failed_documents": 0,
+          "seconds_per_document": 15.948,
+          "llm_calls": 5,
+          "total_tokens": 32939,
+          "server_retries": 0
+        },
+        "medium": {
+          "evidence_grounding": 1.0,
+          "rule_completeness": 0.8148,
+          "rule_detection": 0.8148,
+          "rule_precision": 0.8462,
+          "rule_f1": 0.8302,
+          "operator_accuracy": 1.0,
+          "value_accuracy": 1.0,
+          "logic_accuracy": 0.5714,
+          "eligibility_accuracy": 0.9091,
+          "eligibility_macro_f1": 0.8472,
+          "unknown_recall": 0.8947,
+          "unnecessary_unknown_rate": 0.0,
+          "false_eligible": 0,
+          "false_ineligible": 4,
+          "pairs": 44,
+          "eligibility_accuracy_all_pairs": 0.9333,
+          "failed_documents": 0,
+          "seconds_per_document": 20.128,
+          "llm_calls": 12,
+          "total_tokens": 84504,
+          "server_retries": 3
+        },
+        "complex": {
+          "evidence_grounding": 1.0,
+          "rule_completeness": 0.8462,
+          "rule_detection": 0.8462,
+          "rule_precision": 0.9429,
+          "rule_f1": 0.8919,
+          "operator_accuracy": 1.0,
+          "value_accuracy": 1.0,
+          "logic_accuracy": 0.7143,
+          "eligibility_accuracy": 0.9318,
+          "eligibility_macro_f1": 0.8906,
+          "unknown_recall": 0.9444,
+          "unnecessary_unknown_rate": 0.125,
+          "false_eligible": 0,
+          "false_ineligible": 2,
+          "pairs": 44,
+          "eligibility_accuracy_all_pairs": 0.95,
+          "failed_documents": 0,
+          "seconds_per_document": 34.712,
+          "llm_calls": 14,
+          "total_tokens": 118900,
+          "server_retries": 14
+        }
+      },
+      "documents": [
+        {
+          "source_file": "h1_chevening.txt",
+          "complexity": "medium",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 13,
+            "gold_auto": 9,
+            "gold_or": 2,
+            "quotes": 11,
+            "quotes_ok": 11,
+            "extracted": 11,
+            "found": 10,
+            "correct": 10,
+            "compared": 9,
+            "operator_ok": 9,
+            "value_ok": 9,
+            "or_ok": 0,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.7692,
+            "rule_detection": 0.7692,
+            "rule_precision": 0.9091,
+            "rule_f1": 0.8333,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": 0.0
+          },
+          "seconds": 24.345845999999998,
+          "llm_calls": 7,
+          "total_tokens": 48864,
+          "server_retries": 3
+        },
+        {
+          "source_file": "h2_australia_awards_vn.txt",
+          "complexity": "complex",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 20,
+            "gold_auto": 14,
+            "gold_or": 3,
+            "quotes": 18,
+            "quotes_ok": 18,
+            "extracted": 17,
+            "found": 15,
+            "correct": 15,
+            "compared": 13,
+            "operator_ok": 13,
+            "value_ok": 13,
+            "or_ok": 2,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.75,
+            "rule_detection": 0.75,
+            "rule_precision": 0.8824,
+            "rule_f1": 0.8108,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": 0.6667
+          },
+          "seconds": 36.158926,
+          "llm_calls": 7,
+          "total_tokens": 61323,
+          "server_retries": 6
+        },
+        {
+          "source_file": "h3_gks_graduate.txt",
+          "complexity": "complex",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 19,
+            "gold_auto": 14,
+            "gold_or": 4,
+            "quotes": 18,
+            "quotes_ok": 18,
+            "extracted": 18,
+            "found": 18,
+            "correct": 18,
+            "compared": 14,
+            "operator_ok": 14,
+            "value_ok": 14,
+            "or_ok": 3,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.9474,
+            "rule_detection": 0.9474,
+            "rule_precision": 1.0,
+            "rule_f1": 0.973,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": 0.75
+          },
+          "seconds": 33.264226,
+          "llm_calls": 7,
+          "total_tokens": 57577,
+          "server_retries": 8
+        },
+        {
+          "source_file": "h4_mext_research.txt",
+          "complexity": "medium",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 14,
+            "gold_auto": 7,
+            "gold_or": 5,
+            "quotes": 15,
+            "quotes_ok": 15,
+            "extracted": 15,
+            "found": 12,
+            "correct": 12,
+            "compared": 7,
+            "operator_ok": 7,
+            "value_ok": 7,
+            "or_ok": 4,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.8571,
+            "rule_detection": 0.8571,
+            "rule_precision": 0.8,
+            "rule_f1": 0.8276,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": 0.8
+          },
+          "seconds": 15.909314,
+          "llm_calls": 5,
+          "total_tokens": 35640,
+          "server_retries": 0
+        },
+        {
+          "source_file": "h5_nzua_vietnam.txt",
+          "complexity": "simple",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 14,
+            "gold_auto": 9,
+            "gold_or": 1,
+            "quotes": 14,
+            "quotes_ok": 14,
+            "extracted": 14,
+            "found": 13,
+            "correct": 13,
+            "compared": 9,
+            "operator_ok": 9,
+            "value_ok": 9,
+            "or_ok": 1,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.9286,
+            "rule_detection": 0.9286,
+            "rule_precision": 0.9286,
+            "rule_f1": 0.9286,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": 1.0
+          },
+          "seconds": 15.947641,
+          "llm_calls": 5,
+          "total_tokens": 32939,
+          "server_retries": 0
+        }
+      ],
+      "error_counts": {
+        "missing_rule": 11,
+        "extra_rule": 7,
+        "wrong_logic": 5,
+        "wrong_condition_type": 1
+      },
+      "python_detectable_errors": 1,
+      "semantic_errors": 23,
+      "excluded": [],
+      "coverage_warnings": [
+        {
+          "source_file": "h3_gks_graduate.txt",
+          "text": "người từng tham gia chương trình trao đổi không lấy bằng của GKS vẫn được nộp.",
+          "useful": true
+        },
+        {
+          "source_file": "h3_gks_graduate.txt",
+          "text": "Đạt một trong các mức sau ở bậc học trước: 80/100;",
+          "useful": false
+        }
+      ],
+      "errors": [
+        {
+          "source_file": "h1_chevening.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "overseas_territory",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "công dân Lãnh thổ hải ngoại thuộc Anh",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h1_chevening.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "bno_hong_kong",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "người có tư cách BN(O) nộp đơn từ Hồng Kông",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h1_chevening.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "fellowship_exception",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "trừ người từng nhận Chevening Fellowship và đã hoàn thành chương trình đó từ năm năm trở lên",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h1_chevening.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "r10",
+          "detail": "other",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h1_chevening.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: bno_hong_kong, not_british, overseas_territory",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h1_chevening.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: fellowship_exception, no_previous_award",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h2_australia_awards_vn.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "not_permanent_resident",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "thường trú nhân Australia",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h2_australia_awards_vn.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "not_military",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "Không phải quân nhân tại ngũ",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h2_australia_awards_vn.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "work_24_months",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "Có ít nhất 24 tháng kinh nghiệm làm việc toàn thời gian liên quan tại Việt Nam",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h2_australia_awards_vn.txt",
+          "type": "wrong_condition_type",
+          "gold_rule_id": "return_home",
+          "rule_id": "r9",
+          "detail": "Điều kiện bắt buộc bị ghi là obligation",
+          "gold_span": "Cam kết làm việc tại Việt Nam ít nhất hai năm sau khi học xong",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h2_australia_awards_vn.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "previous_award_exception",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "trừ người đã sống ngoài Australia gấp đôi tổng thời gian từng ở đó",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h2_australia_awards_vn.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "r6",
+          "detail": "military_service_completed",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h2_australia_awards_vn.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "r8",
+          "detail": "work_experience",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h2_australia_awards_vn.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: no_previous_award, previous_award_exception",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h3_gks_graduate.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "exchange_exception",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "người từng tham gia chương trình trao đổi không lấy bằng của GKS vẫn được nộp",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h3_gks_graduate.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: exchange_exception, no_previous_gks",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h4_mext_research.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "renounce_exception",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "chỉ được nộp nếu đang sống ngoài Nhật Bản và từ bỏ quốc tịch Nhật Bản trước ngày đến",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h4_mext_research.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "not_military",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "Không phải quân nhân hoặc nhân viên dân sự của quân đội khi đến Nhật Bản",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h4_mext_research.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "rule_dual_citizenship_renounce",
+          "detail": "lost_host_country_citizenship",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h4_mext_research.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "rule_dual_citizenship_residence",
+          "detail": "resident_in_home_country",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h4_mext_research.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "rule_home_government_employee",
+          "detail": "home_government_employee",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h4_mext_research.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: not_japanese, renounce_exception",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h5_nzua_vietnam.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "not_permanent_resident",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "thường trú New Zealand",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h5_nzua_vietnam.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "r8",
+          "detail": "permanent_residence_country",
+          "gold_span": "",
+          "python_can_flag": false
+        }
+      ],
+      "wrong_pairs": [
+        {
+          "student_id": "H03",
+          "source_file": "h1_chevening.txt",
+          "complexity": "medium",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H13",
+          "source_file": "h1_chevening.txt",
+          "complexity": "medium",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H11",
+          "source_file": "h2_australia_awards_vn.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "H13",
+          "source_file": "h2_australia_awards_vn.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H13",
+          "source_file": "h3_gks_graduate.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H03",
+          "source_file": "h4_mext_research.txt",
+          "complexity": "medium",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H18",
+          "source_file": "h4_mext_research.txt",
+          "complexity": "medium",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        }
+      ]
+    },
+    {
+      "run": 2,
+      "overall": {
+        "evidence_grounding": 1.0,
+        "rule_completeness": 0.8625,
+        "rule_detection": 0.8625,
+        "rule_precision": 0.8961,
+        "rule_f1": 0.879,
+        "operator_accuracy": 1.0,
+        "value_accuracy": 1.0,
+        "logic_accuracy": 0.6,
+        "eligibility_accuracy": 0.9271,
+        "eligibility_macro_f1": 0.8874,
+        "unknown_recall": 0.9481,
+        "unnecessary_unknown_rate": 0.1579,
+        "false_eligible": 0,
+        "false_ineligible": 4,
+        "pairs": 96,
+        "eligibility_accuracy_all_pairs": 0.9533,
+        "failed_documents": 0,
+        "seconds_per_document": 30.583,
+        "llm_calls": 35,
+        "total_tokens": 272090,
+        "server_retries": 16
+      },
+      "by_complexity": {
+        "simple": {
+          "evidence_grounding": 1.0,
+          "rule_completeness": 0.9286,
+          "rule_detection": 0.9286,
+          "rule_precision": 0.9286,
+          "rule_f1": 0.9286,
+          "operator_accuracy": 1.0,
+          "value_accuracy": 1.0,
+          "logic_accuracy": 1.0,
+          "eligibility_accuracy": 1.0,
+          "eligibility_macro_f1": 1.0,
+          "unknown_recall": 1.0,
+          "unnecessary_unknown_rate": 0.0,
+          "false_eligible": 0,
+          "false_ineligible": 0,
+          "pairs": 8,
+          "eligibility_accuracy_all_pairs": 1.0,
+          "failed_documents": 0,
+          "seconds_per_document": 14.465,
+          "llm_calls": 5,
+          "total_tokens": 33627,
+          "server_retries": 0
+        },
+        "medium": {
+          "evidence_grounding": 1.0,
+          "rule_completeness": 0.9259,
+          "rule_detection": 0.9259,
+          "rule_precision": 0.8065,
+          "rule_f1": 0.8621,
+          "operator_accuracy": 1.0,
+          "value_accuracy": 1.0,
+          "logic_accuracy": 0.8571,
+          "eligibility_accuracy": 0.9545,
+          "eligibility_macro_f1": 0.9035,
+          "unknown_recall": 0.9737,
+          "unnecessary_unknown_rate": 0.1667,
+          "false_eligible": 0,
+          "false_ineligible": 1,
+          "pairs": 44,
+          "eligibility_accuracy_all_pairs": 0.9667,
+          "failed_documents": 0,
+          "seconds_per_document": 36.221,
+          "llm_calls": 15,
+          "total_tokens": 114327,
+          "server_retries": 8
+        },
+        "complex": {
+          "evidence_grounding": 1.0,
+          "rule_completeness": 0.7949,
+          "rule_detection": 0.7949,
+          "rule_precision": 0.9688,
+          "rule_f1": 0.8733,
+          "operator_accuracy": 1.0,
+          "value_accuracy": 1.0,
+          "logic_accuracy": 0.2857,
+          "eligibility_accuracy": 0.8864,
+          "eligibility_macro_f1": 0.8177,
+          "unknown_recall": 0.9167,
+          "unnecessary_unknown_rate": 0.25,
+          "false_eligible": 0,
+          "false_ineligible": 3,
+          "pairs": 44,
+          "eligibility_accuracy_all_pairs": 0.9167,
+          "failed_documents": 0,
+          "seconds_per_document": 33.005,
+          "llm_calls": 15,
+          "total_tokens": 124136,
+          "server_retries": 8
+        }
+      },
+      "documents": [
+        {
+          "source_file": "h1_chevening.txt",
+          "complexity": "medium",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 13,
+            "gold_auto": 9,
+            "gold_or": 2,
+            "quotes": 16,
+            "quotes_ok": 16,
+            "extracted": 16,
+            "found": 12,
+            "correct": 12,
+            "compared": 8,
+            "operator_ok": 8,
+            "value_ok": 8,
+            "or_ok": 2,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.9231,
+            "rule_detection": 0.9231,
+            "rule_precision": 0.75,
+            "rule_f1": 0.8276,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": 1.0
+          },
+          "seconds": 26.401908,
+          "llm_calls": 7,
+          "total_tokens": 52746,
+          "server_retries": 0
+        },
+        {
+          "source_file": "h2_australia_awards_vn.txt",
+          "complexity": "complex",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 20,
+            "gold_auto": 14,
+            "gold_or": 3,
+            "quotes": 16,
+            "quotes_ok": 16,
+            "extracted": 15,
+            "found": 14,
+            "correct": 14,
+            "compared": 12,
+            "operator_ok": 12,
+            "value_ok": 12,
+            "or_ok": 0,
+            "or_extra": 2
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.7,
+            "rule_detection": 0.7,
+            "rule_precision": 0.9333,
+            "rule_f1": 0.8,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": 0.0
+          },
+          "seconds": 32.607903,
+          "llm_calls": 8,
+          "total_tokens": 64606,
+          "server_retries": 4
+        },
+        {
+          "source_file": "h3_gks_graduate.txt",
+          "complexity": "complex",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 19,
+            "gold_auto": 14,
+            "gold_or": 4,
+            "quotes": 17,
+            "quotes_ok": 17,
+            "extracted": 17,
+            "found": 17,
+            "correct": 17,
+            "compared": 13,
+            "operator_ok": 13,
+            "value_ok": 13,
+            "or_ok": 2,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.8947,
+            "rule_detection": 0.8947,
+            "rule_precision": 1.0,
+            "rule_f1": 0.9444,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": 0.5
+          },
+          "seconds": 33.402622,
+          "llm_calls": 7,
+          "total_tokens": 59530,
+          "server_retries": 4
+        },
+        {
+          "source_file": "h4_mext_research.txt",
+          "complexity": "medium",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 14,
+            "gold_auto": 7,
+            "gold_or": 5,
+            "quotes": 15,
+            "quotes_ok": 15,
+            "extracted": 15,
+            "found": 13,
+            "correct": 13,
+            "compared": 7,
+            "operator_ok": 7,
+            "value_ok": 7,
+            "or_ok": 4,
+            "or_extra": 1
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.9286,
+            "rule_detection": 0.9286,
+            "rule_precision": 0.8667,
+            "rule_f1": 0.8966,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": 0.8
+          },
+          "seconds": 46.040385,
+          "llm_calls": 8,
+          "total_tokens": 61581,
+          "server_retries": 8
+        },
+        {
+          "source_file": "h5_nzua_vietnam.txt",
+          "complexity": "simple",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 14,
+            "gold_auto": 9,
+            "gold_or": 1,
+            "quotes": 15,
+            "quotes_ok": 15,
+            "extracted": 14,
+            "found": 13,
+            "correct": 13,
+            "compared": 9,
+            "operator_ok": 9,
+            "value_ok": 9,
+            "or_ok": 1,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.9286,
+            "rule_detection": 0.9286,
+            "rule_precision": 0.9286,
+            "rule_f1": 0.9286,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": 1.0
+          },
+          "seconds": 14.464637,
+          "llm_calls": 5,
+          "total_tokens": 33627,
+          "server_retries": 0
+        }
+      ],
+      "error_counts": {
+        "missing_rule": 10,
+        "extra_rule": 8,
+        "wrong_condition_type": 1,
+        "wrong_logic": 9
+      },
+      "python_detectable_errors": 1,
+      "semantic_errors": 27,
+      "excluded": [],
+      "coverage_warnings": [
+        {
+          "source_file": "h3_gks_graduate.txt",
+          "text": "người từng tham gia chương trình trao đổi không lấy bằng của GKS vẫn được nộp.",
+          "useful": true
+        },
+        {
+          "source_file": "h3_gks_graduate.txt",
+          "text": "Đạt một trong các mức sau ở bậc học trước: 80/100;",
+          "useful": false
+        }
+      ],
+      "errors": [
+        {
+          "source_file": "h1_chevening.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "no_government_relation",
+          "rule_id": null,
+          "detail": "host_government_relation",
+          "gold_span": "Không phải nhân viên, hoặc người thân trực hệ của nhân viên, của cơ quan chính phủ",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h1_chevening.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "r10",
+          "detail": "other",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h1_chevening.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "r14",
+          "detail": "other",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h1_chevening.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "r9a",
+          "detail": "other",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h1_chevening.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "r9b",
+          "detail": "other",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h2_australia_awards_vn.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "not_permanent_resident",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "thường trú nhân Australia",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h2_australia_awards_vn.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "work_24_months",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "Có ít nhất 24 tháng kinh nghiệm làm việc toàn thời gian liên quan tại Việt Nam",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h2_australia_awards_vn.txt",
+          "type": "wrong_condition_type",
+          "gold_rule_id": "return_home",
+          "rule_id": "r9",
+          "detail": "Điều kiện bắt buộc bị ghi là obligation",
+          "gold_span": "Cam kết làm việc tại Việt Nam ít nhất hai năm sau khi học xong",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h2_australia_awards_vn.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "previous_award_exception",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "trừ người đã sống ngoài Australia gấp đôi tổng thời gian từng ở đó",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h2_australia_awards_vn.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "public_sector",
+          "rule_id": null,
+          "detail": "home_government_employee",
+          "gold_span": "Người làm trong khu vực nhà nước",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h2_australia_awards_vn.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "private_or_ngo",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "Người làm trong khu vực tư nhân hoặc tổ chức phi chính phủ Việt Nam",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h2_australia_awards_vn.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "r8",
+          "detail": "work_experience",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h2_australia_awards_vn.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: ielts, ielts_section, toefl, toefl_section",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h2_australia_awards_vn.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: no_previous_award, previous_award_exception",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h2_australia_awards_vn.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: gpa_private, gpa_public, ielts, ielts_section, private_or_ngo, public_sector, toefl, toefl_section",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h2_australia_awards_vn.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR không có trong đáp án: gpa_private, gpa_public, ielts, ielts_section, toefl, toefl_section",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h2_australia_awards_vn.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR không có trong đáp án: ielts, toefl",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h3_gks_graduate.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "expected_graduate",
+          "rule_id": null,
+          "detail": "graduates_within_allowed_time",
+          "gold_span": "dự kiến tốt nghiệp chậm nhất ngày 31/07/2026",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h3_gks_graduate.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "exchange_exception",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "người từng tham gia chương trình trao đổi không lấy bằng của GKS vẫn được nộp",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h3_gks_graduate.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: bachelor, expected_graduate",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h3_gks_graduate.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: exchange_exception, no_previous_gks",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h4_mext_research.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "not_military",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "Không phải quân nhân hoặc nhân viên dân sự của quân đội khi đến Nhật Bản",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h4_mext_research.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "rule_dual_citizenship_outside",
+          "detail": "lived_in_host_country",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h4_mext_research.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "rule_home_government_employee",
+          "detail": "home_government_employee",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h4_mext_research.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: not_japanese, renounce_exception",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h4_mext_research.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR không có trong đáp án: extra:rule_dual_citizenship_outside, not_japanese, renounce_exception",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h5_nzua_vietnam.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "not_permanent_resident",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "thường trú New Zealand",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h5_nzua_vietnam.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "r9",
+          "detail": "permanent_residence_country",
+          "gold_span": "",
+          "python_can_flag": false
+        }
+      ],
+      "wrong_pairs": [
+        {
+          "student_id": "H12",
+          "source_file": "h1_chevening.txt",
+          "complexity": "medium",
+          "degree_matched": true,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "H11",
+          "source_file": "h2_australia_awards_vn.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "H13",
+          "source_file": "h2_australia_awards_vn.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H19",
+          "source_file": "h2_australia_awards_vn.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "H13",
+          "source_file": "h3_gks_graduate.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H15",
+          "source_file": "h3_gks_graduate.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H18",
+          "source_file": "h4_mext_research.txt",
+          "complexity": "medium",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        }
+      ]
+    },
+    {
+      "run": 3,
+      "overall": {
+        "evidence_grounding": 1.0,
+        "rule_completeness": 0.8,
+        "rule_detection": 0.8375,
+        "rule_precision": 0.8889,
+        "rule_f1": 0.8421,
+        "operator_accuracy": 0.9388,
+        "value_accuracy": 0.9388,
+        "logic_accuracy": 0.5333,
+        "eligibility_accuracy": 0.9479,
+        "eligibility_macro_f1": 0.9196,
+        "unknown_recall": 0.961,
+        "unnecessary_unknown_rate": 0.1053,
+        "false_eligible": 0,
+        "false_ineligible": 3,
+        "pairs": 96,
+        "eligibility_accuracy_all_pairs": 0.9667,
+        "failed_documents": 0,
+        "seconds_per_document": 23.124,
+        "llm_calls": 32,
+        "total_tokens": 242206,
+        "server_retries": 12
+      },
+      "by_complexity": {
+        "simple": {
+          "evidence_grounding": 1.0,
+          "rule_completeness": 0.9286,
+          "rule_detection": 0.9286,
+          "rule_precision": 0.9286,
+          "rule_f1": 0.9286,
+          "operator_accuracy": 1.0,
+          "value_accuracy": 1.0,
+          "logic_accuracy": 1.0,
+          "eligibility_accuracy": 1.0,
+          "eligibility_macro_f1": 1.0,
+          "unknown_recall": 1.0,
+          "unnecessary_unknown_rate": 0.0,
+          "false_eligible": 0,
+          "false_ineligible": 0,
+          "pairs": 8,
+          "eligibility_accuracy_all_pairs": 1.0,
+          "failed_documents": 0,
+          "seconds_per_document": 13.427,
+          "llm_calls": 5,
+          "total_tokens": 32893,
+          "server_retries": 2
+        },
+        "medium": {
+          "evidence_grounding": 1.0,
+          "rule_completeness": 0.7037,
+          "rule_detection": 0.8148,
+          "rule_precision": 0.7917,
+          "rule_f1": 0.7451,
+          "operator_accuracy": 0.7857,
+          "value_accuracy": 0.7857,
+          "logic_accuracy": 0.5714,
+          "eligibility_accuracy": 0.9773,
+          "eligibility_macro_f1": 0.9481,
+          "unknown_recall": 1.0,
+          "unnecessary_unknown_rate": 0.1667,
+          "false_eligible": 0,
+          "false_ineligible": 0,
+          "pairs": 44,
+          "eligibility_accuracy_all_pairs": 0.9833,
+          "failed_documents": 0,
+          "seconds_per_document": 19.792,
+          "llm_calls": 12,
+          "total_tokens": 84895,
+          "server_retries": 3
+        },
+        "complex": {
+          "evidence_grounding": 1.0,
+          "rule_completeness": 0.8205,
+          "rule_detection": 0.8205,
+          "rule_precision": 0.9412,
+          "rule_f1": 0.8767,
+          "operator_accuracy": 1.0,
+          "value_accuracy": 1.0,
+          "logic_accuracy": 0.4286,
+          "eligibility_accuracy": 0.9091,
+          "eligibility_macro_f1": 0.8603,
+          "unknown_recall": 0.9167,
+          "unnecessary_unknown_rate": 0.125,
+          "false_eligible": 0,
+          "false_ineligible": 3,
+          "pairs": 44,
+          "eligibility_accuracy_all_pairs": 0.9333,
+          "failed_documents": 0,
+          "seconds_per_document": 31.305,
+          "llm_calls": 15,
+          "total_tokens": 124418,
+          "server_retries": 7
+        }
+      },
+      "documents": [
+        {
+          "source_file": "h1_chevening.txt",
+          "complexity": "medium",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 13,
+            "gold_auto": 9,
+            "gold_or": 2,
+            "quotes": 10,
+            "quotes_ok": 10,
+            "extracted": 10,
+            "found": 9,
+            "correct": 6,
+            "compared": 8,
+            "operator_ok": 5,
+            "value_ok": 5,
+            "or_ok": 0,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.4615,
+            "rule_detection": 0.6923,
+            "rule_precision": 0.6,
+            "rule_f1": 0.5217,
+            "operator_accuracy": 0.625,
+            "value_accuracy": 0.625,
+            "logic_accuracy": 0.0
+          },
+          "seconds": 23.961705999999996,
+          "llm_calls": 7,
+          "total_tokens": 50178,
+          "server_retries": 3
+        },
+        {
+          "source_file": "h2_australia_awards_vn.txt",
+          "complexity": "complex",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 20,
+            "gold_auto": 14,
+            "gold_or": 3,
+            "quotes": 18,
+            "quotes_ok": 18,
+            "extracted": 18,
+            "found": 16,
+            "correct": 16,
+            "compared": 14,
+            "operator_ok": 14,
+            "value_ok": 14,
+            "or_ok": 2,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.8,
+            "rule_detection": 0.8,
+            "rule_precision": 0.8889,
+            "rule_f1": 0.8421,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": 0.6667
+          },
+          "seconds": 36.848895,
+          "llm_calls": 8,
+          "total_tokens": 67555,
+          "server_retries": 1
+        },
+        {
+          "source_file": "h3_gks_graduate.txt",
+          "complexity": "complex",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 19,
+            "gold_auto": 14,
+            "gold_or": 4,
+            "quotes": 16,
+            "quotes_ok": 16,
+            "extracted": 16,
+            "found": 16,
+            "correct": 16,
+            "compared": 12,
+            "operator_ok": 12,
+            "value_ok": 12,
+            "or_ok": 1,
+            "or_extra": 1
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.8421,
+            "rule_detection": 0.8421,
+            "rule_precision": 1.0,
+            "rule_f1": 0.9143,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": 0.25
+          },
+          "seconds": 25.761694,
+          "llm_calls": 7,
+          "total_tokens": 56863,
+          "server_retries": 6
+        },
+        {
+          "source_file": "h4_mext_research.txt",
+          "complexity": "medium",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 14,
+            "gold_auto": 7,
+            "gold_or": 5,
+            "quotes": 14,
+            "quotes_ok": 14,
+            "extracted": 14,
+            "found": 13,
+            "correct": 13,
+            "compared": 6,
+            "operator_ok": 6,
+            "value_ok": 6,
+            "or_ok": 4,
+            "or_extra": 1
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.9286,
+            "rule_detection": 0.9286,
+            "rule_precision": 0.9286,
+            "rule_f1": 0.9286,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": 0.8
+          },
+          "seconds": 15.622546,
+          "llm_calls": 5,
+          "total_tokens": 34717,
+          "server_retries": 0
+        },
+        {
+          "source_file": "h5_nzua_vietnam.txt",
+          "complexity": "simple",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 14,
+            "gold_auto": 9,
+            "gold_or": 1,
+            "quotes": 14,
+            "quotes_ok": 14,
+            "extracted": 14,
+            "found": 13,
+            "correct": 13,
+            "compared": 9,
+            "operator_ok": 9,
+            "value_ok": 9,
+            "or_ok": 1,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.9286,
+            "rule_detection": 0.9286,
+            "rule_precision": 0.9286,
+            "rule_f1": 0.9286,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": 1.0
+          },
+          "seconds": 13.427311,
+          "llm_calls": 5,
+          "total_tokens": 32893,
+          "server_retries": 2
+        }
+      ],
+      "error_counts": {
+        "missing_rule": 13,
+        "wrong_operator": 3,
+        "extra_rule": 5,
+        "wrong_logic": 9
+      },
+      "python_detectable_errors": 1,
+      "semantic_errors": 29,
+      "excluded": [],
+      "coverage_warnings": [
+        {
+          "source_file": "h3_gks_graduate.txt",
+          "text": "người từng tham gia chương trình trao đổi không lấy bằng của GKS vẫn được nộp.",
+          "useful": true
+        },
+        {
+          "source_file": "h3_gks_graduate.txt",
+          "text": "Đạt một trong các mức sau ở bậc học trước: 80/100;",
+          "useful": false
+        }
+      ],
+      "errors": [
+        {
+          "source_file": "h1_chevening.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "three_courses",
+          "rule_id": null,
+          "detail": "program_application_submitted",
+          "gold_span": "Đăng ký ba khóa học khác nhau tại các đại học Anh",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h1_chevening.txt",
+          "type": "wrong_operator",
+          "gold_rule_id": "not_british",
+          "rule_id": "r6",
+          "detail": "đáp án has_host_country_nationality is False; trích has_host_country_nationality manual",
+          "gold_span": "Không mang quốc tịch Anh, kể cả khi có hai quốc tịch",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h1_chevening.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "overseas_territory",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "công dân Lãnh thổ hải ngoại thuộc Anh",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h1_chevening.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "bno_hong_kong",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "người có tư cách BN(O) nộp đơn từ Hồng Kông",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h1_chevening.txt",
+          "type": "wrong_operator",
+          "gold_rule_id": "no_government_relation",
+          "rule_id": "r7",
+          "detail": "đáp án host_government_relation is False; trích host_government_relation manual",
+          "gold_span": "Không phải nhân viên, hoặc người thân trực hệ của nhân viên, của cơ quan chính phủ",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h1_chevening.txt",
+          "type": "wrong_operator",
+          "gold_rule_id": "no_previous_award",
+          "rule_id": "r8",
+          "detail": "đáp án previous_award_of_provider is False; trích previous_award_of_provider manual",
+          "gold_span": "Chưa từng học tại Anh bằng học bổng của Chính phủ Anh",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h1_chevening.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "fellowship_exception",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "trừ người từng nhận Chevening Fellowship và đã hoàn thành chương trình đó từ năm năm trở lên",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h1_chevening.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "r10",
+          "detail": "other",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h1_chevening.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: bno_hong_kong, not_british, overseas_territory",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h1_chevening.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: fellowship_exception, no_previous_award",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h2_australia_awards_vn.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "not_permanent_resident",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "thường trú nhân Australia",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h2_australia_awards_vn.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "partner",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "Không kết hôn, đính hôn hoặc chung sống với người có, hoặc đủ điều kiện có, quốc tịch hay thường trú của Australia hoặc New Zealand",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h2_australia_awards_vn.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "work_24_months",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "Có ít nhất 24 tháng kinh nghiệm làm việc toàn thời gian liên quan tại Việt Nam",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h2_australia_awards_vn.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "previous_award_exception",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "trừ người đã sống ngoài Australia gấp đôi tổng thời gian từng ở đó",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h2_australia_awards_vn.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "r5",
+          "detail": "marital_status",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h2_australia_awards_vn.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "r8",
+          "detail": "work_experience",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h2_australia_awards_vn.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: no_previous_award, previous_award_exception",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h3_gks_graduate.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "under_45",
+          "rule_id": null,
+          "detail": "age",
+          "gold_span": "thì dưới 45 tuổi",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h3_gks_graduate.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "expected_graduate",
+          "rule_id": null,
+          "detail": "graduates_within_allowed_time",
+          "gold_span": "dự kiến tốt nghiệp chậm nhất ngày 31/07/2026",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h3_gks_graduate.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "exchange_exception",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "người từng tham gia chương trình trao đổi không lấy bằng của GKS vẫn được nộp",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h3_gks_graduate.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: professor_oda, under_40, under_45",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h3_gks_graduate.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: bachelor, expected_graduate",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h3_gks_graduate.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: exchange_exception, no_previous_gks",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h3_gks_graduate.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR không có trong đáp án: professor_oda, under_40",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h4_mext_research.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "bachelor",
+          "rule_id": null,
+          "detail": "bachelor_completed",
+          "gold_span": "có bằng tương đương cử nhân từ một chương trình từ ba năm trở lên",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h4_mext_research.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "rule_education_2",
+          "detail": "other",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h4_mext_research.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: bachelor, sixteen_years",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h4_mext_research.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR không có trong đáp án: extra:rule_education_2, sixteen_years",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h5_nzua_vietnam.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "not_permanent_resident",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "thường trú New Zealand",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h5_nzua_vietnam.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "r8",
+          "detail": "permanent_residence_country",
+          "gold_span": "",
+          "python_can_flag": false
+        }
+      ],
+      "wrong_pairs": [
+        {
+          "student_id": "H12",
+          "source_file": "h1_chevening.txt",
+          "complexity": "medium",
+          "degree_matched": true,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "H13",
+          "source_file": "h2_australia_awards_vn.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H05",
+          "source_file": "h3_gks_graduate.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "H13",
+          "source_file": "h3_gks_graduate.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H15",
+          "source_file": "h3_gks_graduate.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        }
+      ]
+    }
+  ]
+}

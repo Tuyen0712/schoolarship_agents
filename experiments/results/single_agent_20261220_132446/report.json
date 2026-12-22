@@ -1,0 +1,408 @@
+{
+  "configuration": "single_agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "decision_scope": "document-only, deadlines excluded",
+  "oracle_status": "hand_written_rules_require_independent_review",
+  "overall": {
+    "evidence_grounding": {
+      "mean": 1.0,
+      "stdev": null,
+      "min": 1.0,
+      "max": 1.0,
+      "n": 1
+    },
+    "rule_completeness": {
+      "mean": 0.9231,
+      "stdev": null,
+      "min": 0.9231,
+      "max": 0.9231,
+      "n": 1
+    },
+    "rule_detection": {
+      "mean": 0.9231,
+      "stdev": null,
+      "min": 0.9231,
+      "max": 0.9231,
+      "n": 1
+    },
+    "rule_precision": {
+      "mean": 0.9231,
+      "stdev": null,
+      "min": 0.9231,
+      "max": 0.9231,
+      "n": 1
+    },
+    "rule_f1": {
+      "mean": 0.9231,
+      "stdev": null,
+      "min": 0.9231,
+      "max": 0.9231,
+      "n": 1
+    },
+    "operator_accuracy": {
+      "mean": 1.0,
+      "stdev": null,
+      "min": 1.0,
+      "max": 1.0,
+      "n": 1
+    },
+    "value_accuracy": {
+      "mean": 1.0,
+      "stdev": null,
+      "min": 1.0,
+      "max": 1.0,
+      "n": 1
+    },
+    "logic_accuracy": {
+      "mean": 1.0,
+      "stdev": null,
+      "min": 1.0,
+      "max": 1.0,
+      "n": 1
+    },
+    "eligibility_accuracy": {
+      "mean": 1.0,
+      "stdev": null,
+      "min": 1.0,
+      "max": 1.0,
+      "n": 1
+    },
+    "eligibility_macro_f1": {
+      "mean": 1.0,
+      "stdev": null,
+      "min": 1.0,
+      "max": 1.0,
+      "n": 1
+    },
+    "unknown_recall": {
+      "mean": 1.0,
+      "stdev": null,
+      "min": 1.0,
+      "max": 1.0,
+      "n": 1
+    },
+    "unnecessary_unknown_rate": {
+      "mean": 0.0,
+      "stdev": null,
+      "min": 0.0,
+      "max": 0.0,
+      "n": 1
+    },
+    "false_eligible": {
+      "mean": 0,
+      "stdev": null,
+      "min": 0,
+      "max": 0,
+      "n": 1
+    },
+    "false_ineligible": {
+      "mean": 0,
+      "stdev": null,
+      "min": 0,
+      "max": 0,
+      "n": 1
+    },
+    "pairs": {
+      "mean": 15,
+      "stdev": null,
+      "min": 15,
+      "max": 15,
+      "n": 1
+    },
+    "eligibility_accuracy_all_pairs": {
+      "mean": 1.0,
+      "stdev": null,
+      "min": 1.0,
+      "max": 1.0,
+      "n": 1
+    },
+    "failed_documents": {
+      "mean": 0,
+      "stdev": null,
+      "min": 0,
+      "max": 0,
+      "n": 1
+    },
+    "seconds_per_document": {
+      "mean": 5.844,
+      "stdev": null,
+      "min": 5.844,
+      "max": 5.844,
+      "n": 1
+    },
+    "llm_calls": {
+      "mean": 1,
+      "stdev": null,
+      "min": 1,
+      "max": 1,
+      "n": 1
+    },
+    "total_tokens": {
+      "mean": 5404,
+      "stdev": null,
+      "min": 5404,
+      "max": 5404,
+      "n": 1
+    }
+  },
+  "by_complexity": {
+    "complex": {
+      "evidence_grounding": {
+        "mean": 1.0,
+        "stdev": null,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 1
+      },
+      "rule_completeness": {
+        "mean": 0.9231,
+        "stdev": null,
+        "min": 0.9231,
+        "max": 0.9231,
+        "n": 1
+      },
+      "rule_detection": {
+        "mean": 0.9231,
+        "stdev": null,
+        "min": 0.9231,
+        "max": 0.9231,
+        "n": 1
+      },
+      "rule_precision": {
+        "mean": 0.9231,
+        "stdev": null,
+        "min": 0.9231,
+        "max": 0.9231,
+        "n": 1
+      },
+      "rule_f1": {
+        "mean": 0.9231,
+        "stdev": null,
+        "min": 0.9231,
+        "max": 0.9231,
+        "n": 1
+      },
+      "operator_accuracy": {
+        "mean": 1.0,
+        "stdev": null,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 1
+      },
+      "value_accuracy": {
+        "mean": 1.0,
+        "stdev": null,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 1
+      },
+      "logic_accuracy": {
+        "mean": 1.0,
+        "stdev": null,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 1
+      },
+      "eligibility_accuracy": {
+        "mean": 1.0,
+        "stdev": null,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 1
+      },
+      "eligibility_macro_f1": {
+        "mean": 1.0,
+        "stdev": null,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 1
+      },
+      "unknown_recall": {
+        "mean": 1.0,
+        "stdev": null,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 1
+      },
+      "unnecessary_unknown_rate": {
+        "mean": 0.0,
+        "stdev": null,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 1
+      },
+      "false_eligible": {
+        "mean": 0,
+        "stdev": null,
+        "min": 0,
+        "max": 0,
+        "n": 1
+      },
+      "false_ineligible": {
+        "mean": 0,
+        "stdev": null,
+        "min": 0,
+        "max": 0,
+        "n": 1
+      },
+      "pairs": {
+        "mean": 15,
+        "stdev": null,
+        "min": 15,
+        "max": 15,
+        "n": 1
+      },
+      "eligibility_accuracy_all_pairs": {
+        "mean": 1.0,
+        "stdev": null,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 1
+      },
+      "failed_documents": {
+        "mean": 0,
+        "stdev": null,
+        "min": 0,
+        "max": 0,
+        "n": 1
+      },
+      "seconds_per_document": {
+        "mean": 5.844,
+        "stdev": null,
+        "min": 5.844,
+        "max": 5.844,
+        "n": 1
+      },
+      "llm_calls": {
+        "mean": 1,
+        "stdev": null,
+        "min": 1,
+        "max": 1,
+        "n": 1
+      },
+      "total_tokens": {
+        "mean": 5404,
+        "stdev": null,
+        "min": 5404,
+        "max": 5404,
+        "n": 1
+      }
+    }
+  },
+  "error_counts": {
+    "missing_rule": 1,
+    "extra_rule": 1
+  },
+  "python_detectable_errors": 0,
+  "semantic_errors": 2,
+  "runs": [
+    {
+      "run": 1,
+      "overall": {
+        "evidence_grounding": 1.0,
+        "rule_completeness": 0.9231,
+        "rule_detection": 0.9231,
+        "rule_precision": 0.9231,
+        "rule_f1": 0.9231,
+        "operator_accuracy": 1.0,
+        "value_accuracy": 1.0,
+        "logic_accuracy": 1.0,
+        "eligibility_accuracy": 1.0,
+        "eligibility_macro_f1": 1.0,
+        "unknown_recall": 1.0,
+        "unnecessary_unknown_rate": 0.0,
+        "false_eligible": 0,
+        "false_ineligible": 0,
+        "pairs": 15,
+        "eligibility_accuracy_all_pairs": 1.0,
+        "failed_documents": 0,
+        "seconds_per_document": 5.844,
+        "llm_calls": 1,
+        "total_tokens": 5404
+      },
+      "by_complexity": {
+        "complex": {
+          "evidence_grounding": 1.0,
+          "rule_completeness": 0.9231,
+          "rule_detection": 0.9231,
+          "rule_precision": 0.9231,
+          "rule_f1": 0.9231,
+          "operator_accuracy": 1.0,
+          "value_accuracy": 1.0,
+          "logic_accuracy": 1.0,
+          "eligibility_accuracy": 1.0,
+          "eligibility_macro_f1": 1.0,
+          "unknown_recall": 1.0,
+          "unnecessary_unknown_rate": 0.0,
+          "false_eligible": 0,
+          "false_ineligible": 0,
+          "pairs": 15,
+          "eligibility_accuracy_all_pairs": 1.0,
+          "failed_documents": 0,
+          "seconds_per_document": 5.844,
+          "llm_calls": 1,
+          "total_tokens": 5404
+        }
+      },
+      "documents": [
+        {
+          "source_file": "scholarship_8_commonwealth.txt",
+          "complexity": "complex",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 13,
+            "gold_auto": 12,
+            "gold_or": 2,
+            "quotes": 13,
+            "quotes_ok": 13,
+            "extracted": 13,
+            "found": 12,
+            "correct": 12,
+            "compared": 11,
+            "operator_ok": 11,
+            "value_ok": 11,
+            "or_ok": 2,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.9231,
+            "rule_detection": 0.9231,
+            "rule_precision": 0.9231,
+            "rule_f1": 0.9231,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": 1.0
+          },
+          "seconds": 5.844458,
+          "llm_calls": 1,
+          "total_tokens": 5404
+        }
+      ],
+      "error_counts": {
+        "missing_rule": 1,
+        "extra_rule": 1
+      },
+      "python_detectable_errors": 0,
+      "semantic_errors": 2,
+      "errors": [
+        {
+          "source_file": "scholarship_8_commonwealth.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "course_application",
+          "rule_id": null,
+          "detail": "program_application_submitted"
+        },
+        {
+          "source_file": "scholarship_8_commonwealth.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "r12",
+          "detail": "program_in_eligible_list"
+        }
+      ],
+      "wrong_pairs": []
+    }
+  ]
+}

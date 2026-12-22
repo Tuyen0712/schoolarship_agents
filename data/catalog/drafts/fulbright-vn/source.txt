@@ -1,0 +1,13 @@
+1: Tên: Fulbright Vietnamese Student Program
+2: Đơn vị: Phái đoàn Ngoại giao Hoa Kỳ tại Việt Nam
+3: Quốc gia: Hoa Kỳ
+4: Bậc học: Thạc sĩ
+5: Quyền lợi: Toàn bộ học phí, trợ cấp sinh hoạt hằng tháng, bảo hiểm y tế trong thời gian học và vé máy bay khứ hồi; khoảng 20 suất mỗi năm.
+6: Đối tượng: Công dân Việt Nam, không mang hai quốc tịch và cư trú ở Việt Nam trong suốt quá trình dự tuyển.
+7: Điều kiện: Đã tốt nghiệp đại học. Có ít nhất 2 năm kinh nghiệm làm việc sau khi tốt nghiệp đại học, tính đến thời điểm nộp hồ sơ. Hỗ trợ tất cả các ngành, trừ y dược, nha khoa và y tá.
+8: Hạn: nộp đơn học bổng trước 17:00 ngày 15/04/2026 cho năm học 2027-2028.
+9: GPA tối thiểu: Không nêu trong thông báo.
+10: IELTS tối thiểu: IELTS từ 6.5; hoặc TOEFL iBT từ 80; hoặc TOEFL Essentials từ 8.5; hoặc Duolingo từ 110.
+11: Nguồn: https://hcmus.edu.vn/wp-content/uploads/2026/02/Thong-bao-ve-Chuong-trinh-thac-sy-Fulbright-VNese-1.pdf
+12: Ghi chú nguồn: Thông báo của Phái đoàn Ngoại giao Hoa Kỳ, bản PDF do Trường ĐH Khoa học Tự nhiên, ĐHQG-HCM đăng lại. Trang gốc https://vn.usembassy.gov/vi/hoc-bong-thac-syfulbright/ không truy cập được lúc thu thập.
+13: Thời điểm thu thập: 20/12/2026

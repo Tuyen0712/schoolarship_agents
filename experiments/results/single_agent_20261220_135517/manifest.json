@@ -1,0 +1,19 @@
+{
+  "configuration": "single_agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256": "86eef440a02edeefb1cc760819c9a259ce6789ee8ae8c678bdff87a7097a0b1a",
+  "sources": [
+    "scholarship_1_nus.txt",
+    "scholarship_2_kth.txt",
+    "scholarship_3_sisgp.txt",
+    "scholarship_4_chalmers.txt",
+    "scholarship_5_oxford.txt",
+    "scholarship_6_turkiye.txt",
+    "scholarship_7_twente.txt",
+    "scholarship_8_commonwealth.txt",
+    "scholarship_9_fulbright_vn.txt",
+    "scholarship_x10_eiffel.txt"
+  ],
+  "runs": 3
+}

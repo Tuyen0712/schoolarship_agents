@@ -1,0 +1,175 @@
+{
+  "document_title": "Tên: Chevening eligibility criteria | Chevening;",
+  "run": 1,
+  "model": "gemini-3.5-flash-lite",
+  "conditions": [
+    {
+      "id": "C1",
+      "clause_number": 1,
+      "kind": "requirement",
+      "condition": "Hold an undergraduate degree that qualifies you for a UK master’s programme.",
+      "applies_when": ""
+    },
+    {
+      "id": "C2",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Have finished undergraduate studies at least two years before the application deadline",
+      "applies_when": ""
+    },
+    {
+      "id": "C3",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Have the undergraduate degree certificate by the time of the interview",
+      "applies_when": ""
+    },
+    {
+      "id": "C4",
+      "clause_number": 4,
+      "kind": "requirement",
+      "condition": "Be a citizen of a Chevening-eligible country or territory.",
+      "applies_when": ""
+    },
+    {
+      "id": "C5",
+      "clause_number": 5,
+      "kind": "requirement",
+      "condition": "Be resident in an ODA-eligible country",
+      "applies_when": "Applying for an award from an ODA-eligible country"
+    },
+    {
+      "id": "C6",
+      "clause_number": 6,
+      "kind": "requirement",
+      "condition": "Show a clear intention to support the country of award",
+      "applies_when": ""
+    },
+    {
+      "id": "C7",
+      "clause_number": 8,
+      "kind": "after_award",
+      "condition": "Commit to returning to your home country (country of award) for at least two years after your scholarship ends.",
+      "applies_when": ""
+    },
+    {
+      "id": "C8",
+      "clause_number": 9,
+      "kind": "requirement",
+      "condition": "Have at least two years’ work experience, acquired after completing your undergraduate degree, equivalent to 2,800 hours.",
+      "applies_when": ""
+    },
+    {
+      "id": "C9",
+      "clause_number": 10,
+      "kind": "requirement",
+      "condition": "Hold an undergraduate degree that qualifies you for a UK master’s programme.",
+      "applies_when": ""
+    },
+    {
+      "id": "C10",
+      "clause_number": 11,
+      "kind": "requirement",
+      "condition": "Have finished your undergraduate studies at least two years before our application deadline",
+      "applies_when": ""
+    },
+    {
+      "id": "C11",
+      "clause_number": 12,
+      "kind": "requirement",
+      "condition": "Have your certificate by the time of your interview",
+      "applies_when": ""
+    },
+    {
+      "id": "C12",
+      "clause_number": 13,
+      "kind": "requirement",
+      "condition": "Apply to three different and eligible UK university courses.",
+      "applies_when": ""
+    },
+    {
+      "id": "C13",
+      "clause_number": 14,
+      "kind": "requirement",
+      "condition": "Have received an unconditional offer from at least one of these course choices by the deadline listed on the application timeline.",
+      "applies_when": ""
+    },
+    {
+      "id": "C14",
+      "clause_number": 15,
+      "kind": "requirement",
+      "condition": "Not hold British or dual British citizenship",
+      "applies_when": "Unless you are a citizen of a British Overseas Territory or hold BN(O) and are applying from Hong Kong"
+    },
+    {
+      "id": "C15",
+      "clause_number": 16,
+      "kind": "requirement",
+      "condition": "Not hold refugee status in a country not eligible for Chevening",
+      "applies_when": ""
+    },
+    {
+      "id": "C16",
+      "clause_number": 18,
+      "kind": "requirement",
+      "condition": "Not be resident in the UK at the time of application",
+      "applies_when": "Excluding the British Overseas Territories"
+    },
+    {
+      "id": "C17",
+      "clause_number": 19,
+      "kind": "requirement",
+      "condition": "Not be an employee, an immediate relative of an employee, or a former employee within the last two years of a government department, the British Council, a partner UK university, or any of their wholly owned subsidiaries",
+      "applies_when": ""
+    },
+    {
+      "id": "C18",
+      "clause_number": 20,
+      "kind": "requirement",
+      "condition": "Not be an individual contracted to work on any British Council programme or project, or their relative",
+      "applies_when": ""
+    },
+    {
+      "id": "C19",
+      "clause_number": 21,
+      "kind": "requirement",
+      "condition": "Not have previously studied in the UK on a UK government-funded scholarship",
+      "applies_when": ""
+    },
+    {
+      "id": "C20",
+      "clause_number": 21,
+      "kind": "requirement",
+      "condition": "Have passed at least five years since completing a Chevening Fellowship",
+      "applies_when": "Previously received UK Government funding through a Chevening Fellowship"
+    }
+  ],
+  "notes": {
+    "skipped_clauses": [],
+    "unsplit_clauses": [],
+    "never_read": []
+  },
+  "api_calls": [
+    {
+      "attempt": 7,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-20T10:11:26.617920+00:00",
+      "finished_at": "2026-12-20T10:11:30.480591+00:00",
+      "duration_seconds": 3.863252,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "xKkna5TeJ-ikvr0PvMqBmAg",
+      "tokens": {
+        "input_tokens": 1920,
+        "output_tokens": 1596,
+        "total_tokens": 3516,
+        "cached_input_tokens": null,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    }
+  ]
+}

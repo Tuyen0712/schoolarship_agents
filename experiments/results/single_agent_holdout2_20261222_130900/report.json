@@ -1,0 +1,3675 @@
+{
+  "dataset": "holdout2",
+  "configuration": "single_agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "decision_scope": "document-only, deadlines excluded",
+  "oracle_status": "hand_written_rules_require_independent_review",
+  "complete": true,
+  "excluded": [],
+  "overall": {
+    "evidence_grounding": {
+      "mean": 1.0,
+      "stdev": 0.0,
+      "min": 1.0,
+      "max": 1.0,
+      "n": 3
+    },
+    "rule_completeness": {
+      "mean": 0.4737,
+      "stdev": 0.1147,
+      "min": 0.3947,
+      "max": 0.6053,
+      "n": 3
+    },
+    "rule_detection": {
+      "mean": 0.4737,
+      "stdev": 0.1147,
+      "min": 0.3947,
+      "max": 0.6053,
+      "n": 3
+    },
+    "rule_precision": {
+      "mean": 0.8401,
+      "stdev": 0.1423,
+      "min": 0.7273,
+      "max": 1.0,
+      "n": 3
+    },
+    "rule_f1": {
+      "mean": 0.5953,
+      "stdev": 0.0807,
+      "min": 0.5334,
+      "max": 0.6866,
+      "n": 3
+    },
+    "operator_accuracy": {
+      "mean": 1.0,
+      "stdev": 0.0,
+      "min": 1.0,
+      "max": 1.0,
+      "n": 3
+    },
+    "value_accuracy": {
+      "mean": 1.0,
+      "stdev": 0.0,
+      "min": 1.0,
+      "max": 1.0,
+      "n": 3
+    },
+    "logic_accuracy": {
+      "mean": 0.0833,
+      "stdev": 0.1443,
+      "min": 0.0,
+      "max": 0.25,
+      "n": 3
+    },
+    "eligibility_accuracy": {
+      "mean": 0.3819,
+      "stdev": 0.1747,
+      "min": 0.2708,
+      "max": 0.5833,
+      "n": 3
+    },
+    "eligibility_macro_f1": {
+      "mean": 0.2975,
+      "stdev": 0.0836,
+      "min": 0.2011,
+      "max": 0.351,
+      "n": 3
+    },
+    "unknown_recall": {
+      "mean": 0.3294,
+      "stdev": 0.1733,
+      "min": 0.2235,
+      "max": 0.5294,
+      "n": 3
+    },
+    "unnecessary_unknown_rate": {
+      "mean": 0.0303,
+      "stdev": 0.0525,
+      "min": 0.0,
+      "max": 0.0909,
+      "n": 3
+    },
+    "false_eligible": {
+      "mean": 30.6667,
+      "stdev": 30.5341,
+      "min": 1,
+      "max": 62,
+      "n": 3
+    },
+    "false_ineligible": {
+      "mean": 28.3333,
+      "stdev": 19.3477,
+      "min": 6,
+      "max": 40,
+      "n": 3
+    },
+    "pairs": {
+      "mean": 96,
+      "stdev": 0.0,
+      "min": 96,
+      "max": 96,
+      "n": 3
+    },
+    "eligibility_accuracy_all_pairs": {
+      "mean": 0.4795,
+      "stdev": 0.1471,
+      "min": 0.386,
+      "max": 0.6491,
+      "n": 3
+    },
+    "failed_documents": {
+      "mean": 0,
+      "stdev": 0.0,
+      "min": 0,
+      "max": 0,
+      "n": 3
+    },
+    "seconds_per_document": {
+      "mean": 8.0277,
+      "stdev": 2.5337,
+      "min": 6.53,
+      "max": 10.953,
+      "n": 3
+    },
+    "llm_calls": {
+      "mean": 3,
+      "stdev": 0.0,
+      "min": 3,
+      "max": 3,
+      "n": 3
+    },
+    "total_tokens": {
+      "mean": 12294.3333,
+      "stdev": 828.6207,
+      "min": 11474,
+      "max": 13131,
+      "n": 3
+    },
+    "server_retries": {
+      "mean": 0.6667,
+      "stdev": 1.1547,
+      "min": 0,
+      "max": 2,
+      "n": 3
+    }
+  },
+  "by_complexity": {
+    "medium": {
+      "evidence_grounding": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "rule_completeness": {
+        "mean": 0.7083,
+        "stdev": 0.0955,
+        "min": 0.625,
+        "max": 0.8125,
+        "n": 3
+      },
+      "rule_detection": {
+        "mean": 0.7083,
+        "stdev": 0.0955,
+        "min": 0.625,
+        "max": 0.8125,
+        "n": 3
+      },
+      "rule_precision": {
+        "mean": 0.8486,
+        "stdev": 0.137,
+        "min": 0.7333,
+        "max": 1.0,
+        "n": 3
+      },
+      "rule_f1": {
+        "mean": 0.7638,
+        "stdev": 0.0516,
+        "min": 0.7097,
+        "max": 0.8125,
+        "n": 3
+      },
+      "operator_accuracy": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "value_accuracy": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "logic_accuracy": {
+        "mean": 0.0,
+        "stdev": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 3
+      },
+      "eligibility_accuracy": {
+        "mean": 0.8506,
+        "stdev": 0.0199,
+        "min": 0.8276,
+        "max": 0.8621,
+        "n": 3
+      },
+      "eligibility_macro_f1": {
+        "mean": 0.81,
+        "stdev": 0.0301,
+        "min": 0.7752,
+        "max": 0.8274,
+        "n": 3
+      },
+      "unknown_recall": {
+        "mean": 0.8261,
+        "stdev": 0.0,
+        "min": 0.8261,
+        "max": 0.8261,
+        "n": 3
+      },
+      "unnecessary_unknown_rate": {
+        "mean": 0.0556,
+        "stdev": 0.0962,
+        "min": 0.0,
+        "max": 0.1667,
+        "n": 3
+      },
+      "false_eligible": {
+        "mean": 0,
+        "stdev": 0.0,
+        "min": 0,
+        "max": 0,
+        "n": 3
+      },
+      "false_ineligible": {
+        "mean": 4,
+        "stdev": 0.0,
+        "min": 4,
+        "max": 4,
+        "n": 3
+      },
+      "pairs": {
+        "mean": 29,
+        "stdev": 0.0,
+        "min": 29,
+        "max": 29,
+        "n": 3
+      },
+      "eligibility_accuracy_all_pairs": {
+        "mean": 0.8859,
+        "stdev": 0.0152,
+        "min": 0.8684,
+        "max": 0.8947,
+        "n": 3
+      },
+      "failed_documents": {
+        "mean": 0,
+        "stdev": 0.0,
+        "min": 0,
+        "max": 0,
+        "n": 3
+      },
+      "seconds_per_document": {
+        "mean": 14.5063,
+        "stdev": 4.8765,
+        "min": 9.005,
+        "max": 18.297,
+        "n": 3
+      },
+      "llm_calls": {
+        "mean": 1,
+        "stdev": 0.0,
+        "min": 1,
+        "max": 1,
+        "n": 3
+      },
+      "total_tokens": {
+        "mean": 4870.3333,
+        "stdev": 380.9545,
+        "min": 4433,
+        "max": 5130,
+        "n": 3
+      },
+      "server_retries": {
+        "mean": 0,
+        "stdev": 0.0,
+        "min": 0,
+        "max": 0,
+        "n": 3
+      }
+    },
+    "complex": {
+      "evidence_grounding": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "rule_completeness": {
+        "mean": 0.303,
+        "stdev": 0.1312,
+        "min": 0.2273,
+        "max": 0.4545,
+        "n": 3
+      },
+      "rule_detection": {
+        "mean": 0.303,
+        "stdev": 0.1312,
+        "min": 0.2273,
+        "max": 0.4545,
+        "n": 3
+      },
+      "rule_precision": {
+        "mean": 0.8278,
+        "stdev": 0.1516,
+        "min": 0.7143,
+        "max": 1.0,
+        "n": 3
+      },
+      "rule_f1": {
+        "mean": 0.4289,
+        "stdev": 0.1241,
+        "min": 0.3449,
+        "max": 0.5714,
+        "n": 3
+      },
+      "operator_accuracy": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "value_accuracy": {
+        "mean": 1.0,
+        "stdev": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 3
+      },
+      "logic_accuracy": {
+        "mean": 0.0952,
+        "stdev": 0.1649,
+        "min": 0.0,
+        "max": 0.2857,
+        "n": 3
+      },
+      "eligibility_accuracy": {
+        "mean": 0.1791,
+        "stdev": 0.2457,
+        "min": 0.0299,
+        "max": 0.4627,
+        "n": 3
+      },
+      "eligibility_macro_f1": {
+        "mean": 0.1536,
+        "stdev": 0.1201,
+        "min": 0.031,
+        "max": 0.271,
+        "n": 3
+      },
+      "unknown_recall": {
+        "mean": 0.1452,
+        "stdev": 0.2376,
+        "min": 0.0,
+        "max": 0.4194,
+        "n": 3
+      },
+      "unnecessary_unknown_rate": {
+        "mean": 0.0,
+        "stdev": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 3
+      },
+      "false_eligible": {
+        "mean": 30.6667,
+        "stdev": 30.5341,
+        "min": 1,
+        "max": 62,
+        "n": 3
+      },
+      "false_ineligible": {
+        "mean": 24.3333,
+        "stdev": 19.3477,
+        "min": 2,
+        "max": 36,
+        "n": 3
+      },
+      "pairs": {
+        "mean": 67,
+        "stdev": 0.0,
+        "min": 67,
+        "max": 67,
+        "n": 3
+      },
+      "eligibility_accuracy_all_pairs": {
+        "mean": 0.2763,
+        "stdev": 0.2166,
+        "min": 0.1447,
+        "max": 0.5263,
+        "n": 3
+      },
+      "failed_documents": {
+        "mean": 0,
+        "stdev": 0.0,
+        "min": 0,
+        "max": 0,
+        "n": 3
+      },
+      "seconds_per_document": {
+        "mean": 4.7883,
+        "stdev": 2.7796,
+        "min": 1.791,
+        "max": 7.281,
+        "n": 3
+      },
+      "llm_calls": {
+        "mean": 2,
+        "stdev": 0.0,
+        "min": 2,
+        "max": 2,
+        "n": 3
+      },
+      "total_tokens": {
+        "mean": 7424,
+        "stdev": 508.5538,
+        "min": 7041,
+        "max": 8001,
+        "n": 3
+      },
+      "server_retries": {
+        "mean": 0.6667,
+        "stdev": 1.1547,
+        "min": 0,
+        "max": 2,
+        "n": 3
+      }
+    }
+  },
+  "by_document": [
+    {
+      "source_file": "h6_stipendium_hungaricum.txt",
+      "complexity": "complex",
+      "extractions": 3,
+      "counts": {
+        "gold_rules": 36,
+        "gold_auto": 24,
+        "gold_or": 12,
+        "quotes": 13,
+        "quotes_ok": 13,
+        "extracted": 13,
+        "found": 9,
+        "correct": 9,
+        "compared": 9,
+        "operator_ok": 9,
+        "value_ok": 9
+      },
+      "metrics": {
+        "evidence_grounding": 1.0,
+        "rule_completeness": 0.25,
+        "rule_detection": 0.25,
+        "rule_precision": 0.6923,
+        "rule_f1": 0.3673,
+        "operator_accuracy": 1.0,
+        "value_accuracy": 1.0,
+        "logic_accuracy": 0.0
+      }
+    },
+    {
+      "source_file": "h7_adb_japan_scholarship.txt",
+      "complexity": "medium",
+      "extractions": 3,
+      "counts": {
+        "gold_rules": 48,
+        "gold_auto": 24,
+        "gold_or": 3,
+        "quotes": 41,
+        "quotes_ok": 41,
+        "extracted": 41,
+        "found": 34,
+        "correct": 34,
+        "compared": 23,
+        "operator_ok": 23,
+        "value_ok": 23
+      },
+      "metrics": {
+        "evidence_grounding": 1.0,
+        "rule_completeness": 0.7083,
+        "rule_detection": 0.7083,
+        "rule_precision": 0.8293,
+        "rule_f1": 0.764,
+        "operator_accuracy": 1.0,
+        "value_accuracy": 1.0,
+        "logic_accuracy": 0.0
+      }
+    },
+    {
+      "source_file": "h8_erasmus_mundus_eimas.txt",
+      "complexity": "complex",
+      "extractions": 3,
+      "counts": {
+        "gold_rules": 30,
+        "gold_auto": 21,
+        "gold_or": 9,
+        "quotes": 12,
+        "quotes_ok": 12,
+        "extracted": 12,
+        "found": 11,
+        "correct": 11,
+        "compared": 11,
+        "operator_ok": 11,
+        "value_ok": 11,
+        "or_ok": 2
+      },
+      "metrics": {
+        "evidence_grounding": 1.0,
+        "rule_completeness": 0.3667,
+        "rule_detection": 0.3667,
+        "rule_precision": 0.9167,
+        "rule_f1": 0.5238,
+        "operator_accuracy": 1.0,
+        "value_accuracy": 1.0,
+        "logic_accuracy": 0.2222
+      }
+    }
+  ],
+  "error_counts": {
+    "missing_rule": 60,
+    "extra_rule": 12,
+    "wrong_logic": 22
+  },
+  "python_detectable_errors": 48,
+  "semantic_errors": 46,
+  "runs": [
+    {
+      "run": 1,
+      "overall": {
+        "evidence_grounding": 1.0,
+        "rule_completeness": 0.4211,
+        "rule_detection": 0.4211,
+        "rule_precision": 0.7273,
+        "rule_f1": 0.5334,
+        "operator_accuracy": 1.0,
+        "value_accuracy": 1.0,
+        "logic_accuracy": 0.0,
+        "eligibility_accuracy": 0.2708,
+        "eligibility_macro_f1": 0.2011,
+        "unknown_recall": 0.2235,
+        "unnecessary_unknown_rate": 0.0909,
+        "false_eligible": 29,
+        "false_ineligible": 40,
+        "pairs": 96,
+        "eligibility_accuracy_all_pairs": 0.386,
+        "failed_documents": 0,
+        "seconds_per_document": 6.53,
+        "llm_calls": 3,
+        "total_tokens": 12278,
+        "server_retries": 0
+      },
+      "by_complexity": {
+        "medium": {
+          "evidence_grounding": 1.0,
+          "rule_completeness": 0.6875,
+          "rule_detection": 0.6875,
+          "rule_precision": 0.7333,
+          "rule_f1": 0.7097,
+          "operator_accuracy": 1.0,
+          "value_accuracy": 1.0,
+          "logic_accuracy": 0.0,
+          "eligibility_accuracy": 0.8276,
+          "eligibility_macro_f1": 0.7752,
+          "unknown_recall": 0.8261,
+          "unnecessary_unknown_rate": 0.1667,
+          "false_eligible": 0,
+          "false_ineligible": 4,
+          "pairs": 29,
+          "eligibility_accuracy_all_pairs": 0.8684,
+          "failed_documents": 0,
+          "seconds_per_document": 9.005,
+          "llm_calls": 1,
+          "total_tokens": 5048,
+          "server_retries": 0
+        },
+        "complex": {
+          "evidence_grounding": 1.0,
+          "rule_completeness": 0.2273,
+          "rule_detection": 0.2273,
+          "rule_precision": 0.7143,
+          "rule_f1": 0.3449,
+          "operator_accuracy": 1.0,
+          "value_accuracy": 1.0,
+          "logic_accuracy": 0.0,
+          "eligibility_accuracy": 0.0299,
+          "eligibility_macro_f1": 0.031,
+          "unknown_recall": 0.0,
+          "unnecessary_unknown_rate": 0.0,
+          "false_eligible": 29,
+          "false_ineligible": 36,
+          "pairs": 67,
+          "eligibility_accuracy_all_pairs": 0.1447,
+          "failed_documents": 0,
+          "seconds_per_document": 5.293,
+          "llm_calls": 2,
+          "total_tokens": 7230,
+          "server_retries": 0
+        }
+      },
+      "documents": [
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 12,
+            "gold_auto": 8,
+            "gold_or": 4,
+            "quotes": 5,
+            "quotes_ok": 5,
+            "extracted": 5,
+            "found": 3,
+            "correct": 3,
+            "compared": 3,
+            "operator_ok": 3,
+            "value_ok": 3,
+            "or_ok": 0,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.25,
+            "rule_detection": 0.25,
+            "rule_precision": 0.6,
+            "rule_f1": 0.3529,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": 0.0
+          },
+          "seconds": 2.977052,
+          "llm_calls": 1,
+          "total_tokens": 3859,
+          "server_retries": 0
+        },
+        {
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "complexity": "medium",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 16,
+            "gold_auto": 8,
+            "gold_or": 1,
+            "quotes": 15,
+            "quotes_ok": 15,
+            "extracted": 15,
+            "found": 11,
+            "correct": 11,
+            "compared": 7,
+            "operator_ok": 7,
+            "value_ok": 7,
+            "or_ok": 0,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.6875,
+            "rule_detection": 0.6875,
+            "rule_precision": 0.7333,
+            "rule_f1": 0.7097,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": 0.0
+          },
+          "seconds": 9.005082,
+          "llm_calls": 1,
+          "total_tokens": 5048,
+          "server_retries": 0
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 10,
+            "gold_auto": 7,
+            "gold_or": 3,
+            "quotes": 2,
+            "quotes_ok": 2,
+            "extracted": 2,
+            "found": 2,
+            "correct": 2,
+            "compared": 2,
+            "operator_ok": 2,
+            "value_ok": 2,
+            "or_ok": 0,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.2,
+            "rule_detection": 0.2,
+            "rule_precision": 1.0,
+            "rule_f1": 0.3333,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": 0.0
+          },
+          "seconds": 7.608418,
+          "llm_calls": 1,
+          "total_tokens": 3371,
+          "server_retries": 0
+        }
+      ],
+      "error_counts": {
+        "missing_rule": 22,
+        "extra_rule": 6,
+        "wrong_logic": 8
+      },
+      "python_detectable_errors": 16,
+      "semantic_errors": 20,
+      "excluded": [],
+      "coverage_warnings": [
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "text": "Công dân Việt Nam nộp hồ sơ qua Bộ Giáo dục và Đào tạo.",
+          "useful": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "text": "Mỗi người chỉ được nộp qua một đối tác cử ứng viên.",
+          "useful": false
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "text": "giới hạn tuổi này không áp dụng cho các chương trình múa.",
+          "useful": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "text": "Ứng viên cử nhân phải tốt nghiệp trung học phổ thông, ứng viên thạc sĩ phải có bằng cử nhân;",
+          "useful": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "text": "người đang học năm cuối vẫn được nộp nếu tốt nghiệp trước khi nhập học.",
+          "useful": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "text": "Người từng nhận học bổng Stipendium Hungaricum toàn khóa chỉ được nộp cho bậc học cao hơn bậc đã nhận.",
+          "useful": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "text": "Người đang tự túc học tại Hungary không được nộp, trừ khi nộp cho đúng bậc đang học tại chính trường đang học, đã được trường nhận và có điểm trung bình tích lũy cao hơn mức trung bình của chương trình.",
+          "useful": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "text": "Chọn tối đa hai chương trình theo thứ tự ưu tiên.",
+          "useful": false
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "text": "Bộ Giáo dục và Đào tạo xét hồ sơ và gửi danh sách đề cử trước ngày 28/02/2027.",
+          "useful": false
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "text": "Trường Hungary tổ chức thi tuyển từ giữa tháng 3 đến cuối tháng 5/2027.",
+          "useful": false
+        },
+        {
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "text": "giới hạn này chỉ được miễn trong trường hợp đặc biệt có xác nhận của Chính phủ Nhật Bản.",
+          "useful": true
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "text": "Sinh viên thuộc mọi quốc tịch.",
+          "useful": false
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "text": "Bằng cử nhân thuộc khối khoa học xã hội hoặc nhân văn, ví dụ ngôn ngữ và văn hóa châu Phi, lịch sử, khoa học chính trị, xã hội học, địa lý;",
+          "useful": true
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "text": "người học ngành khác vẫn được xét nếu hồ sơ đủ thuyết phục.",
+          "useful": true
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "text": "Kết quả bậc cử nhân đạt loại \"rất tốt (B)\" theo bảng quy đổi điểm của chương trình.",
+          "useful": true
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "text": "Trình độ C1, chứng minh bằng IELTS 7.0, hoặc TOEFL 95, hoặc chứng chỉ Cambridge C2 Proficiency.",
+          "useful": true
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "text": "Người bản ngữ, và người đến từ hoặc có bằng đại học từ các nước trong danh sách của chương trình, được miễn;",
+          "useful": true
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "text": "ngoài ra không có ngoại lệ nào khác.",
+          "useful": false
+        }
+      ],
+      "errors": [
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "citizenship",
+          "rule_id": null,
+          "detail": "citizenship",
+          "gold_span": "Công dân Việt Nam",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "dance_exception",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "giới hạn tuổi này không áp dụng cho các chương trình múa",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "previous_level",
+          "rule_id": null,
+          "detail": "previous_level_graduated",
+          "gold_span": "Ứng viên cử nhân phải tốt nghiệp trung học phổ thông, ứng viên thạc sĩ phải có bằng cử nhân",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "final_year",
+          "rule_id": null,
+          "detail": "graduates_within_allowed_time",
+          "gold_span": "người đang học năm cuối vẫn được nộp nếu tốt nghiệp trước khi nhập học",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "no_previous_award",
+          "rule_id": null,
+          "detail": "previous_award_of_provider",
+          "gold_span": "Người từng nhận học bổng Stipendium Hungaricum toàn khóa",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "higher_level_exception",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "chỉ được nộp cho bậc học cao hơn bậc đã nhận",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "not_studying_in_hungary",
+          "rule_id": null,
+          "detail": "enrolled_in_host_country",
+          "gold_span": "Người đang tự túc học tại Hungary không được nộp",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "same_school_exception",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "trừ khi nộp cho đúng bậc đang học tại chính trường đang học, đã được trường nhận và có điểm trung bình tích lũy cao hơn mức trung bình của chương trình",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "language",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "Đạt trình độ ngoại ngữ tối thiểu mà chương trình đã chọn yêu cầu",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "r3",
+          "detail": "dual_citizenship",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "r5",
+          "detail": "other_english_certificate_met",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: final_year, previous_level",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: not_studying_in_hungary, same_school_exception",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: age_18, dance_exception",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: higher_level_exception, no_previous_award",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "work_2_years",
+          "rule_id": null,
+          "detail": "post_graduation_work_years",
+          "gold_span": "Có ít nhất hai năm kinh nghiệm làm việc chuyên môn toàn thời gian sau khi tốt nghiệp đại học",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "english",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "Sử dụng thành thạo tiếng Anh nói và viết",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "age_waiver",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "giới hạn này chỉ được miễn trong trường hợp đặc biệt có xác nhận của Chính phủ Nhật Bản",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "not_in_graduate_study",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "Không đang theo học một chương trình sau đại học",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "no_adb_relation",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "Giám đốc điều hành, ban lãnh đạo, nhân viên và chuyên gia tư vấn của ADB, cùng người thân của họ (vợ hoặc chồng, cha mẹ, anh chị em, con, cô dì chú bác, cháu), không được nộp",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "rule_adb_relation",
+          "detail": "host_government_relation",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "rule_not_enrolled",
+          "detail": "previous_level_graduated",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "rule_other_english",
+          "detail": "other_english_certificate_met",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "rule_work_experience",
+          "detail": "work_experience",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: age_35, age_waiver",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "final_year",
+          "rule_id": null,
+          "detail": "graduates_within_allowed_time",
+          "gold_span": "đang học năm cuối và tốt nghiệp trước khi chương trình thạc sĩ bắt đầu",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "field",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "Bằng cử nhân thuộc khối khoa học xã hội hoặc nhân văn",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "other_field_exception",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "người học ngành khác vẫn được xét nếu hồ sơ đủ thuyết phục",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "grade",
+          "rule_id": null,
+          "detail": "gpa",
+          "gold_span": "Kết quả bậc cử nhân đạt loại \"rất tốt (B)\"",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "ielts",
+          "rule_id": null,
+          "detail": "ielts",
+          "gold_span": "IELTS 7.0",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "toefl",
+          "rule_id": null,
+          "detail": "toefl_ibt",
+          "gold_span": "TOEFL 95",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "cambridge",
+          "rule_id": null,
+          "detail": "other_english_certificate_met",
+          "gold_span": "chứng chỉ Cambridge C2 Proficiency",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "exemption",
+          "rule_id": null,
+          "detail": "english_exemption",
+          "gold_span": "Người bản ngữ, và người đến từ hoặc có bằng đại học từ các nước trong danh sách của chương trình, được miễn",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: field, other_field_exception",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: cambridge, exemption, ielts, toefl",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: bachelor, final_year",
+          "gold_span": "",
+          "python_can_flag": false
+        }
+      ],
+      "wrong_pairs": [
+        {
+          "student_id": "H01",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H02",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H04",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H05",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H06",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H07",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H08",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H09",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H10",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H11",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H12",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H13",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H14",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H15",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H16",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H18",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H19",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H20",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H21",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H22",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H23",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H24",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H25",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H26",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H27",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H28",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H29",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H30",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H31",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H32",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H33",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H34",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H35",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H36",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H37",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H38",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H02",
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "complexity": "medium",
+          "degree_matched": true,
+          "gold": "ineligible",
+          "predicted": "needs_review"
+        },
+        {
+          "student_id": "H04",
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "complexity": "medium",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H05",
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "complexity": "medium",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H06",
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "complexity": "medium",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H31",
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "complexity": "medium",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H01",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H02",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H03",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H04",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H05",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H06",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H07",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H08",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H09",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H10",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H11",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H12",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H13",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H14",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H15",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H16",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H17",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H18",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H19",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "ineligible",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H20",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "ineligible",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H21",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H22",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H31",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H32",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H33",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H34",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H35",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "ineligible",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H36",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H37",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        }
+      ]
+    },
+    {
+      "run": 2,
+      "overall": {
+        "evidence_grounding": 1.0,
+        "rule_completeness": 0.3947,
+        "rule_detection": 0.3947,
+        "rule_precision": 1.0,
+        "rule_f1": 0.566,
+        "operator_accuracy": 1.0,
+        "value_accuracy": 1.0,
+        "logic_accuracy": 0.0,
+        "eligibility_accuracy": 0.2917,
+        "eligibility_macro_f1": 0.3403,
+        "unknown_recall": 0.2353,
+        "unnecessary_unknown_rate": 0.0,
+        "false_eligible": 62,
+        "false_ineligible": 6,
+        "pairs": 96,
+        "eligibility_accuracy_all_pairs": 0.4035,
+        "failed_documents": 0,
+        "seconds_per_document": 6.6,
+        "llm_calls": 3,
+        "total_tokens": 11474,
+        "server_retries": 2
+      },
+      "by_complexity": {
+        "medium": {
+          "evidence_grounding": 1.0,
+          "rule_completeness": 0.625,
+          "rule_detection": 0.625,
+          "rule_precision": 1.0,
+          "rule_f1": 0.7692,
+          "operator_accuracy": 1.0,
+          "value_accuracy": 1.0,
+          "logic_accuracy": 0.0,
+          "eligibility_accuracy": 0.8621,
+          "eligibility_macro_f1": 0.8274,
+          "unknown_recall": 0.8261,
+          "unnecessary_unknown_rate": 0.0,
+          "false_eligible": 0,
+          "false_ineligible": 4,
+          "pairs": 29,
+          "eligibility_accuracy_all_pairs": 0.8947,
+          "failed_documents": 0,
+          "seconds_per_document": 16.217,
+          "llm_calls": 1,
+          "total_tokens": 4433,
+          "server_retries": 0
+        },
+        "complex": {
+          "evidence_grounding": 1.0,
+          "rule_completeness": 0.2273,
+          "rule_detection": 0.2273,
+          "rule_precision": 1.0,
+          "rule_f1": 0.3704,
+          "operator_accuracy": 1.0,
+          "value_accuracy": 1.0,
+          "logic_accuracy": 0.0,
+          "eligibility_accuracy": 0.0448,
+          "eligibility_macro_f1": 0.1587,
+          "unknown_recall": 0.0161,
+          "unnecessary_unknown_rate": 0.0,
+          "false_eligible": 62,
+          "false_ineligible": 2,
+          "pairs": 67,
+          "eligibility_accuracy_all_pairs": 0.1579,
+          "failed_documents": 0,
+          "seconds_per_document": 1.791,
+          "llm_calls": 2,
+          "total_tokens": 7041,
+          "server_retries": 2
+        }
+      },
+      "documents": [
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 12,
+            "gold_auto": 8,
+            "gold_or": 4,
+            "quotes": 3,
+            "quotes_ok": 3,
+            "extracted": 3,
+            "found": 3,
+            "correct": 3,
+            "compared": 3,
+            "operator_ok": 3,
+            "value_ok": 3,
+            "or_ok": 0,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.25,
+            "rule_detection": 0.25,
+            "rule_precision": 1.0,
+            "rule_f1": 0.4,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": 0.0
+          },
+          "seconds": 2.129609,
+          "llm_calls": 1,
+          "total_tokens": 3671,
+          "server_retries": 1
+        },
+        {
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "complexity": "medium",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 16,
+            "gold_auto": 8,
+            "gold_or": 1,
+            "quotes": 10,
+            "quotes_ok": 10,
+            "extracted": 10,
+            "found": 10,
+            "correct": 10,
+            "compared": 8,
+            "operator_ok": 8,
+            "value_ok": 8,
+            "or_ok": 0,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.625,
+            "rule_detection": 0.625,
+            "rule_precision": 1.0,
+            "rule_f1": 0.7692,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": 0.0
+          },
+          "seconds": 16.217321,
+          "llm_calls": 1,
+          "total_tokens": 4433,
+          "server_retries": 0
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 10,
+            "gold_auto": 7,
+            "gold_or": 3,
+            "quotes": 2,
+            "quotes_ok": 2,
+            "extracted": 2,
+            "found": 2,
+            "correct": 2,
+            "compared": 2,
+            "operator_ok": 2,
+            "value_ok": 2,
+            "or_ok": 0,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.2,
+            "rule_detection": 0.2,
+            "rule_precision": 1.0,
+            "rule_f1": 0.3333,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": 0.0
+          },
+          "seconds": 1.452061,
+          "llm_calls": 1,
+          "total_tokens": 3370,
+          "server_retries": 1
+        }
+      ],
+      "error_counts": {
+        "missing_rule": 23,
+        "wrong_logic": 8
+      },
+      "python_detectable_errors": 21,
+      "semantic_errors": 10,
+      "excluded": [],
+      "coverage_warnings": [
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "text": "Cử nhân, Thạc sĩ",
+          "useful": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "text": "Mỗi người chỉ được nộp qua một đối tác cử ứng viên.",
+          "useful": false
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "text": "giới hạn tuổi này không áp dụng cho các chương trình múa.",
+          "useful": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "text": "Ứng viên cử nhân phải tốt nghiệp trung học phổ thông, ứng viên thạc sĩ phải có bằng cử nhân;",
+          "useful": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "text": "người đang học năm cuối vẫn được nộp nếu tốt nghiệp trước khi nhập học.",
+          "useful": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "text": "Người từng nhận học bổng Stipendium Hungaricum toàn khóa chỉ được nộp cho bậc học cao hơn bậc đã nhận.",
+          "useful": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "text": "Người đang tự túc học tại Hungary không được nộp, trừ khi nộp cho đúng bậc đang học tại chính trường đang học, đã được trường nhận và có điểm trung bình tích lũy cao hơn mức trung bình của chương trình.",
+          "useful": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "text": "Đạt trình độ ngoại ngữ tối thiểu mà chương trình đã chọn yêu cầu, thường là tiếng Anh.",
+          "useful": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "text": "Chọn tối đa hai chương trình theo thứ tự ưu tiên.",
+          "useful": false
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "text": "Bộ Giáo dục và Đào tạo xét hồ sơ và gửi danh sách đề cử trước ngày 28/02/2027.",
+          "useful": false
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "text": "Trường Hungary tổ chức thi tuyển từ giữa tháng 3 đến cuối tháng 5/2027.",
+          "useful": false
+        },
+        {
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "text": "Công dân một nước thành viên vay vốn của ADB đồng thời thuộc diện nhận học bổng ODA của Nhật Bản, theo danh sách trên trang của ADB.",
+          "useful": true
+        },
+        {
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "text": "Sử dụng thành thạo tiếng Anh nói và viết.",
+          "useful": true
+        },
+        {
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "text": "giới hạn này chỉ được miễn trong trường hợp đặc biệt có xác nhận của Chính phủ Nhật Bản.",
+          "useful": true
+        },
+        {
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "text": "Giám đốc điều hành, ban lãnh đạo, nhân viên và chuyên gia tư vấn của ADB, cùng người thân của họ (vợ hoặc chồng, cha mẹ, anh chị em, con, cô dì chú bác, cháu), không được nộp.",
+          "useful": true
+        },
+        {
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "text": "Nhân viên của các cơ sở đào tạo được chỉ định trong chương trình cũng không được nộp.",
+          "useful": true
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "text": "Sinh viên thuộc mọi quốc tịch.",
+          "useful": false
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "text": "Bằng cử nhân thuộc khối khoa học xã hội hoặc nhân văn, ví dụ ngôn ngữ và văn hóa châu Phi, lịch sử, khoa học chính trị, xã hội học, địa lý;",
+          "useful": true
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "text": "người học ngành khác vẫn được xét nếu hồ sơ đủ thuyết phục.",
+          "useful": true
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "text": "Kết quả bậc cử nhân đạt loại \"rất tốt (B)\" theo bảng quy đổi điểm của chương trình.",
+          "useful": true
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "text": "Trình độ C1, chứng minh bằng IELTS 7.0, hoặc TOEFL 95, hoặc chứng chỉ Cambridge C2 Proficiency.",
+          "useful": true
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "text": "Người bản ngữ, và người đến từ hoặc có bằng đại học từ các nước trong danh sách của chương trình, được miễn;",
+          "useful": true
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "text": "ngoài ra không có ngoại lệ nào khác.",
+          "useful": false
+        }
+      ],
+      "errors": [
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "degree",
+          "rule_id": null,
+          "detail": "target_degree",
+          "gold_span": "Bậc học: Cử nhân, Thạc sĩ",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "dance_exception",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "giới hạn tuổi này không áp dụng cho các chương trình múa",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "previous_level",
+          "rule_id": null,
+          "detail": "previous_level_graduated",
+          "gold_span": "Ứng viên cử nhân phải tốt nghiệp trung học phổ thông, ứng viên thạc sĩ phải có bằng cử nhân",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "final_year",
+          "rule_id": null,
+          "detail": "graduates_within_allowed_time",
+          "gold_span": "người đang học năm cuối vẫn được nộp nếu tốt nghiệp trước khi nhập học",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "no_previous_award",
+          "rule_id": null,
+          "detail": "previous_award_of_provider",
+          "gold_span": "Người từng nhận học bổng Stipendium Hungaricum toàn khóa",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "higher_level_exception",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "chỉ được nộp cho bậc học cao hơn bậc đã nhận",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "not_studying_in_hungary",
+          "rule_id": null,
+          "detail": "enrolled_in_host_country",
+          "gold_span": "Người đang tự túc học tại Hungary không được nộp",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "same_school_exception",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "trừ khi nộp cho đúng bậc đang học tại chính trường đang học, đã được trường nhận và có điểm trung bình tích lũy cao hơn mức trung bình của chương trình",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "language",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "Đạt trình độ ngoại ngữ tối thiểu mà chương trình đã chọn yêu cầu",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: final_year, previous_level",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: not_studying_in_hungary, same_school_exception",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: age_18, dance_exception",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: higher_level_exception, no_previous_award",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "citizenship",
+          "rule_id": null,
+          "detail": "citizenship",
+          "gold_span": "Công dân một nước thành viên vay vốn của ADB đồng thời thuộc diện nhận học bổng ODA của Nhật Bản",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "merit",
+          "rule_id": null,
+          "detail": "academic_merit",
+          "gold_span": "với kết quả học tập xuất sắc",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "english",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "Sử dụng thành thạo tiếng Anh nói và viết",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "age_waiver",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "giới hạn này chỉ được miễn trong trường hợp đặc biệt có xác nhận của Chính phủ Nhật Bản",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "no_adb_relation",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "Giám đốc điều hành, ban lãnh đạo, nhân viên và chuyên gia tư vấn của ADB, cùng người thân của họ (vợ hoặc chồng, cha mẹ, anh chị em, con, cô dì chú bác, cháu), không được nộp",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "not_institution_staff",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "Nhân viên của các cơ sở đào tạo được chỉ định trong chương trình cũng không được nộp",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: age_35, age_waiver",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "final_year",
+          "rule_id": null,
+          "detail": "graduates_within_allowed_time",
+          "gold_span": "đang học năm cuối và tốt nghiệp trước khi chương trình thạc sĩ bắt đầu",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "field",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "Bằng cử nhân thuộc khối khoa học xã hội hoặc nhân văn",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "other_field_exception",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "người học ngành khác vẫn được xét nếu hồ sơ đủ thuyết phục",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "grade",
+          "rule_id": null,
+          "detail": "gpa",
+          "gold_span": "Kết quả bậc cử nhân đạt loại \"rất tốt (B)\"",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "ielts",
+          "rule_id": null,
+          "detail": "ielts",
+          "gold_span": "IELTS 7.0",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "toefl",
+          "rule_id": null,
+          "detail": "toefl_ibt",
+          "gold_span": "TOEFL 95",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "cambridge",
+          "rule_id": null,
+          "detail": "other_english_certificate_met",
+          "gold_span": "chứng chỉ Cambridge C2 Proficiency",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "exemption",
+          "rule_id": null,
+          "detail": "english_exemption",
+          "gold_span": "Người bản ngữ, và người đến từ hoặc có bằng đại học từ các nước trong danh sách của chương trình, được miễn",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: field, other_field_exception",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: cambridge, exemption, ielts, toefl",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: bachelor, final_year",
+          "gold_span": "",
+          "python_can_flag": false
+        }
+      ],
+      "wrong_pairs": [
+        {
+          "student_id": "H01",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H02",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H04",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H05",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H06",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H07",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H08",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H09",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H10",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H11",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H12",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H13",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H14",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H15",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H16",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H18",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H19",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H20",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H21",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H23",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H24",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H25",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H26",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H27",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H28",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H29",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H30",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H31",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H32",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H33",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H34",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H35",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H36",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H37",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H38",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H04",
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "complexity": "medium",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H05",
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "complexity": "medium",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H06",
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "complexity": "medium",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H31",
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "complexity": "medium",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H01",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H02",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H03",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H04",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H05",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H06",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H07",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H08",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H09",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H10",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H11",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H12",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H13",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H14",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H15",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H16",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H17",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H18",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H19",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "ineligible",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H20",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "ineligible",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H21",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H22",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H31",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H32",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H33",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H34",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H35",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "ineligible",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H36",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H37",
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        }
+      ]
+    },
+    {
+      "run": 3,
+      "overall": {
+        "evidence_grounding": 1.0,
+        "rule_completeness": 0.6053,
+        "rule_detection": 0.6053,
+        "rule_precision": 0.7931,
+        "rule_f1": 0.6866,
+        "operator_accuracy": 1.0,
+        "value_accuracy": 1.0,
+        "logic_accuracy": 0.25,
+        "eligibility_accuracy": 0.5833,
+        "eligibility_macro_f1": 0.351,
+        "unknown_recall": 0.5294,
+        "unnecessary_unknown_rate": 0.0,
+        "false_eligible": 1,
+        "false_ineligible": 39,
+        "pairs": 96,
+        "eligibility_accuracy_all_pairs": 0.6491,
+        "failed_documents": 0,
+        "seconds_per_document": 10.953,
+        "llm_calls": 3,
+        "total_tokens": 13131,
+        "server_retries": 0
+      },
+      "by_complexity": {
+        "medium": {
+          "evidence_grounding": 1.0,
+          "rule_completeness": 0.8125,
+          "rule_detection": 0.8125,
+          "rule_precision": 0.8125,
+          "rule_f1": 0.8125,
+          "operator_accuracy": 1.0,
+          "value_accuracy": 1.0,
+          "logic_accuracy": 0.0,
+          "eligibility_accuracy": 0.8621,
+          "eligibility_macro_f1": 0.8274,
+          "unknown_recall": 0.8261,
+          "unnecessary_unknown_rate": 0.0,
+          "false_eligible": 0,
+          "false_ineligible": 4,
+          "pairs": 29,
+          "eligibility_accuracy_all_pairs": 0.8947,
+          "failed_documents": 0,
+          "seconds_per_document": 18.297,
+          "llm_calls": 1,
+          "total_tokens": 5130,
+          "server_retries": 0
+        },
+        "complex": {
+          "evidence_grounding": 1.0,
+          "rule_completeness": 0.4545,
+          "rule_detection": 0.4545,
+          "rule_precision": 0.7692,
+          "rule_f1": 0.5714,
+          "operator_accuracy": 1.0,
+          "value_accuracy": 1.0,
+          "logic_accuracy": 0.2857,
+          "eligibility_accuracy": 0.4627,
+          "eligibility_macro_f1": 0.271,
+          "unknown_recall": 0.4194,
+          "unnecessary_unknown_rate": 0.0,
+          "false_eligible": 1,
+          "false_ineligible": 35,
+          "pairs": 67,
+          "eligibility_accuracy_all_pairs": 0.5263,
+          "failed_documents": 0,
+          "seconds_per_document": 7.281,
+          "llm_calls": 2,
+          "total_tokens": 8001,
+          "server_retries": 0
+        }
+      },
+      "documents": [
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 12,
+            "gold_auto": 8,
+            "gold_or": 4,
+            "quotes": 5,
+            "quotes_ok": 5,
+            "extracted": 5,
+            "found": 3,
+            "correct": 3,
+            "compared": 3,
+            "operator_ok": 3,
+            "value_ok": 3,
+            "or_ok": 0,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.25,
+            "rule_detection": 0.25,
+            "rule_precision": 0.6,
+            "rule_f1": 0.3529,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": 0.0
+          },
+          "seconds": 6.507707,
+          "llm_calls": 1,
+          "total_tokens": 3867,
+          "server_retries": 0
+        },
+        {
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "complexity": "medium",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 16,
+            "gold_auto": 8,
+            "gold_or": 1,
+            "quotes": 16,
+            "quotes_ok": 16,
+            "extracted": 16,
+            "found": 13,
+            "correct": 13,
+            "compared": 8,
+            "operator_ok": 8,
+            "value_ok": 8,
+            "or_ok": 0,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.8125,
+            "rule_detection": 0.8125,
+            "rule_precision": 0.8125,
+            "rule_f1": 0.8125,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": 0.0
+          },
+          "seconds": 18.297161,
+          "llm_calls": 1,
+          "total_tokens": 5130,
+          "server_retries": 0
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "complexity": "complex",
+          "status": "succeeded",
+          "counts": {
+            "gold_rules": 10,
+            "gold_auto": 7,
+            "gold_or": 3,
+            "quotes": 8,
+            "quotes_ok": 8,
+            "extracted": 8,
+            "found": 7,
+            "correct": 7,
+            "compared": 7,
+            "operator_ok": 7,
+            "value_ok": 7,
+            "or_ok": 2,
+            "or_extra": 0
+          },
+          "metrics": {
+            "evidence_grounding": 1.0,
+            "rule_completeness": 0.7,
+            "rule_detection": 0.7,
+            "rule_precision": 0.875,
+            "rule_f1": 0.7778,
+            "operator_accuracy": 1.0,
+            "value_accuracy": 1.0,
+            "logic_accuracy": 0.6667
+          },
+          "seconds": 8.053301,
+          "llm_calls": 1,
+          "total_tokens": 4134,
+          "server_retries": 0
+        }
+      ],
+      "error_counts": {
+        "missing_rule": 15,
+        "extra_rule": 6,
+        "wrong_logic": 6
+      },
+      "python_detectable_errors": 11,
+      "semantic_errors": 16,
+      "excluded": [],
+      "coverage_warnings": [
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "text": "Công dân Việt Nam nộp hồ sơ qua Bộ Giáo dục và Đào tạo.",
+          "useful": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "text": "Mỗi người chỉ được nộp qua một đối tác cử ứng viên.",
+          "useful": false
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "text": "giới hạn tuổi này không áp dụng cho các chương trình múa.",
+          "useful": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "text": "Ứng viên cử nhân phải tốt nghiệp trung học phổ thông, ứng viên thạc sĩ phải có bằng cử nhân;",
+          "useful": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "text": "người đang học năm cuối vẫn được nộp nếu tốt nghiệp trước khi nhập học.",
+          "useful": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "text": "Người từng nhận học bổng Stipendium Hungaricum toàn khóa chỉ được nộp cho bậc học cao hơn bậc đã nhận.",
+          "useful": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "text": "Người đang tự túc học tại Hungary không được nộp, trừ khi nộp cho đúng bậc đang học tại chính trường đang học, đã được trường nhận và có điểm trung bình tích lũy cao hơn mức trung bình của chương trình.",
+          "useful": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "text": "Chọn tối đa hai chương trình theo thứ tự ưu tiên.",
+          "useful": false
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "text": "Bộ Giáo dục và Đào tạo xét hồ sơ và gửi danh sách đề cử trước ngày 28/02/2027.",
+          "useful": false
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "text": "Trường Hungary tổ chức thi tuyển từ giữa tháng 3 đến cuối tháng 5/2027.",
+          "useful": false
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "text": "Bằng cử nhân thuộc khối khoa học xã hội hoặc nhân văn, ví dụ ngôn ngữ và văn hóa châu Phi, lịch sử, khoa học chính trị, xã hội học, địa lý;",
+          "useful": true
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "text": "người học ngành khác vẫn được xét nếu hồ sơ đủ thuyết phục.",
+          "useful": true
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "text": "Kết quả bậc cử nhân đạt loại \"rất tốt (B)\" theo bảng quy đổi điểm của chương trình.",
+          "useful": true
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "text": "ngoài ra không có ngoại lệ nào khác.",
+          "useful": false
+        }
+      ],
+      "errors": [
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "citizenship",
+          "rule_id": null,
+          "detail": "citizenship",
+          "gold_span": "Công dân Việt Nam",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "dance_exception",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "giới hạn tuổi này không áp dụng cho các chương trình múa",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "previous_level",
+          "rule_id": null,
+          "detail": "previous_level_graduated",
+          "gold_span": "Ứng viên cử nhân phải tốt nghiệp trung học phổ thông, ứng viên thạc sĩ phải có bằng cử nhân",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "final_year",
+          "rule_id": null,
+          "detail": "graduates_within_allowed_time",
+          "gold_span": "người đang học năm cuối vẫn được nộp nếu tốt nghiệp trước khi nhập học",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "no_previous_award",
+          "rule_id": null,
+          "detail": "previous_award_of_provider",
+          "gold_span": "Người từng nhận học bổng Stipendium Hungaricum toàn khóa",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "higher_level_exception",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "chỉ được nộp cho bậc học cao hơn bậc đã nhận",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "not_studying_in_hungary",
+          "rule_id": null,
+          "detail": "enrolled_in_host_country",
+          "gold_span": "Người đang tự túc học tại Hungary không được nộp",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "same_school_exception",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "trừ khi nộp cho đúng bậc đang học tại chính trường đang học, đã được trường nhận và có điểm trung bình tích lũy cao hơn mức trung bình của chương trình",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "language",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "Đạt trình độ ngoại ngữ tối thiểu mà chương trình đã chọn yêu cầu",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "r3",
+          "detail": "dual_citizenship",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "r5",
+          "detail": "other_english_certificate_met",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: final_year, previous_level",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: not_studying_in_hungary, same_school_exception",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: age_18, dance_exception",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: higher_level_exception, no_previous_award",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "no_developed_dual",
+          "rule_id": null,
+          "detail": "dual_citizenship",
+          "gold_span": "Không mang thêm quốc tịch của bất kỳ nước phát triển nào",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "age_waiver",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "giới hạn này chỉ được miễn trong trường hợp đặc biệt có xác nhận của Chính phủ Nhật Bản",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "not_in_graduate_study",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "Không đang theo học một chương trình sau đại học",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "rule_dual_citizenship",
+          "detail": "other",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "rule_enrolled",
+          "detail": "previous_level_graduated",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "rule_work_experience",
+          "detail": "work_experience",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: age_35, age_waiver",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "field",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "Bằng cử nhân thuộc khối khoa học xã hội hoặc nhân văn",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "other_field_exception",
+          "rule_id": null,
+          "detail": "other",
+          "gold_span": "người học ngành khác vẫn được xét nếu hồ sơ đủ thuyết phục",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "type": "missing_rule",
+          "gold_rule_id": "grade",
+          "rule_id": null,
+          "detail": "gpa",
+          "gold_span": "Kết quả bậc cử nhân đạt loại \"rất tốt (B)\"",
+          "python_can_flag": true
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "type": "extra_rule",
+          "gold_rule_id": null,
+          "rule_id": "rule_citizenship",
+          "detail": "citizenship",
+          "gold_span": "",
+          "python_can_flag": false
+        },
+        {
+          "source_file": "h8_erasmus_mundus_eimas.txt",
+          "type": "wrong_logic",
+          "gold_rule_id": null,
+          "rule_id": null,
+          "detail": "Nhóm OR thiếu hoặc khác cấu trúc: field, other_field_exception",
+          "gold_span": "",
+          "python_can_flag": false
+        }
+      ],
+      "wrong_pairs": [
+        {
+          "student_id": "H01",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H02",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H04",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H05",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H06",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H07",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H08",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H09",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H10",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H11",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H12",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H13",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H14",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H15",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H16",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H18",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H19",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H20",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H21",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H22",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H23",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H24",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H25",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H26",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H27",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H28",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H29",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H30",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H31",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H32",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H33",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H34",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H35",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H36",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H37",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "eligible"
+        },
+        {
+          "student_id": "H38",
+          "source_file": "h6_stipendium_hungaricum.txt",
+          "complexity": "complex",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H04",
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "complexity": "medium",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H05",
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "complexity": "medium",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H06",
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "complexity": "medium",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        },
+        {
+          "student_id": "H31",
+          "source_file": "h7_adb_japan_scholarship.txt",
+          "complexity": "medium",
+          "degree_matched": true,
+          "gold": "needs_review",
+          "predicted": "ineligible"
+        }
+      ]
+    }
+  ]
+}

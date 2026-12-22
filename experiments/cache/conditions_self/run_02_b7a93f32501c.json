@@ -1,0 +1,192 @@
+{
+  "document_title": "Tên: Global Korea Scholarship 2026 – chương trình thạc sĩ",
+  "run": 2,
+  "model": "gemini-3.5-flash-lite",
+  "conditions": [
+    {
+      "id": "C1",
+      "clause_number": 1,
+      "kind": "requirement",
+      "condition": "Thạc sĩ",
+      "applies_when": ""
+    },
+    {
+      "id": "C2",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Công dân một nước được NIIED chỉ định",
+      "applies_when": ""
+    },
+    {
+      "id": "C3",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Không được mang quốc tịch Hàn Quốc, kể cả khi có hai quốc tịch",
+      "applies_when": ""
+    },
+    {
+      "id": "C4",
+      "clause_number": 4,
+      "kind": "requirement",
+      "condition": "Cha mẹ hoặc người giám hộ không được mang quốc tịch Hàn Quốc",
+      "applies_when": ""
+    },
+    {
+      "id": "C5",
+      "clause_number": 5,
+      "kind": "requirement",
+      "condition": "Dưới 40 tuổi",
+      "applies_when": ""
+    },
+    {
+      "id": "C6",
+      "clause_number": 6,
+      "kind": "requirement",
+      "condition": "Dưới 45 tuổi",
+      "applies_when": "giảng viên đại học đang công tác đến từ nước nhận ODA"
+    },
+    {
+      "id": "C7",
+      "clause_number": 7,
+      "kind": "requirement",
+      "condition": "Có bằng cử nhân",
+      "applies_when": ""
+    },
+    {
+      "id": "C8",
+      "clause_number": 7,
+      "kind": "requirement",
+      "condition": "Dự kiến tốt nghiệp chậm nhất ngày 31/07/2026",
+      "applies_when": ""
+    },
+    {
+      "id": "C9",
+      "clause_number": 8,
+      "kind": "requirement",
+      "condition": "Đủ sức khỏe thể chất và tinh thần để học tại Hàn Quốc trong toàn bộ chương trình",
+      "applies_when": ""
+    },
+    {
+      "id": "C10",
+      "clause_number": 9,
+      "kind": "requirement",
+      "condition": "Không nhận người đã hoặc sắp tốt nghiệp trường trung học phổ thông hay đại học tại Hàn Quốc",
+      "applies_when": ""
+    },
+    {
+      "id": "C11",
+      "clause_number": 10,
+      "kind": "requirement",
+      "condition": "Không nhận người từng nhận học bổng GKS để học lấy bằng hoặc nghiên cứu",
+      "applies_when": ""
+    },
+    {
+      "id": "C12",
+      "clause_number": 11,
+      "kind": "requirement",
+      "condition": "Người từng tham gia chương trình trao đổi không lấy bằng của GKS vẫn được nộp",
+      "applies_when": ""
+    },
+    {
+      "id": "C13",
+      "clause_number": 12,
+      "kind": "requirement",
+      "condition": "Đạt mức GPA 80/100 ở bậc học trước",
+      "applies_when": ""
+    },
+    {
+      "id": "C14",
+      "clause_number": 13,
+      "kind": "requirement",
+      "condition": "Thuộc nhóm 20% đứng đầu lớp",
+      "applies_when": ""
+    },
+    {
+      "id": "C15",
+      "clause_number": 14,
+      "kind": "requirement",
+      "condition": "GPA tối thiểu 2.64 trên thang 4.0",
+      "applies_when": ""
+    },
+    {
+      "id": "C16",
+      "clause_number": 15,
+      "kind": "requirement",
+      "condition": "GPA tối thiểu 2.80 trên thang 4.3",
+      "applies_when": ""
+    },
+    {
+      "id": "C17",
+      "clause_number": 16,
+      "kind": "requirement",
+      "condition": "GPA tối thiểu 2.91 trên thang 4.5",
+      "applies_when": ""
+    },
+    {
+      "id": "C18",
+      "clause_number": 17,
+      "kind": "requirement",
+      "condition": "GPA tối thiểu 3.23 trên thang 5.0",
+      "applies_when": ""
+    }
+  ],
+  "notes": {
+    "skipped_clauses": [],
+    "unsplit_clauses": [
+      4,
+      7,
+      9,
+      10,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "never_read": []
+  },
+  "api_calls": [
+    {
+      "attempt": 1,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-21T18:59:07.511413+00:00",
+      "finished_at": "2026-12-21T18:59:10.622282+00:00",
+      "duration_seconds": 3.110966,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "8HYpa4XjFouw0-kPm4vd-Q4",
+      "tokens": {
+        "input_tokens": 6012,
+        "output_tokens": 1217,
+        "total_tokens": 7229,
+        "cached_input_tokens": null,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    },
+    {
+      "attempt": 4,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-21T19:00:14.134052+00:00",
+      "finished_at": "2026-12-21T19:00:16.469446+00:00",
+      "duration_seconds": 2.335166,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "M3cpa_jPCpGRosUP-MWjmAU",
+      "tokens": {
+        "input_tokens": 5849,
+        "output_tokens": 674,
+        "total_tokens": 6523,
+        "cached_input_tokens": 3928,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    }
+  ]
+}

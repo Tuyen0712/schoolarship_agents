@@ -1,0 +1,1081 @@
+{
+  "format_version": "1.0",
+  "configuration": "single_agent",
+  "run": 3,
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "started_at": "2026-12-20T06:27:17.315444+00:00",
+  "prompt_sha256": "95d2562fca4b0aa7649cf3cd8b7d20643add91582a0aed8583fc8e7f4fe37f20",
+  "documents": [
+    {
+      "source_file": "scholarship_1_nus.txt",
+      "document_sha256": "0e7ba4cab6975ca7a74ec45874e32ccaa544648ca882f7df939e1655f22dc49d",
+      "status": "failed",
+      "error": "provider=gemini | model=gemini-3.5-flash-lite | InternalServerError | HTTP 503 | Server-side failure; no automatic retry was made. Retry this command later if the service is temporarily unavailable.",
+      "extraction": null,
+      "metrics": {
+        "run_id": "87cdfa88-a0c5-40e6-a138-7bf104d7ae81",
+        "status": "failed",
+        "error_type": "extraction_failed",
+        "started_at": "2026-12-20T06:27:17.315444+00:00",
+        "finished_at": "2026-12-20T06:27:18.203374+00:00",
+        "duration_seconds": 0.888173,
+        "timing_scope": "pipeline processing; excludes writing output files",
+        "stage_seconds": {},
+        "llm_calls": 1,
+        "call_count_scope": "SDK requests attempted with retries disabled; not a billing count",
+        "token_totals": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null
+        },
+        "api_calls": [
+          {
+            "attempt": 1,
+            "provider": "gemini",
+            "model": "gemini-3.5-flash-lite",
+            "endpoint": "chat/completions",
+            "started_at": "2026-12-20T06:27:17.315444+00:00",
+            "finished_at": "2026-12-20T06:27:18.203374+00:00",
+            "duration_seconds": 0.887716,
+            "status": "failed",
+            "http_status": 503,
+            "request_id": null,
+            "response_id": null,
+            "tokens": {
+              "input_tokens": null,
+              "output_tokens": null,
+              "total_tokens": null,
+              "cached_input_tokens": null,
+              "reasoning_tokens": null
+            },
+            "error_type": "InternalServerError"
+          }
+        ]
+      }
+    },
+    {
+      "source_file": "scholarship_2_kth.txt",
+      "document_sha256": "40baaadd5ce932b246ed6c85b535791ee557d9233b7966d09b6db275941a0358",
+      "status": "succeeded",
+      "error": null,
+      "extraction": {
+        "rules": [
+          {
+            "id": "r1",
+            "description": "Bậc học thạc sĩ",
+            "condition_type": "mandatory",
+            "field": "target_degree",
+            "operator": "equals",
+            "values": [
+              "master"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Bậc học: Thạc sĩ"
+          },
+          {
+            "id": "r2",
+            "description": "Công dân ngoài EU/EEA/EFTA",
+            "condition_type": "mandatory",
+            "field": "citizenship_outside_eu_eea_efta",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Đối tượng: Người thuộc quốc gia ngoài EU/EEA/EFTA và phải đóng học phí."
+          },
+          {
+            "id": "r3",
+            "description": "Phải đóng học phí",
+            "condition_type": "mandatory",
+            "field": "tuition_fee_liable",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Đối tượng: Người thuộc quốc gia ngoài EU/EEA/EFTA và phải đóng học phí."
+          },
+          {
+            "id": "r4",
+            "description": "Chọn chương trình thạc sĩ KTH làm nguyện vọng thứ nhất",
+            "condition_type": "mandatory",
+            "field": "host_program_first_choice",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Điều kiện: Chọn chương trình thạc sĩ KTH đủ điều kiện làm nguyện vọng thứ nhất và nộp phí xét tuyển."
+          },
+          {
+            "id": "r5",
+            "description": "Nộp phí xét tuyển",
+            "condition_type": "mandatory",
+            "field": "application_fee_paid",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Điều kiện: Chọn chương trình thạc sĩ KTH đủ điều kiện làm nguyện vọng thứ nhất và nộp phí xét tuyển."
+          },
+          {
+            "id": "r6",
+            "description": "Duy trì kết quả học tập năm đầu đạt yêu cầu",
+            "condition_type": "renewal",
+            "field": "other",
+            "operator": "manual",
+            "values": [],
+            "gpa_scale": null,
+            "evidence_quote": "Quyền lợi: Chi trả học phí KTH trong năm thứ nhất và thứ hai nếu kết quả học năm đầu đạt yêu cầu; không bao gồm sinh hoạt phí."
+          }
+        ],
+        "groups": [
+          {
+            "id": "g1",
+            "operator": "AND",
+            "members": [
+              "r1",
+              "r2",
+              "r3",
+              "r4",
+              "r5"
+            ]
+          }
+        ],
+        "root_group": "g1"
+      },
+      "metrics": {
+        "run_id": "0e7a48e1-8d0a-41c6-91d5-0dcb876f2a30",
+        "status": "succeeded",
+        "error_type": null,
+        "started_at": "2026-12-20T06:27:18.203374+00:00",
+        "finished_at": "2026-12-20T06:27:20.230061+00:00",
+        "duration_seconds": 2.02249,
+        "timing_scope": "pipeline processing; excludes writing output files",
+        "stage_seconds": {},
+        "llm_calls": 1,
+        "call_count_scope": "SDK requests attempted with retries disabled; not a billing count",
+        "token_totals": {
+          "input_tokens": 2804,
+          "output_tokens": 781,
+          "total_tokens": 3585
+        },
+        "api_calls": [
+          {
+            "attempt": 1,
+            "provider": "gemini",
+            "model": "gemini-3.5-flash-lite",
+            "endpoint": "chat/completions",
+            "started_at": "2026-12-20T06:27:18.209523+00:00",
+            "finished_at": "2026-12-20T06:27:20.230061+00:00",
+            "duration_seconds": 2.021967,
+            "status": "succeeded",
+            "http_status": 200,
+            "request_id": null,
+            "response_id": "PHUna-WyMp_S2roPtNvFwAo",
+            "tokens": {
+              "input_tokens": 2804,
+              "output_tokens": 781,
+              "total_tokens": 3585,
+              "cached_input_tokens": null,
+              "reasoning_tokens": null
+            },
+            "error_type": null
+          }
+        ]
+      }
+    },
+    {
+      "source_file": "scholarship_3_sisgp.txt",
+      "document_sha256": "6f4fbc4f7bc4e83fcbf5df099376b99cf6afc527c5c7b4660cee63c38eeaec85",
+      "status": "succeeded",
+      "error": null,
+      "extraction": {
+        "rules": [
+          {
+            "id": "rule_1",
+            "description": "Bậc học thạc sĩ",
+            "condition_type": "mandatory",
+            "field": "target_degree",
+            "operator": "equals",
+            "values": [
+              "master"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện"
+          },
+          {
+            "id": "rule_2",
+            "description": "Học toàn thời gian",
+            "condition_type": "mandatory",
+            "field": "full_time",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện"
+          },
+          {
+            "id": "rule_3",
+            "description": "Thời lượng chương trình học từ 1 đến 2 năm",
+            "condition_type": "mandatory",
+            "field": "duration_years",
+            "operator": "between",
+            "values": [
+              "1",
+              "2"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian 1–2 năm thuộc danh mục đủ điều kiện"
+          },
+          {
+            "id": "rule_4",
+            "description": "Quốc tịch Việt Nam nằm trong danh sách 34 nước",
+            "condition_type": "mandatory",
+            "field": "citizenship",
+            "operator": "equals",
+            "values": [
+              "Việt Nam"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Đối tượng: Công dân 34 nước được liệt kê, có Việt Nam."
+          },
+          {
+            "id": "rule_5",
+            "description": "Thuộc danh mục ngành thạc sĩ đủ điều kiện",
+            "condition_type": "mandatory",
+            "field": "program_in_eligible_list",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Điều kiện: Đăng ký ngành thạc sĩ đủ điều kiện, thuộc diện đóng học phí"
+          },
+          {
+            "id": "rule_6",
+            "description": "Thuộc diện đóng học phí",
+            "condition_type": "mandatory",
+            "field": "tuition_fee_liable",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Điều kiện: Đăng ký ngành thạc sĩ đủ điều kiện, thuộc diện đóng học phí"
+          },
+          {
+            "id": "rule_7",
+            "description": "Có kinh nghiệm làm việc",
+            "condition_type": "mandatory",
+            "field": "work_experience",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "có kinh nghiệm làm việc (đa số quốc gia cần ít nhất 3.000 giờ trước tháng 02/2027)"
+          },
+          {
+            "id": "rule_8",
+            "description": "Đạt số giờ kinh nghiệm làm việc tối thiểu",
+            "condition_type": "mandatory",
+            "field": "work_hours",
+            "operator": "minimum",
+            "values": [
+              "3000"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "đa số quốc gia cần ít nhất 3.000 giờ trước tháng 02/2027"
+          },
+          {
+            "id": "rule_9",
+            "description": "Có kinh nghiệm lãnh đạo",
+            "condition_type": "mandatory",
+            "field": "leadership",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "và kinh nghiệm lãnh đạo."
+          },
+          {
+            "id": "rule_10",
+            "description": "Không vi phạm quy định loại trừ về thời gian sống, học ở Thụy Điển và từng nhận học bổng SI",
+            "condition_type": "mandatory",
+            "field": "other",
+            "operator": "manual",
+            "values": [],
+            "gpa_scale": null,
+            "evidence_quote": "Có một số trường hợp loại trừ liên quan đến thời gian sống, học ở Thụy Điển và từng nhận học bổng SI."
+          },
+          {
+            "id": "rule_11",
+            "description": "GPA tối thiểu không công bố ngưỡng chung",
+            "condition_type": "informational",
+            "field": "gpa",
+            "operator": "manual",
+            "values": [],
+            "gpa_scale": null,
+            "evidence_quote": "GPA tối thiểu: Không công bố ngưỡng chung."
+          },
+          {
+            "id": "rule_12",
+            "description": "IELTS tối thiểu không công bố ngưỡng chung",
+            "condition_type": "informational",
+            "field": "ielts",
+            "operator": "manual",
+            "values": [],
+            "gpa_scale": null,
+            "evidence_quote": "IELTS tối thiểu: Không công bố ngưỡng chung."
+          }
+        ],
+        "groups": [
+          {
+            "id": "root_group",
+            "operator": "AND",
+            "members": [
+              "rule_1",
+              "rule_2",
+              "rule_3",
+              "rule_4",
+              "rule_5",
+              "rule_6",
+              "rule_7",
+              "rule_8",
+              "rule_9",
+              "rule_10"
+            ]
+          }
+        ],
+        "root_group": "root_group"
+      },
+      "metrics": {
+        "run_id": "82e56e81-e9ee-4432-abd4-f5b2b14e08d9",
+        "status": "succeeded",
+        "error_type": null,
+        "started_at": "2026-12-20T06:27:20.233587+00:00",
+        "finished_at": "2026-12-20T06:27:23.660507+00:00",
+        "duration_seconds": 3.427633,
+        "timing_scope": "pipeline processing; excludes writing output files",
+        "stage_seconds": {},
+        "llm_calls": 1,
+        "call_count_scope": "SDK requests attempted with retries disabled; not a billing count",
+        "token_totals": {
+          "input_tokens": 2898,
+          "output_tokens": 1474,
+          "total_tokens": 4372
+        },
+        "api_calls": [
+          {
+            "attempt": 1,
+            "provider": "gemini",
+            "model": "gemini-3.5-flash-lite",
+            "endpoint": "chat/completions",
+            "started_at": "2026-12-20T06:27:20.233587+00:00",
+            "finished_at": "2026-12-20T06:27:23.660507+00:00",
+            "duration_seconds": 3.427134,
+            "status": "succeeded",
+            "http_status": 200,
+            "request_id": null,
+            "response_id": "PnUna4SrNOuhvr0P4cCWoAw",
+            "tokens": {
+              "input_tokens": 2898,
+              "output_tokens": 1474,
+              "total_tokens": 4372,
+              "cached_input_tokens": null,
+              "reasoning_tokens": null
+            },
+            "error_type": null
+          }
+        ]
+      }
+    },
+    {
+      "source_file": "scholarship_4_chalmers.txt",
+      "document_sha256": "4f6525d2190ac1f74c16c4244ce42ea5bdeea2db72453a3e125873563396a336",
+      "status": "succeeded",
+      "error": null,
+      "extraction": {
+        "rules": [
+          {
+            "id": "r1",
+            "description": "Bậc học thạc sĩ",
+            "condition_type": "mandatory",
+            "field": "target_degree",
+            "operator": "equals",
+            "values": [
+              "master"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Bậc học: Thạc sĩ"
+          },
+          {
+            "id": "r2",
+            "description": "Công dân ngoài EU/EEA",
+            "condition_type": "mandatory",
+            "field": "citizenship_outside_eu_eea",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Công dân ngoài EU/EEA phải đóng học phí."
+          },
+          {
+            "id": "r3",
+            "description": "Phải đóng học phí",
+            "condition_type": "mandatory",
+            "field": "tuition_fee_liable",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "phải đóng học phí."
+          },
+          {
+            "id": "r4",
+            "description": "Đăng ký năm đầu chương trình thạc sĩ tại Chalmers",
+            "condition_type": "mandatory",
+            "field": "program_application_submitted",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Đăng ký năm đầu chương trình thạc sĩ tại Chalmers."
+          }
+        ],
+        "groups": [
+          {
+            "id": "root_group",
+            "operator": "AND",
+            "members": [
+              "r1",
+              "r2",
+              "r3",
+              "r4"
+            ]
+          }
+        ],
+        "root_group": "root_group"
+      },
+      "metrics": {
+        "run_id": "c39860df-d7c4-4b7c-a2e7-01db49cf1803",
+        "status": "succeeded",
+        "error_type": null,
+        "started_at": "2026-12-20T06:27:23.660507+00:00",
+        "finished_at": "2026-12-20T06:27:25.385088+00:00",
+        "duration_seconds": 1.718704,
+        "timing_scope": "pipeline processing; excludes writing output files",
+        "stage_seconds": {},
+        "llm_calls": 1,
+        "call_count_scope": "SDK requests attempted with retries disabled; not a billing count",
+        "token_totals": {
+          "input_tokens": 2787,
+          "output_tokens": 498,
+          "total_tokens": 3285
+        },
+        "api_calls": [
+          {
+            "attempt": 1,
+            "provider": "gemini",
+            "model": "gemini-3.5-flash-lite",
+            "endpoint": "chat/completions",
+            "started_at": "2026-12-20T06:27:23.660507+00:00",
+            "finished_at": "2026-12-20T06:27:25.385088+00:00",
+            "duration_seconds": 1.718353,
+            "status": "succeeded",
+            "http_status": 200,
+            "request_id": null,
+            "response_id": "QnUna8nnEYWk0-kPk9-iuA4",
+            "tokens": {
+              "input_tokens": 2787,
+              "output_tokens": 498,
+              "total_tokens": 3285,
+              "cached_input_tokens": null,
+              "reasoning_tokens": null
+            },
+            "error_type": null
+          }
+        ]
+      }
+    },
+    {
+      "source_file": "scholarship_5_oxford.txt",
+      "document_sha256": "980071dc8bacceebe38ef621b6f6a9a5e926bef45eb6ce9a6d6a991a7efd59f2",
+      "status": "failed",
+      "error": "provider=gemini | model=gemini-3.5-flash-lite | RateLimitError | HTTP 429 | Check provider quota/rate limits before running again.",
+      "extraction": null,
+      "metrics": {
+        "run_id": "0348c347-7bb7-481b-9c71-2b047698825d",
+        "status": "failed",
+        "error_type": "extraction_failed",
+        "started_at": "2026-12-20T06:27:25.385088+00:00",
+        "finished_at": "2026-12-20T06:27:25.657988+00:00",
+        "duration_seconds": 0.272973,
+        "timing_scope": "pipeline processing; excludes writing output files",
+        "stage_seconds": {},
+        "llm_calls": 1,
+        "call_count_scope": "SDK requests attempted with retries disabled; not a billing count",
+        "token_totals": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null
+        },
+        "api_calls": [
+          {
+            "attempt": 1,
+            "provider": "gemini",
+            "model": "gemini-3.5-flash-lite",
+            "endpoint": "chat/completions",
+            "started_at": "2026-12-20T06:27:25.385088+00:00",
+            "finished_at": "2026-12-20T06:27:25.657988+00:00",
+            "duration_seconds": 0.272623,
+            "status": "failed",
+            "http_status": 429,
+            "request_id": null,
+            "response_id": null,
+            "tokens": {
+              "input_tokens": null,
+              "output_tokens": null,
+              "total_tokens": null,
+              "cached_input_tokens": null,
+              "reasoning_tokens": null
+            },
+            "error_type": "RateLimitError"
+          }
+        ]
+      }
+    },
+    {
+      "source_file": "scholarship_6_turkiye.txt",
+      "document_sha256": "fee2061b86e916386675bf496a348e8af39d9de8e6bcee6b84ffcfaca07ba9ba",
+      "status": "failed",
+      "error": "provider=gemini | model=gemini-3.5-flash-lite | RateLimitError | HTTP 429 | Check provider quota/rate limits before running again.",
+      "extraction": null,
+      "metrics": {
+        "run_id": "ce9dc30c-ebcb-41d7-abb6-af49e191ad64",
+        "status": "failed",
+        "error_type": "extraction_failed",
+        "started_at": "2026-12-20T06:27:25.657988+00:00",
+        "finished_at": "2026-12-20T06:27:25.830270+00:00",
+        "duration_seconds": 0.157725,
+        "timing_scope": "pipeline processing; excludes writing output files",
+        "stage_seconds": {},
+        "llm_calls": 1,
+        "call_count_scope": "SDK requests attempted with retries disabled; not a billing count",
+        "token_totals": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null
+        },
+        "api_calls": [
+          {
+            "attempt": 1,
+            "provider": "gemini",
+            "model": "gemini-3.5-flash-lite",
+            "endpoint": "chat/completions",
+            "started_at": "2026-12-20T06:27:25.674107+00:00",
+            "finished_at": "2026-12-20T06:27:25.830270+00:00",
+            "duration_seconds": 0.15695,
+            "status": "failed",
+            "http_status": 429,
+            "request_id": null,
+            "response_id": null,
+            "tokens": {
+              "input_tokens": null,
+              "output_tokens": null,
+              "total_tokens": null,
+              "cached_input_tokens": null,
+              "reasoning_tokens": null
+            },
+            "error_type": "RateLimitError"
+          }
+        ]
+      }
+    },
+    {
+      "source_file": "scholarship_7_twente.txt",
+      "document_sha256": "04e519b6e46e9b0983b3395d4ebc9f2e54f1b469b9a6fd661699e20ba3246e51",
+      "status": "failed",
+      "error": "provider=gemini | model=gemini-3.5-flash-lite | RateLimitError | HTTP 429 | Check provider quota/rate limits before running again.",
+      "extraction": null,
+      "metrics": {
+        "run_id": "ae34b7bf-85cc-44ad-87fc-04772c412634",
+        "status": "failed",
+        "error_type": "extraction_failed",
+        "started_at": "2026-12-20T06:27:25.833504+00:00",
+        "finished_at": "2026-12-20T06:27:26.010720+00:00",
+        "duration_seconds": 0.173133,
+        "timing_scope": "pipeline processing; excludes writing output files",
+        "stage_seconds": {},
+        "llm_calls": 1,
+        "call_count_scope": "SDK requests attempted with retries disabled; not a billing count",
+        "token_totals": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null
+        },
+        "api_calls": [
+          {
+            "attempt": 1,
+            "provider": "gemini",
+            "model": "gemini-3.5-flash-lite",
+            "endpoint": "chat/completions",
+            "started_at": "2026-12-20T06:27:25.833504+00:00",
+            "finished_at": "2026-12-20T06:27:26.010720+00:00",
+            "duration_seconds": 0.172597,
+            "status": "failed",
+            "http_status": 429,
+            "request_id": null,
+            "response_id": null,
+            "tokens": {
+              "input_tokens": null,
+              "output_tokens": null,
+              "total_tokens": null,
+              "cached_input_tokens": null,
+              "reasoning_tokens": null
+            },
+            "error_type": "RateLimitError"
+          }
+        ]
+      }
+    },
+    {
+      "source_file": "scholarship_8_commonwealth.txt",
+      "document_sha256": "26443cceab1346003e4b37799dbc6d01d0aaf0ac44ce4b253a692661c1ea31b1",
+      "status": "succeeded",
+      "error": null,
+      "extraction": {
+        "rules": [
+          {
+            "id": "r1",
+            "description": "Bậc học thạc sĩ",
+            "condition_type": "mandatory",
+            "field": "target_degree",
+            "operator": "equals",
+            "values": [
+              "master"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian"
+          },
+          {
+            "id": "r2",
+            "description": "Học toàn thời gian",
+            "condition_type": "mandatory",
+            "field": "full_time",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Bậc học: Thạc sĩ toàn thời gian"
+          },
+          {
+            "id": "r3",
+            "description": "Là công dân một nước trong danh sách hoặc được cấp quy chế tị nạn",
+            "condition_type": "mandatory",
+            "field": "citizenship",
+            "operator": "in",
+            "values": [
+              "Bangladesh",
+              "Belize",
+              "Botswana",
+              "Dominica",
+              "Eswatini",
+              "Fiji",
+              "Gabon",
+              "Ghana",
+              "Grenada",
+              "Guyana",
+              "Ấn Độ",
+              "Jamaica",
+              "Kenya",
+              "Kiribati",
+              "Lesotho",
+              "Malawi",
+              "Malaysia",
+              "Maldives",
+              "Mauritius",
+              "Montserrat",
+              "Mozambique",
+              "Namibia",
+              "Nauru",
+              "Nigeria",
+              "Pakistan",
+              "Papua New Guinea",
+              "Rwanda",
+              "Saint Helena",
+              "Saint Lucia",
+              "Saint Vincent và Grenadines",
+              "Samoa",
+              "Sierra Leone",
+              "Quần đảo Solomon",
+              "Nam Phi",
+              "Sri Lanka",
+              "Tanzania",
+              "Gambia",
+              "Togo",
+              "Tonga",
+              "Tuvalu",
+              "Uganda",
+              "Vanuatu",
+              "Zambia"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Công dân một nước trong danh sách, hoặc người được một nước trong danh sách cấp quy chế tị nạn"
+          },
+          {
+            "id": "r4",
+            "description": "Được cấp quy chế tị nạn bởi một nước trong danh sách",
+            "condition_type": "mandatory",
+            "field": "refugee_status_granted",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "hoặc người được một nước trong danh sách cấp quy chế tị nạn"
+          },
+          {
+            "id": "r5",
+            "description": "Thường trú tại một nước trong danh sách",
+            "condition_type": "mandatory",
+            "field": "permanent_residence_country",
+            "operator": "in",
+            "values": [
+              "Bangladesh",
+              "Belize",
+              "Botswana",
+              "Dominica",
+              "Eswatini",
+              "Fiji",
+              "Gabon",
+              "Ghana",
+              "Grenada",
+              "Guyana",
+              "Ấn Độ",
+              "Jamaica",
+              "Kenya",
+              "Kiribati",
+              "Lesotho",
+              "Malawi",
+              "Malaysia",
+              "Maldives",
+              "Mauritius",
+              "Montserrat",
+              "Mozambique",
+              "Namibia",
+              "Nauru",
+              "Nigeria",
+              "Pakistan",
+              "Papua New Guinea",
+              "Rwanda",
+              "Saint Helena",
+              "Saint Lucia",
+              "Saint Vincent và Grenadines",
+              "Samoa",
+              "Sierra Leone",
+              "Quần đảo Solomon",
+              "Nam Phi",
+              "Sri Lanka",
+              "Tanzania",
+              "Gambia",
+              "Togo",
+              "Tonga",
+              "Tuvalu",
+              "Uganda",
+              "Vanuatu",
+              "Zambia"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "đồng thời thường trú tại một nước trong danh sách."
+          },
+          {
+            "id": "r6",
+            "description": "Bằng đại học đầu tiên từ hạng 2:1 trở lên",
+            "condition_type": "mandatory",
+            "field": "uk_degree_class",
+            "operator": "in",
+            "values": [
+              "first",
+              "upper_second"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Đến tháng 09/2027 có bằng đại học đầu tiên từ hạng 2:1 trở lên"
+          },
+          {
+            "id": "r7",
+            "description": "Bằng đại học hạng 2:2",
+            "condition_type": "mandatory",
+            "field": "uk_degree_class",
+            "operator": "equals",
+            "values": [
+              "lower_second"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "hoặc hạng 2:2"
+          },
+          {
+            "id": "r8",
+            "description": "Có bằng sau đại học liên quan",
+            "condition_type": "mandatory",
+            "field": "relevant_postgraduate_degree",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "kèm bằng sau đại học liên quan (thường là thạc sĩ)."
+          },
+          {
+            "id": "r9",
+            "description": "Chưa từng học hoặc làm việc từ một năm học trở lên tại nước thu nhập cao",
+            "condition_type": "mandatory",
+            "field": "high_income_country_year",
+            "operator": "equals",
+            "values": [
+              "false"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Chưa từng học hoặc làm việc từ một năm học trở lên tại nước thu nhập cao."
+          },
+          {
+            "id": "r10",
+            "description": "Không đủ khả năng tài chính để học tại Anh nếu không có học bổng",
+            "condition_type": "mandatory",
+            "field": "financial_need",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Không đủ khả năng tài chính để học tại Anh nếu không có học bổng."
+          },
+          {
+            "id": "r11",
+            "description": "Sẵn sàng bắt đầu học tại Anh khi năm học tháng 09/2027 bắt đầu",
+            "condition_type": "mandatory",
+            "field": "available_at_start",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Sẵn sàng bắt đầu học tại Anh khi năm học tháng 09/2027 bắt đầu."
+          },
+          {
+            "id": "r12",
+            "description": "Phải đồng thời đăng ký khóa học được duyệt tại đại học tham gia",
+            "condition_type": "mandatory",
+            "field": "program_in_eligible_list",
+            "operator": "equals",
+            "values": [
+              "true"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Phải đồng thời đăng ký khóa học được duyệt tại đại học tham gia."
+          },
+          {
+            "id": "r13",
+            "description": "Không thuộc diện loại trừ liên quan đến nhân viên Chính phủ Anh",
+            "condition_type": "mandatory",
+            "field": "host_government_relation",
+            "operator": "equals",
+            "values": [
+              "false"
+            ],
+            "gpa_scale": null,
+            "evidence_quote": "Có quy định loại trừ đối với nhân viên, cựu nhân viên và người thân của nhân viên Chính phủ Anh"
+          }
+        ],
+        "groups": [
+          {
+            "id": "g_citizenship",
+            "operator": "OR",
+            "members": [
+              "r3",
+              "r4"
+            ]
+          },
+          {
+            "id": "g_academic_path",
+            "operator": "OR",
+            "members": [
+              "r6",
+              "g_academic_path_2"
+            ]
+          },
+          {
+            "id": "g_academic_path_2",
+            "operator": "AND",
+            "members": [
+              "r7",
+              "r8"
+            ]
+          },
+          {
+            "id": "root_group",
+            "operator": "AND",
+            "members": [
+              "r1",
+              "r2",
+              "g_citizenship",
+              "r5",
+              "g_academic_path",
+              "r9",
+              "r10",
+              "r11",
+              "r12",
+              "r13"
+            ]
+          }
+        ],
+        "root_group": "root_group"
+      },
+      "metrics": {
+        "run_id": "cae72763-6b31-498c-8829-4f596373885a",
+        "status": "succeeded",
+        "error_type": null,
+        "started_at": "2026-12-20T06:27:26.016733+00:00",
+        "finished_at": "2026-12-20T06:27:31.003004+00:00",
+        "duration_seconds": 4.990934,
+        "timing_scope": "pipeline processing; excludes writing output files",
+        "stage_seconds": {},
+        "llm_calls": 1,
+        "call_count_scope": "SDK requests attempted with retries disabled; not a billing count",
+        "token_totals": {
+          "input_tokens": 3103,
+          "output_tokens": 2290,
+          "total_tokens": 5393
+        },
+        "api_calls": [
+          {
+            "attempt": 1,
+            "provider": "gemini",
+            "model": "gemini-3.5-flash-lite",
+            "endpoint": "chat/completions",
+            "started_at": "2026-12-20T06:27:26.016733+00:00",
+            "finished_at": "2026-12-20T06:27:31.003004+00:00",
+            "duration_seconds": 4.990587,
+            "status": "succeeded",
+            "http_status": 200,
+            "request_id": null,
+            "response_id": "RHUna4KVJum3vr0Pj4OTmQc",
+            "tokens": {
+              "input_tokens": 3103,
+              "output_tokens": 2290,
+              "total_tokens": 5393,
+              "cached_input_tokens": null,
+              "reasoning_tokens": null
+            },
+            "error_type": null
+          }
+        ]
+      }
+    },
+    {
+      "source_file": "scholarship_9_fulbright_vn.txt",
+      "document_sha256": "c73abe66e550fcd177d75c99369723334bdac396aebb3e6c391dd2bcf55c66e9",
+      "status": "failed",
+      "error": "provider=gemini | model=gemini-3.5-flash-lite | RateLimitError | HTTP 429 | Check provider quota/rate limits before running again.",
+      "extraction": null,
+      "metrics": {
+        "run_id": "62c78b20-56ff-4dcf-ac48-fc4f69eab4ca",
+        "status": "failed",
+        "error_type": "extraction_failed",
+        "started_at": "2026-12-20T06:27:31.003004+00:00",
+        "finished_at": "2026-12-20T06:27:31.178326+00:00",
+        "duration_seconds": 0.175439,
+        "timing_scope": "pipeline processing; excludes writing output files",
+        "stage_seconds": {},
+        "llm_calls": 1,
+        "call_count_scope": "SDK requests attempted with retries disabled; not a billing count",
+        "token_totals": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null
+        },
+        "api_calls": [
+          {
+            "attempt": 1,
+            "provider": "gemini",
+            "model": "gemini-3.5-flash-lite",
+            "endpoint": "chat/completions",
+            "started_at": "2026-12-20T06:27:31.003004+00:00",
+            "finished_at": "2026-12-20T06:27:31.178326+00:00",
+            "duration_seconds": 0.174866,
+            "status": "failed",
+            "http_status": 429,
+            "request_id": null,
+            "response_id": null,
+            "tokens": {
+              "input_tokens": null,
+              "output_tokens": null,
+              "total_tokens": null,
+              "cached_input_tokens": null,
+              "reasoning_tokens": null
+            },
+            "error_type": "RateLimitError"
+          }
+        ]
+      }
+    },
+    {
+      "source_file": "scholarship_x10_eiffel.txt",
+      "document_sha256": "4e31185327317df97763252030ac1b71578ba44cec830bb9e3b54905826ca5e0",
+      "status": "failed",
+      "error": "provider=gemini | model=gemini-3.5-flash-lite | RateLimitError | HTTP 429 | Check provider quota/rate limits before running again.",
+      "extraction": null,
+      "metrics": {
+        "run_id": "c4b03859-4b35-4650-b78e-bd7984bcb02f",
+        "status": "failed",
+        "error_type": "extraction_failed",
+        "started_at": "2026-12-20T06:27:31.194421+00:00",
+        "finished_at": "2026-12-20T06:27:31.370412+00:00",
+        "duration_seconds": 0.183567,
+        "timing_scope": "pipeline processing; excludes writing output files",
+        "stage_seconds": {},
+        "llm_calls": 1,
+        "call_count_scope": "SDK requests attempted with retries disabled; not a billing count",
+        "token_totals": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null
+        },
+        "api_calls": [
+          {
+            "attempt": 1,
+            "provider": "gemini",
+            "model": "gemini-3.5-flash-lite",
+            "endpoint": "chat/completions",
+            "started_at": "2026-12-20T06:27:31.194421+00:00",
+            "finished_at": "2026-12-20T06:27:31.370412+00:00",
+            "duration_seconds": 0.183062,
+            "status": "failed",
+            "http_status": 429,
+            "request_id": null,
+            "response_id": null,
+            "tokens": {
+              "input_tokens": null,
+              "output_tokens": null,
+              "total_tokens": null,
+              "cached_input_tokens": null,
+              "reasoning_tokens": null
+            },
+            "error_type": "RateLimitError"
+          }
+        ]
+      }
+    }
+  ],
+  "finished_at": "2026-12-20T06:27:31.370412+00:00"
+}

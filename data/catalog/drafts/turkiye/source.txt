@@ -1,0 +1,13 @@
+1: Tên: Türkiye Scholarships – Undergraduate Programme
+2: Đơn vị: Presidency for Turks Abroad and Related Communities (YTB)
+3: Quốc gia: Thổ Nhĩ Kỳ
+4: Bậc học: Cử nhân
+5: Quyền lợi: Xếp trường và ngành, học phí, trợ cấp 6.500 TL/tháng cho bậc cử nhân, bảo hiểm y tế, chỗ ở, một năm học tiếng Thổ Nhĩ Kỳ, vé máy bay một lần cho lượt đến và lượt về.
+6: Đối tượng: Công dân mọi quốc gia, trừ công dân Thổ Nhĩ Kỳ và người đã mất quốc tịch Thổ Nhĩ Kỳ.
+7: Điều kiện: Dưới 21 tuổi đối với bậc cử nhân. Đã tốt nghiệp bậc học trước, hoặc sẽ tốt nghiệp trước tháng 8 của năm học hiện tại. Không nhận người đang học tại đại học Thổ Nhĩ Kỳ ở cùng bậc học dự tuyển.
+8: Hạn: nộp đơn học bổng từ 10/01 đến 20/02 hằng năm; trang nguồn không ghi năm cụ thể.
+9: GPA đầu vào tối thiểu: 70/100 đối với ngành ngoài nhóm Khoa học Sức khỏe; 90/100 đối với nhóm Khoa học Sức khỏe (Y, Nha, Dược).
+10: IELTS tối thiểu: Không nêu trong hai trang nguồn đã thu thập.
+11: Nguồn: https://turkiyeburslari.gov.tr/scholarshipsprograms
+12: Nguồn bổ sung: https://dkp.ytb.gov.tr/en/departments/international-students (quyền lợi, thời gian nhận đơn)
+13: Thời điểm thu thập: 20/12/2026

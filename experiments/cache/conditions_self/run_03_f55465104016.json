@@ -1,0 +1,151 @@
+{
+  "document_title": "Tên: Fulbright Vietnamese Student Program",
+  "run": 3,
+  "model": "gemini-3.5-flash-lite",
+  "conditions": [
+    {
+      "id": "C1",
+      "clause_number": 1,
+      "kind": "requirement",
+      "condition": "Thạc sĩ",
+      "applies_when": ""
+    },
+    {
+      "id": "C2",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Công dân Việt Nam",
+      "applies_when": ""
+    },
+    {
+      "id": "C3",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Không mang hai quốc tịch",
+      "applies_when": ""
+    },
+    {
+      "id": "C4",
+      "clause_number": 2,
+      "kind": "requirement",
+      "condition": "Cư trú ở Việt Nam trong suốt quá trình dự tuyển",
+      "applies_when": ""
+    },
+    {
+      "id": "C5",
+      "clause_number": 3,
+      "kind": "requirement",
+      "condition": "Đã tốt nghiệp đại học",
+      "applies_when": ""
+    },
+    {
+      "id": "C6",
+      "clause_number": 4,
+      "kind": "requirement",
+      "condition": "Có ít nhất 2 năm kinh nghiệm làm việc sau khi tốt nghiệp đại học, tính đến thời điểm nộp hồ sơ",
+      "applies_when": ""
+    },
+    {
+      "id": "C7",
+      "clause_number": 5,
+      "kind": "requirement",
+      "condition": "Không thuộc ngành y dược",
+      "applies_when": ""
+    },
+    {
+      "id": "C8",
+      "clause_number": 5,
+      "kind": "requirement",
+      "condition": "Không thuộc ngành nha khoa",
+      "applies_when": ""
+    },
+    {
+      "id": "C9",
+      "clause_number": 5,
+      "kind": "requirement",
+      "condition": "Không thuộc ngành y tá",
+      "applies_when": ""
+    },
+    {
+      "id": "C10",
+      "clause_number": 6,
+      "kind": "requirement",
+      "condition": "IELTS từ 6.5",
+      "applies_when": ""
+    },
+    {
+      "id": "C11",
+      "clause_number": 7,
+      "kind": "requirement",
+      "condition": "TOEFL iBT từ 80",
+      "applies_when": ""
+    },
+    {
+      "id": "C12",
+      "clause_number": 8,
+      "kind": "requirement",
+      "condition": "TOEFL Essentials từ 8.5",
+      "applies_when": ""
+    },
+    {
+      "id": "C13",
+      "clause_number": 9,
+      "kind": "requirement",
+      "condition": "Duolingo từ 110",
+      "applies_when": ""
+    }
+  ],
+  "notes": {
+    "skipped_clauses": [],
+    "unsplit_clauses": [
+      7,
+      8,
+      9
+    ],
+    "never_read": []
+  },
+  "api_calls": [
+    {
+      "attempt": 1,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-21T18:24:04.085146+00:00",
+      "finished_at": "2026-12-21T18:24:06.421973+00:00",
+      "duration_seconds": 2.3389,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "uW4pa9aiBrSZvr0P5uql0QU",
+      "tokens": {
+        "input_tokens": 5197,
+        "output_tokens": 699,
+        "total_tokens": 5896,
+        "cached_input_tokens": null,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    },
+    {
+      "attempt": 2,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "endpoint": "chat/completions",
+      "started_at": "2026-12-21T18:24:11.428628+00:00",
+      "finished_at": "2026-12-21T18:24:13.034597+00:00",
+      "duration_seconds": 1.606745,
+      "status": "succeeded",
+      "http_status": 200,
+      "request_id": null,
+      "response_id": "wG4pa5ifEt6k0-kPgKiFiQU",
+      "tokens": {
+        "input_tokens": 5094,
+        "output_tokens": 121,
+        "total_tokens": 5215,
+        "cached_input_tokens": 2635,
+        "reasoning_tokens": null
+      },
+      "error_type": null
+    }
+  ]
+}
